@@ -6,11 +6,27 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-export default async function HomePage() {
-  const { data: tools } = await supabase
-    .from('tools')
-    .select('*')
-    .order('rating', { ascending: false });
+interface Props {
+  searchParams: Promise<{ category?: string; filter?: string; q?: string }>;
+}
+
+export default async function HomePage({ searchParams }: Props) {
+  const { category, filter, q } = await searchParams;
+
+  // Build Supabase dynamic query
+  let query = supabase.from('tools').select('*');
+
+  if (filter === 'top50') {
+    query = query.eq('is_top_50', true);
+  }
+  if (category) {
+    query = query.eq('category', category);
+  }
+  if (q) {
+    query = query.ilike('name', `%${q}%`);
+  }
+
+  const { data: tools } = await query.order('rating', { ascending: false });
 
   const { data: news } = await supabase
     .from('news_articles')
@@ -51,26 +67,90 @@ export default async function HomePage() {
           <strong>(Seo Experts Says : </strong> Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
         </div>
 
-        {/* 3. Navigation Pill Tabs */}
-        <nav className="flex flex-wrap justify-center gap-2 mt-8">
-          <button className="px-5 py-2 rounded-full text-xs font-semibold bg-indigo-600 text-white shadow-lg shadow-indigo-600/30">
+        {/* Search Bar */}
+        <form method="GET" action="/" className="mt-6 max-w-lg mx-auto flex gap-2">
+          <input
+            type="text"
+            name="q"
+            defaultValue={q || ''}
+            placeholder="Search AI tools (e.g. Cursor, ChatGPT)..."
+            className="w-full bg-[#0e131f] border border-slate-800 rounded-xl px-4 py-2 text-sm text-white focus:outline-none focus:border-indigo-500 transition"
+          />
+          <button
+            type="submit"
+            className="px-5 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-xl transition"
+          >
+            Search
+          </button>
+        </form>
+
+        {/* 3. Navigation Pill Tabs (Active Filtering Links) */}
+        <nav className="flex flex-wrap justify-center gap-2 mt-6">
+          <Link
+            href="/"
+            className={`px-5 py-2 rounded-full text-xs font-semibold transition ${
+              !category && !filter && !q
+                ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/30'
+                : 'bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800'
+            }`}
+          >
             All Tools
-          </button>
-          <button className="px-5 py-2 rounded-full text-xs font-semibold bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
+          </Link>
+
+          <Link
+            href="/?filter=top50"
+            className={`px-5 py-2 rounded-full text-xs font-semibold transition ${
+              filter === 'top50'
+                ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/30'
+                : 'bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800'
+            }`}
+          >
             Top 50
-          </button>
-          <button className="px-5 py-2 rounded-full text-xs font-semibold bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
-            Comparisons
-          </button>
-          <button className="px-5 py-2 rounded-full text-xs font-semibold bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
-            AI News
-          </button>
-          <button className="px-5 py-2 rounded-full text-xs font-semibold bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
-            Blog
-          </button>
-          <button className="px-5 py-2 rounded-full text-xs font-semibold bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800 transition">
-            Columns
-          </button>
+          </Link>
+
+          <Link
+            href="/?category=Coding+Agents"
+            className={`px-5 py-2 rounded-full text-xs font-semibold transition ${
+              category === 'Coding Agents'
+                ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/30'
+                : 'bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800'
+            }`}
+          >
+            Coding Agents
+          </Link>
+
+          <Link
+            href="/?category=LLMs+%26+Reasoning"
+            className={`px-5 py-2 rounded-full text-xs font-semibold transition ${
+              category === 'LLMs & Reasoning'
+                ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/30'
+                : 'bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800'
+            }`}
+          >
+            LLMs & Reasoning
+          </Link>
+
+          <Link
+            href="/?category=Image+Generation"
+            className={`px-5 py-2 rounded-full text-xs font-semibold transition ${
+              category === 'Image Generation'
+                ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/30'
+                : 'bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800'
+            }`}
+          >
+            Image Generation
+          </Link>
+
+          <Link
+            href="/?category=Audio+%26+Voice"
+            className={`px-5 py-2 rounded-full text-xs font-semibold transition ${
+              category === 'Audio & Voice'
+                ? 'bg-indigo-600 text-white shadow-lg shadow-indigo-600/30'
+                : 'bg-[#0e131f] hover:bg-slate-800 text-slate-300 border border-slate-800'
+            }`}
+          >
+            Audio & Voice
+          </Link>
         </nav>
       </header>
 
@@ -78,49 +158,73 @@ export default async function HomePage() {
       <main className="max-w-7xl mx-auto px-4 sm:px-6 py-8">
         <div className="flex justify-between items-center mb-6">
           <div className="text-sm text-slate-400">
-            Showing <strong className="text-white">1–{Math.min(50, displayTools.length)}</strong> of <strong className="text-white">{displayTools.length}</strong> AI Tools
+            Showing <strong className="text-white">1–{Math.min(50, displayTools.length)}</strong> of{' '}
+            <strong className="text-white">{displayTools.length}</strong> AI Tools
+            {category && <span className="ml-2 text-indigo-400">({category})</span>}
+            {filter === 'top50' && <span className="ml-2 text-amber-400">(Top 50 Showcase)</span>}
+            {q && <span className="ml-2 text-slate-300">(matching &quot;{q}&quot;)</span>}
           </div>
           <span className="text-xs bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-3 py-1 rounded-full">
             ● Live Index Active
           </span>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {displayTools.map((tool) => (
-            <div
-              key={tool.id}
-              className="bg-[#0b0e17] border border-slate-800/80 hover:border-indigo-500/40 rounded-2xl p-6 transition flex flex-col justify-between"
-            >
-              <div>
-                <div className="flex justify-between items-start gap-2">
-                  <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700/60">
-                    {tool.category}
-                  </span>
-                  <span className="text-xs font-bold text-amber-400">
-                    ★ {tool.rating}
-                  </span>
+        {displayTools.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {displayTools.map((tool) => (
+              <div
+                key={tool.id}
+                className="bg-[#0b0e17] border border-slate-800/80 hover:border-indigo-500/40 rounded-2xl p-6 transition flex flex-col justify-between"
+              >
+                <div>
+                  <div className="flex justify-between items-start gap-2">
+                    <span className="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-slate-800 text-slate-300 border border-slate-700/60">
+                      {tool.category}
+                    </span>
+                    <span className="text-xs font-bold text-amber-400">
+                      ★ {tool.rating}
+                    </span>
+                  </div>
+                  <h3 className="text-xl font-bold text-white mt-3">{tool.name}</h3>
+                  <p className="text-slate-400 text-sm mt-1 line-clamp-2">{tool.tagline}</p>
+                  <div className="mt-4 pt-3 border-t border-slate-800/60 text-xs text-slate-500">
+                    <span className="text-slate-400 font-medium">Best for:</span> {tool.best_for}
+                  </div>
                 </div>
-                <h3 className="text-xl font-bold text-white mt-3">{tool.name}</h3>
-                <p className="text-slate-400 text-sm mt-1 line-clamp-2">{tool.tagline}</p>
-                <div className="mt-4 pt-3 border-t border-slate-800/60 text-xs text-slate-500">
-                  <span className="text-slate-400 font-medium">Best for:</span> {tool.best_for}
-                </div>
-              </div>
 
-              <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
-                <span className="text-xs font-medium text-emerald-400">
-                  {tool.pricing_type}
-                </span>
-                <Link
-                  href={`/tools/${tool.slug}`}
-                  className="px-4 py-2 bg-indigo-600/90 hover:bg-indigo-600 text-white text-xs font-semibold rounded-xl transition"
-                >
-                  View Benchmarks →
-                </Link>
+                <div className="mt-6 pt-4 border-t border-slate-800/80 flex items-center justify-between">
+                  <span className="text-xs font-medium text-emerald-400">
+                    {tool.pricing_type}
+                  </span>
+                  <div className="flex gap-2">
+                    <Link
+                      href={`/alternatives/${tool.slug}`}
+                      className="px-3 py-2 bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-700/60 text-xs font-semibold rounded-xl transition"
+                    >
+                      Compare
+                    </Link>
+                    <Link
+                      href={`/tools/${tool.slug}`}
+                      className="px-4 py-2 bg-indigo-600/90 hover:bg-indigo-600 text-white text-xs font-semibold rounded-xl transition"
+                    >
+                      Benchmarks →
+                    </Link>
+                  </div>
+                </div>
               </div>
-            </div>
-          ))}
-        </div>
+            ))}
+          </div>
+        ) : (
+          <div className="text-center py-20 border border-slate-800 rounded-2xl bg-[#0b0e17]">
+            <p className="text-slate-400 text-base">No tools found matching your current filter.</p>
+            <Link
+              href="/"
+              className="inline-block mt-4 px-5 py-2 bg-indigo-600 text-white text-xs font-semibold rounded-xl"
+            >
+              Reset Filters
+            </Link>
+          </div>
+        )}
 
         {/* 5. Pagination Bar */}
         <div className="mt-12 flex justify-center items-center gap-2 text-xs">

@@ -9,16 +9,18 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const { data: tools } = await supabase.from('tools').select('slug, created_at');
 
+  const siteUrl = 'https://top-ai-tools-tau.vercel.app';
+
   const toolEntries: MetadataRoute.Sitemap = (tools || []).map((t) => ({
-    url: `https://topaitools.com/tools/${t.slug}`,
-    lastModified: new Date(t.created_at),
+    url: `${siteUrl}/tools/${t.slug}`,
+    lastModified: new Date(t.created_at || Date.now()),
     changeFrequency: 'weekly',
     priority: 0.8,
   }));
 
   return [
     {
-      url: 'https://topaitools.com',
+      url: siteUrl,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 1.0,
