@@ -19,10 +19,10 @@ interface Review {
 
 interface Props {
   toolId: string;
-  initialReviews: Review[];
+  initialReviews?: Review[];
 }
 
-export default function ReviewForm({ toolId, initialReviews }: Props) {
+export default function ReviewForm({ toolId, initialReviews = [] }: Props) {
   const [reviews, setReviews] = useState<Review[]>(initialReviews);
   const [authorName, setAuthorName] = useState('');
   const [rating, setRating] = useState(5);

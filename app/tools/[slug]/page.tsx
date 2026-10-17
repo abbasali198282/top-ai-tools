@@ -1,5 +1,5 @@
 import { notFound } from 'next/navigation';
-import { Metadata } from 'next';
+import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import ReviewForm from '@/components/ReviewForm';
@@ -89,6 +89,12 @@ export default async function ToolDetailPage({ params }: Props) {
         </div>
       </header>
 
+      {/* Mandatory SEO Benchmark Block */}
+      <div className="p-4 rounded-2xl bg-[#0c1017] border border-slate-800 text-xs text-slate-300 leading-relaxed shadow-lg">
+        <strong className="text-emerald-400 font-semibold">(Seo Experts Says : </strong>
+        Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
+      </div>
+
       {/* Specifications Grid */}
       <section className="grid grid-cols-2 sm:grid-cols-4 gap-4 p-5 bg-[#0c1017] border border-slate-800 rounded-2xl text-xs">
         <div>
@@ -124,7 +130,7 @@ export default async function ToolDetailPage({ params }: Props) {
           <h3 className="text-sm font-bold text-emerald-400 mb-3">✓ Strengths & Highlights</h3>
           <ul className="space-y-2 text-xs text-slate-300">
             {tool.pros?.map((p: string, i: number) => (
-              <li key={i}>• {p}</li>
+              <li key={i}>{p}</li>
             ))}
           </ul>
         </div>
@@ -132,20 +138,22 @@ export default async function ToolDetailPage({ params }: Props) {
           <h3 className="text-sm font-bold text-rose-400 mb-3">✕ Potential Drawbacks</h3>
           <ul className="space-y-2 text-xs text-slate-300">
             {tool.cons?.map((c: string, i: number) => (
-              <li key={i}>• {c}</li>
+              <li key={i}>{c}</li>
             ))}
           </ul>
         </div>
       </section>
 
       {/* Community Reviews & Mounted Form */}
-      <section className="mt-12 border-t border-slate-800/80 pt-8">
-        <h2 className="text-2xl font-bold text-white">Community Reviews</h2>
-        <p className="text-xs text-slate-400 mt-1">
-          {reviews?.length || 0} user reviews
-        </p>
+      <section className="mt-12 border-t border-slate-800/80 pt-8 space-y-6">
+        <div>
+          <h2 className="text-2xl font-bold text-white">Community Reviews</h2>
+          <p className="text-xs text-slate-400 mt-1">
+            {reviews?.length || 0} user reviews
+          </p>
+        </div>
 
-        <div className="space-y-4 mt-6">
+        <div className="space-y-4">
           {reviews && reviews.length > 0 ? (
             reviews.map((rev) => (
               <div key={rev.id} className="p-4 rounded-xl bg-slate-900 border border-slate-800">
@@ -161,8 +169,8 @@ export default async function ToolDetailPage({ params }: Props) {
           )}
         </div>
 
-        {/* Mounted Review Form */}
-        <ReviewForm toolId={tool.id} />
+        {/* Mounted Review Form with initialReviews prop */}
+        <ReviewForm toolId={tool.id} initialReviews={reviews || []} />
       </section>
     </main>
   );
