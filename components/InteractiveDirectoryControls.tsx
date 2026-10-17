@@ -232,17 +232,17 @@ export default function InteractiveDirectoryControls({
         </div>
       )}
 
-      {/* 3. Bottom Comparison Dock */}
-      <div className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[95%] max-w-4xl bg-[#0b0f1be6] backdrop-blur-md border border-slate-800 p-3.5 rounded-2xl shadow-2xl flex flex-wrap items-center justify-between gap-3 z-40">
+      {/* 3. Bottom Comparison Bar - WHITE BACKGROUND WITH PURPLE LAUNCH BUTTON */}
+      <div className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[95%] max-w-4xl bg-white border border-slate-200 p-3.5 rounded-2xl shadow-2xl flex flex-wrap items-center justify-between gap-3 z-40">
         <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-xl bg-slate-800 flex items-center justify-center text-slate-300">
+          <div className="w-8 h-8 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-700 font-bold">
             ⇄
           </div>
           <div>
-            <div className="text-xs font-bold text-white">
+            <div className="text-xs font-bold text-slate-900">
               Compare Staged Tools ({stagedSlugs.length}/4 Selected)
             </div>
-            <div className="text-[11px] text-slate-400">
+            <div className="text-[11px] text-slate-600 font-medium">
               {stagedSlugs.length > 0
                 ? stagedSlugs.join(' vs ')
                 : 'Click Launch Comparison to select 2 to 4 tools'}
@@ -254,16 +254,16 @@ export default function InteractiveDirectoryControls({
             <button
               type="button"
               onClick={clearAll}
-              className="px-3 py-1.5 text-xs text-slate-400 hover:text-white transition"
+              className="px-3 py-1.5 text-xs text-slate-600 hover:text-slate-950 font-semibold transition"
             >
               Clear
             </button>
           )}
-          {/* WHITE LAUNCH BUTTON */}
+          {/* PURPLE BUTTON FROM SCREENSHOT 6 */}
           <button
             type="button"
             onClick={() => setSelectorModalOpen(true)}
-            className="px-4 py-2 bg-white hover:bg-slate-100 text-slate-950 text-xs font-bold rounded-xl shadow-lg shadow-white/10 transition flex items-center gap-1.5 cursor-pointer"
+            className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg shadow-indigo-600/25 transition flex items-center gap-1.5 cursor-pointer"
           >
             Launch Comparison →
           </button>
@@ -357,7 +357,7 @@ export default function InteractiveDirectoryControls({
                   type="button"
                   onClick={openMatrix}
                   disabled={stagedSlugs.length < 2}
-                  className={`px-5 py-2 bg-white hover:bg-slate-100 text-slate-950 font-bold text-xs rounded-xl shadow-lg transition ${
+                  className={`px-5 py-2 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow-lg transition ${
                     stagedSlugs.length < 2 ? 'opacity-40 cursor-not-allowed' : 'cursor-pointer'
                   }`}
                 >
@@ -369,11 +369,11 @@ export default function InteractiveDirectoryControls({
         </div>
       )}
 
-      {/* 5. SIDE-BY-SIDE MODEL COMPARISON MATRIX MODAL (Screenshot 11) */}
+      {/* 5. SIDE-BY-SIDE MODEL COMPARISON MATRIX MODAL */}
       {matrixModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md p-4 sm:p-6 overflow-y-auto animate-fadeIn">
           <div className="bg-[#0b0f19] border border-slate-800 rounded-3xl max-w-5xl w-full p-6 sm:p-8 flex flex-col justify-between shadow-2xl my-auto">
-            {/* Modal Header with Scale Icon */}
+            {/* Modal Header */}
             <div className="flex justify-between items-start pb-6 border-b border-slate-800">
               <div className="flex items-center gap-3.5">
                 <div className="w-11 h-11 rounded-2xl bg-cyan-950/60 border border-cyan-500/30 text-cyan-400 flex items-center justify-center shadow-lg shadow-cyan-500/10">
@@ -425,7 +425,6 @@ export default function InteractiveDirectoryControls({
                   </tr>
                 </thead>
                 <tbody className="divide-y divide-slate-800/60 text-xs">
-                  {/* Category */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       CATEGORY
@@ -437,7 +436,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Pricing & Value */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       PRICING & VALUE
@@ -456,7 +454,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Community Rating */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       COMMUNITY RATING
@@ -473,7 +470,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Ethics & Safety Score */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       ETHICS & SAFETY SCORE
@@ -485,7 +481,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Context Length */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       CONTEXT LENGTH
@@ -499,7 +494,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Key Strengths */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       KEY STRENGTHS
@@ -528,7 +522,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Limitations */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       LIMITATIONS
@@ -545,7 +538,6 @@ export default function InteractiveDirectoryControls({
                     ))}
                   </tr>
 
-                  {/* Direct Official Link */}
                   <tr>
                     <td className="py-4 px-4 font-bold text-slate-400 uppercase tracking-wider text-[11px]">
                       DIRECT OFFICIAL LINK
