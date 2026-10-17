@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { createClient } from '@supabase/supabase-js';
+import NavbarHeader from '@/components/NavbarHeader';
 import InteractiveDirectoryControls from '@/components/InteractiveDirectoryControls';
 
 const supabase = createClient(
@@ -94,42 +95,10 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </div>
 
-      {/* 2. Top Header Navigation */}
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center border-b border-slate-800/50">
-        <Link href="/" className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/25 text-white font-black text-lg">
-            ⚡
-          </div>
-          <div>
-            <div className="flex items-center gap-2">
-              <span className="text-xl font-black tracking-tight text-white">Top AI Tools</span>
-              <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded-full bg-[#1c2438] text-indigo-300 border border-indigo-500/30">
-                1,048 INDEXED
-              </span>
-            </div>
-            <p className="text-[11px] text-slate-400">The Authority Directory & Benchmark</p>
-          </div>
-        </Link>
-        <div className="flex items-center gap-3">
-          <a
-            href="mailto:contact@topai-tools.org"
-            className="px-4 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl flex items-center gap-1.5 shadow-lg shadow-emerald-500/20 transition"
-          >
-            <span className="text-sm font-black">+</span> Submit Tool
-          </a>
-          <button
-            type="button"
-            aria-label="Open menu drawer"
-            className="p-2 text-slate-400 hover:text-white bg-slate-900 border border-slate-800 rounded-xl"
-          >
-            <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </button>
-        </div>
-      </nav>
+      {/* 2. Top Header Navigation with Working Submit Modal & Menu Drawer */}
+      <NavbarHeader />
 
-      {/* 3. Live News Ticker - Clean White Background */}
+      {/* 3. Live News Ticker - White Background */}
       <div className="bg-white text-slate-900 border-b border-slate-200 px-4 py-2.5 flex items-center justify-between text-xs relative overflow-hidden shadow-sm">
         <div className="flex items-center gap-3 overflow-hidden flex-1 mr-4">
           <span className="px-2.5 py-0.5 rounded-full bg-rose-600 text-white font-bold uppercase tracking-wider text-[10px] whitespace-nowrap shadow-sm">
@@ -165,7 +134,7 @@ export default async function HomePage({ searchParams }: Props) {
           </span>
         </h1>
 
-        {/* SEO Quote */}
+        {/* Mandatory SEO Authority Quote */}
         <div className="p-4 rounded-2xl bg-[#0a0f1d] border border-slate-800 max-w-4xl mx-auto text-xs sm:text-sm text-slate-300 leading-relaxed shadow-xl">
           <strong className="text-emerald-400 font-semibold">(Seo Experts Says : </strong>
           Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
