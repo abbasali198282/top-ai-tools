@@ -36,6 +36,22 @@ export default function NavbarHeader() {
           </div>
         </Link>
 
+        {/* Desktop Navigation Links */}
+        <div className="hidden md:flex items-center gap-6 text-xs font-semibold text-slate-300">
+          <Link href="/" className="hover:text-cyan-400 transition">
+            Directory
+          </Link>
+          <Link href="/articles" className="hover:text-cyan-400 flex items-center gap-1.5 transition">
+            <span className="px-1.5 py-0.5 text-[9px] uppercase tracking-wider rounded bg-cyan-500/20 text-cyan-400 font-bold">
+              New
+            </span>
+            Articles & Benchmarks
+          </Link>
+          <Link href="/news" className="hover:text-cyan-400 transition">
+            News
+          </Link>
+        </div>
+
         <div className="flex items-center gap-3">
           {/* Submit Tool Button */}
           <button
@@ -46,7 +62,7 @@ export default function NavbarHeader() {
             <span className="text-sm font-black">+</span> Submit Tool
           </button>
 
-          {/* Hamburger Tab Button */}
+          {/* Hamburger Menu Button */}
           <button
             type="button"
             onClick={() => setMenuOpen(true)}
@@ -87,9 +103,17 @@ export default function NavbarHeader() {
                 <Link
                   href="/articles"
                   onClick={() => setMenuOpen(false)}
-                  className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 font-medium"
+                  className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 font-semibold"
                 >
-                  📚 Articles & Research
+                  <span>📚 Articles & Research</span>
+                  <span className="text-[10px] bg-cyan-500/20 px-2 py-0.5 rounded-full uppercase">Live</span>
+                </Link>
+                <Link
+                  href="/articles/new"
+                  onClick={() => setMenuOpen(false)}
+                  className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
+                >
+                  ✍️ Write & Publish Article
                 </Link>
                 <Link
                   href="/?filter=top50"
@@ -110,7 +134,7 @@ export default function NavbarHeader() {
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
                 >
-                  🛡 Editorial Methodology
+                  🛡️ Editorial Methodology
                 </Link>
                 <Link
                   href="/privacy-policy"
