@@ -88,7 +88,7 @@ export default async function AlternativesPage({ params }: Props) {
                   href={`/tools/${alt.slug}`}
                   className="px-4 py-2 text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition text-center"
                 >
-                  View Details
+                  View Benchmarks →
                 </Link>
               </div>
             </div>
