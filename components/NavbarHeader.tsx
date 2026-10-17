@@ -85,6 +85,13 @@ export default function NavbarHeader() {
                   ⚡ All Tools Directory
                 </Link>
                 <Link
+                  href="/articles"
+                  onClick={() => setMenuOpen(false)}
+                  className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 font-medium"
+                >
+                  📚 Articles & Research
+                </Link>
+                <Link
                   href="/?filter=top50"
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
