@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { createClient } from '@supabase/supabase-js';
+import InteractiveDirectoryControls from '@/components/InteractiveDirectoryControls';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -19,6 +20,7 @@ export default async function HomePage({ searchParams }: Props) {
 
   let query = supabase.from('tools').select('*', { count: 'exact' });
 
+  // Filter conditions
   if (filter === 'top50') {
     query = query.eq('is_top_50', true);
   } else if (filter === 'free') {
@@ -31,9 +33,18 @@ export default async function HomePage({ searchParams }: Props) {
     query = query.eq('api_available', true);
   }
 
-  if (category) {
-    query = query.eq('category', category);
+  // Category Pill mappings (Screenshot_8)
+  if (category && category !== 'All AI Titans') {
+    if (category === 'Writing') query = query.ilike('category', '%Productivity%');
+    else if (category === 'Coding') query = query.ilike('category', '%Coding%');
+    else if (category === 'Image') query = query.ilike('category', '%Image%');
+    else if (category === 'Video') query = query.ilike('category', '%Video%');
+    else if (category === 'Audio') query = query.ilike('category', '%Audio%');
+    else if (category === 'Research') query = query.ilike('category', '%Reasoning%');
+    else if (category === 'Agentic') query = query.ilike('category', '%Agents%');
+    else query = query.eq('category', category);
   }
+
   if (q) {
     query = query.ilike('name', `%${q}%`);
   }
@@ -46,13 +57,25 @@ export default async function HomePage({ searchParams }: Props) {
     .from('news_articles')
     .select('*')
     .order('published_at', { ascending: false })
-    .limit(8);
+    .limit(10);
 
   const totalIndexedCount = count || 1048;
+  const totalPages = Math.ceil(totalIndexedCount / pageSize);
   const displayTools = tools || [];
 
+  const categoryPills = [
+    { label: '⚡ All AI Titans', value: '' },
+    { label: 'Writing', value: 'Writing' },
+    { label: 'Coding', value: 'Coding' },
+    { label: 'Image', value: 'Image' },
+    { label: 'Video', value: 'Video' },
+    { label: 'Audio', value: 'Audio' },
+    { label: 'Research', value: 'Research' },
+    { label: 'Agentic', value: 'Agentic' },
+  ];
+
   return (
-    <div className="min-h-screen bg-[#07090e] text-slate-100 font-sans selection:bg-indigo-500 selection:text-white pb-32">
+    <div className="min-h-screen bg-[#07090e] text-slate-100 font-sans selection:bg-indigo-500 selection:text-white pb-28">
       {/* 1. Micro-Utility Bar */}
       <div className="bg-[#0b0e17] border-b border-slate-800/80 px-4 py-2 text-[11px] text-slate-400">
         <div className="max-w-7xl mx-auto flex flex-wrap justify-between items-center gap-2">
@@ -71,13 +94,11 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </div>
 
-      {/* 2. Top Navigation Bar */}
+      {/* 2. Top Header Navigation (Screenshot_7) */}
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center border-b border-slate-800/50">
         <Link href="/" className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/25 text-white">
-            <svg className="w-6 h-6" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M6 3h12a3 3 0 013 3v12a3 3 0 01-3 3H6a3 3 0 01-3-3V6a3 3 0 013-3zm4 5H8v8h2V8zm6 0h-2v8h2V8zM4 11H2v2h2v-2zm18 0h-2v2h2v-2zM11 4V2h2v2h-2zm0 18v-2h2v2h-2z" />
-            </svg>
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/25 text-white font-black text-lg">
+            ⚡
           </div>
           <div>
             <div className="flex items-center gap-2">
@@ -98,7 +119,7 @@ export default async function HomePage({ searchParams }: Props) {
           </a>
           <button
             type="button"
-            aria-label="Toggle navigation menu"
+            aria-label="Open menu drawer"
             className="p-2 text-slate-400 hover:text-white bg-slate-900 border border-slate-800 rounded-xl"
           >
             <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -108,29 +129,29 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </nav>
 
-      {/* 3. Live Breaking News Bar with Fixed "News & Archives →" Button */}
-      <div className="bg-[#090d15] border-b border-slate-800/80 px-4 py-2 flex items-center justify-between text-xs relative overflow-hidden">
+      {/* 3. Live News Ticker - WHITE BACKGROUND (Screenshot_4) */}
+      <div className="bg-white text-slate-900 border-b border-slate-200 px-4 py-2.5 flex items-center justify-between text-xs relative overflow-hidden shadow-sm">
         <div className="flex items-center gap-3 overflow-hidden flex-1 mr-4">
-          <span className="px-2.5 py-0.5 rounded-full bg-rose-500/10 text-rose-400 font-bold uppercase tracking-wider border border-rose-500/20 text-[10px] whitespace-nowrap">
+          <span className="px-2.5 py-0.5 rounded-full bg-rose-600 text-white font-bold uppercase tracking-wider text-[10px] whitespace-nowrap shadow-sm">
             ● LIVE BREAKING
           </span>
           <div className="overflow-hidden whitespace-nowrap w-full">
-            <span className="inline-block animate-marquee text-slate-300 font-medium">
+            <span className="inline-block animate-marquee text-slate-900 font-semibold">
               {news && news.length > 0
                 ? news.map((n) => `🔥 ${n.title} (${n.source_name})  —  `).join('')
-                : '🔥 [DeepSeek] Decrease in hallucination rates across complex legal reasoning tasks. — 🔥 Physical AI is more than robots, says Nvidia veteran — '}
+                : '🔥 [DeepSeek] Hallucination benchmarks dropped across technical contracts — 🔥 Physical AI expansion announced by Nvidia — '}
             </span>
           </div>
         </div>
         <Link
           href="/news"
-          className="whitespace-nowrap px-3 py-1 bg-slate-900 hover:bg-slate-800 text-slate-300 border border-slate-800 rounded-lg text-[11px] font-semibold transition shrink-0 z-10"
+          className="whitespace-nowrap px-3.5 py-1.5 bg-slate-900 hover:bg-slate-800 text-white rounded-lg text-[11px] font-bold transition shrink-0 z-10 shadow"
         >
           News & Archives →
         </Link>
       </div>
 
-      {/* 4. Hero & Statistics Dashboard */}
+      {/* 4. Hero Section */}
       <header className="max-w-6xl mx-auto px-4 pt-12 pb-6 text-center space-y-5">
         <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#111726] border border-slate-800 text-[11px] text-slate-300">
           <span className="w-1.5 h-1.5 rounded-full bg-indigo-400 animate-pulse"></span>
@@ -144,17 +165,13 @@ export default async function HomePage({ searchParams }: Props) {
           </span>
         </h1>
 
-        {/* Mandatory SEO Authority Quote */}
+        {/* SEO Quote */}
         <div className="p-4 rounded-2xl bg-[#0a0f1d] border border-slate-800 max-w-4xl mx-auto text-xs sm:text-sm text-slate-300 leading-relaxed shadow-xl">
           <strong className="text-emerald-400 font-semibold">(Seo Experts Says : </strong>
           Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
         </div>
 
-        <p className="text-slate-400 text-xs sm:text-sm max-w-3xl mx-auto leading-relaxed">
-          Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, multimodal generators, and productivity copilots.
-        </p>
-
-        {/* 4-Card Bento Metrics Dashboard */}
+        {/* 4-Card Bento Metrics */}
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3 max-w-4xl mx-auto pt-2">
           <div className="p-4 rounded-2xl bg-[#0c111e] border border-slate-800/80 shadow-md">
             <div className="text-3xl font-black text-white">1,048</div>
@@ -174,49 +191,41 @@ export default async function HomePage({ searchParams }: Props) {
           </div>
         </div>
 
-        {/* Quick Intent Filter Buttons */}
-        <div className="flex flex-wrap items-center justify-center gap-2 pt-3 text-xs">
-          <span className="text-[11px] text-slate-500 font-bold mr-1 tracking-wider uppercase">QUICK INTENT:</span>
-          <Link
-            href="/"
-            className={`px-3 py-1.5 rounded-xl border text-xs font-semibold transition ${
-              !filter ? 'bg-indigo-600 border-indigo-500 text-white' : 'bg-[#0d1322] border-slate-800 text-slate-300 hover:bg-slate-800'
-            }`}
-          >
-            All Tools
-          </Link>
-          <Link
-            href="/?filter=free"
-            className={`px-3 py-1.5 rounded-xl border text-xs font-semibold transition ${
-              filter === 'free' ? 'bg-emerald-600 border-emerald-500 text-white' : 'bg-[#0d1322] border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/10'
-            }`}
-          >
-            🎁 100% Free Tools
-          </Link>
-          <Link
-            href="/?filter=open-source"
-            className={`px-3 py-1.5 rounded-xl border text-xs font-semibold transition ${
-              filter === 'open-source' ? 'bg-sky-600 border-sky-500 text-white' : 'bg-[#0d1322] border-sky-500/30 text-sky-400 hover:bg-sky-500/10'
-            }`}
-          >
-            ⚙ Open Source Only
-          </Link>
-          <Link
-            href="/?filter=api"
-            className={`px-3 py-1.5 rounded-xl border text-xs font-semibold transition ${
-              filter === 'api' ? 'bg-purple-600 border-purple-500 text-white' : 'bg-[#0d1322] border-purple-500/30 text-purple-400 hover:bg-purple-500/10'
-            }`}
-          >
-            🔲 API Available
-          </Link>
-          <Link
-            href="/?filter=no-cc"
-            className={`px-3 py-1.5 rounded-xl border text-xs font-semibold transition ${
-              filter === 'no-cc' ? 'bg-amber-600 border-amber-500 text-white' : 'bg-[#0d1322] border-amber-500/30 text-amber-400 hover:bg-amber-500/10'
-            }`}
-          >
-            💳 No CC Required
-          </Link>
+        {/* Search Bar with ⌘K Badge (Screenshot_8) */}
+        <form method="GET" action="/" className="max-w-2xl mx-auto pt-3">
+          <div className="relative flex items-center">
+            <input
+              type="text"
+              name="q"
+              defaultValue={q || ''}
+              placeholder="Search Claude 3.7, Devin, Cursor, FLUX.1, reasoning, cancer AI..."
+              className="w-full bg-[#0d1322] border border-slate-800 rounded-2xl px-5 py-3 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 transition shadow-inner pr-14"
+            />
+            <div className="absolute right-3 px-2 py-1 bg-slate-800/80 border border-slate-700/60 rounded-lg text-[10px] text-slate-400 font-mono">
+              ⌘K
+            </div>
+          </div>
+        </form>
+
+        {/* Pill Categories Bar (Screenshot_8) */}
+        <div className="flex flex-wrap items-center justify-center gap-2 pt-2 text-xs">
+          {categoryPills.map((pill) => {
+            const isActive =
+              (!category && pill.value === '') || category === pill.value;
+            return (
+              <Link
+                key={pill.label}
+                href={pill.value ? `/?category=${pill.value}` : '/'}
+                className={`px-4 py-2 rounded-xl text-xs font-semibold transition ${
+                  isActive
+                    ? 'bg-cyan-400 text-slate-950 shadow-lg shadow-cyan-400/25 font-bold'
+                    : 'bg-[#0d1322] border border-slate-800 text-slate-300 hover:bg-slate-800 hover:text-white'
+                }`}
+              >
+                {pill.label}
+              </Link>
+            );
+          })}
         </div>
       </header>
 
@@ -226,6 +235,7 @@ export default async function HomePage({ searchParams }: Props) {
           <div className="text-xs text-slate-400">
             Showing <strong className="text-white">{from + 1}–{Math.min(to + 1, totalIndexedCount)}</strong> of{' '}
             <strong className="text-white">{totalIndexedCount}</strong> AI Tools
+            {category && <span className="text-cyan-400 ml-1">({category})</span>}
             {filter && <span className="text-indigo-400 ml-1">({filter})</span>}
           </div>
           <span className="text-[11px] bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 px-3 py-1 rounded-full flex items-center gap-1.5">
@@ -249,7 +259,7 @@ export default async function HomePage({ searchParams }: Props) {
                     ★ {tool.rating}
                   </span>
                 </div>
-                <h3 className="text-xl font-bold text-white mt-3 group-hover:text-indigo-400 transition">
+                <h3 className="text-xl font-bold text-white mt-3 group-hover:text-cyan-400 transition">
                   {tool.name}
                 </h3>
                 <p className="text-slate-400 text-xs mt-1.5 line-clamp-2 leading-relaxed">
@@ -284,32 +294,14 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </main>
 
-      {/* 6. Comparison Dock Fixed to Bottom */}
-      <div className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[95%] max-w-4xl bg-[#0b0f1be6] backdrop-blur-md border border-slate-800 p-3.5 rounded-2xl shadow-2xl flex flex-wrap items-center justify-between gap-3 z-50">
-        <div className="flex items-center gap-3">
-          <div className="w-8 h-8 rounded-xl bg-slate-800 flex items-center justify-center text-slate-300">
-            ⇄
-          </div>
-          <div>
-            <div className="text-xs font-bold text-white">Compare Staged Tools (3/3 Selected)</div>
-            <div className="text-[11px] text-slate-400">ChatGPT (GPT-4o) vs Claude 3.5 Sonnet vs DeepSeek V3</div>
-          </div>
-        </div>
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            className="px-3 py-1.5 text-xs text-slate-400 hover:text-white transition"
-          >
-            Clear
-          </button>
-          <Link
-            href="/alternatives/chatgpt"
-            className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg shadow-indigo-600/30 transition flex items-center gap-1.5"
-          >
-            Launch Comparison →
-          </Link>
-        </div>
-      </div>
+      {/* 6. Mount Client Controls (Pagination, Staging Modal, Mobile Drawer) */}
+      <InteractiveDirectoryControls
+        tools={displayTools.slice(0, 20)}
+        currentPage={currentPage}
+        totalPages={totalPages}
+        activeCategory={category}
+        activeFilter={filter}
+      />
     </div>
   );
 }
