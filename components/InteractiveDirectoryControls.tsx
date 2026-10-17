@@ -39,7 +39,7 @@ export default function InteractiveDirectoryControls({
   const [modalSearch, setModalSearch] = useState('');
   const [limitWarning, setLimitWarning] = useState(false);
 
-  // Staged tool slugs for comparison (2 to 4 tools)
+  // Staged tool slugs for comparison (2 to 4 tools) - strictly empty on initial load
   const [stagedSlugs, setStagedSlugs] = useState<string[]>([]);
 
   // Lookup full tool details for the matrix
@@ -105,6 +105,7 @@ export default function InteractiveDirectoryControls({
               <div className="flex justify-between items-center pb-6 border-b border-slate-800">
                 <span className="font-bold text-white text-base">Directory Menu</span>
                 <button
+                  type="button"
                   onClick={() => setMenuOpen(false)}
                   className="p-2 text-slate-400 hover:text-white rounded-lg bg-slate-900 border border-slate-800"
                 >
@@ -118,6 +119,13 @@ export default function InteractiveDirectoryControls({
                   className="block px-4 py-2.5 rounded-xl bg-slate-900/60 hover:bg-slate-800 text-slate-200"
                 >
                   ⚡ All AI Tools Directory
+                </Link>
+                <Link
+                  href="/articles"
+                  onClick={() => setMenuOpen(false)}
+                  className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300 font-medium"
+                >
+                  📚 Articles & Research
                 </Link>
                 <Link
                   href="/?filter=top50"
@@ -158,6 +166,7 @@ export default function InteractiveDirectoryControls({
       {/* Mobile Menu Button Trigger */}
       <div className="fixed top-4 right-4 z-40 sm:hidden">
         <button
+          type="button"
           onClick={() => setMenuOpen(true)}
           className="p-2.5 bg-[#0e1424] text-slate-300 hover:text-white border border-slate-700 rounded-xl shadow-lg"
           aria-label="Open menu"
@@ -254,12 +263,11 @@ export default function InteractiveDirectoryControls({
             <button
               type="button"
               onClick={clearAll}
-              className="px-3 py-1.5 text-xs text-slate-600 hover:text-slate-950 font-semibold transition"
+              className="px-3 py-1.5 text-xs text-slate-600 hover:text-slate-950 font-semibold transition cursor-pointer"
             >
               Clear
             </button>
           )}
-          {/* PURPLE BUTTON FROM SCREENSHOT 6 */}
           <button
             type="button"
             onClick={() => setSelectorModalOpen(true)}
@@ -283,8 +291,9 @@ export default function InteractiveDirectoryControls({
                   </p>
                 </div>
                 <button
+                  type="button"
                   onClick={() => setSelectorModalOpen(false)}
-                  className="p-2 text-slate-400 hover:text-white rounded-lg bg-slate-900 border border-slate-800"
+                  className="p-2 text-slate-400 hover:text-white rounded-lg bg-slate-900 border border-slate-800 cursor-pointer"
                 >
                   ✕
                 </button>
@@ -293,7 +302,7 @@ export default function InteractiveDirectoryControls({
               {limitWarning && (
                 <div className="mt-3 p-2.5 bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs rounded-xl flex items-center justify-between">
                   <span>Maximum of 4 tools can be compared at one time. Uncheck one first.</span>
-                  <button onClick={() => setLimitWarning(false)} className="text-amber-400 font-bold ml-2">✕</button>
+                  <button type="button" onClick={() => setLimitWarning(false)} className="text-amber-400 font-bold ml-2">✕</button>
                 </div>
               )}
 
@@ -349,7 +358,7 @@ export default function InteractiveDirectoryControls({
                 <button
                   type="button"
                   onClick={() => setSelectorModalOpen(false)}
-                  className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs rounded-xl border border-slate-800"
+                  className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs rounded-xl border border-slate-800 cursor-pointer"
                 >
                   Cancel
                 </button>
@@ -396,8 +405,9 @@ export default function InteractiveDirectoryControls({
                 </div>
               </div>
               <button
+                type="button"
                 onClick={() => setMatrixModalOpen(false)}
-                className="p-2 text-slate-400 hover:text-white rounded-xl bg-slate-900 border border-slate-800 transition"
+                className="p-2 text-slate-400 hover:text-white rounded-xl bg-slate-900 border border-slate-800 transition cursor-pointer"
               >
                 ✕
               </button>
