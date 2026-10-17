@@ -1,78 +1,97 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { getAllArticles } from '@/lib/articles';
+import { createClient } from '@supabase/supabase-js';
 
 export const metadata: Metadata = {
-  title: 'AI Research, Benchmarks & Editorial Analysis | Top AI Tools',
-  description: 'In-depth comparative analysis, context benchmark tear-downs, and workflow guides written by AI engineers.',
+  title: 'AI Engineering Articles & Research Benchmarks | Top AI Tools',
+  description: 'In-depth benchmarks, architectural comparisons, and latency analyses across leading AI models and autonomous systems.',
+  alternates: {
+    canonical: 'https://www.topai-tools.org/articles',
+  },
 };
 
-export default function ArticlesIndexPage() {
-  const articles = getAllArticles();
+export const dynamic = 'force-dynamic';
+
+const supabase = createClient(
+  process.env.NEXT_PUBLIC_SUPABASE_URL!,
+  process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
+);
+
+export default async function ArticlesPage() {
+  const { data: articles } = await supabase
+    .from('articles')
+    .select('id, slug, title, excerpt, category, author_name, read_time, published_at')
+    .order('published_at', { ascending: false });
 
   return (
-    <main className="min-h-screen bg-[#07090e] text-slate-100 font-sans py-14 px-4 sm:px-6 selection:bg-indigo-500 selection:text-white">
-      <div className="max-w-5xl mx-auto space-y-10">
-        {/* Breadcrumb */}
-        <nav className="flex items-center space-x-2 text-xs text-slate-400">
-          <Link href="/" className="hover:text-cyan-400 transition">Home</Link>
-          <span>/</span>
-          <span className="text-slate-200">Articles & Editorial Research</span>
-        </nav>
-
-        {/* Header */}
-        <header className="space-y-4 border-b border-slate-800 pb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-xs text-cyan-400 font-bold">
-            ⚡ Objective Engineering Analysis
+    <main className="min-h-screen bg-[#07090e] text-slate-100 py-14 px-4 sm:px-6">
+      <div className="max-w-6xl mx-auto space-y-10">
+        <header className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 border-b border-slate-800 pb-8">
+          <div>
+            <div className="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">Editorial & Benchmarks</div>
+            <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">AI Research & Articles</h1>
+            <p className="text-xs sm:text-sm text-slate-400 mt-2 max-w-2xl">
+              Independent evaluations, algorithmic audits, and deep-dive comparisons conducted across commercial and open-source models.
+            </p>
           </div>
-          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            AI Architectural Breakdowns & Benchmarks
-          </h1>
-          <p className="text-slate-400 text-sm sm:text-base max-w-2xl leading-relaxed">
-            Technical teardowns comparing latency, model context limits, pricing overages, and autonomous agent capabilities.
-          </p>
+          <Link
+            href="/articles/new"
+            className="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl shadow-lg transition"
+          >
+            + Publish Article
+          </Link>
         </header>
 
-        {/* Articles List */}
-        <div className="space-y-4">
-          {articles.length > 0 ? (
-            articles.map((article) => (
+        <div className="p-4 rounded-2xl bg-[#0b0f19] border border-slate-800 text-xs text-slate-300 leading-relaxed shadow-lg">
+          <strong className="text-emerald-400 font-semibold">(Seo Experts Says : </strong>
+          Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
+        </div>
+
+        {articles && articles.length > 0 ? (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {articles.map((art) => (
               <article
-                key={article.slug}
-                className="p-6 rounded-2xl bg-[#0b0f19] border border-slate-800/80 hover:border-cyan-500/40 transition group flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 shadow-lg"
+                key={art.id}
+                className="bg-[#0b0f19] border border-slate-800/80 hover:border-slate-700 rounded-2xl p-6 flex flex-col justify-between transition group"
               >
-                <div className="space-y-2">
-                  <div className="flex items-center gap-2.5 text-xs">
-                    <span className="px-2.5 py-0.5 rounded-full bg-slate-900 border border-slate-800 text-cyan-400 font-semibold">
-                      {article.category}
+                <div className="space-y-3">
+                  <div className="flex items-center justify-between text-[11px]">
+                    <span className="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-semibold">
+                      {art.category}
                     </span>
-                    <span className="text-slate-500">•</span>
-                    <span className="text-slate-400">{article.date}</span>
-                    <span className="text-slate-500">•</span>
-                    <span className="text-slate-400">{article.readTime}</span>
+                    <span className="text-slate-500">{art.read_time}</span>
                   </div>
-                  <h2 className="text-xl font-bold text-white group-hover:text-cyan-400 transition">
-                    <Link href={`/articles/${article.slug}`}>{article.title}</Link>
+                  <h2 className="text-lg font-bold text-white group-hover:text-cyan-400 transition leading-snug">
+                    <Link href={`/articles/${art.slug}`}>{art.title}</Link>
                   </h2>
-                  <p className="text-xs text-slate-400 line-clamp-2 max-w-3xl leading-relaxed">
-                    {article.excerpt}
+                  <p className="text-xs text-slate-400 line-clamp-3 leading-relaxed">
+                    {art.excerpt}
                   </p>
                 </div>
 
-                <Link
-                  href={`/articles/${article.slug}`}
-                  className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-800 font-bold text-xs rounded-xl transition whitespace-nowrap shrink-0 group-hover:border-cyan-500/40"
-                >
-                  Read Teardown →
-                </Link>
+                <div className="pt-4 mt-6 border-t border-slate-800/60 flex items-center justify-between text-xs">
+                  <span className="text-slate-400 font-medium">{art.author_name}</span>
+                  <Link
+                    href={`/articles/${art.slug}`}
+                    className="text-cyan-400 hover:text-cyan-300 font-bold flex items-center gap-1 group-hover:translate-x-1 transition"
+                  >
+                    Read →
+                  </Link>
+                </div>
               </article>
-            ))
-          ) : (
-            <div className="p-12 text-center border border-slate-800 rounded-2xl text-slate-500 text-xs">
-              No published articles found in content/articles.
-            </div>
-          )}
-        </div>
+            ))}
+          </div>
+        ) : (
+          <div className="p-12 text-center rounded-2xl bg-[#0b0f19] border border-slate-800">
+            <p className="text-slate-400 text-sm mb-4">No published articles found in the archive yet.</p>
+            <Link
+              href="/articles/new"
+              className="inline-block px-4 py-2 bg-emerald-500 text-slate-950 font-bold text-xs rounded-xl"
+            >
+              Publish the First Article
+            </Link>
+          </div>
+        )}
       </div>
     </main>
   );
