@@ -7,6 +7,6 @@ export default function robots(): MetadataRoute.Robots {
       allow: '/',
       disallow: ['/api/'],
     },
-    sitemap: 'https://top-ai-tools-tau.vercel.app/sitemap.xml',
+    sitemap: 'https://www.topai-tools.org/sitemap.xml',
   };
 }
