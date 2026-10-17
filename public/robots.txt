@@ -1,0 +1,8 @@
+# Allow all search crawlers
+User-agent: *
+Allow: /
+Disallow: /api/cron/
+Disallow: /api/auth/
+
+# Live Dynamic Sitemap
+Sitemap: https://www.topai-tools.org/sitemap.xml
