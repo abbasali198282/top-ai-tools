@@ -1,6 +1,6 @@
 'use client';
 
-import { useState } from 'react';
+import { useState, useMemo } from 'react';
 import Link from 'next/link';
 
 interface ToolItem {
@@ -30,31 +30,43 @@ export default function InteractiveDirectoryControls({
   // Mobile / Hamburger Drawer State
   const [menuOpen, setMenuOpen] = useState(false);
 
-  // Staged Tools for Comparison (2 to 4 tools)
-  const [stagedSlugs, setStagedSlugs] = useState<string[]>([
-    'chatgpt',
-    'claude-3-5-sonnet',
-    'cursor',
-  ]);
+  // Staged Tools for Comparison (2 to 4 tools) - starts empty
+  const [stagedSlugs, setStagedSlugs] = useState<string[]>([]);
   const [modalOpen, setModalOpen] = useState(false);
+  const [modalSearch, setModalSearch] = useState('');
+  const [limitWarning, setLimitWarning] = useState(false);
+
+  // Filter tools inside the comparison modal
+  const filteredModalTools = useMemo(() => {
+    if (!modalSearch.trim()) return tools;
+    const query = modalSearch.toLowerCase();
+    return tools.filter(
+      (t) =>
+        t.name.toLowerCase().includes(query) ||
+        t.category.toLowerCase().includes(query)
+    );
+  }, [tools, modalSearch]);
 
   function toggleStage(slug: string) {
     if (stagedSlugs.includes(slug)) {
+      setLimitWarning(false);
       setStagedSlugs(stagedSlugs.filter((s) => s !== slug));
     } else {
       if (stagedSlugs.length >= 4) {
-        alert('You can compare a maximum of 4 tools at once.');
+        setLimitWarning(true);
+        setTimeout(() => setLimitWarning(false), 3000);
         return;
       }
+      setLimitWarning(false);
       setStagedSlugs([...stagedSlugs, slug]);
     }
   }
 
   function clearAll() {
     setStagedSlugs([]);
+    setLimitWarning(false);
   }
 
-  // Generate pagination query link
   function getPageUrl(p: number) {
     const params = new URLSearchParams();
     if (activeCategory) params.set('category', activeCategory);
@@ -65,7 +77,7 @@ export default function InteractiveDirectoryControls({
 
   return (
     <>
-      {/* 1. Mobile Menu Drawer (Screenshot_3) */}
+      {/* 1. Mobile Menu Drawer */}
       {menuOpen && (
         <div className="fixed inset-0 z-50 flex justify-end bg-black/70 backdrop-blur-sm animate-fadeIn">
           <div className="w-80 max-w-full bg-[#0b0f19] border-l border-slate-800 p-6 flex flex-col justify-between h-full shadow-2xl">
@@ -136,7 +148,7 @@ export default function InteractiveDirectoryControls({
         </button>
       </div>
 
-      {/* 2. Pagination Navigation Bar (Screenshot_5) */}
+      {/* 2. Pagination Navigation Bar */}
       {totalPages > 1 && (
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-8 flex flex-wrap items-center justify-center gap-2 border-t border-slate-800/80 mt-12">
           {currentPage > 1 ? (
@@ -200,7 +212,7 @@ export default function InteractiveDirectoryControls({
         </div>
       )}
 
-      {/* 3. Bottom Comparison Dock (Screenshot_6) */}
+      {/* 3. Bottom Comparison Dock */}
       <div className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[95%] max-w-4xl bg-[#0b0f1be6] backdrop-blur-md border border-slate-800 p-3.5 rounded-2xl shadow-2xl flex flex-wrap items-center justify-between gap-3 z-40">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-xl bg-slate-800 flex items-center justify-center text-slate-300">
@@ -211,7 +223,9 @@ export default function InteractiveDirectoryControls({
               Compare Staged Tools ({stagedSlugs.length}/4 Selected)
             </div>
             <div className="text-[11px] text-slate-400">
-              {stagedSlugs.length > 0 ? stagedSlugs.join(' vs ') : 'No tools selected'}
+              {stagedSlugs.length > 0
+                ? stagedSlugs.join(' vs ')
+                : 'Click Launch Comparison to select 2 to 4 tools'}
             </div>
           </div>
         </div>
@@ -225,17 +239,18 @@ export default function InteractiveDirectoryControls({
               Clear
             </button>
           )}
+          {/* WHITE BACKGROUND BUTTON (Screenshot 10) */}
           <button
             type="button"
             onClick={() => setModalOpen(true)}
-            className="px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-bold rounded-xl shadow-lg shadow-indigo-600/30 transition flex items-center gap-1.5"
+            className="px-4 py-2 bg-white hover:bg-slate-100 text-slate-950 text-xs font-bold rounded-xl shadow-lg shadow-white/10 transition flex items-center gap-1.5 cursor-pointer"
           >
             Launch Comparison →
           </button>
         </div>
       </div>
 
-      {/* 4. Comparison Directory Selection Modal (Screenshot_6 Error Fixed) */}
+      {/* 4. Comparison Directory Selection Modal */}
       {modalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 animate-fadeIn">
           <div className="bg-[#0c101b] border border-slate-800 rounded-2xl max-w-2xl w-full p-6 max-h-[85vh] flex flex-col justify-between shadow-2xl">
@@ -244,7 +259,7 @@ export default function InteractiveDirectoryControls({
                 <div>
                   <h3 className="text-lg font-bold text-white">Select 2 to 4 Tools to Compare</h3>
                   <p className="text-xs text-slate-400">
-                    Check or uncheck tools from the catalog to build your custom head-to-head benchmark matrix.
+                    Choose tools from the directory to build your custom head-to-head benchmark matrix.
                   </p>
                 </div>
                 <button
@@ -255,16 +270,35 @@ export default function InteractiveDirectoryControls({
                 </button>
               </div>
 
+              {/* Warning banner when trying to pick more than 4 */}
+              {limitWarning && (
+                <div className="mt-3 p-2.5 bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs rounded-xl flex items-center justify-between">
+                  <span>Maximum of 4 tools can be compared at one time. Uncheck a tool first.</span>
+                  <button onClick={() => setLimitWarning(false)} className="text-amber-400 font-bold ml-2">✕</button>
+                </div>
+              )}
+
+              {/* Modal Search Bar to find ANY tool */}
+              <div className="mt-3">
+                <input
+                  type="text"
+                  value={modalSearch}
+                  onChange={(e) => setModalSearch(e.target.value)}
+                  placeholder="Search all tools by name or category..."
+                  className="w-full bg-[#07090e] border border-slate-800 rounded-xl px-4 py-2 text-xs text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500"
+                />
+              </div>
+
               {/* Tool Selection Checkbox Matrix */}
-              <div className="overflow-y-auto max-h-[50vh] space-y-2 mt-4 pr-1">
-                {tools.map((t) => {
+              <div className="overflow-y-auto max-h-[46vh] space-y-2 mt-3 pr-1">
+                {filteredModalTools.map((t) => {
                   const isChecked = stagedSlugs.includes(t.slug);
                   return (
                     <label
                       key={t.id}
                       className={`flex items-center justify-between p-3 rounded-xl border cursor-pointer transition ${
                         isChecked
-                          ? 'bg-indigo-600/15 border-indigo-500/50 text-white'
+                          ? 'bg-indigo-600/20 border-indigo-500/50 text-white'
                           : 'bg-slate-900/40 border-slate-800 text-slate-300 hover:bg-slate-900'
                       }`}
                     >
@@ -273,7 +307,7 @@ export default function InteractiveDirectoryControls({
                           type="checkbox"
                           checked={isChecked}
                           onChange={() => toggleStage(t.slug)}
-                          className="rounded border-slate-700 text-indigo-600 focus:ring-0"
+                          className="rounded border-slate-700 text-indigo-600 focus:ring-0 w-4 h-4"
                         />
                         <div>
                           <span className="text-sm font-semibold text-white">{t.name}</span>
@@ -292,7 +326,7 @@ export default function InteractiveDirectoryControls({
 
             <div className="pt-4 border-t border-slate-800 flex justify-between items-center mt-4">
               <span className="text-xs text-slate-400">
-                {stagedSlugs.length} of 4 selected (min 2 required)
+                <strong className="text-white">{stagedSlugs.length}</strong> of 4 selected (min 2 required)
               </span>
               <div className="flex gap-2">
                 <button
@@ -305,8 +339,8 @@ export default function InteractiveDirectoryControls({
                 <Link
                   href={`/alternatives/${stagedSlugs[0] || 'chatgpt'}`}
                   onClick={() => setModalOpen(false)}
-                  className={`px-5 py-2 bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs rounded-xl shadow-lg transition ${
-                    stagedSlugs.length < 2 ? 'opacity-50 pointer-events-none' : ''
+                  className={`px-5 py-2 bg-white hover:bg-slate-100 text-slate-950 font-bold text-xs rounded-xl shadow-lg transition ${
+                    stagedSlugs.length < 2 ? 'opacity-40 pointer-events-none' : ''
                   }`}
                 >
                   View Head-to-Head Matrix →

@@ -33,7 +33,7 @@ export default async function HomePage({ searchParams }: Props) {
     query = query.eq('api_available', true);
   }
 
-  // Category Pill mappings (Screenshot_8)
+  // Category Pill mappings
   if (category && category !== 'All AI Titans') {
     if (category === 'Writing') query = query.ilike('category', '%Productivity%');
     else if (category === 'Coding') query = query.ilike('category', '%Coding%');
@@ -94,7 +94,7 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </div>
 
-      {/* 2. Top Header Navigation (Screenshot_7) */}
+      {/* 2. Top Header Navigation */}
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center border-b border-slate-800/50">
         <Link href="/" className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/25 text-white font-black text-lg">
@@ -129,7 +129,7 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </nav>
 
-      {/* 3. Live News Ticker - WHITE BACKGROUND (Screenshot_4) */}
+      {/* 3. Live News Ticker - Clean White Background */}
       <div className="bg-white text-slate-900 border-b border-slate-200 px-4 py-2.5 flex items-center justify-between text-xs relative overflow-hidden shadow-sm">
         <div className="flex items-center gap-3 overflow-hidden flex-1 mr-4">
           <span className="px-2.5 py-0.5 rounded-full bg-rose-600 text-white font-bold uppercase tracking-wider text-[10px] whitespace-nowrap shadow-sm">
@@ -191,7 +191,7 @@ export default async function HomePage({ searchParams }: Props) {
           </div>
         </div>
 
-        {/* Search Bar with ⌘K Badge (Screenshot_8) */}
+        {/* Search Bar with ⌘K Badge */}
         <form method="GET" action="/" className="max-w-2xl mx-auto pt-3">
           <div className="relative flex items-center">
             <input
@@ -207,7 +207,7 @@ export default async function HomePage({ searchParams }: Props) {
           </div>
         </form>
 
-        {/* Pill Categories Bar (Screenshot_8) */}
+        {/* Pill Categories Bar */}
         <div className="flex flex-wrap items-center justify-center gap-2 pt-2 text-xs">
           {categoryPills.map((pill) => {
             const isActive =
@@ -294,9 +294,9 @@ export default async function HomePage({ searchParams }: Props) {
         </div>
       </main>
 
-      {/* 6. Mount Client Controls (Pagination, Staging Modal, Mobile Drawer) */}
+      {/* 6. Mount Client Controls with full tool list */}
       <InteractiveDirectoryControls
-        tools={displayTools.slice(0, 20)}
+        tools={displayTools}
         currentPage={currentPage}
         totalPages={totalPages}
         activeCategory={category}
