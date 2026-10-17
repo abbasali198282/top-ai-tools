@@ -16,7 +16,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const { data: article } = await supabase
     .from('articles')
-    .select('title, meta_description, excerpt, published_at, category')
+    .select('title, meta_description, excerpt, published_at')
     .eq('slug', slug)
     .single();
 
@@ -28,28 +28,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     alternates: {
       canonical: `https://www.topai-tools.org/articles/${slug}`,
     },
-    openGraph: {
-      title: article.title,
-      description: article.meta_description,
-      url: `https://www.topai-tools.org/articles/${slug}`,
-      type: 'article',
-      publishedTime: article.published_at,
-    },
   };
 }
 
-export default async function ArticlePage({ params }: Props) {
+export default async function ArticleDetailPage({ params }: Props) {
   const { slug } = await params;
-
   const { data: article } = await supabase
     .from('articles')
     .select('*')
     .eq('slug', slug)
     .single();
 
-  if (!article) {
-    notFound();
-  }
+  if (!article) notFound();
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -66,19 +56,14 @@ export default async function ArticlePage({ params }: Props) {
       name: 'Top AI Tools',
       url: 'https://www.topai-tools.org',
     },
-    mainEntityOfPage: {
-      '@type': 'WebPage',
-      '@id': `https://www.topai-tools.org/articles/${slug}`,
-    },
   };
 
   return (
-    <main className="min-h-screen bg-[#07090e] text-slate-100 font-sans py-14 px-4 sm:px-6">
+    <main className="min-h-screen bg-[#07090e] text-slate-100 py-14 px-4 sm:px-6">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
-
       <article className="max-w-3xl mx-auto space-y-8">
         <nav className="flex items-center space-x-2 text-xs text-slate-400">
           <Link href="/" className="hover:text-cyan-400 transition">Home</Link>
@@ -103,11 +88,6 @@ export default async function ArticlePage({ params }: Props) {
             </span>
             <span className="text-slate-500">•</span>
             <span className="text-slate-400">{article.read_time}</span>
-            {article.is_ai_generated && (
-              <span className="px-2.5 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 text-[10px] font-bold">
-                ⚡ Automated Technical Audit
-              </span>
-            )}
           </div>
 
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
@@ -115,7 +95,7 @@ export default async function ArticlePage({ params }: Props) {
           </h1>
 
           <div className="flex items-center gap-3 pt-2">
-            <div className="w-9 h-9 rounded-full bg-gradient-to-tr from-indigo-600 to-cyan-500 flex items-center justify-center font-bold text-xs text-white">
+            <div className="w-9 h-9 rounded-full bg-indigo-600 flex items-center justify-center font-bold text-xs text-white">
               {article.author_name.charAt(0)}
             </div>
             <div>
@@ -131,22 +111,16 @@ export default async function ArticlePage({ params }: Props) {
         </div>
 
         <div
-          className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-4 [&>h2]:text-2xl [&>h2]:font-black [&>h2]:text-white [&>h2]:mt-8 [&>h2]:border-b [&>h2]:border-slate-800 [&>h2]:pb-2 [&>h3]:text-lg [&>h3]:font-bold [&>h3]:text-slate-200 [&>p]:leading-7 [&>ul]:list-disc [&>ul]:pl-5 [&>ul]:space-y-2 [&>blockquote]:border-l-2 [&>blockquote]:border-cyan-400 [&>blockquote]:pl-4 [&>blockquote]:italic [&>blockquote]:text-slate-400 [&>table]:w-full [&>table]:border-collapse [&>table]:my-6 [&>table_th]:border-b [&>table_th]:border-slate-800 [&>table_th]:p-3 [&>table_th]:text-left [&>table_th]:text-xs [&>table_th]:font-bold [&>table_th]:text-slate-300 [&>table_td]:p-3 [&>table_td]:border-b [&>table_td]:border-slate-800/60 [&>table_td]:text-xs [&>table_td]:text-slate-400"
+          className="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed space-y-4 [&>h2]:text-2xl [&>h2]:font-bold [&>h2]:text-white [&>h2]:mt-8 [&>h3]:text-lg [&>h3]:font-bold [&>h3]:text-slate-200 [&>p]:leading-7 [&>ul]:list-disc [&>ul]:pl-5 [&>table]:w-full [&>table]:border-collapse [&>table_th]:border-b [&>table_th]:border-slate-800 [&>table_th]:p-3 [&>table_th]:text-left [&>table_td]:p-3 [&>table_td]:border-b [&>table_td]:border-slate-800/60"
           dangerouslySetInnerHTML={{ __html: article.content }}
         />
 
-        <div className="pt-8 border-t border-slate-800 flex justify-between items-center">
+        <div className="pt-8 border-t border-slate-800">
           <Link
             href="/articles"
             className="px-4 py-2 bg-slate-900 hover:bg-slate-800 text-slate-300 text-xs rounded-xl border border-slate-800 transition"
           >
             ← Back to Articles Hub
-          </Link>
-          <Link
-            href="/articles/new"
-            className="px-4 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl transition"
-          >
-            + Publish New Article
           </Link>
         </div>
       </article>

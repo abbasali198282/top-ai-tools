@@ -10,21 +10,21 @@ export const metadata: Metadata = {
   },
 };
 
-export const revalidate = 60;
+export const dynamic = 'force-dynamic';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-export default async function ArticlesIndexPage() {
+export default async function ArticlesPage() {
   const { data: articles } = await supabase
     .from('articles')
-    .select('id, slug, title, excerpt, category, author_name, read_time, published_at, is_ai_generated')
+    .select('id, slug, title, excerpt, category, author_name, read_time, published_at')
     .order('published_at', { ascending: false });
 
   return (
-    <main className="min-h-screen bg-[#07090e] text-slate-100 font-sans py-14 px-4 sm:px-6">
+    <main className="min-h-screen bg-[#07090e] text-slate-100 py-14 px-4 sm:px-6">
       <div className="max-w-6xl mx-auto space-y-10">
         <header className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 border-b border-slate-800 pb-8">
           <div>
@@ -36,13 +36,12 @@ export default async function ArticlesIndexPage() {
           </div>
           <Link
             href="/articles/new"
-            className="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl shadow-lg shadow-emerald-500/20 transition cursor-pointer"
+            className="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl shadow-lg transition"
           >
             + Publish Article
           </Link>
         </header>
 
-        {/* Mandatory SEO Quote Banner */}
         <div className="p-4 rounded-2xl bg-[#0b0f19] border border-slate-800 text-xs text-slate-300 leading-relaxed shadow-lg">
           <strong className="text-emerald-400 font-semibold">(Seo Experts Says : </strong>
           Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
@@ -84,15 +83,13 @@ export default async function ArticlesIndexPage() {
           </div>
         ) : (
           <div className="p-12 text-center rounded-2xl bg-[#0b0f19] border border-slate-800">
-            <p className="text-slate-400 text-sm mb-4">No published articles in the archive yet.</p>
-            <div className="flex justify-center gap-3">
-              <Link
-                href="/articles/new"
-                className="px-4 py-2 bg-emerald-500 text-slate-950 font-bold text-xs rounded-xl"
-              >
-                Publish the First Article
-              </Link>
-            </div>
+            <p className="text-slate-400 text-sm mb-4">No published articles found in the archive yet.</p>
+            <Link
+              href="/articles/new"
+              className="inline-block px-4 py-2 bg-emerald-500 text-slate-950 font-bold text-xs rounded-xl"
+            >
+              Publish the First Article
+            </Link>
           </div>
         )}
       </div>
