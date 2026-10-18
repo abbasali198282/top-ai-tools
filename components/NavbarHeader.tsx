@@ -6,15 +6,53 @@ import Link from 'next/link';
 export default function NavbarHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [submitModalOpen, setSubmitModalOpen] = useState(false);
+  const [loading, setLoading] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [errorMessage, setErrorMessage] = useState('');
 
-  function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
+  // Form State
+  const [formData, setFormData] = useState({
+    name: '',
+    website_url: '',
+    category: 'Coding Agents',
+    description: '',
+  });
+
+  async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitted(true);
-    setTimeout(() => {
-      setSubmitted(false);
-      setSubmitModalOpen(false);
-    }, 2500);
+    setLoading(true);
+    setErrorMessage('');
+
+    try {
+      const res = await fetch('/api/tools/submit', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(formData),
+      });
+
+      const data = await res.json();
+
+      if (!res.ok) {
+        throw new Error(data.error || 'Failed to submit tool.');
+      }
+
+      setSubmitted(true);
+      setFormData({
+        name: '',
+        website_url: '',
+        category: 'Coding Agents',
+        description: '',
+      });
+
+      setTimeout(() => {
+        setSubmitted(false);
+        setSubmitModalOpen(false);
+      }, 3000);
+    } catch (err: any) {
+      setErrorMessage(err.message || 'Something went wrong. Please try again.');
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -184,14 +222,21 @@ export default function NavbarHeader() {
                   ✓
                 </div>
                 <h4 className="text-white font-bold text-base">Submission Received!</h4>
-                <p className="text-slate-400 text-xs">Our editorial benchmarks team will review the listing within 24 hours.</p>
+                <p className="text-slate-400 text-xs">Your listing has been submitted for verification and benchmark testing.</p>
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="mt-4 space-y-4 text-xs">
+                {errorMessage && (
+                  <div className="p-3 rounded-xl bg-rose-500/10 border border-rose-500/20 text-rose-400 text-xs font-semibold">
+                    {errorMessage}
+                  </div>
+                )}
                 <div>
                   <label className="block text-slate-300 font-medium mb-1">Tool / Model Name *</label>
                   <input
                     required
+                    value={formData.name}
+                    onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     placeholder="e.g. Claude 3.7, Devin, Replit Agent"
                     className="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500"
                   />
@@ -201,6 +246,8 @@ export default function NavbarHeader() {
                   <input
                     required
                     type="url"
+                    value={formData.website_url}
+                    onChange={(e) => setFormData({ ...formData, website_url: e.target.value })}
                     placeholder="https://..."
                     className="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500"
                   />
@@ -209,6 +256,8 @@ export default function NavbarHeader() {
                   <label className="block text-slate-300 font-medium mb-1">Primary Category *</label>
                   <select
                     required
+                    value={formData.category}
+                    onChange={(e) => setFormData({ ...formData, category: e.target.value })}
                     className="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3.5 py-2.5 text-slate-300 focus:outline-none focus:border-cyan-500"
                   >
                     <option value="Coding Agents">Coding Agents</option>
@@ -224,6 +273,8 @@ export default function NavbarHeader() {
                   <textarea
                     required
                     rows={3}
+                    value={formData.description}
+                    onChange={(e) => setFormData({ ...formData, description: e.target.value })}
                     placeholder="Core architecture, benchmark claims, and key features..."
                     className="w-full bg-[#07090e] border border-slate-800 rounded-xl px-3.5 py-2.5 text-white placeholder-slate-500 focus:outline-none focus:border-cyan-500 resize-none"
                   />
@@ -239,9 +290,10 @@ export default function NavbarHeader() {
                   </button>
                   <button
                     type="submit"
-                    className="px-5 py-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold rounded-xl shadow-lg shadow-emerald-500/20 cursor-pointer transition"
+                    disabled={loading}
+                    className="px-5 py-2 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl shadow-lg shadow-emerald-500/20 cursor-pointer transition"
                   >
-                    Submit Listing →
+                    {loading ? 'Submitting...' : 'Submit Listing →'}
                   </button>
                 </div>
               </form>
