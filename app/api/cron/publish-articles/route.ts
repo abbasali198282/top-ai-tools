@@ -1,4 +1,4 @@
-import { NextResponse } from 'next/server';
+import { NextRequest, NextResponse } from 'next/server';
 import { createClient } from '@supabase/supabase-js';
 
 export const maxDuration = 60;
@@ -39,12 +39,11 @@ const SENIOR_AUTHORS = [
   { name: 'Sophia Chen', role: 'Lead Autonomous Systems Researcher' },
 ];
 
-export async function GET(request: Request) {
+export async function GET(request: NextRequest) {
   try {
-    // 1. Authorize execution (supports Vercel Cron header, configured CRON_SECRET, or fallback test key)
+    // 1. Authorize execution
     const authHeader = request.headers.get('authorization');
-    const url = new URL(request.url);
-    const secretParam = url.searchParams.get('secret');
+    const secretParam = request.nextUrl.searchParams.get('secret');
 
     const isVercelCron =
       process.env.CRON_SECRET && authHeader === `Bearer ${process.env.CRON_SECRET}`;
@@ -53,7 +52,16 @@ export async function GET(request: Request) {
       (process.env.CRON_SECRET && secretParam === process.env.CRON_SECRET);
 
     if (!isVercelCron && !isManualParam && process.env.NODE_ENV === 'production') {
-      return NextResponse.json({ error: 'Unauthorized invocation' }, { status: 401 });
+      return NextResponse.json(
+        {
+          error: 'Unauthorized invocation',
+          debug: {
+            hasCronSecretEnv: Boolean(process.env.CRON_SECRET),
+            receivedParam: secretParam || null,
+          },
+        },
+        { status: 401 }
+      );
     }
 
     if (!process.env.OPENAI_API_KEY) {
