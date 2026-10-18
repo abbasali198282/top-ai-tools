@@ -6,7 +6,7 @@
     },
     {
       "path": "/api/cron/publish-articles",
-      "schedule": "0 4,16 * * *"
+      "schedule": "0 6 * * *"
     }
   ]
 }
