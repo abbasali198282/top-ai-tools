@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
@@ -30,17 +30,24 @@ export default async function HomePage(props: HomePageProps) {
   const PAGE_SIZE = 24;
   const offset = (currentPage - 1) * PAGE_SIZE;
 
+  // 1. Fetch paged tools for the 6-column grid
   const { data: tools, count } = await supabase
     .from('tools')
     .select('*', { count: 'exact' })
     .order('rating', { ascending: false })
     .range(offset, offset + PAGE_SIZE - 1);
 
+  // 2. Fetch full directory list so the compare dropdown has all 1,000+ AI tools
+  const { data: allTools } = await supabase
+    .from('tools')
+    .select('name, slug')
+    .order('name', { ascending: true });
+
   const totalIndexed = count || 1048;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
   const toolList = tools || [];
 
-  const selectableTools = toolList.map((t: any) => ({
+  const selectableTools = (allTools && allTools.length > 0 ? allTools : toolList).map((t: any) => ({
     name: t.name,
     slug: t.slug,
   }));

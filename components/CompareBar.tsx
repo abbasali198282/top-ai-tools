@@ -1,5 +1,5 @@
-'use client';
-import { useState } from 'react';
+﻿'use client';
+import { useState, useRef, useEffect } from 'react';
 import { useRouter } from 'next/navigation';
 
 interface ToolOption {
@@ -13,18 +13,29 @@ interface CompareBarProps {
 
 export default function CompareBar({ availableTools }: CompareBarProps) {
   const router = useRouter();
+  const dropdownRef = useRef<HTMLDivElement>(null);
 
   const [selectedTools, setSelectedTools] = useState<ToolOption[]>(() => {
     const defaults = ['chatgpt', 'claude', 'deepseek'];
-    const matched = availableTools.filter(t => 
-      defaults.some(d => t.slug.toLowerCase().includes(d) || t.name.toLowerCase().includes(d))
+    const matched = (availableTools || []).filter((t: ToolOption) =>
+      defaults.some(d => (t.slug || '').toLowerCase().includes(d) || (t.name || '').toLowerCase().includes(d))
     );
     if (matched.length >= 2) return matched.slice(0, 3);
-    return availableTools.slice(0, 3);
+    return (availableTools || []).slice(0, 3);
   });
 
   const [isOpen, setIsOpen] = useState(false);
   const [search, setSearch] = useState('');
+
+  useEffect(() => {
+    const handleClickOutside = (e: MouseEvent) => {
+      if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
+        setIsOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', handleClickOutside);
+    return () => document.removeEventListener('mousedown', handleClickOutside);
+  }, []);
 
   const removeTool = (slug: string) => {
     setSelectedTools(prev => prev.filter(t => t.slug !== slug));
@@ -44,8 +55,8 @@ export default function CompareBar({ availableTools }: CompareBarProps) {
     router.push('/compare?tools=' + encodeURIComponent(slugs));
   };
 
-  const filteredOptions = availableTools.filter(t =>
-    t.name.toLowerCase().includes(search.toLowerCase()) &&
+  const filteredOptions = (availableTools || []).filter((t: ToolOption) =>
+    (t.name || '').toLowerCase().includes(search.toLowerCase()) &&
     !selectedTools.some(s => s.slug === t.slug)
   );
 
@@ -77,14 +88,14 @@ export default function CompareBar({ availableTools }: CompareBarProps) {
             {selectedTools.map(tool => (
               <span
                 key={tool.slug}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-indigo-950/60 border border-indigo-500/30 text-indigo-200 text-xs font-semibold"
+                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-indigo-950/70 border border-indigo-500/30 text-indigo-200 text-xs font-semibold"
               >
                 <span>{tool.name}</span>
                 <button
                   type="button"
                   onClick={() => removeTool(tool.slug)}
-                  className="hover:text-rose-400 text-slate-400 transition"
-                  title="Remove from comparison"
+                  className="hover:text-rose-400 text-slate-400 transition ml-1"
+                  title="Remove"
                 >
                   ✕
                 </button>
@@ -92,40 +103,42 @@ export default function CompareBar({ availableTools }: CompareBarProps) {
             ))}
 
             {selectedTools.length < 3 && (
-              <div className="relative inline-block">
+              <div className="relative inline-block" ref={dropdownRef}>
                 <button
                   type="button"
                   onClick={() => setIsOpen(!isOpen)}
                   className="px-2.5 py-1 rounded-lg bg-slate-800/80 hover:bg-slate-700 text-cyan-400 text-xs font-bold transition border border-dashed border-slate-700 inline-flex items-center gap-1"
                 >
-                  ＋ Add Tool
+                  ＋ Add Tool ({availableTools.length} Available)
                 </button>
 
                 {isOpen && (
-                  <div className="absolute left-0 top-full mt-2 w-64 bg-[#0a0f1d] border border-slate-700 rounded-xl shadow-2xl p-2 z-50 text-xs">
+                  <div className="absolute left-0 top-full mt-2 w-80 sm:w-96 bg-[#0a0f1d] border border-slate-700 rounded-xl shadow-2xl p-3 z-50 text-xs">
                     <input
                       type="text"
-                      placeholder="Search AI tool..."
+                      placeholder="Type to filter directory tools..."
                       value={search}
                       onChange={e => setSearch(e.target.value)}
-                      className="w-full px-2.5 py-1.5 bg-slate-900 border border-slate-800 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 mb-2"
+                      className="w-full px-3 py-2 bg-slate-900 border border-slate-800 rounded-lg text-white placeholder-slate-500 focus:outline-none focus:border-cyan-400 mb-2"
                       autoFocus
                     />
-                    <div className="max-h-48 overflow-y-auto space-y-1">
+                    <div className="max-h-60 overflow-y-auto space-y-1 pr-1">
                       {filteredOptions.length > 0 ? (
-                        filteredOptions.slice(0, 15).map(opt => (
+                        filteredOptions.slice(0, 40).map(opt => (
                           <button
                             key={opt.slug}
                             type="button"
                             onClick={() => addTool(opt)}
-                            className="w-full text-left px-2.5 py-1.5 rounded-md hover:bg-indigo-600/20 text-slate-200 hover:text-white transition flex justify-between items-center"
+                            className="w-full text-left px-3 py-2 rounded-lg hover:bg-indigo-600/20 text-slate-200 hover:text-white transition flex justify-between items-center group"
                           >
-                            <span className="truncate">{opt.name}</span>
-                            <span className="text-cyan-400 text-[10px]">Add</span>
+                            <span className="truncate font-medium">{opt.name}</span>
+                            <span className="text-cyan-400 text-[11px] font-bold opacity-80 group-hover:opacity-100 shrink-0 ml-2">
+                              + Add
+                            </span>
                           </button>
                         ))
                       ) : (
-                        <p className="text-slate-500 px-2 py-1 text-center">No tools found</p>
+                        <p className="text-slate-500 px-3 py-4 text-center">No AI tools found</p>
                       )}
                     </div>
                   </div>
