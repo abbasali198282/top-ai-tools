@@ -15,7 +15,7 @@ interface NewLaunchCardProps {
 }
 
 // Master brand directory for accurate screenshots, clean names, and 4-5 quality badges
-const TOOL_METADATA: Record<string, { domain: string; cleanName: string; badges: string[]; summary: string }> = {
+const TOOL_METADATA: Record<string, { domain?: string; customImage?: string; cleanName: string; badges: string[]; summary: string }> = {
   'superhuman': {
     domain: 'superhuman.com',
     cleanName: 'Superhuman AI',
@@ -107,7 +107,7 @@ const TOOL_METADATA: Record<string, { domain: string; cleanName: string; badges:
     summary: 'Next-generation generative voice infrastructure providing ultra-low-latency, expressive streaming speech for interactive voice assistants.',
   },
   'rephrase': {
-    domain: 'rephrase.ai',
+    customImage: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80',
     cleanName: 'Rephrase.ai',
     badges: ['Hyper-Personalized', 'Video Generation', 'Digital Avatars', 'Enterprise Sales', 'Marketing AI'],
     summary: 'AI-powered studio creating personalized video campaigns at scale with photo-realistic digital presenters from simple text prompts.',
@@ -137,7 +137,7 @@ const TOOL_METADATA: Record<string, { domain: string; cleanName: string; badges:
     summary: 'Leading cloud platform for developers and researchers to train, fine-tune, and run state-of-the-art open-source generative AI models.',
   },
   'semantic': {
-    domain: 'microsoft.com/en-us/semantic-kernel',
+    domain: 'github.com/microsoft/semantic-kernel',
     cleanName: 'Semantic Kernel',
     badges: ['Enterprise SDK', 'Microsoft Cloud', 'Agent Orchestration', 'Memory Connectors', 'C# & Python'],
     summary: 'Lightweight enterprise SDK from Microsoft that integrates LLMs with conventional programming languages to build complex AI agents.',
@@ -220,36 +220,6 @@ const TOOL_METADATA: Record<string, { domain: string; cleanName: string; badges:
     badges: ['Full-Stack Browser', 'Node.js Sandbox', 'One-Click Deploy', 'WebContainers', 'Code Generation'],
     summary: 'In-browser development sandbox that prompts, builds, runs, and deploys full-stack web applications straight from your browser.',
   },
-  'chatgpt': {
-    domain: 'chatgpt.com',
-    cleanName: 'ChatGPT',
-    badges: ['GPT-4o & o1', 'Conversational AI', 'Code Interpreter', 'Multimodal Vision', 'Custom GPTs'],
-    summary: 'OpenAI landmark conversational intelligence platform, setting the benchmark for general reasoning, coding, and multi-turn workflows.',
-  },
-  'claude': {
-    domain: 'claude.ai',
-    cleanName: 'Claude',
-    badges: ['Claude 3.5 Sonnet', 'Artifacts UI', '200K Context', 'Code Reasoning', 'Document Analysis'],
-    summary: 'Next-generation AI assistant built by Anthropic, renowned for human-like prose, deep mathematical logic, and interactive Artifacts.',
-  },
-  'midjourney': {
-    domain: 'midjourney.com',
-    cleanName: 'Midjourney',
-    badges: ['Photorealism', 'v6 Engine', 'Stylized Art', 'Web Interface', 'Concept Design'],
-    summary: 'The gold standard in text-to-image synthesis, recognized worldwide for breathtaking cinematic lighting, texture, and visual fidelity.',
-  },
-  'deepseek': {
-    domain: 'chat.deepseek.com',
-    cleanName: 'DeepSeek',
-    badges: ['DeepSeek R1', 'Open Architecture', 'Cost-Effective', 'Code Intelligence', 'Reasoning Benchmarks'],
-    summary: 'High-performance open-weights reasoning model matching frontier proprietary benchmarks at a fraction of standard API inference costs.',
-  },
-  'huggingface': {
-    domain: 'huggingface.co',
-    cleanName: 'Hugging Face',
-    badges: ['Open Source Hub', 'Model Repository', 'Spaces Apps', 'Transformers Library', 'Community Hub'],
-    summary: 'The central platform where the global machine learning community collaborates on models, datasets, open weights, and web demos.',
-  },
 };
 
 export default function NewLaunchCard({
@@ -267,7 +237,7 @@ export default function NewLaunchCard({
 
   // Match against tool metadata
   const searchKey = (name + ' ' + slug).toLowerCase();
-  let matchedMeta: { domain: string; cleanName: string; badges: string[]; summary: string } | null = null;
+  let matchedMeta: { domain?: string; customImage?: string; cleanName: string; badges: string[]; summary: string } | null = null;
   for (const [key, val] of Object.entries(TOOL_METADATA)) {
     if (searchKey.includes(key)) {
       matchedMeta = val;
@@ -278,22 +248,24 @@ export default function NewLaunchCard({
   // 1. Resolve Display Name
   const displayName = matchedMeta ? matchedMeta.cleanName : name;
 
-  // 2. Resolve Domain for live UI snapshot
-  let domain = matchedMeta ? matchedMeta.domain : '';
-  if (!domain && websiteUrl && !websiteUrl.includes('topai-tools.org') && !websiteUrl.startsWith('/')) {
-    try {
-      const parsed = new URL(websiteUrl.startsWith('http') ? websiteUrl : 'https://' + websiteUrl);
-      const host = parsed.hostname.replace(/^www\./, '');
-      if (host && !host.includes('topai-tools.org')) {
-        domain = host;
-      }
-    } catch {}
+  // 2. Resolve Banner Image
+  let previewBanner = imageUrl || (matchedMeta && matchedMeta.customImage);
+  if (!previewBanner) {
+    let domain = matchedMeta ? matchedMeta.domain : '';
+    if (!domain && websiteUrl && !websiteUrl.includes('topai-tools.org') && !websiteUrl.startsWith('/')) {
+      try {
+        const parsed = new URL(websiteUrl.startsWith('http') ? websiteUrl : 'https://' + websiteUrl);
+        const host = parsed.hostname.replace(/^www\./, '');
+        if (host && !host.includes('topai-tools.org')) {
+          domain = host;
+        }
+      } catch {}
+    }
+    if (!domain) {
+      domain = (slug || 'ai').toLowerCase().replace(/[^a-z0-9]/g, '') + '.com';
+    }
+    previewBanner = 'https://image.thum.io/get/width/700/crop/650/noanimate/https://' + domain;
   }
-  if (!domain) {
-    domain = (slug || 'ai').toLowerCase().replace(/[^a-z0-9]/g, '') + '.com';
-  }
-
-  const previewBanner = imageUrl || ('https://image.thum.io/get/width/600/crop/600/noanimate/https://' + domain);
 
   // 3. Resolve 4-5 Quality / Feature Badges
   let displayBadges: string[] = [];
@@ -316,24 +288,24 @@ export default function NewLaunchCard({
     : (description || tagline || 'Empirically evaluated AI platform offering real-time model throughput, verified benchmarks, and low latency inference.');
 
   return (
-    <div className="flex flex-col justify-between bg-white rounded-2xl border border-slate-200/90 shadow-[0_4px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-200 p-4 font-sans text-slate-800">
-      <div className="space-y-3.5">
-        {/* Square App Screenshot / Feature Mockup */}
-        <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-slate-100 border border-slate-200/60 shadow-inner flex items-center justify-center">
+    <div className="flex flex-col justify-between bg-white rounded-2xl border border-slate-200/90 shadow-[0_4px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-200 p-3.5 sm:p-4 font-sans text-slate-800">
+      <div className="space-y-3">
+        {/* Fitted Image Frame: Subtle inner padding, fully contained, no awkward edge-crops */}
+        <div className="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#f8fafc] border border-slate-200/70 p-2 flex items-center justify-center">
           {!imgError ? (
             <img
               src={previewBanner}
               alt={displayName + ' interface preview'}
-              className="w-full h-full object-cover object-top hover:scale-105 transition-transform duration-300"
+              className="w-full h-full object-contain rounded-lg shadow-sm hover:scale-[1.03] transition-transform duration-300"
               loading="lazy"
               onError={() => setImgError(true)}
             />
           ) : (
-            <div className="w-full h-full flex flex-col items-center justify-center p-4 bg-gradient-to-br from-[#0c1427] to-[#070b14] text-white text-center">
-              <span className="text-3xl font-black text-cyan-400 mb-1">
+            <div className="w-full h-full flex flex-col items-center justify-center p-3 bg-gradient-to-br from-[#0c1427] to-[#070b14] text-white text-center rounded-lg">
+              <span className="text-2xl font-black text-cyan-400 mb-1">
                 {displayName.slice(0, 2).toUpperCase()}
               </span>
-              <span className="text-xs font-semibold text-slate-300 truncate max-w-[140px]">
+              <span className="text-[11px] font-semibold text-slate-300 truncate max-w-[130px]">
                 {displayName}
               </span>
             </div>
@@ -342,16 +314,16 @@ export default function NewLaunchCard({
 
         {/* Title row with bold text and pricing badge */}
         <div className="flex items-center justify-between gap-2 pt-0.5">
-          <h3 className="font-extrabold text-[19px] text-[#222a36] tracking-tight truncate">
+          <h3 className="font-extrabold text-[17px] text-[#1e293b] tracking-tight truncate">
             {displayName}
           </h3>
-          <span className="text-[11px] font-semibold px-2 py-0.5 rounded border border-slate-300/80 bg-slate-50 text-slate-600 tracking-wide shrink-0">
+          <span className="text-[10px] font-bold px-2 py-0.5 rounded border border-slate-300/80 bg-slate-50 text-slate-600 tracking-wider shrink-0 uppercase">
             {pricingType || 'Freemium'}
           </span>
         </div>
 
         {/* 4 to 5 Key Quality Badges (Deep Teal) */}
-        <div className="flex flex-wrap gap-1.5 min-h-[58px] content-start">
+        <div className="flex flex-wrap gap-1.5 min-h-[54px] content-start">
           {displayBadges.map((badge, idx) => (
             <span
               key={idx}
@@ -363,16 +335,16 @@ export default function NewLaunchCard({
         </div>
 
         {/* Concise Description */}
-        <p className="text-[12.5px] text-[#556172] line-clamp-4 leading-relaxed font-normal">
+        <p className="text-[12px] text-[#475569] line-clamp-4 leading-relaxed font-normal">
           {displayDescription}
         </p>
       </div>
 
       {/* Vibrant Magenta Details Button */}
-      <div className="pt-4 mt-auto">
+      <div className="pt-3.5 mt-auto">
         <Link
           href={'/tools/' + slug}
-          className="w-full block py-2.5 px-4 text-center text-[14px] font-bold text-white bg-[#d60087] hover:bg-[#b80074] active:scale-[0.98] rounded-lg transition-colors shadow-sm tracking-wide"
+          className="w-full block py-2.5 px-4 text-center text-[13.5px] font-bold text-white bg-[#d60087] hover:bg-[#b80074] active:scale-[0.98] rounded-lg transition-colors shadow-sm tracking-wide"
         >
           Details
         </Link>
