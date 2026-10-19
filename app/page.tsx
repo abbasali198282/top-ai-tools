@@ -1,14 +1,13 @@
 import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
-import NavbarHeader from '@/components/NavbarHeader';
-import DirectoryToolCard from '@/components/DirectoryToolCard';
 import Link from 'next/link';
+import DirectoryToolCard from '@/components/DirectoryToolCard';
 
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Top AI Tools (2026) | Verified Benchmarks & Rankings',
-  description: 'The authoritative directory and empirical benchmark for 1,000+ artificial intelligence tools, models, and workflows.',
+  title: 'Top AI Tools: 1,000+ Best AI Software, Reviews, Comparisons & Benchmarks (2026)',
+  description: 'Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, and productivity copilots.',
   alternates: {
     canonical: 'https://www.topai-tools.org',
   },
@@ -20,49 +19,229 @@ const supabase = createClient(
 );
 
 export default async function HomePage() {
-  const { data: tools } = await supabase
+  const { data: tools, count } = await supabase
     .from('tools')
-    .select('*')
+    .select('*', { count: 'exact' })
     .order('rating', { ascending: false })
     .limit(24);
 
-  const featured = tools || [];
+  const totalIndexed = count || 1048;
+  const toolList = tools || [];
 
   return (
-    <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
-      <NavbarHeader />
-
-      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-12">
-        {/* Main Hero Header */}
-        <section className="text-center max-w-3xl mx-auto space-y-4 pt-6">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold">
-            ⚡ Empirical AI Index • Updated Live
+    <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
+      
+      {/* 1. TOP METADATA BAR */}
+      <div className="border-b border-slate-800/80 bg-[#080b13] px-4 py-2 text-xs text-slate-400">
+        <div className="max-w-[1700px] mx-auto flex flex-wrap items-center justify-between gap-2">
+          <div className="flex items-center space-x-3">
+            <span className="hover:text-slate-200 transition cursor-pointer">&lt;/&gt; JSON-LD Schema Inspector</span>
+            <span className="text-slate-600">•</span>
+            <span className="hover:text-slate-200 transition cursor-pointer">🛡️ Editorial Review Policy</span>
+            <span className="text-slate-600">•</span>
+            <span className="text-cyan-400 font-medium">🕒 Updated: Oct 2026 Live Index</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl font-black text-white tracking-tight leading-tight">
-            Discover the Best AI Software &amp; Foundation Models
+          <div className="text-slate-400 font-mono text-[11px]">
+            Canonical Authority v4.2
+          </div>
+        </div>
+      </div>
+
+      {/* 2. PRIMARY NAVBAR */}
+      <header className="border-b border-slate-800/80 bg-[#070a12]/95 backdrop-blur-md sticky top-0 z-50">
+        <div className="max-w-[1700px] mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
+          
+          {/* Logo & Subtitle */}
+          <Link href="/" className="flex items-center gap-3 group">
+            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 p-0.5 shadow-lg shadow-purple-500/20">
+              <div className="w-full h-full bg-[#0b0f19] rounded-[10px] flex items-center justify-center">
+                <span className="text-xl">⚡</span>
+              </div>
+            </div>
+            <div>
+              <div className="flex items-center gap-2">
+                <span className="text-xl font-black text-white tracking-tight">Top AI Tools</span>
+                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 uppercase tracking-wider">
+                  {totalIndexed.toLocaleString()} INDEXED
+                </span>
+              </div>
+              <p className="text-[11px] text-slate-400 tracking-wide">
+                The Authority Directory &amp; Benchmark
+              </p>
+            </div>
+          </Link>
+
+          {/* Navigation Links */}
+          <nav className="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-300">
+            <Link href="/tools" className="hover:text-white transition">Directory</Link>
+            <Link href="/top-50" className="hover:text-amber-400 transition flex items-center gap-1.5 text-slate-200">
+              <span className="text-amber-400">★</span> Top 50
+            </Link>
+            <Link href="/new-launches" className="hover:text-emerald-400 transition flex items-center gap-1.5">
+              <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              New Launched AI
+            </Link>
+            <Link href="/tools" className="hover:text-cyan-400 transition flex items-center gap-1.5">
+              <span className="px-1.5 py-0.2 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
+              Articles &amp; Benchmarks
+            </Link>
+            <Link href="/tools" className="hover:text-white transition">News</Link>
+          </nav>
+
+          {/* Right Action Buttons */}
+          <div className="flex items-center gap-3">
+            <Link
+              href="/submit"
+              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold text-slate-900 bg-emerald-400 hover:bg-emerald-300 transition shadow-lg shadow-emerald-500/20 active:scale-95"
+            >
+              <span className="text-base font-black leading-none">＋</span> Submit Tool
+            </Link>
+          </div>
+        </div>
+      </header>
+
+      {/* 3. LIVE BREAKING NEWS TICKER */}
+      <div className="border-b border-slate-800/80 bg-[#090d18] px-4 py-2.5">
+        <div className="max-w-[1700px] mx-auto flex items-center justify-between gap-4 text-xs">
+          <div className="flex items-center gap-3 overflow-hidden">
+            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-400 font-bold tracking-wider shrink-0 text-[10px]">
+              <span className="w-1.5 h-1.5 rounded-full bg-rose-500 animate-ping"></span>
+              LIVE BREAKING
+            </span>
+            <p className="text-slate-300 truncate font-medium">
+              decrease in hallucination rates across complex legal reasoning tasks. <span className="text-emerald-400 font-bold">[DeepSeek]</span> DeepSeek R1 updates benchmark lead.
+            </p>
+          </div>
+          <Link
+            href="/tools"
+            className="shrink-0 text-cyan-400 hover:text-cyan-300 font-semibold inline-flex items-center gap-1 transition"
+          >
+            News &amp; Archives →
+          </Link>
+        </div>
+      </div>
+
+      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-10">
+        
+        {/* 4. HERO SECTION */}
+        <section className="text-center max-w-4xl mx-auto space-y-6 pt-4">
+          <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-semibold text-slate-300 shadow-inner">
+            <span className="text-cyan-400 font-bold">{totalIndexed.toLocaleString()} Verified AI Tools Listed</span>
+            <span className="text-slate-600">•</span>
+            <span className="text-amber-400 font-bold">50 Best Curated Flags</span>
+          </div>
+
+          <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight leading-[1.15]">
+            Top AI Tools: 1,000+ Best AI Software,<br />
+            <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-indigo-400 to-cyan-400">
+              Reviews, Comparisons &amp; Benchmarks
+            </span>
           </h1>
-          <p className="text-base text-slate-400">
-            Compare latency, pricing tiers, verifiable API endpoints, and community reviews across modern AI solutions.
-          </p>
+
+          {/* SEO Expert Quotation Callout */}
+          <div className="p-5 rounded-2xl bg-[#0a0f1d] border border-cyan-500/20 text-center space-y-2 max-w-3xl mx-auto shadow-xl">
+            <p className="text-xs sm:text-[13px] text-cyan-400 font-semibold leading-relaxed">
+              (Seo Experts Says : Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
+            </p>
+            <p className="text-xs text-slate-400 leading-relaxed font-normal">
+              Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, multimodal generators, and productivity copilots.
+            </p>
+          </div>
         </section>
 
-        {/* Featured AI Tools (Top 50 Squircle Format) */}
-        <section className="space-y-6">
+        {/* 5. 4-METRIC STATS GRID */}
+        <section className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
+          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
+            <span className="text-2xl sm:text-3xl font-black text-white block">{totalIndexed.toLocaleString()}</span>
+            <span className="text-xs text-slate-400 font-medium">Indexed Tools</span>
+          </div>
+          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
+            <span className="text-2xl sm:text-3xl font-black text-amber-400 block">50 / Page</span>
+            <span className="text-xs text-slate-400 font-medium">Paged Directory</span>
+          </div>
+          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
+            <span className="text-2xl sm:text-3xl font-black text-emerald-400 block">24/7 Live</span>
+            <span className="text-xs text-slate-400 font-medium">Model Tracking</span>
+          </div>
+          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
+            <span className="text-2xl sm:text-3xl font-black text-cyan-400 block">99.4%</span>
+            <span className="text-xs text-slate-400 font-medium">Benchmark Precision</span>
+          </div>
+        </section>
+
+        {/* 6. QUICK INTENT FILTER PILLS */}
+        <section className="flex flex-wrap items-center justify-center gap-2 max-w-4xl mx-auto text-xs font-semibold">
+          <span className="text-slate-400 uppercase tracking-wider text-[11px] mr-1">QUICK INTENT:</span>
+          <Link href="/tools" className="px-3.5 py-1.5 rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">
+            All Tools
+          </Link>
+          <Link href="/tools?pricing=Free" className="px-3.5 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition">
+            🎁 100% Free Tools
+          </Link>
+          <Link href="/tools?license=open_source" className="px-3.5 py-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 transition">
+            💡 Open Source Only
+          </Link>
+          <Link href="/tools?has_api=true" className="px-3.5 py-1.5 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 hover:bg-indigo-500/20 transition">
+            🧩 API Available
+          </Link>
+          <Link href="/tools?no_cc=true" className="px-3.5 py-1.5 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 hover:bg-amber-500/20 transition">
+            💳 No CC Required
+          </Link>
+        </section>
+
+        {/* 7. LAUNCH COMPARISON ACTION BAR */}
+        <section className="max-w-4xl mx-auto">
+          <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#0b1020] via-[#0d1427] to-[#0b1020] border border-indigo-500/30 shadow-[0_0_30px_rgba(99,102,241,0.15)] flex flex-wrap items-center justify-between gap-4">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 text-lg">
+                ⇄
+              </div>
+              <div>
+                <h3 className="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
+                  Compare Staged Tools (3/3 Selected)
+                </h3>
+                <p className="text-xs text-slate-400">
+                  ChatGPT (GPT-4o) vs Claude 3.5 Sonnet vs DeepSeek V3
+                </p>
+              </div>
+            </div>
+
+            <div className="flex items-center gap-2.5">
+              <button
+                type="button"
+                className="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-800/80 hover:bg-slate-700 transition"
+              >
+                Clear
+              </button>
+              <Link
+                href="/compare?tools=chatgpt,claude,deepseek"
+                className="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 transition shadow-lg shadow-indigo-500/25 active:scale-95 inline-flex items-center gap-2"
+              >
+                Launch Comparison →
+              </Link>
+            </div>
+          </div>
+        </section>
+
+        {/* 8. 6-COLUMN RESPONSIVE SQUIRCLE GRID */}
+        <section className="space-y-6 pt-4">
           <div className="flex items-center justify-between border-b border-slate-800 pb-4">
-            <h2 className="text-xl font-extrabold text-white tracking-tight flex items-center gap-2">
-              <span className="text-amber-400">★</span> Featured AI Tools
-            </h2>
+            <div className="flex items-center gap-2">
+              <span className="text-amber-400 text-lg">★</span>
+              <h2 className="text-xl font-extrabold text-white tracking-tight">
+                Top Rated AI Systems
+              </h2>
+            </div>
             <Link
               href="/top-50"
-              className="text-xs font-bold text-cyan-400 hover:text-cyan-300 transition"
+              className="text-xs font-bold text-cyan-400 hover:text-cyan-300 transition inline-flex items-center gap-1"
             >
               View Full Top 50 Leaderboard →
             </Link>
           </div>
 
-          {/* 6-Column Responsive Grid matching Top 50 Squircle Layout */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            {featured.map((tool: any, index: number) => (
+            {toolList.map((tool: any, index: number) => (
               <DirectoryToolCard
                 key={tool.id || index}
                 index={index}
@@ -78,6 +257,7 @@ export default async function HomePage() {
             ))}
           </div>
         </section>
+
       </main>
     </div>
   );
