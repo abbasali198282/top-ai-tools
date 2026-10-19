@@ -32,8 +32,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 // Brand catalog resolver for external tool links
 const BRAND_URLS = {
-  'playht': 'https://play.ht',
-  'play-ht': 'https://play.ht',
+  'playht': 'https://playht.app',
+  'play-ht': 'https://playht.app',
   'magnific': 'https://magnific.ai',
   'langgraph': 'https://www.langchain.com/langgraph',
   'recraft': 'https://www.recraft.ai',
