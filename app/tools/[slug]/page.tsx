@@ -4,17 +4,16 @@ import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import ReviewForm from '@/components/ReviewForm';
+import ToolHeroImage from '@/components/ToolHeroImage';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-type Props = {
-  params: any;
-  searchParams?: any;
-};export async function generateMetadata({ params }: Props): Promise<Metadata> {
-  const { slug } = await params;
+export async function generateMetadata(props: any): Promise<Metadata> {
+  const resolvedParams = await Promise.resolve(props?.params);
+  const slug = resolvedParams?.slug || '';
   const { data: tool } = await supabase
     .from('tools')
     .select('name, tagline, description')
@@ -30,13 +29,15 @@ type Props = {
 }
 
 const BRAND_METADATA: Record<string, {
+  domain: string;
   url: string;
-  bannerImage?: string;
+  bannerImage: string;
   tags: string[];
   paragraphs: string[];
   features: string[];
 }> = {
   'respeecher': {
+    domain: 'respeecher.com',
     url: 'https://www.respeecher.com',
     bannerImage: '/banners/respeecher.svg',
     tags: ['Voice Cloning', 'Audio Synthesis', 'Speech-to-Speech', 'Film & Gaming', 'Audio AI'],
@@ -57,7 +58,9 @@ const BRAND_METADATA: Record<string, {
     ],
   },
   'superhuman': {
+    domain: 'superhuman.com',
     url: 'https://superhuman.com',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://superhuman.com',
     tags: ['Email Automation', 'AI Writer', 'Productivity', 'Smart Inbox', 'Executive Assistant'],
     paragraphs: [
       'Superhuman AI is a blazing fast email productivity suite engineered to help founders, executives, and high-velocity teams get through their inbox twice as fast.',
@@ -75,7 +78,9 @@ const BRAND_METADATA: Record<string, {
     ],
   },
   'exa': {
+    domain: 'exa.ai',
     url: 'https://exa.ai',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://exa.ai',
     tags: ['Neural Search', 'Web Embeddings', 'AI Agents', 'Data Extraction', 'API Gateway'],
     paragraphs: [
       'Exa AI (formerly Metaphor) is a search engine architected from the foundation up for autonomous LLM agents and data-intensive AI pipelines.',
@@ -93,7 +98,9 @@ const BRAND_METADATA: Record<string, {
     ],
   },
   'cohere': {
+    domain: 'cohere.com',
     url: 'https://cohere.com',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://cohere.com',
     tags: ['Enterprise LLMs', 'Command R+', 'Multilingual RAG', 'Fine-Tuning', 'Embeddings'],
     paragraphs: [
       'Cohere builds frontier language models and neural search infrastructure specifically tailored for enterprise production workloads.',
@@ -111,7 +118,9 @@ const BRAND_METADATA: Record<string, {
     ],
   },
   'synthesia': {
-    url: 'https://synthesia.io',
+    domain: 'synthesia.io',
+    url: 'https://www.synthesia.io',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://www.synthesia.io',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
     paragraphs: [
       'Synthesia is an enterprise AI video generation platform that transforms text scripts and corporate documentation into photorealistic avatar videos in over 140 languages.',
@@ -129,7 +138,9 @@ const BRAND_METADATA: Record<string, {
     ],
   },
   'playht': {
+    domain: 'playht.app',
     url: 'https://playht.app',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://playht.app',
     tags: ['Voice Generator', 'Conversational AI', 'Sub-200ms Latency', 'Voice Cloning', 'Audiobooks'],
     paragraphs: [
       'PlayHT provides generative voice infrastructure that delivers studio-quality speech synthesis and real-time streaming voices for developers, podcasters, and AI voice agents.',
@@ -146,33 +157,116 @@ const BRAND_METADATA: Record<string, {
       'Audiobook multi-speaker studio with automated paragraph assignment'
     ],
   },
+  'tavily': {
+    domain: 'tavily.com',
+    url: 'https://tavily.com',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://tavily.com',
+    tags: ['Agent Search', 'Real-Time Web', 'RAG Pipelines', 'Fact Verification', 'Developer API'],
+    paragraphs: [
+      'Tavily is a search engine built specifically for AI agents, providing clean, factual, and real-time web intelligence directly formatted for LLM context windows.',
+      'Unlike human-centric search engines filled with ads and heavy CSS, Tavily optimizes for low-latency retrieval, verifiable source citations, and high signal-to-noise ratio.',
+      'It is widely integrated across LangChain, AutoGPT, and enterprise agent workflows to keep autonomous decision-making anchored in up-to-date facts.'
+    ],
+    features: [
+      'Agent-optimized search returning structured markdown and JSON',
+      'Live factual verification and direct quote extraction',
+      'Comprehensive news and research search modes',
+      'Sub-second query response speeds for interactive agents',
+      'Native Python, TypeScript, and REST API support',
+      'Pre-filtered noise, cookie-wall, and ad-free content scraping'
+    ],
+  },
+  'ideogram': {
+    domain: 'ideogram.ai',
+    url: 'https://ideogram.ai',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://ideogram.ai',
+    tags: ['Typography AI', 'Image Generation', 'Graphic Design', 'Poster Creator', 'Photorealism'],
+    paragraphs: [
+      'Ideogram is a text-to-image platform that sets the industry standard for precise typography, coherent lettering, and graphic design rendering within generated imagery.',
+      'Designers, marketers, and illustrators use Ideogram to create posters, merchandise graphics, and brand illustrations with reliable on-canvas spelling.',
+      'With features like Magic Prompt and style palettes, users can reliably explore diverse aesthetic treatments while maintaining sharp composition control.'
+    ],
+    features: [
+      'Accurate on-canvas text rendering and typography styling',
+      'Magic Prompt intelligent prompt expansion system',
+      'Versatile aesthetic controls from photorealism to stylized 3D',
+      'High-resolution downloads and commercial usage rights',
+      'Community inspiration gallery and collaborative feed'
+    ],
+  },
+  'recraft': {
+    domain: 'recraft.ai',
+    url: 'https://recraft.ai',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://recraft.ai',
+    tags: ['Vector Graphics', 'Icon Sets', '3D Illustrations', 'Brand Design', 'Brand Consistency'],
+    paragraphs: [
+      'Recraft is an AI design platform that generates fully editable vector art, brand illustrations, 3D icons, and complete graphics packages.',
+      'It allows teams to define specific color palettes and visual styles, ensuring that every asset produced matches their brand design system.',
+      'Assets can be exported in clean SVG vectors or high-res raster formats, integrating directly into production web, mobile, and print pipelines.'
+    ],
+    features: [
+      'Clean editable SVG vector export with customizable anchor paths',
+      'Cohesive icon set and brand illustration generation',
+      'Custom brand color palette locking and style presets',
+      'Generative eraser, vector upscaling, and canvas editing tools',
+      'Figma and Adobe design workflow integration'
+    ],
+  },
+  'magnific': {
+    domain: 'magnific.ai',
+    url: 'https://magnific.ai',
+    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://magnific.ai',
+    tags: ['Detail Enhancement', '4K Upscaling', 'Texture Synthesis', 'Photoshop Plugin', 'Creative Re-render'],
+    paragraphs: [
+      'Magnific is a high-fidelity image upscaler and enhancement engine that reconstructs micro-details, surface textures, and resolution in low-quality visuals.',
+      'Using targeted prompt hallucination controls, creative professionals can introduce nuanced skin pores, fabric weaves, and environmental details.',
+      'It has become an essential finishing tool for digital artists, concept illustrators, and film visual effects teams working with generative workflows.'
+    ],
+    features: [
+      'High-resolution upscaling up to 4K and 8K output sizes',
+      'Granular creativity slider to balance fidelity against hallucination',
+      'Photoshop plugin integration for seamless studio workflows',
+      'HDR relighting and texture detail enhancement',
+      'Optimized presets for portraits, landscapes, and CGI rendering'
+    ],
+  },
 };
 
 function resolveToolData(tool: any) {
-  const key = ((tool.name || '') + ' ' + (tool.slug || '')).toLowerCase();
+  const key = ((tool?.name || '') + ' ' + (tool?.slug || '')).toLowerCase();
   for (const [brand, meta] of Object.entries(BRAND_METADATA)) {
     if (key.includes(brand)) {
       return meta;
     }
   }
 
-  const categoryTag = tool.category || 'AI Innovation';
-  const defaultTags = Array.isArray(tool.tags) && tool.tags.length > 0
+  const categoryTag = tool?.category || 'AI Innovation';
+  const defaultTags = Array.isArray(tool?.tags) && tool.tags.length > 0
     ? tool.tags
     : [categoryTag, 'Generative AI', 'Workflow Automation', 'Cloud API', 'Productivity'];
 
-  const defaultUrl = (tool.website_url && !tool.website_url.includes('topai-tools.org') && !tool.website_url.startsWith('/'))
-    ? (tool.website_url.startsWith('http') ? tool.website_url : 'https://' + tool.website_url)
-    : ('https://www.google.com/search?q=' + encodeURIComponent((tool.name || '') + ' AI official site'));
+  let domain = '';
+  if (tool?.website_url && !tool.website_url.includes('topai-tools.org') && !tool.website_url.startsWith('/')) {
+    try {
+      const parsed = new URL(tool.website_url.startsWith('http') ? tool.website_url : 'https://' + tool.website_url);
+      domain = parsed.hostname.replace(/^www\./, '');
+    } catch {}
+  }
+  if (!domain) {
+    domain = (tool?.slug || 'ai').toLowerCase().replace(/[^a-z0-9]/g, '') + '.com';
+  }
 
-  const domain = (tool.slug || 'ai').toLowerCase().replace(/[^a-z0-9]/g, '') + '.com';
+  const defaultUrl = (tool?.website_url && !tool.website_url.includes('topai-tools.org') && !tool.website_url.startsWith('/'))
+    ? (tool.website_url.startsWith('http') ? tool.website_url : 'https://' + tool.website_url)
+    : ('https://' + domain);
 
   return {
+    domain,
     url: defaultUrl,
-    bannerImage: tool.image_url || ('https://image.thum.io/get/width/700/crop/650/noanimate/https://' + domain),
+    bannerImage: tool?.image_url || ('https://image.thum.io/get/width/700/crop/650/noanimate/https://' + domain),
     tags: defaultTags,
     paragraphs: [
-      tool.description || 'Empirically benchmarked artificial intelligence platform offering high throughput, verified accuracy, and reliable integration pipelines.',
+      tool?.description || 'Empirically benchmarked artificial intelligence platform offering high throughput, verified accuracy, and reliable integration pipelines.',
       'Engineered for low latency inference and workflow automation, allowing modern teams to streamline complex digital operations and scale productivity.',
       'Includes clean API access, robust data controls, and scalable infrastructure designed for modern production deployments.'
     ],
@@ -187,8 +281,9 @@ function resolveToolData(tool: any) {
   };
 }
 
-export default async function ToolDetailPage({ params }: Props) {
-  const { slug } = await params;
+export default async function ToolDetailPage(props: any) {
+  const resolvedParams = await Promise.resolve(props?.params);
+  const slug = resolvedParams?.slug || '';
 
   const { data: tool } = await supabase
     .from('tools')
@@ -205,7 +300,6 @@ export default async function ToolDetailPage({ params }: Props) {
     .order('created_at', { ascending: false });
 
   const resolved = resolveToolData(tool);
-  const displayImage = resolved.bannerImage;
   const pricingType = tool.pricing_type || tool.pricing_model || 'Freemium';
 
   return (
@@ -226,16 +320,16 @@ export default async function ToolDetailPage({ params }: Props) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
           {/* ========================================================= */}
-          {/* 1. LEFT COLUMN: Product Image & Outbound Button           */}
+          {/* 1. LEFT COLUMN: Proportional Hero Graphic & CTA Button    */}
           {/* ========================================================= */}
           <div className="lg:col-span-3 flex flex-col space-y-4 sticky top-6">
-            <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-3 shadow-lg">
-              <div className="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#070b14] border border-slate-700/50 p-2 flex items-center justify-center">
-                <img
-                  src={displayImage}
+            <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-2.5 shadow-lg">
+              {/* Proportional frame matching Screenshot 124 & 132 */}
+              <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-[#070b14] border border-slate-700/50 flex items-center justify-center">
+                <ToolHeroImage
+                  src={resolved.bannerImage}
                   alt={`${tool.name} hero preview`}
-                  className="w-full h-full object-contain rounded-lg shadow-sm"
-                  loading="eager"
+                  name={tool.name}
                 />
               </div>
             </div>
