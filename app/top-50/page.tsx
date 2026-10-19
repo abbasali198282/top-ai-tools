@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
-import TopToolIconCard from '@/components/TopToolIconCard';
+import Top50Card from '@/components/Top50Card';
 
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Top 50 AI Tools Leaderboard (2026 Rankings) | Top AI Tools',
-  description: 'The definitive top 50 ranked artificial intelligence software platforms, evaluated by capability, accuracy benchmarks, and community trust.',
+  title: 'Top 50 AI Tools Leaderboard (2026) | Top AI Tools',
+  description: 'The definitive empirical ranking of the top 50 artificial intelligence tools, software, and platforms.',
   alternates: {
     canonical: 'https://www.topai-tools.org/top-50',
   },
@@ -23,7 +23,6 @@ export default async function Top50Page() {
     .from('tools')
     .select('*')
     .order('rating', { ascending: false })
-    .order('review_count', { ascending: false })
     .limit(50);
 
   const topTools = tools || [];
@@ -32,29 +31,33 @@ export default async function Top50Page() {
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased">
       <NavbarHeader />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 py-10">
+      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10">
         <header className="border-b border-slate-800 pb-8 mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-3">
-            ★ Official Leaderboard • Top 50 AI Platforms
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-semibold mb-3">
+            ★ Official Rankings • 2026 Edition
           </div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Top 50 AI Tools
+            Top 50 AI Tools Leaderboard
           </h1>
           <p className="text-sm text-slate-400 mt-2 max-w-2xl">
-            Empirically benchmarked models and platforms ranked by performance, real-world throughput, and community adoption.
+            Empirically benchmarked on user satisfaction, model throughput, accuracy, and enterprise adoption.
           </p>
         </header>
 
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 sm:gap-4">
+        {/* 6-Column Responsive Grid matching Screenshot 140 */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
           {topTools.map((tool: any, index: number) => (
-            <TopToolIconCard
+            <Top50Card
               key={tool.id || index}
               rank={index + 1}
               name={tool.name}
-              websiteUrl={tool.website_url}
-              tagline={tool.tagline || tool.description}
               slug={tool.slug}
-              iconUrl={tool.icon_url || tool.logo_url}
+              tagline={tool.tagline}
+              description={tool.description}
+              pricingType={tool.pricing_type || tool.pricing_model || 'Freemium'}
+              category={tool.category}
+              tags={Array.isArray(tool.tags) ? tool.tags : [tool.category].filter(Boolean)}
+              websiteUrl={tool.website_url}
             />
           ))}
         </div>
