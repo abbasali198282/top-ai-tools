@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" width="100%" height="100%">
+  <rect width="800" height="650" fill="#ffffff" />
+  <g transform="translate(60, 90)">
+    <text x="340" y="60" text-anchor="middle" font-family="Georgia, serif" font-weight="700" font-size="54" fill="#0f172a" letter-spacing="-1">
+      The world&apos;s data for AI agents
+    </text>
+    <text x="340" y="115" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="400" font-size="20" fill="#475569">
+      Search the largest index of public web and private information.
+    </text>
+
+    <!-- Try API CTA Button -->
+    <rect x="260" y="150" width="160" height="46" rx="8" fill="#000000" />
+    <text x="340" y="180" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#ffffff">Try API for free</text>
+
+    <!-- Search Box Card -->
+    <g transform="translate(15, 230)">
+      <rect width="650" height="240" rx="16" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" />
+      <rect x="16" y="18" width="618" height="52" rx="12" fill="#f8fafc" stroke="#e2e8f0" />
+      <text x="40" y="50" font-family="system-ui, sans-serif" font-size="17" fill="#94a3b8">Find anything...</text>
+      
+      <!-- Tags -->
+      <rect x="25" y="90" width="100" height="32" rx="6" fill="#0f172a" />
+      <text x="75" y="111" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#ffffff">Full Web</text>
+      
+      <rect x="135" y="90" width="80" height="32" rx="6" fill="#f1f5f9" />
+      <text x="175" y="111" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#475569">News</text>
+
+      <rect x="225" y="90" width="100" height="32" rx="6" fill="#f1f5f9" />
+      <text x="275" y="111" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#475569">Companies</text>
+
+      <rect x="25" y="135" width="100" height="32" rx="6" fill="#f1f5f9" />
+      <text x="75" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#475569">Research</text>
+
+      <rect x="135" y="135" width="80" height="32" rx="6" fill="#f1f5f9" />
+      <text x="175" y="156" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#475569">People</text>
+    </g>
+  </g>
+</svg>

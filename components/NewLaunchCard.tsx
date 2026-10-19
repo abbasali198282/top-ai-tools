@@ -17,24 +17,28 @@ interface NewLaunchCardProps {
 // Master brand directory for accurate screenshots, clean names, and 4-5 quality badges
 const TOOL_METADATA: Record<string, { domain?: string; customImage?: string; cleanName: string; badges: string[]; summary: string }> = {
   'superhuman': {
+    customImage: '/banners/superhuman.svg',
     domain: 'superhuman.com',
     cleanName: 'Superhuman AI',
     badges: ['Email Automation', 'AI Writer', 'Productivity', 'Smart Inbox', 'Executive Assistant'],
     summary: 'Blazing fast AI email client that drafts contextual replies, triages incoming mail, summarizes lengthy threads, and automates calendar workflows.',
   },
   'exa': {
+    customImage: '/banners/exa.svg',
     domain: 'exa.ai',
     cleanName: 'Exa AI',
     badges: ['Neural Search', 'Web Embeddings', 'AI Agents', 'Data Extraction', 'API Gateway'],
     summary: 'Search engine designed from scratch for LLMs and autonomous agents to retrieve live, clean, and semantically filtered web knowledge.',
   },
   'cohere': {
+    customImage: '/banners/cohere.svg',
     domain: 'cohere.com',
     cleanName: 'Cohere',
     badges: ['Enterprise LLMs', 'Command R+', 'Multilingual RAG', 'Fine-Tuning', 'Embeddings'],
     summary: 'Scalable frontier enterprise language models optimized for complex multi-step reasoning, private cloud deployments, and multilingual search.',
   },
   'synthesia': {
+    customImage: '/banners/synthesia.svg',
     domain: 'synthesia.io',
     cleanName: 'Synthesia',
     badges: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
@@ -48,6 +52,7 @@ const TOOL_METADATA: Record<string, { domain?: string; customImage?: string; cle
     summary: 'Emmy-winning voice synthesis engine that matches subtle vocal nuances, emotional inflection, and natural acoustic timbre.',
   },
   'tavily': {
+    customImage: '/banners/tavily.svg',
     domain: 'tavily.com',
     cleanName: 'Tavily Search',
     badges: ['Agent Search', 'Real-Time Web', 'RAG Pipelines', 'Fact Verification', 'Developer API'],

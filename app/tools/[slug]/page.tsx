@@ -60,7 +60,7 @@ const BRAND_METADATA: Record<string, {
   'superhuman': {
     domain: 'superhuman.com',
     url: 'https://superhuman.com',
-    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://superhuman.com',
+    bannerImage: '/banners/superhuman.svg',
     tags: ['Email Automation', 'AI Writer', 'Productivity', 'Smart Inbox', 'Executive Assistant'],
     paragraphs: [
       'Superhuman AI is a blazing fast email productivity suite engineered to help founders, executives, and high-velocity teams get through their inbox twice as fast.',
@@ -80,7 +80,7 @@ const BRAND_METADATA: Record<string, {
   'exa': {
     domain: 'exa.ai',
     url: 'https://exa.ai',
-    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://exa.ai',
+    bannerImage: '/banners/exa.svg',
     tags: ['Neural Search', 'Web Embeddings', 'AI Agents', 'Data Extraction', 'API Gateway'],
     paragraphs: [
       'Exa AI (formerly Metaphor) is a search engine architected from the foundation up for autonomous LLM agents and data-intensive AI pipelines.',
@@ -100,7 +100,7 @@ const BRAND_METADATA: Record<string, {
   'cohere': {
     domain: 'cohere.com',
     url: 'https://cohere.com',
-    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://cohere.com',
+    bannerImage: '/banners/cohere.svg',
     tags: ['Enterprise LLMs', 'Command R+', 'Multilingual RAG', 'Fine-Tuning', 'Embeddings'],
     paragraphs: [
       'Cohere builds frontier language models and neural search infrastructure specifically tailored for enterprise production workloads.',
@@ -119,8 +119,8 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://www.synthesia.io',
-    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://www.synthesia.io',
+    url: 'https://synthesia.io',
+    bannerImage: '/banners/synthesia.svg',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
     paragraphs: [
       'Synthesia is an enterprise AI video generation platform that transforms text scripts and corporate documentation into photorealistic avatar videos in over 140 languages.',
@@ -160,7 +160,7 @@ const BRAND_METADATA: Record<string, {
   'tavily': {
     domain: 'tavily.com',
     url: 'https://tavily.com',
-    bannerImage: 'https://image.thum.io/get/width/700/crop/650/noanimate/https://tavily.com',
+    bannerImage: '/banners/tavily.svg',
     tags: ['Agent Search', 'Real-Time Web', 'RAG Pipelines', 'Fact Verification', 'Developer API'],
     paragraphs: [
       'Tavily is a search engine built specifically for AI agents, providing clean, factual, and real-time web intelligence directly formatted for LLM context windows.',

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" width="100%" height="100%">
+  <rect width="800" height="650" fill="#111116" />
+  <g transform="translate(60, 80)">
+    <text x="0" y="50" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="52" fill="#ffffff" letter-spacing="-1">
+      Save 4+ hours each week
+    </text>
+    <text x="0" y="115" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="52" fill="#ffffff" letter-spacing="-1">
+      with Superhuman Mail
+    </text>
+
+    <!-- Buttons -->
+    <rect x="0" y="155" width="130" height="46" rx="10" fill="#e0e7ff" />
+    <text x="24" y="184" font-family="system-ui, sans-serif" font-weight="700" font-size="16" fill="#1e1b4b">Get Mail</text>
+
+    <text x="160" y="184" font-family="system-ui, sans-serif" font-weight="600" font-size="16" fill="#c7d2fe">Learn more &gt;</text>
+
+    <!-- Subtitle -->
+    <text x="0" y="310" font-family="system-ui, sans-serif" font-weight="600" font-size="18" fill="#94a3b8">One toolkit to win your workday</text>
+    <line x1="0" y1="335" x2="680" y2="335" stroke="#27272a" stroke-width="1.5" />
+
+    <!-- Feature Row 1 -->
+    <rect x="0" y="355" width="40" height="40" rx="8" fill="#27272a" />
+    <path d="M10,368 L20,376 L30,368 M10,382 L30,382" stroke="#ffffff" stroke-width="2" fill="none" />
+    <text x="55" y="380" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#ffffff">Mail</text>
+    <text x="180" y="380" font-family="system-ui, sans-serif" font-weight="500" font-size="17" fill="#cbd5e1">The most productive email app ever made</text>
+
+    <!-- Feature Row 2 -->
+    <rect x="0" y="420" width="40" height="40" rx="8" fill="#27272a" />
+    <circle cx="20" cy="435" r="5" fill="#ffffff" />
+    <path d="M12,450 C12,442 28,442 28,450" stroke="#ffffff" stroke-width="2" fill="none" />
+    <text x="55" y="445" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#ffffff">Go</text>
+    <text x="180" y="445" font-family="system-ui, sans-serif" font-weight="500" font-size="17" fill="#cbd5e1">The agent that works everywhere you work</text>
+
+    <!-- Feature Row 3 -->
+    <rect x="0" y="485" width="40" height="40" rx="8" fill="#27272a" />
+    <rect x="12" y="497" width="16" height="16" rx="2" stroke="#ffffff" stroke-width="2" fill="none" />
+    <text x="55" y="510" font-family="system-ui, sans-serif" font-weight="700" font-size="18" fill="#ffffff">Docs</text>
+    <text x="180" y="510" font-family="system-ui, sans-serif" font-weight="500" font-size="17" fill="#cbd5e1">The best place for teams and AI to work together</text>
+  </g>
+</svg>
