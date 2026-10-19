@@ -46,14 +46,15 @@ export default async function Top50Page() {
         </header>
 
         <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-3.5 sm:gap-4">
-          {topTools.map((tool, index) => (
+          {topTools.map((tool: any, index: number) => (
             <TopToolIconCard
               key={tool.id || index}
               rank={index + 1}
               name={tool.name}
-              websiteUrl={tool.website_url || tool.url}
+              websiteUrl={tool.website_url}
               tagline={tool.tagline || tool.description}
               slug={tool.slug}
+              iconUrl={tool.icon_url || tool.logo_url}
             />
           ))}
         </div>
