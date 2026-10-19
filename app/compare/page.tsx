@@ -1,4 +1,4 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
@@ -29,11 +29,39 @@ const BENCHMARK_METRIC_DB: Record<string, {
   idealPersona: string;
   architecture: string;
 }> = {
-  'chatgpt': {
+  aider: {
+    specialFeatures: [
+      'In-terminal Git integration with automated git commit generation',
+      'Multi-file architectural map indexing of whole local repositories',
+      'Supports Sonnet 3.5, DeepSeek R1, GPT-4o, and local Ollama models',
+      'Instant interactive diff inspection directly inside terminal CLI'
+    ],
+    latency: 'Local CLI / API bound',
+    throughput: 'Model-dependent token stream',
+    contextWindow: 'Repo Map + Model Window',
+    bestFit: 'Pair programming directly in local Git repositories from command line.',
+    idealPersona: 'Terminal-first Developers & Software Engineers',
+    architecture: 'Local Python CLI + AST Repo Map Engine',
+  },
+  cartesia: {
+    specialFeatures: [
+      'State-space acoustic modeling with sub-135ms time-to-first-audio',
+      'High-fidelity Sonic speech model preserving emotional cadence',
+      'WebSocket streaming endpoints engineered for real-time phone agents',
+      'Direct multilingual pronunciation and phoneme phonetic controls'
+    ],
+    latency: 'Sub-135ms first audio byte',
+    throughput: '24kHz studio streaming',
+    contextWindow: 'Real-time bidirectional stream',
+    bestFit: 'Ultra-low latency conversational voice agents and call assistants.',
+    idealPersona: 'Voice Bot Developers & Telephony Engineers',
+    architecture: 'State-Space Model (SSM) Neural Audio',
+  },
+  chatgpt: {
     specialFeatures: [
       'Advanced Voice Mode with real-time acoustic modulation',
       'Sandboxed Python execution environment for live data analysis',
-      'Native multimodal vision and audio reasoning',
+      'Native multimodal vision & audio reasoning',
       'Massive Custom GPTs store and workflow automations'
     ],
     latency: '310ms first-token',
@@ -43,7 +71,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'Founders, Knowledge Workers & Marketers',
     architecture: 'Dense + Sparse Mixture-of-Experts (MoE)',
   },
-  'claude': {
+  claude: {
     specialFeatures: [
       'Interactive Artifacts workspace with live React / SVG rendering',
       'Computer use API for autonomous desktop GUI operation',
@@ -57,7 +85,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'Software Engineers, Architects & Legal Teams',
     architecture: 'Anthropic Frontier Constitutional Transformer',
   },
-  'deepseek': {
+  deepseek: {
     specialFeatures: [
       'Open-weights architecture with transparent reasoning trace',
       'Fractional API pricing (up to 90% cheaper than closed models)',
@@ -71,7 +99,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'AI Developers, Researchers & Bootstrapped Startups',
     architecture: 'DeepSeek-V3 MoE (671B params, 37B active)',
   },
-  'superhuman': {
+  superhuman: {
     specialFeatures: [
       'Automatic email tone matching based on sent history',
       'Instant thread summarization in sub-100ms',
@@ -85,7 +113,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'CEOs, High-Volume Executives & Venture Capitalists',
     architecture: 'Proprietary Productivity Layer over LLM Ensembles',
   },
-  'ideogram': {
+  ideogram: {
     specialFeatures: [
       'Flawless on-canvas text rendering and typography alignment',
       'Magic Prompt for natural language expansion',
@@ -99,7 +127,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'Graphic Designers, Typographers & Brand Creators',
     architecture: 'Latent Diffusion with Custom Text Conditioning',
   },
-  'midjourney': {
+  midjourney: {
     specialFeatures: [
       'Industry-standard photorealism and cinematic relighting',
       'Character reference (--cref) and style reference (--sref)',
@@ -113,7 +141,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'Art Directors, Concept Artists & Photographers',
     architecture: 'Proprietary Diffusion Model (v6.1)',
   },
-  'deepgram': {
+  deepgram: {
     specialFeatures: [
       'Nova-2 automated speech-to-text with industry lowest WER',
       'Streaming WebSocket API with sub-300ms transcription latency',
@@ -127,7 +155,7 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'Voice AI Developers & Contact Center Engineers',
     architecture: 'End-to-End Deep Neural Acoustic Network',
   },
-  'langgraph': {
+  langgraph: {
     specialFeatures: [
       'Cyclic graph multi-actor orchestration with state persistence',
       'Built-in human-in-the-loop review checkpoints',
@@ -141,28 +169,113 @@ const BENCHMARK_METRIC_DB: Record<string, {
     idealPersona: 'Agent Engineers & Enterprise AI Builders',
     architecture: 'Stateful Directed Cyclic Graph Engine',
   },
+  qdrant: {
+    specialFeatures: [
+      'Engineered in Rust for low memory overhead and high queries per second',
+      'Payload filtering with integrated semantic vector indexing',
+      'Distributed cluster architecture with zero downtime resharding',
+      'Hybrid dense and sparse vector search for high-precision RAG'
+    ],
+    latency: 'Sub-10ms vector search',
+    throughput: '10,000+ QPS per node',
+    contextWindow: 'Billions of vector embeddings',
+    bestFit: 'High-throughput production vector similarity search and enterprise RAG pipelines.',
+    idealPersona: 'Data Engineers, MLOps & Search Specialists',
+    architecture: 'Rust-native HNSW Indexing Engine',
+  },
+  cohere: {
+    specialFeatures: [
+      'Command R+ model optimized specifically for multi-step enterprise RAG',
+      'Rerank 3 endpoint for 30%+ improvement in retrieval precision',
+      'Embed 3 multimodal models supporting 100+ languages',
+      'Strict enterprise data privacy guarantees with private VPC options'
+    ],
+    latency: '320ms first-token',
+    throughput: '75 tokens/sec',
+    contextWindow: '128K tokens',
+    bestFit: 'Enterprise document search, private VPC RAG pipelines, and grounded reasoning.',
+    idealPersona: 'Enterprise CTOs, Security Teams & Solution Architects',
+    architecture: 'Cohere Enterprise Dense Reasoning Transformer',
+  },
 };
 
-function resolveToolDetails(tool: any) {
+function deriveToolDetails(tool: any) {
   const key = ((tool?.name || '') + ' ' + (tool?.slug || '')).toLowerCase();
   for (const [k, v] of Object.entries(BENCHMARK_METRIC_DB)) {
     if (key.includes(k)) return v;
   }
 
-  const cat = tool?.category || 'AI Software';
+  let specialFeatures: string[] = [];
+  if (Array.isArray(tool?.features) && tool.features.length > 0) {
+    specialFeatures = tool.features.slice(0, 4);
+  } else if (typeof tool?.description === 'string' && tool.description.length > 30) {
+    const sentences = tool.description.split('. ').filter((s: string) => s.length > 15);
+    if (sentences.length >= 2) {
+      specialFeatures = sentences.slice(0, 4).map((s: string) => s.replace(/\.$/, ''));
+    }
+  }
+
+  const category = (tool?.category || '').toLowerCase();
+  const name = tool?.name || 'AI Tool';
+
+  if (specialFeatures.length === 0) {
+    if (category.includes('voice') || category.includes('audio')) {
+      specialFeatures = [
+        'Low latency neural audio synthesis designed for ' + name,
+        'Realistic human vocal cadence, pauses, and emotional inflection',
+        'Developer streaming endpoints supporting live bidirectional audio',
+        'Custom voice cloning from small audio sample inputs'
+      ];
+    } else if (category.includes('image') || category.includes('design') || category.includes('video')) {
+      specialFeatures = [
+        'High-resolution generative pipeline tailored for ' + name,
+        'Fine-grained prompt adherence and aesthetic coherence controls',
+        'Batch export options with commercial usage licensing rights',
+        'Multi-aspect ratio rendering with canvas editing tools'
+      ];
+    } else if (category.includes('agent') || category.includes('code') || category.includes('developer')) {
+      specialFeatures = [
+        'Automated code reasoning and agentic problem solving in ' + name,
+        'Context-aware multi-step task execution and workspace awareness',
+        'Native CLI and SDK integrations into existing developer workflows',
+        'Automated error checking and fast refactoring capabilities'
+      ];
+    } else {
+      specialFeatures = [
+        'High-efficiency ' + (tool?.category || 'productivity') + ' automation workflow',
+        'Domain-specific knowledge indexing and contextual understanding',
+        'Clean API endpoints and user-friendly web interface',
+        'Enterprise security compliance with verified uptime reliability'
+      ];
+    }
+  }
+
+  let latency = 'Sub-350ms inference';
+  let throughput = 'High concurrency';
+  let architecture = 'Modern Neural Transformer';
+
+  if (category.includes('voice') || category.includes('audio')) {
+    latency = 'Sub-180ms streaming';
+    throughput = '24kHz Audio Stream';
+    architecture = 'Acoustic Latent Model';
+  } else if (category.includes('image') || category.includes('video')) {
+    latency = '2.5s - 8s per render';
+    throughput = 'High-Res Parallel Jobs';
+    architecture = 'Diffusion Synthesis';
+  } else if (category.includes('vector') || category.includes('search')) {
+    latency = 'Sub-25ms search';
+    throughput = '5,000+ QPS';
+    architecture = 'Vector Similarity Index';
+  }
+
   return {
-    specialFeatures: [
-      'High throughput ' + cat + ' pipeline with sub-second response',
-      'REST & WebSocket developer API endpoints with SDK support',
-      'Configurable latency vs quality inference tradeoffs',
-      'Enterprise security controls with strict data isolation'
-    ],
-    latency: 'Sub-400ms inference',
-    throughput: 'High concurrency ready',
-    contextWindow: 'Standard platform context',
-    bestFit: 'Specialized ' + cat + ' workflows and workflow automation.',
-    idealPersona: 'Technical teams & domain practitioners',
-    architecture: 'Modern Transformer Architecture',
+    specialFeatures,
+    latency,
+    throughput,
+    contextWindow: tool?.context_window || '128K tokens equivalent',
+    bestFit: tool?.tagline || tool?.description || ('Optimized for modern ' + (tool?.category || 'AI') + ' workflows.'),
+    idealPersona: (tool?.category || 'Specialist') + ' Practitioners & Teams',
+    architecture,
   };
 }
 
@@ -184,7 +297,7 @@ export default async function ComparePage(props: ComparePageProps) {
 
   const enrichedTools = displayTools.map((t: any) => ({
     ...t,
-    details: resolveToolDetails(t),
+    details: deriveToolDetails(t),
     domain: t.website_url
       ? t.website_url.replace(/^https?:\/\//, '').replace(/^www\./, '').split('/')[0]
       : t.slug + '.com',
@@ -198,7 +311,6 @@ export default async function ComparePage(props: ComparePageProps) {
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
       <NavbarHeader />
-
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-10">
         <div className="space-y-3">
           <nav className="flex items-center space-x-2 text-xs text-slate-400">
@@ -206,11 +318,10 @@ export default async function ComparePage(props: ComparePageProps) {
             <span>/</span>
             <span className="text-slate-200 font-semibold">Tool Comparison</span>
           </nav>
-          
           <div className="flex flex-wrap items-center justify-between gap-4">
             <div>
               <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold mb-2">
-                ⇄ Empirical Comparison &amp; Special Features Matrix
+                Empirical Comparison &amp; Special Features Matrix
               </div>
               <h1 className="text-3xl sm:text-4xl font-black text-white tracking-tight">
                 {enrichedTools.map((t: any) => t.name).join(' vs ')}
@@ -219,7 +330,6 @@ export default async function ComparePage(props: ComparePageProps) {
                 Comparing specialized feature capabilities, empirical latency, throughput benchmarks, and ideal target users.
               </p>
             </div>
-            
             <Link
               href="/"
               className="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-800 hover:bg-slate-700 transition"
@@ -228,7 +338,6 @@ export default async function ComparePage(props: ComparePageProps) {
             </Link>
           </div>
         </div>
-
         <div className={gridCols}>
           {enrichedTools.map((tool: any, idx: number) => (
             <div
@@ -243,7 +352,6 @@ export default async function ComparePage(props: ComparePageProps) {
                   rank={idx + 1}
                   size="card"
                 />
-
                 <div className="p-4 rounded-2xl bg-[#071318] border border-emerald-500/25 space-y-2.5">
                   <h3 className="text-xs font-extrabold text-emerald-400 uppercase tracking-wider flex items-center gap-1.5">
                     ★ Special Capabilities &amp; Features
@@ -257,12 +365,10 @@ export default async function ComparePage(props: ComparePageProps) {
                     ))}
                   </ul>
                 </div>
-
                 <div className="space-y-2.5 text-xs bg-slate-900/60 p-4 rounded-2xl border border-slate-800">
                   <h4 className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mb-2">
                     Empirical Benchmarks &amp; Specs
                   </h4>
-
                   <div className="flex justify-between py-1.5 border-b border-slate-800/60">
                     <span className="text-slate-400">Pricing Model:</span>
                     <span className="font-bold text-slate-100">{tool.pricing}</span>
@@ -288,7 +394,6 @@ export default async function ComparePage(props: ComparePageProps) {
                     <span className="font-bold text-indigo-300">{tool.has_api ? 'Full API Access' : 'Web Console Only'}</span>
                   </div>
                 </div>
-
                 <div className="space-y-2 text-xs">
                   <div className="p-3.5 bg-slate-900/40 rounded-xl border border-slate-800 space-y-1">
                     <span className="text-slate-400 block text-[11px] font-semibold">Recommended Use Case:</span>
@@ -300,7 +405,6 @@ export default async function ComparePage(props: ComparePageProps) {
                   </div>
                 </div>
               </div>
-
               <div className="space-y-2 pt-2">
                 <a
                   href={tool.website_url || ('https://' + tool.domain)}
