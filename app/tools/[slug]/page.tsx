@@ -205,7 +205,7 @@ export default async function ToolDetailPage({ params }: Props) {
     .order('created_at', { ascending: false });
 
   const resolved = resolveToolData(tool);
-  const displayImage = resolved.bannerImage || '/banners/respeecher.svg';
+  const displayImage = resolved.bannerImage;
   const pricingType = tool.pricing_type || tool.pricing_model || 'Freemium';
 
   return (
@@ -230,11 +230,11 @@ export default async function ToolDetailPage({ params }: Props) {
           {/* ========================================================= */}
           <div className="lg:col-span-3 flex flex-col space-y-4 sticky top-6">
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-3 shadow-lg">
-              <div className="relative aspect-square w-full rounded-xl overflow-hidden bg-[#070b14] border border-slate-700/50 p-2 flex items-center justify-center">
+              <div className="relative aspect-[4/3] w-full rounded-xl overflow-hidden bg-[#070b14] border border-slate-700/50 p-2 flex items-center justify-center">
                 <img
                   src={displayImage}
                   alt={`${tool.name} hero preview`}
-                  className="w-full h-full object-cover rounded-lg shadow-sm"
+                  className="w-full h-full object-contain rounded-lg shadow-sm"
                   loading="eager"
                 />
               </div>
