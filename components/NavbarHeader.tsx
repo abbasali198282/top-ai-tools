@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState } from 'react';
 import Link from 'next/link';
@@ -59,7 +59,7 @@ export default function NavbarHeader() {
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex justify-between items-center border-b border-slate-800/50">
         <Link href="/" className="flex items-center gap-3">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-600 via-indigo-500 to-purple-500 flex items-center justify-center shadow-lg shadow-indigo-500/25 text-white font-black text-lg">
-            ⚡
+            âš¡
           </div>
           <div>
             <div className="flex items-center gap-2">
@@ -78,7 +78,7 @@ export default function NavbarHeader() {
             Directory
           </Link>
           <Link href="/top-50" className="hover:text-amber-400 flex items-center gap-1 transition">
-            <span className="text-amber-400 font-bold">★</span> Top 50
+            <span className="text-amber-400 font-bold">â˜…</span> Top 50
           </Link>
           <Link href="/new-launches" className="hover:text-emerald-400 flex items-center gap-1.5 transition">
             <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -129,7 +129,7 @@ export default function NavbarHeader() {
                   onClick={() => setMenuOpen(false)}
                   className="p-2 text-slate-400 hover:text-white rounded-lg bg-slate-900 border border-slate-800 cursor-pointer"
                 >
-                  ✕
+                  âœ•
                 </button>
               </div>
 
@@ -139,14 +139,14 @@ export default function NavbarHeader() {
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-medium"
                 >
-                  ⚡ Complete Directory
+                  âš¡ Complete Directory
                 </Link>
                 <Link
                   href="/top-50"
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-amber-500/10 border border-amber-500/20 text-amber-300 font-semibold"
                 >
-                  <span>★ Top 50 Leaderboard</span>
+                  <span>â˜… Top 50 Leaderboard</span>
                   <span className="text-[10px] bg-amber-500/20 px-2 py-0.5 rounded-full uppercase">Ranked</span>
                 </Link>
                 <Link
@@ -154,7 +154,7 @@ export default function NavbarHeader() {
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 font-semibold"
                 >
-                  <span>🚀 New Launched AI</span>
+                  <span>ðŸš€ New Launched AI</span>
                   <span className="text-[10px] bg-emerald-500/20 px-2 py-0.5 rounded-full uppercase">Latest 10</span>
                 </Link>
                 <Link
@@ -162,7 +162,7 @@ export default function NavbarHeader() {
                   onClick={() => setMenuOpen(false)}
                   className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-300 font-semibold"
                 >
-                  <span>📚 Articles & Research</span>
+                  <span>ðŸ“š Articles & Research</span>
                   <span className="text-[10px] bg-cyan-500/20 px-2 py-0.5 rounded-full uppercase">Live</span>
                 </Link>
                 <Link
@@ -170,34 +170,34 @@ export default function NavbarHeader() {
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
                 >
-                  📰 Breaking AI News & Archives
+                  ðŸ“° Breaking AI News & Archives
                 </Link>
                 <Link
                   href="/about"
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
                 >
-                  🛡️ Editorial Methodology
+                  ðŸ›¡ï¸ Editorial Methodology
                 </Link>
                 <Link
                   href="/privacy-policy"
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
                 >
-                  📄 Privacy Policy
+                  ðŸ“„ Privacy Policy
                 </Link>
                 <Link
                   href="/terms"
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
                 >
-                  📋 Terms of Service
+                  ðŸ“‹ Terms of Service
                 </Link>
               </div>
             </div>
 
             <div className="border-t border-slate-800 pt-4 text-xs text-slate-500">
-              © 2026 Top AI Tools Directory
+              Â© 2026 Top AI Tools Directory
             </div>
           </div>
         </div>
@@ -217,14 +217,14 @@ export default function NavbarHeader() {
                 onClick={() => setSubmitModalOpen(false)}
                 className="p-2 text-slate-400 hover:text-white rounded-lg bg-slate-900 border border-slate-800 cursor-pointer"
               >
-                ✕
+                âœ•
               </button>
             </div>
 
             {submitted ? (
               <div className="py-10 text-center space-y-2">
                 <div className="w-12 h-12 bg-emerald-500/20 text-emerald-400 border border-emerald-500/30 rounded-full flex items-center justify-center mx-auto text-xl font-bold">
-                  ✓
+                  âœ“
                 </div>
                 <h4 className="text-white font-bold text-base">Submission Published!</h4>
                 <p className="text-slate-400 text-xs">Your listing has been added to New Launches and the Directory.</p>
@@ -298,7 +298,7 @@ export default function NavbarHeader() {
                     disabled={loading}
                     className="px-5 py-2 bg-emerald-500 hover:bg-emerald-400 disabled:opacity-50 text-slate-950 font-bold rounded-xl shadow-lg shadow-emerald-500/20 cursor-pointer transition"
                   >
-                    {loading ? 'Publishing...' : 'Submit Listing →'}
+                    {loading ? 'Publishing...' : 'Submit Listing â†’'}
                   </button>
                 </div>
               </form>
