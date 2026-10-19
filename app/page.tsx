@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
+import NewsTicker from '@/components/NewsTicker';
 
 export const dynamic = 'force-dynamic';
 
@@ -18,15 +19,33 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-export default async function HomePage() {
+interface HomePageProps {
+  searchParams?: Promise<{ page?: string }> | { page?: string };
+}
+
+export default async function HomePage(props: HomePageProps) {
+  const resolvedParams = await Promise.resolve(props.searchParams);
+  const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
+  const PAGE_SIZE = 24;
+  const offset = (currentPage - 1) * PAGE_SIZE;
+
   const { data: tools, count } = await supabase
     .from('tools')
     .select('*', { count: 'exact' })
     .order('rating', { ascending: false })
-    .limit(24);
+    .range(offset, offset + PAGE_SIZE - 1);
 
   const totalIndexed = count || 1048;
+  const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
   const toolList = tools || [];
+
+  // Generate pagination page numbers array (e.g. 1, 2, 3, 4...)
+  const visiblePages = [];
+  const startPage = Math.max(1, currentPage - 2);
+  const endPage = Math.min(totalPages, startPage + 4);
+  for (let i = startPage; i <= endPage; i++) {
+    visiblePages.push(i);
+  }
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
@@ -51,7 +70,6 @@ export default async function HomePage() {
       <header className="border-b border-slate-800/80 bg-[#070a12]/95 backdrop-blur-md sticky top-0 z-50">
         <div className="max-w-[1700px] mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
           
-          {/* Logo & Subtitle */}
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 p-0.5 shadow-lg shadow-purple-500/20">
               <div className="w-full h-full bg-[#0b0f19] rounded-[10px] flex items-center justify-center">
@@ -71,7 +89,6 @@ export default async function HomePage() {
             </div>
           </Link>
 
-          {/* Navigation Links */}
           <nav className="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-300">
             <Link href="/tools" className="hover:text-white transition">Directory</Link>
             <Link href="/top-50" className="hover:text-amber-400 transition flex items-center gap-1.5 text-slate-200">
@@ -88,7 +105,6 @@ export default async function HomePage() {
             <Link href="/tools" className="hover:text-white transition">News</Link>
           </nav>
 
-          {/* Right Action Buttons */}
           <div className="flex items-center gap-3">
             <Link
               href="/submit"
@@ -100,26 +116,8 @@ export default async function HomePage() {
         </div>
       </header>
 
-      {/* 3. LIVE BREAKING NEWS TICKER */}
-      <div className="border-b border-slate-800/80 bg-[#090d18] px-4 py-2.5">
-        <div className="max-w-[1700px] mx-auto flex items-center justify-between gap-4 text-xs">
-          <div className="flex items-center gap-3 overflow-hidden">
-            <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-rose-500/10 border border-rose-500/20 text-rose-400 font-bold tracking-wider shrink-0 text-[10px]">
-              <span className="w-1.5 h-1.5 rounded-full bg-rose-500 animate-ping"></span>
-              LIVE BREAKING
-            </span>
-            <p className="text-slate-300 truncate font-medium">
-              decrease in hallucination rates across complex legal reasoning tasks. <span className="text-emerald-400 font-bold">[DeepSeek]</span> DeepSeek R1 updates benchmark lead.
-            </p>
-          </div>
-          <Link
-            href="/tools"
-            className="shrink-0 text-cyan-400 hover:text-cyan-300 font-semibold inline-flex items-center gap-1 transition"
-          >
-            News &amp; Archives →
-          </Link>
-        </div>
-      </div>
+      {/* 3. ANIMATED MOVING NEWS TICKER */}
+      <NewsTicker />
 
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-10">
         
@@ -138,7 +136,6 @@ export default async function HomePage() {
             </span>
           </h1>
 
-          {/* SEO Expert Quotation Callout */}
           <div className="p-5 rounded-2xl bg-[#0a0f1d] border border-cyan-500/20 text-center space-y-2 max-w-3xl mx-auto shadow-xl">
             <p className="text-xs sm:text-[13px] text-cyan-400 font-semibold leading-relaxed">
               (Seo Experts Says : Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
@@ -207,14 +204,8 @@ export default async function HomePage() {
             </div>
 
             <div className="flex items-center gap-2.5">
-              <button
-                type="button"
-                className="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-800/80 hover:bg-slate-700 transition"
-              >
-                Clear
-              </button>
               <Link
-                href="/compare?tools=chatgpt,claude,deepseek"
+                href="/compare"
                 className="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 transition shadow-lg shadow-indigo-500/25 active:scale-95 inline-flex items-center gap-2"
               >
                 Launch Comparison →
@@ -232,19 +223,16 @@ export default async function HomePage() {
                 Top Rated AI Systems
               </h2>
             </div>
-            <Link
-              href="/top-50"
-              className="text-xs font-bold text-cyan-400 hover:text-cyan-300 transition inline-flex items-center gap-1"
-            >
-              View Full Top 50 Leaderboard →
-            </Link>
+            <span className="text-xs text-slate-400 font-medium">
+              Showing Page {currentPage} of {totalPages}
+            </span>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             {toolList.map((tool: any, index: number) => (
               <DirectoryToolCard
                 key={tool.id || index}
-                index={index}
+                index={offset + index}
                 name={tool.name}
                 slug={tool.slug}
                 tagline={tool.tagline}
@@ -256,6 +244,79 @@ export default async function HomePage() {
               />
             ))}
           </div>
+
+          {/* 9. INTERACTIVE NUMBERED PAGINATION (1, 2, 3, 4 ...) */}
+          <div className="flex flex-wrap items-center justify-center gap-2 pt-8 border-t border-slate-800/80">
+            {/* Previous Page Button */}
+            {currentPage > 1 ? (
+              <Link
+                href={`/?page=${currentPage - 1}`}
+                className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+              >
+                ← Prev
+              </Link>
+            ) : (
+              <span className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-900/40 border border-slate-800/40 cursor-not-allowed">
+                ← Prev
+              </span>
+            )}
+
+            {/* First Page Link if scrolled far */}
+            {startPage > 1 && (
+              <>
+                <Link
+                  href="/?page=1"
+                  className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+                >
+                  1
+                </Link>
+                {startPage > 2 && <span className="text-slate-600 px-1">...</span>}
+              </>
+            )}
+
+            {/* Page Number Pills (1, 2, 3, 4...) */}
+            {visiblePages.map((pageNum) => (
+              <Link
+                key={pageNum}
+                href={`/?page=${pageNum}`}
+                className={`w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition ${
+                  pageNum === currentPage
+                    ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
+                    : 'text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800'
+                }`}
+              >
+                {pageNum}
+              </Link>
+            ))}
+
+            {/* Last Page Link if not reaching end */}
+            {endPage < totalPages && (
+              <>
+                {endPage < totalPages - 1 && <span className="text-slate-600 px-1">...</span>}
+                <Link
+                  href={`/?page=${totalPages}`}
+                  className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+                >
+                  {totalPages}
+                </Link>
+              </>
+            )}
+
+            {/* Next Page Button */}
+            {currentPage < totalPages ? (
+              <Link
+                href={`/?page=${currentPage + 1}`}
+                className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+              >
+                Next →
+              </Link>
+            ) : (
+              <span className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-900/40 border border-slate-800/40 cursor-not-allowed">
+                Next →
+              </span>
+            )}
+          </div>
+
         </section>
 
       </main>
