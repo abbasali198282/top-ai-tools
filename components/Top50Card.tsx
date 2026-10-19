@@ -1,5 +1,6 @@
 'use client';
 import Link from 'next/link';
+import ToolBrandSquircle from './ToolBrandSquircle';
 
 interface Top50CardProps {
   rank: number;
@@ -13,16 +14,20 @@ interface Top50CardProps {
   websiteUrl?: string;
 }
 
-interface BrandEntry {
+const TOP_50_DIRECTORY: Record<string, {
   cleanName: string;
   shortTagline: string;
   domain: string;
   badges: string[];
   summary: string;
-  iconUrl?: string;
-}
-
-const TOP_50_DIRECTORY: Record<string, BrandEntry> = {
+}> = {
+  'ideogram': {
+    cleanName: 'Ideogram',
+    shortTagline: 'Typography & Graphic Design...',
+    domain: 'ideogram.ai',
+    badges: ['Typography AI', 'Image Generation', 'Graphic Design', 'Poster Creator', 'Photorealism'],
+    summary: 'Industry-leading visual generation engine famous for flawless lettering, accurate text rendering, and stylized graphic design compositions.',
+  },
   'deepgram': {
     cleanName: 'Deepgram',
     shortTagline: 'Lightning fast speech-to-text API...',
@@ -86,13 +91,6 @@ const TOP_50_DIRECTORY: Record<string, BrandEntry> = {
     badges: ['Voice Generator', 'Conversational AI', 'Sub-200ms Latency', 'Voice Cloning', 'Audiobooks'],
     summary: 'State-of-the-art voice generation platform delivering ultra-realistic, low-latency conversational speech for agents, apps, and creators.',
   },
-  'play-ht': {
-    cleanName: 'PlayHT',
-    shortTagline: 'Conversational voice generator...',
-    domain: 'playht.app',
-    badges: ['Voice Generator', 'Conversational AI', 'Sub-200ms Latency', 'Voice Cloning', 'Audiobooks'],
-    summary: 'State-of-the-art voice generation platform delivering ultra-realistic, low-latency conversational speech for agents, apps, and creators.',
-  },
   'descript': {
     cleanName: 'Descript',
     shortTagline: 'Video & podcast text-based editor...',
@@ -107,33 +105,12 @@ const TOP_50_DIRECTORY: Record<string, BrandEntry> = {
     badges: ['Enterprise LLMs', 'Command R+', 'Multilingual RAG', 'Fine-Tuning', 'Embeddings'],
     summary: 'Scalable frontier enterprise language models optimized for complex multi-step reasoning, private cloud deployments, and multilingual search.',
   },
-  'hugging': {
-    cleanName: 'Hugging Face',
-    shortTagline: 'The open-source AI community hub...',
-    domain: 'huggingface.co',
-    badges: ['Model Hub', 'Open Source', 'Datasets', 'Transformers', 'Community Spaces'],
-    summary: 'The central platform where the global machine learning community collaborates on models, datasets, open weights, and web demos.',
-  },
-  'elevenlabs': {
-    cleanName: 'ElevenLabs',
-    shortTagline: 'Leading generative voice synthesis...',
-    domain: 'elevenlabs.io',
-    badges: ['Voice Synthesis', 'Voice Cloning', 'Multilingual Audio', 'Sound Effects', 'Reader App'],
-    summary: 'Industry standard audio AI research platform pioneering hyper-realistic multilingual speech synthesis, emotional delivery, and real-time dubbing.',
-  },
-  'deepseek': {
-    cleanName: 'DeepSeek',
-    shortTagline: 'Open-weights frontier reasoning...',
-    domain: 'deepseek.com',
-    badges: ['DeepSeek R1', 'Open Architecture', 'Cost-Effective', 'Code Intelligence', 'Reasoning Benchmarks'],
-    summary: 'High-performance open-weights reasoning model matching frontier proprietary benchmarks at a fraction of standard API inference costs.',
-  },
-  'perplexity': {
-    cleanName: 'Perplexity AI',
-    shortTagline: 'Where knowledge begins...',
-    domain: 'perplexity.ai',
-    badges: ['Answer Engine', 'Live Citations', 'Pro Search', 'File Uploads', 'Real-Time Web'],
-    summary: 'AI conversational search engine delivering sourced answers with inline academic and live web citations.',
+  'chatgpt': {
+    cleanName: 'ChatGPT',
+    shortTagline: 'The global standard in AI reasoning...',
+    domain: 'openai.com',
+    badges: ['Conversational AI', 'GPT-4o & o1', 'Code Interpreter', 'Multimodal Vision', 'Custom GPTs'],
+    summary: 'The benchmark conversational intelligence platform setting industry standards for reasoning, creative drafting, and multi-turn workflows.',
   },
   'claude': {
     cleanName: 'Claude',
@@ -141,27 +118,6 @@ const TOP_50_DIRECTORY: Record<string, BrandEntry> = {
     domain: 'anthropic.com',
     badges: ['Claude 3.5 Sonnet', 'Interactive Artifacts', '200K Context', 'Code Reasoning', 'Document Analysis'],
     summary: 'Anthropic leading AI assistant recognized for natural prose, deep mathematical logic, codebase engineering, and interactive Artifacts.',
-  },
-  'groq': {
-    cleanName: 'Groq LPU',
-    shortTagline: 'Ultra-fast LPU inference at 500+ tps...',
-    domain: 'groq.com',
-    badges: ['LPU Hardware', 'Sub-100ms Tokens', 'Real-Time Agents', 'Open Source Models', 'Low Latency'],
-    summary: 'Deterministic Tensor Streaming Processor architecture delivering instantaneous, high-throughput LLM inference at over 500 tokens per second.',
-  },
-  'aider': {
-    cleanName: 'Aider',
-    shortTagline: 'Terminal-first AI pair programming...',
-    domain: 'aider.chat',
-    badges: ['Terminal CLI', 'Pair Programming', 'Git Integration', 'Multi-File Edits', 'Open Source'],
-    summary: 'Terminal-based AI pair programming tool that edits code in your local Git repository with seamless diff inspection.',
-  },
-  'chatgpt': {
-    cleanName: 'ChatGPT',
-    shortTagline: 'The global standard in AI reasoning...',
-    domain: 'openai.com',
-    badges: ['Conversational AI', 'GPT-4o & o1', 'Code Interpreter', 'Multimodal Vision', 'Custom GPTs'],
-    summary: 'The benchmark conversational intelligence platform setting industry standards for reasoning, creative drafting, and multi-turn workflows.',
   },
   'superhuman': {
     cleanName: 'Superhuman AI',
@@ -191,82 +147,12 @@ const TOP_50_DIRECTORY: Record<string, BrandEntry> = {
     badges: ['Gen-3 Alpha', 'Video Synthesis', 'Camera Control', 'Motion Brush', 'Visual FX'],
     summary: 'Pioneering frontier visual AI platform translating text, images, and video into cinematic, high-fidelity video sequences.',
   },
-  'ideogram': {
-    cleanName: 'Ideogram',
-    shortTagline: 'Typography & Graphic Design...',
-    domain: 'ideogram.ai',
-    badges: ['Typography AI', 'Image Generation', 'Graphic Design', 'Poster Creator', 'Photorealism'],
-    summary: 'Industry-leading visual generation engine famous for flawless lettering, accurate text rendering, and stylized graphic design compositions.',
-  },
   'midjourney': {
     cleanName: 'Midjourney',
     shortTagline: 'Photorealistic image generation...',
     domain: 'midjourney.com',
     badges: ['Photorealism', 'v6 Engine', 'Stylized Art', 'Web Interface', 'Concept Design'],
     summary: 'The world standard in generative text-to-image synthesis, famous for cinematic lighting, nuanced textures, and visual artistry.',
-  },
-  'respeecher': {
-    cleanName: 'Respeecher',
-    shortTagline: 'Emmy-winning voice transformation...',
-    domain: 'respeecher.com',
-    badges: ['Voice Cloning', 'Audio Synthesis', 'Speech-to-Speech', 'Film & Gaming', 'Audio AI'],
-    summary: 'Emmy-winning voice synthesis engine that matches subtle vocal nuances, emotional inflection, and natural acoustic timbre.',
-  },
-  'synthesia': {
-    cleanName: 'Synthesia',
-    shortTagline: 'AI video & avatar platform for business...',
-    domain: 'synthesia.io',
-    badges: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
-    summary: 'Turn text and documents into realistic corporate video presentations with studio-grade expressive avatars in over 140 languages.',
-  },
-  'fireworks': {
-    cleanName: 'Fireworks AI',
-    shortTagline: 'Fastest production model inference...',
-    domain: 'fireworks.ai',
-    badges: ['Model Inference', 'Fast LLM Gateway', 'Function Calling', 'Open Weights', 'Compound AI'],
-    summary: 'Fast production inference platform serving open-weights LLMs, vision models, and fine-tuned architectures.',
-  },
-  'together': {
-    cleanName: 'Together AI',
-    shortTagline: 'Cloud platform for open-source AI...',
-    domain: 'together.ai',
-    badges: ['GPU Cluster', 'Open Source LLMs', 'RedPajama', 'Custom Fine-Tuning', 'Fast Inference'],
-    summary: 'Leading cloud platform for developers to train, fine-tune, and run open-source generative AI models.',
-  },
-  'weaviate': {
-    cleanName: 'Weaviate',
-    shortTagline: 'Cloud-native vector database...',
-    domain: 'weaviate.io',
-    badges: ['Hybrid Search', 'Vector Database', 'Open Source', 'GraphQL API', 'Modular Embeddings'],
-    summary: 'Cloud-native vector database combining keyword search with vector similarity for fast RAG applications.',
-  },
-  'pinecone': {
-    cleanName: 'Pinecone',
-    shortTagline: 'Serverless vector database for AI...',
-    domain: 'pinecone.io',
-    badges: ['Vector Search', 'Serverless DB', 'Semantic Search', 'Multimodal RAG', 'Low Latency'],
-    summary: 'The managed vector database for high-performance AI applications, offering serverless index scaling and sub-50ms search.',
-  },
-  'cartesia': {
-    cleanName: 'Cartesia',
-    shortTagline: 'Ultra-low latency streaming voice...',
-    domain: 'cartesia.ai',
-    badges: ['Sonic Voice Engine', 'Sub-150ms Audio', 'Streaming Speech', 'Voice Agent SDK', 'Lifelike TTS'],
-    summary: 'Next-generation generative voice infrastructure providing ultra-low-latency, expressive streaming speech.',
-  },
-  'chroma': {
-    cleanName: 'Chroma DB',
-    shortTagline: 'AI-native open-source embeddings store...',
-    domain: 'trychroma.com',
-    badges: ['Vector Database', 'Open Source', 'Embeddings Store', 'Python & JS SDK', 'RAG Memory'],
-    summary: 'AI-native, open-source vector database designed to make it simple to build LLM apps by providing plug-and-play semantic retrieval.',
-  },
-  'llamaindex': {
-    cleanName: 'LlamaIndex',
-    shortTagline: 'Data framework for LLM applications...',
-    domain: 'llamaindex.ai',
-    badges: ['Data Framework', 'RAG Pipelines', 'Context Augmentation', 'Document Loaders', 'Evaluation'],
-    summary: 'The leading data framework for connecting custom enterprise data sources and private documents directly to LLMs.',
   },
 };
 
@@ -281,9 +167,8 @@ export default function Top50Card({
   tags = [],
   websiteUrl,
 }: Top50CardProps) {
-  // 1. Fuzzy match against verified directory
   const searchKey = ((name || '') + ' ' + (slug || '')).toLowerCase();
-  let meta: BrandEntry | null = null;
+  let meta = null;
   for (const [key, val] of Object.entries(TOP_50_DIRECTORY)) {
     if (searchKey.includes(key)) {
       meta = val;
@@ -293,25 +178,7 @@ export default function Top50Card({
 
   const displayName = meta ? meta.cleanName : name;
   const shortTagline = meta ? meta.shortTagline : (tagline || 'Empirical AI platform...');
-
-  // 2. Resolve domain cleanly, never falling back to broken sub-slugs
-  let domain = meta ? meta.domain : '';
-  if (!domain && websiteUrl && !websiteUrl.includes('topai-tools.org') && !websiteUrl.startsWith('/')) {
-    try {
-      const parsed = new URL(websiteUrl.startsWith('http') ? websiteUrl : 'https://' + websiteUrl);
-      const host = parsed.hostname.replace(/^www\./, '');
-      if (host && !host.includes('topai-tools.org')) domain = host;
-    } catch {}
-  }
-  if (!domain) {
-    // Extract base brand token (e.g. 'deepgram-nova-2-enterprise-1' -> 'deepgram.com')
-    const cleanBrand = (slug || name || 'ai').toLowerCase().split('-')[0].replace(/[^a-z0-9]/g, '');
-    domain = (cleanBrand || 'ai') + '.com';
-  }
-
-  // Favicon endpoint: DDG + Google S2 with fallback
-  const faviconUrl = 'https://icons.duckduckgo.com/ip3/' + domain + '.ico';
-  const googleFaviconUrl = 'https://www.google.com/s2/favicons?domain=' + domain + '&sz=128';
+  const domain = meta ? meta.domain : (websiteUrl ? new URL(websiteUrl.startsWith('http') ? websiteUrl : 'https://' + websiteUrl).hostname.replace(/^www\./, '') : slug.split('-')[0].replace(/[^a-z0-9]/g, '') + '.com');
 
   const displayBadges = (meta && meta.badges.length > 0)
     ? meta.badges
@@ -319,52 +186,17 @@ export default function Top50Card({
 
   const displayDescription = meta ? meta.summary : (description || 'Benchmarked top-tier artificial intelligence platform offering industry-leading throughput, verified ratings, and low latency inference.');
 
-  const formattedRank = rank < 10 ? '0' + rank : String(rank);
-
   return (
     <div className="flex flex-col justify-between bg-white rounded-2xl border border-slate-200 shadow-[0_4px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-200 p-4 font-sans text-slate-800">
       <div className="space-y-3.5">
-        
-        {/* Top Dark Squircle Preview matching Screenshot 140 */}
-        <div className="relative aspect-[4/3] w-full rounded-xl bg-[#090d16] border border-slate-800 p-3.5 flex flex-col justify-between items-center text-center overflow-hidden shadow-inner">
-          {/* Rank Number in top-left */}
-          <div className="w-full flex justify-start">
-            <span className="font-mono text-xs font-bold text-slate-400 tracking-wider">
-              {formattedRank}
-            </span>
-          </div>
+        <ToolBrandSquircle
+          name={displayName}
+          domain={domain}
+          tagline={shortTagline}
+          rank={rank}
+          size="card"
+        />
 
-          {/* Centered Logo Icon with automatic fallback */}
-          <div className="w-14 h-14 rounded-2xl bg-white/10 border border-white/15 p-2 flex items-center justify-center backdrop-blur-md shadow-md">
-            <img
-              src={faviconUrl}
-              alt={displayName + ' logo'}
-              className="w-9 h-9 object-contain rounded-lg"
-              loading="lazy"
-              onError={(e) => {
-                // If DuckDuckGo fails, try Google Favicon
-                if (e.currentTarget.src !== googleFaviconUrl) {
-                  e.currentTarget.src = googleFaviconUrl;
-                } else {
-                  // If both fail, render a crisp monogram badge
-                  e.currentTarget.src = 'https://placehold.co/128x128/0f172a/38bdf8?text=' + encodeURIComponent(displayName.slice(0, 2).toUpperCase());
-                }
-              }}
-            />
-          </div>
-
-          {/* Heading & Tagline */}
-          <div className="space-y-0.5 w-full px-1">
-            <h4 className="text-base font-extrabold text-white tracking-tight truncate">
-              {displayName}
-            </h4>
-            <p className="text-[11px] text-slate-400 truncate">
-              {shortTagline}
-            </p>
-          </div>
-        </div>
-
-        {/* Title row with bold text and pricing badge */}
         <div className="flex items-center justify-between gap-2 pt-0.5">
           <h3 className="font-extrabold text-[17px] text-[#1e293b] tracking-tight truncate">
             {displayName}
@@ -374,9 +206,8 @@ export default function Top50Card({
           </span>
         </div>
 
-        {/* 4 to 5 Key Quality Badges (Deep Teal) */}
         <div className="flex flex-wrap gap-1.5 min-h-[54px] content-start">
-          {displayBadges.map((badge, idx) => (
+          {displayBadges.map((badge: string, idx: number) => (
             <span
               key={idx}
               className="text-[11px] font-bold px-2.5 py-1 rounded-[6px] bg-[#1d7d8e] text-white tracking-tight leading-none shadow-xs"
@@ -386,13 +217,11 @@ export default function Top50Card({
           ))}
         </div>
 
-        {/* Concise Description */}
         <p className="text-[12px] text-[#475569] line-clamp-4 leading-relaxed font-normal">
           {displayDescription}
         </p>
       </div>
 
-      {/* Vibrant Magenta Details Button */}
       <div className="pt-3.5 mt-auto">
         <Link
           href={'/tools/' + slug}
