@@ -98,7 +98,7 @@ export default async function HomePage(props: HomePageProps) {
           </Link>
 
           <nav className="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-300">
-            <Link href="/tools" className="hover:text-white transition">Directory</Link>
+            <Link href="/news" className="hover:text-white transition">Directory</Link>
             <Link href="/top-50" className="hover:text-amber-400 transition flex items-center gap-1.5 text-slate-200">
               <span className="text-amber-400">★</span> Top 50
             </Link>
@@ -106,11 +106,11 @@ export default async function HomePage(props: HomePageProps) {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               New Launched AI
             </Link>
-            <Link href="/tools" className="hover:text-cyan-400 transition flex items-center gap-1.5">
+            <Link href="/news" className="hover:text-cyan-400 transition flex items-center gap-1.5">
               <span className="px-1.5 py-0.2 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
               Articles &amp; Benchmarks
             </Link>
-            <Link href="/tools" className="hover:text-white transition">News</Link>
+            <Link href="/news" className="hover:text-white transition">News</Link>
           </nav>
 
           <div className="flex items-center gap-3">
@@ -172,7 +172,7 @@ export default async function HomePage(props: HomePageProps) {
 
         <section className="flex flex-wrap items-center justify-center gap-2 max-w-4xl mx-auto text-xs font-semibold">
           <span className="text-slate-400 uppercase tracking-wider text-[11px] mr-1">QUICK INTENT:</span>
-          <Link href="/tools" className="px-3.5 py-1.5 rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">
+          <Link href="/news" className="px-3.5 py-1.5 rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">
             All Tools
           </Link>
           <Link href="/tools?pricing=Free" className="px-3.5 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition">

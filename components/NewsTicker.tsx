@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 import Link from 'next/link';
 
 const NEWS_ITEMS = [
@@ -28,7 +28,7 @@ export default function NewsTicker() {
               {[...NEWS_ITEMS, ...NEWS_ITEMS].map((item, idx) => (
                 <span key={idx} className="flex items-center gap-3 shrink-0">
                   <span>{item}</span>
-                  <span className="text-slate-600">•</span>
+                  <span className="text-slate-600">â€¢</span>
                 </span>
               ))}
             </div>
@@ -36,12 +36,13 @@ export default function NewsTicker() {
         </div>
 
         <Link
-          href="/tools"
+          href="/news"
           className="shrink-0 text-cyan-400 hover:text-cyan-300 font-semibold inline-flex items-center gap-1 transition z-10 bg-[#090d18] pl-2"
         >
-          News &amp; Archives →
+          News &amp; Archives â†’
         </Link>
       </div>
     </div>
   );
 }
+
