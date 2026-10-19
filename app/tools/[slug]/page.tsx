@@ -29,6 +29,69 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   };
 }
 
+
+// Brand catalog resolver for external tool links
+const BRAND_URLS = {
+  'playht': 'https://play.ht',
+  'play-ht': 'https://play.ht',
+  'magnific': 'https://magnific.ai',
+  'langgraph': 'https://www.langchain.com/langgraph',
+  'recraft': 'https://www.recraft.ai',
+  'ideogram': 'https://ideogram.ai',
+  'qdrant': 'https://qdrant.tech',
+  'fireworks': 'https://fireworks.ai',
+  'cohere': 'https://cohere.com',
+  'crewai': 'https://www.crewai.com',
+  'synthesia': 'https://www.synthesia.io',
+  'together': 'https://together.ai',
+  'weaviate': 'https://weaviate.io',
+  'deepgram': 'https://deepgram.com',
+  'descript': 'https://www.descript.com',
+  'exa': 'https://exa.ai',
+  'metaphor': 'https://exa.ai',
+  'cartesia': 'https://cartesia.ai',
+  'respeecher': 'https://www.respeecher.com',
+  'semantic-kernel': 'https://learn.microsoft.com/semantic-kernel',
+  'llamaindex': 'https://www.llamaindex.ai',
+  'aider': 'https://aider.chat',
+  'suno': 'https://suno.com',
+  'canva': 'https://www.canva.com',
+  'runway': 'https://runwayml.com',
+  'pika': 'https://pika.art',
+  'krea': 'https://krea.ai',
+  'leonardo': 'https://leonardo.ai',
+  'gamma': 'https://gamma.app',
+  'otter': 'https://otter.ai',
+  'heygen': 'https://www.heygen.com',
+  'pinecone': 'https://pinecone.io',
+  'tavily': 'https://tavily.com',
+  'v0': 'https://v0.dev',
+  'cursor': 'https://www.cursor.com',
+  'bolt': 'https://bolt.new',
+  'lovable': 'https://lovable.dev',
+  'napkin': 'https://napkin.ai',
+  'krisp': 'https://krisp.ai',
+  'chatgpt': 'https://chatgpt.com',
+  'claude': 'https://claude.ai',
+  'midjourney': 'https://www.midjourney.com',
+  'deepl': 'https://www.deepl.com',
+  'perplexity': 'https://www.perplexity.ai',
+  'deepseek': 'https://www.deepseek.com',
+  'huggingface': 'https://huggingface.co',
+  'groq': 'https://groq.com',
+};
+
+function resolveExternalUrl(tool: any): string {
+  if (tool.website_url && !tool.website_url.includes('topai-tools.org') && !tool.website_url.startsWith('/')) {
+    return tool.website_url.startsWith('http') ? tool.website_url : 'https://' + tool.website_url;
+  }
+  const key = ((tool.name || '') + ' ' + (tool.slug || '')).toLowerCase();
+  for (const [brand, url] of Object.entries(BRAND_URLS)) {
+    if (key.includes(brand)) return url;
+  }
+  return 'https://www.google.com/search?q=' + encodeURIComponent((tool.name || '') + ' AI official site');
+}
+
 export default async function ToolDetailPage({ params }: Props) {
   const { slug } = await params;
 
@@ -79,7 +142,7 @@ export default async function ToolDetailPage({ params }: Props) {
             Find Alternatives
           </Link>
           <a
-            href={tool.website_url}
+            href={resolveExternalUrl(tool)}
             target="_blank"
             rel="noopener noreferrer"
             className="px-5 py-2 bg-indigo-600 hover:bg-indigo-500 text-white text-xs font-semibold rounded-xl transition"
