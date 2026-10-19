@@ -3,6 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import NewsTicker from '@/components/NewsTicker';
+import CompareBar from '@/components/CompareBar';
 
 export const dynamic = 'force-dynamic';
 
@@ -39,8 +40,12 @@ export default async function HomePage(props: HomePageProps) {
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
   const toolList = tools || [];
 
-  // Generate pagination page numbers array (e.g. 1, 2, 3, 4...)
-  const visiblePages = [];
+  const selectableTools = toolList.map((t: any) => ({
+    name: t.name,
+    slug: t.slug,
+  }));
+
+  const visiblePages: number[] = [];
   const startPage = Math.max(1, currentPage - 2);
   const endPage = Math.min(totalPages, startPage + 4);
   for (let i = startPage; i <= endPage; i++) {
@@ -49,8 +54,6 @@ export default async function HomePage(props: HomePageProps) {
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
-      
-      {/* 1. TOP METADATA BAR */}
       <div className="border-b border-slate-800/80 bg-[#080b13] px-4 py-2 text-xs text-slate-400">
         <div className="max-w-[1700px] mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center space-x-3">
@@ -66,10 +69,8 @@ export default async function HomePage(props: HomePageProps) {
         </div>
       </div>
 
-      {/* 2. PRIMARY NAVBAR */}
       <header className="border-b border-slate-800/80 bg-[#070a12]/95 backdrop-blur-md sticky top-0 z-50">
         <div className="max-w-[1700px] mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
-          
           <Link href="/" className="flex items-center gap-3 group">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 p-0.5 shadow-lg shadow-purple-500/20">
               <div className="w-full h-full bg-[#0b0f19] rounded-[10px] flex items-center justify-center">
@@ -116,12 +117,9 @@ export default async function HomePage(props: HomePageProps) {
         </div>
       </header>
 
-      {/* 3. ANIMATED MOVING NEWS TICKER */}
       <NewsTicker />
 
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-10">
-        
-        {/* 4. HERO SECTION */}
         <section className="text-center max-w-4xl mx-auto space-y-6 pt-4">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-semibold text-slate-300 shadow-inner">
             <span className="text-cyan-400 font-bold">{totalIndexed.toLocaleString()} Verified AI Tools Listed</span>
@@ -146,7 +144,6 @@ export default async function HomePage(props: HomePageProps) {
           </div>
         </section>
 
-        {/* 5. 4-METRIC STATS GRID */}
         <section className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
           <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
             <span className="text-2xl sm:text-3xl font-black text-white block">{totalIndexed.toLocaleString()}</span>
@@ -166,7 +163,6 @@ export default async function HomePage(props: HomePageProps) {
           </div>
         </section>
 
-        {/* 6. QUICK INTENT FILTER PILLS */}
         <section className="flex flex-wrap items-center justify-center gap-2 max-w-4xl mx-auto text-xs font-semibold">
           <span className="text-slate-400 uppercase tracking-wider text-[11px] mr-1">QUICK INTENT:</span>
           <Link href="/tools" className="px-3.5 py-1.5 rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">
@@ -186,35 +182,10 @@ export default async function HomePage(props: HomePageProps) {
           </Link>
         </section>
 
-        {/* 7. LAUNCH COMPARISON ACTION BAR */}
         <section className="max-w-4xl mx-auto">
-          <div className="p-4 sm:p-5 rounded-2xl bg-gradient-to-r from-[#0b1020] via-[#0d1427] to-[#0b1020] border border-indigo-500/30 shadow-[0_0_30px_rgba(99,102,241,0.15)] flex flex-wrap items-center justify-between gap-4">
-            <div className="flex items-center gap-3">
-              <div className="w-10 h-10 rounded-xl bg-indigo-500/10 border border-indigo-500/30 flex items-center justify-center text-indigo-400 text-lg">
-                ⇄
-              </div>
-              <div>
-                <h3 className="text-sm sm:text-base font-extrabold text-white flex items-center gap-2">
-                  Compare Staged Tools (3/3 Selected)
-                </h3>
-                <p className="text-xs text-slate-400">
-                  ChatGPT (GPT-4o) vs Claude 3.5 Sonnet vs DeepSeek V3
-                </p>
-              </div>
-            </div>
-
-            <div className="flex items-center gap-2.5">
-              <Link
-                href="/compare"
-                className="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-indigo-500 to-purple-600 hover:from-indigo-600 hover:to-purple-700 transition shadow-lg shadow-indigo-500/25 active:scale-95 inline-flex items-center gap-2"
-              >
-                Launch Comparison →
-              </Link>
-            </div>
-          </div>
+          <CompareBar availableTools={selectableTools} />
         </section>
 
-        {/* 8. 6-COLUMN RESPONSIVE SQUIRCLE GRID */}
         <section className="space-y-6 pt-4">
           <div className="flex items-center justify-between border-b border-slate-800 pb-4">
             <div className="flex items-center gap-2">
@@ -245,12 +216,10 @@ export default async function HomePage(props: HomePageProps) {
             ))}
           </div>
 
-          {/* 9. INTERACTIVE NUMBERED PAGINATION (1, 2, 3, 4 ...) */}
           <div className="flex flex-wrap items-center justify-center gap-2 pt-8 border-t border-slate-800/80">
-            {/* Previous Page Button */}
             {currentPage > 1 ? (
               <Link
-                href={`/?page=${currentPage - 1}`}
+                href={'/?page=' + (currentPage - 1)}
                 className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
               >
                 ← Prev
@@ -261,7 +230,6 @@ export default async function HomePage(props: HomePageProps) {
               </span>
             )}
 
-            {/* First Page Link if scrolled far */}
             {startPage > 1 && (
               <>
                 <Link
@@ -274,27 +242,27 @@ export default async function HomePage(props: HomePageProps) {
               </>
             )}
 
-            {/* Page Number Pills (1, 2, 3, 4...) */}
-            {visiblePages.map((pageNum) => (
-              <Link
-                key={pageNum}
-                href={`/?page=${pageNum}`}
-                className={`w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition ${
-                  pageNum === currentPage
-                    ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
-                    : 'text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800'
-                }`}
-              >
-                {pageNum}
-              </Link>
-            ))}
+            {visiblePages.map((pageNum: number) => {
+              const activeClass = pageNum === currentPage
+                ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
+                : 'text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800';
 
-            {/* Last Page Link if not reaching end */}
+              return (
+                <Link
+                  key={pageNum}
+                  href={'/?page=' + pageNum}
+                  className={'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition ' + activeClass}
+                >
+                  {pageNum}
+                </Link>
+              );
+            })}
+
             {endPage < totalPages && (
               <>
                 {endPage < totalPages - 1 && <span className="text-slate-600 px-1">...</span>}
                 <Link
-                  href={`/?page=${totalPages}`}
+                  href={'/?page=' + totalPages}
                   className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
                 >
                   {totalPages}
@@ -302,10 +270,9 @@ export default async function HomePage(props: HomePageProps) {
               </>
             )}
 
-            {/* Next Page Button */}
             {currentPage < totalPages ? (
               <Link
-                href={`/?page=${currentPage + 1}`}
+                href={'/?page=' + (currentPage + 1)}
                 className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
               >
                 Next →
@@ -316,9 +283,7 @@ export default async function HomePage(props: HomePageProps) {
               </span>
             )}
           </div>
-
         </section>
-
       </main>
     </div>
   );
