@@ -23,9 +23,20 @@ export default async function Top50Page() {
     .from('tools')
     .select('*')
     .order('rating', { ascending: false })
-    .limit(50);
+    .limit(100);
 
-  const topTools = tools || [];
+  // De-duplicate tools so LangGraph, Descript, Magnific only appear once in Top 50
+  const seenBrands = new Set<string>();
+  const uniqueTopTools: any[] = [];
+
+  for (const tool of (tools || [])) {
+    const brandToken = (tool.name || '').toLowerCase().split(' ')[0].replace(/[^a-z0-9]/g, '');
+    if (!seenBrands.has(brandToken)) {
+      seenBrands.add(brandToken);
+      uniqueTopTools.push(tool);
+    }
+    if (uniqueTopTools.length >= 50) break;
+  }
 
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased">
@@ -46,7 +57,7 @@ export default async function Top50Page() {
 
         {/* 6-Column Responsive Grid matching Screenshot 140 */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-          {topTools.map((tool: any, index: number) => (
+          {uniqueTopTools.map((tool: any, index: number) => (
             <Top50Card
               key={tool.id || index}
               rank={index + 1}
