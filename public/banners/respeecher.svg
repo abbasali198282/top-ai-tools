@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5b1ff2" />
+      <stop offset="50%" stop-color="#7322fb" />
+      <stop offset="100%" stop-color="#8a30ff" />
+    </linearGradient>
+    <filter id="shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.35"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Violet Acoustic Background -->
+  <rect width="800" height="600" fill="url(#bgGrad)" />
+
+  <!-- Acoustic Ribbon Waves -->
+  <g opacity="0.45" stroke="#ffffff" stroke-width="2.5" fill="none">
+    <path d="M-50,80 Q150,140 320,60 T700,100 T900,40" />
+    <path d="M-50,130 Q160,190 340,110 T720,150 T900,90" />
+    <path d="M-50,180 Q170,240 360,160 T740,200 T900,140" />
+    <path d="M-50,230 Q180,290 380,210 T760,250 T900,190" />
+    <path d="M-50,280 Q190,340 400,260 T780,300 T900,240" />
+    <path d="M-50,330 Q200,390 420,310 T800,350 T900,290" />
+    <path d="M-50,380 Q210,440 440,360 T820,400 T900,340" />
+    <path d="M-50,430 Q220,490 460,410 T840,450 T900,390" />
+    <path d="M-50,480 Q230,540 480,460 T860,500 T900,440" />
+  </g>
+
+  <!-- Vertical Ribbons (Respeecher Acoustic Texture) -->
+  <g opacity="0.32" stroke="#ffffff" stroke-width="2" fill="none">
+    <path d="M-20,0 Q-5,300-20,600" />
+    <path d="M-2,0 Q-17,300-2,600" />
+    <path d="M16,0 Q31,30016,600" />
+    <path d="M34,0 Q19,30034,600" />
+    <path d="M52,0 Q67,30052,600" />
+    <path d="M70,0 Q55,30070,600" />
+    <path d="M88,0 Q103,30088,600" />
+    <path d="M106,0 Q91,300106,600" />
+    <path d="M124,0 Q139,300124,600" />
+    <path d="M142,0 Q127,300142,600" />
+    <path d="M160,0 Q175,300160,600" />
+    <path d="M178,0 Q163,300178,600" />
+    <path d="M196,0 Q211,300196,600" />
+    <path d="M214,0 Q199,300214,600" />
+    <path d="M232,0 Q247,300232,600" />
+    <path d="M250,0 Q235,300250,600" />
+    <path d="M268,0 Q283,300268,600" />
+    <path d="M286,0 Q271,300286,600" />
+    <path d="M304,0 Q319,300304,600" />
+    <path d="M322,0 Q307,300322,600" />
+    <path d="M340,0 Q355,300340,600" />
+    <path d="M358,0 Q343,300358,600" />
+    <path d="M376,0 Q391,300376,600" />
+    <path d="M394,0 Q379,300394,600" />
+    <path d="M412,0 Q427,300412,600" />
+    <path d="M430,0 Q415,300430,600" />
+    <path d="M448,0 Q463,300448,600" />
+    <path d="M466,0 Q451,300466,600" />
+    <path d="M484,0 Q499,300484,600" />
+    <path d="M502,0 Q487,300502,600" />
+    <path d="M520,0 Q535,300520,600" />
+    <path d="M538,0 Q523,300538,600" />
+    <path d="M556,0 Q571,300556,600" />
+    <path d="M574,0 Q559,300574,600" />
+    <path d="M592,0 Q607,300592,600" />
+    <path d="M610,0 Q595,300610,600" />
+    <path d="M628,0 Q643,300628,600" />
+    <path d="M646,0 Q631,300646,600" />
+    <path d="M664,0 Q679,300664,600" />
+    <path d="M682,0 Q667,300682,600" />
+    <path d="M700,0 Q715,300700,600" />
+    <path d="M718,0 Q703,300718,600" />
+    <path d="M736,0 Q751,300736,600" />
+    <path d="M754,0 Q739,300754,600" />
+    <path d="M772,0 Q787,300772,600" />
+    <path d="M790,0 Q775,300790,600" />
+    <path d="M808,0 Q823,300808,600" />
+    <path d="M826,0 Q811,300826,600" />
+  </g>
+
+  <!-- Bold Hero Typography matching Screenshot 120 -->
+  <g filter="url(#shadow)">
+    <text x="60" y="320" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="900" font-size="78" fill="#ffffff" letter-spacing="-1">
+      AI VOICES
+    </text>
+    <text x="60" y="415" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="52" fill="#ffffff" letter-spacing="-0.5">
+      that transform reality
+    </text>
+  </g>
+</svg>

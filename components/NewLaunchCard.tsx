@@ -41,6 +41,7 @@ const TOOL_METADATA: Record<string, { domain?: string; customImage?: string; cle
     summary: 'Turn text and documents into realistic corporate video presentations with studio-grade expressive avatars in over 140 languages.',
   },
   'respeecher': {
+    customImage: '/banners/respeecher.svg',
     domain: 'respeecher.com',
     cleanName: 'Respeecher',
     badges: ['Voice Cloning', 'Audio Synthesis', 'Speech-to-Speech', 'Film & Gaming', 'Audio AI'],
@@ -296,7 +297,7 @@ export default function NewLaunchCard({
             <img
               src={previewBanner}
               alt={displayName + ' interface preview'}
-              className="w-full h-full object-contain rounded-lg shadow-sm hover:scale-[1.03] transition-transform duration-300"
+              className="w-full h-full object-cover rounded-lg shadow-sm hover:scale-[1.03] transition-transform duration-300"
               loading="lazy"
               onError={() => setImgError(true)}
             />
