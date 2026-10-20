@@ -3,7 +3,6 @@ import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import NewsTicker from '@/components/NewsTicker';
-import CompareBar from '@/components/CompareBar';
 
 export const dynamic = 'force-dynamic';
 
@@ -190,7 +189,7 @@ export default async function HomePage(props: HomePageProps) {
         </section>
 
         <section className="max-w-4xl mx-auto">
-          <CompareBar availableTools={selectableTools} />
+          
         </section>
 
         <section className="space-y-6 pt-4">
