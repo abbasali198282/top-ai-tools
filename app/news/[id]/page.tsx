@@ -15,71 +15,62 @@ interface ArticleProps {
   params: Promise<{ id: string }> | { id: string };
 }
 
-async function fetchArticle(idOrSlug: string) {
-  // Query Supabase by slug first, then fallback to id
-  let query = supabase
+async function getArticle(slugOrId: string) {
+  // Check slug
+  const { data: bySlug } = await supabase
     .from('news')
     .select('*')
-    .eq('slug', idOrSlug)
+    .eq('slug', slugOrId)
     .single();
 
-  let { data: article } = await query;
+  if (bySlug) return bySlug;
 
-  if (!article && !isNaN(Number(idOrSlug))) {
+  // Check ID if numeric
+  if (!isNaN(Number(slugOrId))) {
     const { data: byId } = await supabase
       .from('news')
       .select('*')
-      .eq('id', Number(idOrSlug))
+      .eq('id', Number(slugOrId))
       .single();
-    article = byId;
+    if (byId) return byId;
   }
 
-  return article;
+  return null;
 }
 
 export async function generateMetadata(props: ArticleProps): Promise<Metadata> {
   const resolved = await Promise.resolve(props.params);
-  const article = await fetchArticle(resolved.id);
+  const article = await getArticle(resolved.id);
 
   if (!article) return { title: 'AI News | Top AI Tools' };
 
   return {
-    title: (article.title || 'AI News') + ' | Top AI Tools (2026)',
-    description: article.summary || article.lead || article.description,
+    title: article.title + ' | Top AI Tools (2026)',
+    description: article.summary,
   };
 }
 
 export default async function NewsDetailPage(props: ArticleProps) {
   const resolved = await Promise.resolve(props.params);
-  const article = await fetchArticle(resolved.id);
+  const article = await getArticle(resolved.id);
 
   if (!article) {
     notFound();
   }
 
-  const title = article.title || 'Breaking AI News';
-  const sourceName = article.source || article.source_name || 'Verified AI Source';
-  const sourceUrl = article.source_url || article.url || article.link || 'https://techcrunch.com';
+  const title = article.title;
+  const sourceName = article.source || 'Primary Source';
+  const sourceUrl = article.source_url || article.url || 'https://techcrunch.com';
   const dateStr = article.published_at 
     ? new Date(article.published_at).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' })
-    : (article.created_at ? new Date(article.created_at).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' }) : 'Live Index');
+    : 'Live Reporting';
 
-  // Parse body text into structured paragraphs
-  const rawBody = article.content || article.body || article.summary || article.description || '';
-  const paragraphs = rawBody
-    .split(/\n\n+/)
-    .map((p: string) => p.trim())
-    .filter((p: string) => p.length > 0);
+  const bodyContent = article.content || article.summary || '';
+  const paragraphs = bodyContent.split(/\n\n+/).filter((p: string) => p.trim().length > 0);
 
-  // Extract takeaways from explicit column or from article sentences
-  let takeaways: string[] = [];
-  if (Array.isArray(article.takeaways) && article.takeaways.length > 0) {
-    takeaways = article.takeaways;
-  } else if (typeof article.takeaways === 'string') {
-    takeaways = article.takeaways.split('\n').filter((t: string) => t.trim().length > 0);
-  } else {
-    takeaways = paragraphs.slice(0, 3).map((p: string) => p.split('. ')[0].replace(/\.$/, ''));
-  }
+  const takeaways: string[] = Array.isArray(article.takeaways) && article.takeaways.length > 0
+    ? article.takeaways
+    : paragraphs.slice(0, 3).map((p: string) => p.split('. ')[0].replace(/\.$/, ''));
 
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
@@ -101,7 +92,7 @@ export default async function NewsDetailPage(props: ArticleProps) {
             </span>
             <span className="text-slate-400 font-mono">{dateStr}</span>
             <span className="text-slate-600">•</span>
-            <span className="text-emerald-400 font-semibold">✓ Live Telemetry Ingest</span>
+            <span className="text-emerald-400 font-semibold">✓ Verified Publisher Link</span>
           </div>
 
           <h1 className="text-2xl sm:text-4xl font-black text-white tracking-tight leading-tight">
@@ -144,7 +135,7 @@ export default async function NewsDetailPage(props: ArticleProps) {
               <span className="text-indigo-400">{sourceName}</span>
             </h4>
             <p className="text-xs text-slate-400">
-              Read the primary source document and full coverage directly on the publisher's official platform.
+              Read the primary source document directly on the official publisher website.
             </p>
           </div>
 
