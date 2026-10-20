@@ -9,13 +9,10 @@ export default function NavbarHeader() {
   return (
     <header className="border-b border-slate-800/80 bg-[#07090e]/90 backdrop-blur-md sticky top-0 z-50">
       <div className="max-w-[1700px] mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-4">
-        {/* Consistent Brand Logo & Energy Icon matching Homepage */}
+        {/* Brand Logo & Energy Icon */}
         <Link href="/" className="flex items-center gap-3 group">
           <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-purple-600 to-indigo-600 flex items-center justify-center text-white shadow-lg shadow-purple-600/30 group-hover:scale-105 transition-transform duration-200">
-            <svg
-              className="w-5 h-5 fill-current text-white"
-              viewBox="0 0 24 24"
-            >
+            <svg className="w-5 h-5 fill-current text-white" viewBox="0 0 24 24">
               <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" />
             </svg>
           </div>
@@ -46,7 +43,7 @@ export default function NavbarHeader() {
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             New Launched AI
           </Link>
-          <Link href="/news" className="hover:text-cyan-400 transition flex items-center gap-1.5">
+          <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
             <span className="px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">
               NEW
             </span>
@@ -76,7 +73,7 @@ export default function NavbarHeader() {
         </div>
       </div>
 
-      {/* Mobile Drawer with Clean UTF-8 Characters */}
+      {/* Mobile Drawer */}
       {menuOpen && (
         <div className="lg:hidden border-t border-slate-800 bg-[#090d16] px-4 py-4 space-y-2 text-xs font-semibold text-slate-200">
           <Link
@@ -103,15 +100,15 @@ export default function NavbarHeader() {
           >
             <span>🚀 New Launched AI</span>
             <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-400">
-              Latest 10
+              Latest
             </span>
           </Link>
           <Link
-            href="/news"
+            href="/articles"
             onClick={() => setMenuOpen(false)}
             className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-cyan-500/10 border border-cyan-500/30 text-cyan-400"
           >
-            <span>📑 Articles & Research</span>
+            <span>📑 Articles & Benchmarks</span>
             <span className="text-[10px] uppercase font-bold px-2 py-0.5 rounded bg-cyan-500/20 text-cyan-400">
               Live
             </span>
@@ -129,20 +126,6 @@ export default function NavbarHeader() {
             className="block px-4 py-2 rounded-lg hover:bg-slate-800 text-slate-400"
           >
             📋 Editorial Methodology
-          </Link>
-          <Link
-            href="/privacy"
-            onClick={() => setMenuOpen(false)}
-            className="block px-4 py-2 rounded-lg hover:bg-slate-800 text-slate-400"
-          >
-            🔒 Privacy Policy
-          </Link>
-          <Link
-            href="/terms"
-            onClick={() => setMenuOpen(false)}
-            className="block px-4 py-2 rounded-lg hover:bg-slate-800 text-slate-400"
-          >
-            ⚖ Terms of Service
           </Link>
         </div>
       )}

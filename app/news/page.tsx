@@ -1,59 +1,66 @@
 ﻿import type { Metadata } from 'next';
+import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'Breaking AI News & Industry Updates (2026) | Top AI Tools',
+  title: 'Breaking AI News & Industry Updates (2026) | Top AI Tools 2026',
   description: 'Verified real-time updates on foundation models, generative AI platforms, developer tool ecosystems, and industry shifts.',
 };
 
 const NEWS_STORIES = [
   {
-    id: 1,
+    id: 'deepseek-r1-benchmark-lead',
     title: 'DeepSeek R1 Leads Reasoning Benchmarks Across Complex Legal & Math Proofs',
     tag: 'Model Release',
     date: 'Oct 2026',
     summary: 'The open-weights architecture continues to demonstrate parity with proprietary frontier models, driving down production API reasoning costs by over 70% across production workflows.',
-    source: 'DeepSeek Research'
+    source: 'DeepSeek Research',
+    sourceUrl: 'https://github.com/deepseek-ai',
   },
   {
-    id: 2,
+    id: 'claude-3-5-sonnet-computer-use',
     title: 'Anthropic Expands Claude 3.5 Sonnet Computer Use API with Sandboxed OS Environments',
     tag: 'Autonomous Agents',
     date: 'Oct 2026',
     summary: 'Developers now have granular permission controls and real-time screen verification tooling to automate multi-step web and desktop workflows safely.',
-    source: 'Anthropic Newsroom'
+    source: 'Anthropic Newsroom',
+    sourceUrl: 'https://www.anthropic.com/news',
   },
   {
-    id: 3,
+    id: 'openai-o1-code-verification',
     title: 'OpenAI Upgrades o1 Reasoning Engine with High-Throughput Code Verification Pipelines',
     tag: 'Code Generation',
     date: 'Oct 2026',
     summary: 'The new reasoning iteration adds automated static analysis and dynamic sandboxed unit tests before streaming code solutions back to client IDEs.',
-    source: 'OpenAI Engineering'
+    source: 'OpenAI Engineering',
+    sourceUrl: 'https://openai.com/index',
   },
   {
-    id: 4,
+    id: 'synthesia-expressive-avatars-2026',
     title: 'Synthesia Launches Hyper-Realistic Expressiveness Update with 140+ Languages',
     tag: 'Generative Video',
     date: 'Oct 2026',
     summary: 'Enhanced micro-expression modeling and phoneme-matching algorithms allow corporate video pipelines to generate studio-grade localization without studio re-shoots.',
-    source: 'Synthesia Blog'
+    source: 'Synthesia Blog',
+    sourceUrl: 'https://www.synthesia.io/blog',
   },
   {
-    id: 5,
+    id: 'cursor-aider-developer-velocity',
     title: 'Cursor AI & Aider Report Surge in Autonomous Agentic Refactoring Across Enterprise Repos',
     tag: 'Developer Velocity',
     date: 'Oct 2026',
     summary: 'Multi-file context trees and Git-native branch isolation enable automated security patching and dependency upgrades directly within CI/CD pipelines.',
-    source: 'Developer Index'
+    source: 'Developer Index',
+    sourceUrl: 'https://aider.chat',
   },
   {
-    id: 6,
+    id: 'edge-speech-low-latency-inference',
     title: 'Real-Time Streaming Speech Latencies Drop Below 90ms Across Edge Inference Engines',
     tag: 'Voice & Speech',
     date: 'Oct 2026',
     summary: 'State-space audio models achieve human conversational timing, eliminating noticeable lag in telephony copilot and customer support automation.',
-    source: 'AI Hardware Review'
+    source: 'AI Hardware Review',
+    sourceUrl: 'https://cartesia.ai',
   }
 ];
 
@@ -79,9 +86,9 @@ export default function NewsPage() {
           {NEWS_STORIES.map((news) => (
             <div
               key={news.id}
-              className="bg-[#0b101b] border border-slate-800 hover:border-slate-700/80 rounded-2xl p-6 transition flex flex-col sm:flex-row sm:items-start justify-between gap-4"
+              className="bg-[#0b101b] border border-slate-800 hover:border-slate-700/80 rounded-2xl p-6 transition flex flex-col md:flex-row md:items-center justify-between gap-6"
             >
-              <div className="space-y-2 max-w-3xl">
+              <div className="space-y-2.5 max-w-3xl">
                 <div className="flex items-center gap-3">
                   <span className="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 text-xs font-semibold">
                     {news.tag}
@@ -96,8 +103,23 @@ export default function NewsPage() {
                 </p>
               </div>
 
-              <div className="shrink-0 text-xs text-slate-500 font-mono">
-                Via {news.source}
+              {/* Action Buttons: Full Story & Source */}
+              <div className="shrink-0 flex items-center gap-2.5">
+                <Link
+                  href={`/news/${news.id}`}
+                  className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 transition flex items-center gap-1.5 whitespace-nowrap"
+                >
+                  Full Story →
+                </Link>
+
+                <a
+                  href={news.sourceUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-4 py-2 rounded-xl text-xs font-bold text-cyan-400 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 transition flex items-center gap-1.5 whitespace-nowrap"
+                >
+                  Source ↗
+                </a>
               </div>
             </div>
           ))}

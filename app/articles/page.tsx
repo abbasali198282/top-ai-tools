@@ -1,98 +1,95 @@
+﻿import type { Metadata } from 'next';
 import Link from 'next/link';
-import type { Metadata } from 'next';
-import { createClient } from '@supabase/supabase-js';
+import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'AI Engineering Articles & Research Benchmarks | Top AI Tools',
-  description: 'In-depth benchmarks, architectural comparisons, and latency analyses across leading AI models and autonomous systems.',
-  alternates: {
-    canonical: 'https://www.topai-tools.org/articles',
-  },
+  title: 'AI Articles & Empirical Benchmarks (2026) | Top AI Tools 2026',
+  description: 'In-depth empirical research, technical evaluations, reasoning latency benchmarks, and architectural breakdowns.',
 };
 
-export const dynamic = 'force-dynamic';
+const ARTICLES = [
+  {
+    slug: 'deepseek-r1-vs-o1-reasoning-benchmark',
+    title: 'DeepSeek-R1 vs. OpenAI o1: The 2026 Reasoning Cost & Throughput Showdown',
+    excerpt: 'An empirical evaluation comparing open-weights reinforcement learning models against closed frontier reasoning engines.',
+    category: 'Reasoning Benchmark',
+    date: 'Oct 2026',
+    readTime: '6 min read'
+  },
+  {
+    slug: 'claude-3-5-sonnet-computer-use-analysis',
+    title: 'Evaluating Autonomous Agent Reliability via Claude 3.5 Computer Use API',
+    excerpt: 'Stress-testing autonomous operating system navigation, web scraping pipelines, and failure recovery across 500 tasks.',
+    category: 'Agent Evaluation',
+    date: 'Oct 2026',
+    readTime: '8 min read'
+  },
+  {
+    slug: 'cursor-vs-aider-local-dev-velocity',
+    title: 'Cursor AI vs. Aider CLI: Real-World Developer Velocity in Production Repos',
+    excerpt: 'Measuring context accuracy, code churn, Git conflict rates, and multi-file refactoring speeds.',
+    category: 'Developer Tools',
+    date: 'Oct 2026',
+    readTime: '5 min read'
+  },
+  {
+    slug: 'streaming-tts-latency-cartesia-elevenlabs',
+    title: 'Sub-100ms Voice Synthesis: Streaming Speech Latency in 2026',
+    excerpt: 'Empirical time-to-first-audio audio packet measurements for real-time conversational agents.',
+    category: 'Speech & Audio',
+    date: 'Oct 2026',
+    readTime: '7 min read'
+  }
+];
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
-
-export default async function ArticlesPage() {
-  const { data: articles } = await supabase
-    .from('articles')
-    .select('id, slug, title, excerpt, category, author_name, read_time, published_at')
-    .order('published_at', { ascending: false });
-
+export default function ArticlesPage() {
   return (
-    <main className="min-h-screen bg-[#07090e] text-slate-100 py-14 px-4 sm:px-6">
-      <div className="max-w-6xl mx-auto space-y-10">
-        <header className="flex flex-col sm:flex-row justify-between items-start sm:items-end gap-4 border-b border-slate-800 pb-8">
-          <div>
-            <div className="text-xs font-bold uppercase tracking-wider text-cyan-400 mb-2">Editorial & Benchmarks</div>
-            <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">AI Research & Articles</h1>
-            <p className="text-xs sm:text-sm text-slate-400 mt-2 max-w-2xl">
-              Independent evaluations, algorithmic audits, and deep-dive comparisons conducted across commercial and open-source models.
-            </p>
+    <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
+      <NavbarHeader />
+
+      <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-10 space-y-10">
+        <header className="border-b border-slate-800/80 pb-8 space-y-3">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-bold">
+            NEW • Empirical Research &amp; Evaluation Papers
           </div>
-          <Link
-            href="/articles/new"
-            className="px-5 py-2.5 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-bold text-xs rounded-xl shadow-lg transition"
-          >
-            + Publish Article
-          </Link>
+          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
+            Articles &amp; Empirical Benchmarks
+          </h1>
+          <p className="text-sm sm:text-base text-slate-400 max-w-2xl leading-relaxed">
+            Data-driven research reports, reasoning throughput evaluations, context-window tests, and architectural analyses.
+          </p>
         </header>
 
-        <div className="p-4 rounded-2xl bg-[#0b0f19] border border-slate-800 text-xs text-slate-300 leading-relaxed shadow-lg">
-          <strong className="text-emerald-400 font-semibold">(Seo Experts Says : </strong>
-          Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
-        </div>
-
-        {articles && articles.length > 0 ? (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {articles.map((art) => (
-              <article
-                key={art.id}
-                className="bg-[#0b0f19] border border-slate-800/80 hover:border-slate-700 rounded-2xl p-6 flex flex-col justify-between transition group"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between text-[11px]">
-                    <span className="px-2.5 py-0.5 rounded-full bg-cyan-500/10 text-cyan-400 border border-cyan-500/20 font-semibold">
-                      {art.category}
-                    </span>
-                    <span className="text-slate-500">{art.read_time}</span>
-                  </div>
-                  <h2 className="text-lg font-bold text-white group-hover:text-cyan-400 transition leading-snug">
-                    <Link href={`/articles/${art.slug}`}>{art.title}</Link>
-                  </h2>
-                  <p className="text-xs text-slate-400 line-clamp-3 leading-relaxed">
-                    {art.excerpt}
-                  </p>
-                </div>
-
-                <div className="pt-4 mt-6 border-t border-slate-800/60 flex items-center justify-between text-xs">
-                  <span className="text-slate-400 font-medium">{art.author_name}</span>
-                  <Link
-                    href={`/articles/${art.slug}`}
-                    className="text-cyan-400 hover:text-cyan-300 font-bold flex items-center gap-1 group-hover:translate-x-1 transition"
-                  >
-                    Read →
-                  </Link>
-                </div>
-              </article>
-            ))}
-          </div>
-        ) : (
-          <div className="p-12 text-center rounded-2xl bg-[#0b0f19] border border-slate-800">
-            <p className="text-slate-400 text-sm mb-4">No published articles found in the archive yet.</p>
-            <Link
-              href="/articles/new"
-              className="inline-block px-4 py-2 bg-emerald-500 text-slate-950 font-bold text-xs rounded-xl"
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+          {ARTICLES.map((art) => (
+            <article
+              key={art.slug}
+              className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition space-y-4"
             >
-              Publish the First Article
-            </Link>
-          </div>
-        )}
-      </div>
-    </main>
+              <div className="space-y-3">
+                <div className="flex items-center justify-between text-xs">
+                  <span className="px-2.5 py-1 rounded-full bg-indigo-500/10 text-indigo-400 border border-indigo-500/20 font-semibold">
+                    {art.category}
+                  </span>
+                  <span className="text-slate-500 font-mono">{art.date} • {art.readTime}</span>
+                </div>
+                <h2 className="text-xl font-bold text-white leading-snug hover:text-cyan-400 transition">
+                  {art.title}
+                </h2>
+                <p className="text-sm text-slate-400 leading-relaxed">
+                  {art.excerpt}
+                </p>
+              </div>
+
+              <div className="pt-2">
+                <span className="text-xs font-bold text-cyan-400 inline-flex items-center gap-1">
+                  Read Technical Breakdown →
+                </span>
+              </div>
+            </article>
+          ))}
+        </div>
+      </main>
+    </div>
   );
 }
