@@ -6,8 +6,8 @@ import Top50Card from '@/components/Top50Card';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Top 50 AI Tools (2026) | The Authority Leaderboard & Empirical Benchmarks',
-  description: 'The definitive empirical ranking of the top 50 artificial intelligence tools, software platforms, and models.',
+  title: 'Top 50 2026 | The Empirical AI Leaderboard',
+  description: 'The definitive empirical ranking of the top 50 artificial intelligence tools and models in 2026.',
   alternates: {
     canonical: 'https://www.topai-tools.org/top-50',
   },
@@ -19,46 +19,44 @@ const supabase = createClient(
 );
 
 export default async function Top50Page() {
-  // 1. Fetch highest-rated tools first
   const { data: ratedTools } = await supabase
     .from('tools')
     .select('*')
     .order('rating', { ascending: false, nullsFirst: false })
     .limit(100);
 
-  const seenIds = new Set<string | number>();
+  const seenIds = new Set<string>();
   const uniqueTopTools: any[] = [];
 
   for (const tool of (ratedTools || [])) {
-    const idKey = tool.slug || tool.id;
-    if (idKey && !seenIds.has(idKey)) {
-      seenIds.add(idKey);
+    const key = tool.slug || tool.id;
+    if (key && !seenIds.has(key)) {
+      seenIds.add(key);
       uniqueTopTools.push(tool);
     }
     if (uniqueTopTools.length >= 50) break;
   }
 
-  // 2. Backfill if fewer than 50 (e.g. if only 39 tools had valid ratings)
+  // Backfill if fewer than 50
   if (uniqueTopTools.length < 50) {
     const needed = 50 - uniqueTopTools.length;
-    const existingDbIds = uniqueTopTools.map((t) => t.id).filter(Boolean);
-    
+    const existingIds = uniqueTopTools.map((t) => t.id).filter(Boolean);
+
     let fallbackQuery = supabase
       .from('tools')
       .select('*')
       .order('id', { ascending: true })
       .limit(needed);
 
-    if (existingDbIds.length > 0) {
-      fallbackQuery = fallbackQuery.not('id', 'in', `(${existingDbIds.join(',')})`);
+    if (existingIds.length > 0) {
+      fallbackQuery = fallbackQuery.not('id', 'in', `(${existingIds.join(',')})`);
     }
 
-    const { data: extraTools } = await fallbackQuery;
-
-    for (const tool of (extraTools || [])) {
-      const idKey = tool.slug || tool.id;
-      if (idKey && !seenIds.has(idKey)) {
-        seenIds.add(idKey);
+    const { data: extras } = await fallbackQuery;
+    for (const tool of (extras || [])) {
+      const key = tool.slug || tool.id;
+      if (key && !seenIds.has(key)) {
+        seenIds.add(key);
         uniqueTopTools.push(tool);
       }
       if (uniqueTopTools.length >= 50) break;
@@ -70,20 +68,20 @@ export default async function Top50Page() {
       <NavbarHeader />
 
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-8">
-        <header className="border-b border-slate-800 pb-8 space-y-3">
+        <header className="border-b border-slate-800/80 pb-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
-            ★ Verified 2026 Industry Leaderboard ({uniqueTopTools.length} Systems)
+            ★ Verified 2026 Industry Leaderboard ({uniqueTopTools.length} Systems Ranked)
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Top 50 Artificial Intelligence Systems
+            Top 50 2026 Leaderboard
           </h1>
           <p className="text-sm sm:text-base text-slate-400 max-w-3xl leading-relaxed">
-            Ranked by multi-factor empirical benchmarks: reasoning throughput, inference latency, API reliability, and community verification score.
+            The definitive 2026 ranking benchmarked across reasoning throughput, latency, context utilization, and verified production performance.
           </p>
         </header>
 
-        {/* 6-Column Responsive Grid matching Screenshot 140 */}
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        {/* Clean, readable responsive grid consistent with Homepage */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {uniqueTopTools.map((tool: any, index: number) => (
             <Top50Card
               key={tool.id || index}

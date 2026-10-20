@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
@@ -7,8 +7,8 @@ import DirectoryToolCard from '@/components/DirectoryToolCard';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'AI Tools Directory (2026) | Full Catalog & Empirical Benchmarks',
-  description: 'Explore the complete indexed directory of benchmarked AI tools, foundation models, and generative applications.',
+  title: 'Top AI Tools 2026 Directory | Complete Indexed Catalog',
+  description: 'Explore all 1,032 verified artificial intelligence platforms, applications, and models in 2026.',
   alternates: {
     canonical: 'https://www.topai-tools.org/tools',
   },
@@ -57,16 +57,16 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
       <NavbarHeader />
 
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-8">
-        <header className="border-b border-slate-800 pb-8 flex flex-wrap items-center justify-between gap-4">
+        <header className="border-b border-slate-800/80 pb-8 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-3">
-              ◆ Full Catalog • {totalIndexed.toLocaleString()} Verified AI Tools
+              ◆ Top AI Tools 2026 Catalog • {totalIndexed.toLocaleString()} Verified Tools
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               AI Tools Directory
             </h1>
             <p className="text-sm text-slate-400 mt-2">
-              Showing {toolList.length} tools on page {currentPage} of {totalPages} (24 tools per page)
+              Showing {toolList.length} tools on page {currentPage} of {totalPages} (24 per page)
             </p>
           </div>
 
@@ -76,7 +76,8 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
           </div>
         </header>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+        {/* Clean, readable 4-column responsive grid matching Homepage */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {toolList.map((tool: any, index: number) => (
             <DirectoryToolCard
               key={tool.id || index}
@@ -93,6 +94,7 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
           ))}
         </div>
 
+        {/* Pagination Bar */}
         <div className="flex flex-wrap items-center justify-center gap-2 pt-8 border-t border-slate-800/80">
           {currentPage > 1 ? (
             <Link

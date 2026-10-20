@@ -7,7 +7,7 @@ import NewsTicker from '@/components/NewsTicker';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Top AI Tools: 1,000+ Best AI Software, Reviews, Comparisons & Benchmarks (2026)',
+  title: 'Top AI Tools 2026: 1,000+ Best AI Software, Reviews, Comparisons & Benchmarks (2026)',
   description: 'Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, and productivity copilots.',
   alternates: {
     canonical: 'https://www.topai-tools.org',
@@ -85,7 +85,7 @@ export default async function HomePage(props: HomePageProps) {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-xl font-black text-white tracking-tight">Top AI Tools</span>
+                <span className="text-xl font-black text-white tracking-tight">Top AI Tools 2026</span>
                 <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 uppercase tracking-wider">
                   {totalIndexed.toLocaleString()} INDEXED
                 </span>
@@ -99,7 +99,7 @@ export default async function HomePage(props: HomePageProps) {
           <nav className="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-300">
             <Link href="/tools" className="hover:text-white transition">Directory</Link>
             <Link href="/top-50" className="hover:text-amber-400 transition flex items-center gap-1.5 text-slate-200">
-              <span className="text-amber-400">★</span> Top 50
+              <span className="text-amber-400">★</span> Top 50 2026
             </Link>
             <Link href="/new-launches" className="hover:text-emerald-400 transition flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -134,7 +134,7 @@ export default async function HomePage(props: HomePageProps) {
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight leading-[1.15]">
-            Top AI Tools: 1,000+ Best AI Software,<br />
+            Top AI Tools 2026: 1,000+ Best AI Software,<br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-indigo-400 to-cyan-400">
               Reviews, Comparisons &amp; Benchmarks
             </span>
