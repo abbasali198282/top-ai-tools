@@ -157,7 +157,7 @@ export default async function HomePage(props: HomePageProps) {
             <span className="text-xs text-slate-400 font-medium">Indexed Tools</span>
           </div>
           <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
-            <span className="text-2xl sm:text-3xl font-black text-amber-400 block">50 / Page</span>
+            <span className="text-2xl sm:text-3xl font-black text-amber-400 block">24 / Page</span>
             <span className="text-xs text-slate-400 font-medium">Paged Directory</span>
           </div>
           <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
@@ -295,5 +295,6 @@ export default async function HomePage(props: HomePageProps) {
     </div>
   );
 }
+
 
 
