@@ -1,13 +1,14 @@
 import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
+import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'AI Tools Directory (2026) | Top AI Tools',
-  description: 'Explore the complete directory of benchmarked AI tools, models, and generative applications.',
+  title: 'AI Tools Directory (2026) | Full Catalog & Empirical Benchmarks',
+  description: 'Explore the complete indexed directory of benchmarked AI tools, foundation models, and generative applications.',
   alternates: {
     canonical: 'https://www.topai-tools.org/tools',
   },
@@ -18,38 +19,68 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-export default async function DirectoryPage() {
-  const { data: tools } = await supabase
-    .from('tools')
-    .select('*')
-    .order('rating', { ascending: false })
-    .limit(60);
+interface DirectoryPageProps {
+  searchParams?: Promise<{ page?: string; pricing?: string }> | { page?: string; pricing?: string };
+}
 
-  const list = tools || [];
+export default async function DirectoryPage(props: DirectoryPageProps) {
+  const resolvedParams = await Promise.resolve(props.searchParams);
+  const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
+  const PAGE_SIZE = 24;
+  const offset = (currentPage - 1) * PAGE_SIZE;
+
+  let query = supabase
+    .from('tools')
+    .select('*', { count: 'exact' });
+
+  if (resolvedParams?.pricing) {
+    query = query.ilike('pricing_type', `%${resolvedParams.pricing}%`);
+  }
+
+  const { data: tools, count } = await query
+    .order('rating', { ascending: false, nullsFirst: false })
+    .range(offset, offset + PAGE_SIZE - 1);
+
+  const totalIndexed = count || 1032;
+  const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
+  const toolList = tools || [];
+
+  const visiblePages: number[] = [];
+  const startPage = Math.max(1, currentPage - 2);
+  const endPage = Math.min(totalPages, startPage + 4);
+  for (let i = startPage; i <= endPage; i++) {
+    visiblePages.push(i);
+  }
 
   return (
-    <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased">
+    <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
       <NavbarHeader />
 
-      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10">
-        <header className="border-b border-slate-800 pb-8 mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-3">
-            ◆ Full Catalog • 1,000+ AI Tools
+      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-8">
+        <header className="border-b border-slate-800 pb-8 flex flex-wrap items-center justify-between gap-4">
+          <div>
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-3">
+              ◆ Full Catalog • {totalIndexed.toLocaleString()} Verified AI Tools
+            </div>
+            <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
+              AI Tools Directory
+            </h1>
+            <p className="text-sm text-slate-400 mt-2">
+              Showing {toolList.length} tools on page {currentPage} of {totalPages} (24 tools per page)
+            </p>
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            AI Tools Directory
-          </h1>
-          <p className="text-sm text-slate-400 mt-2 max-w-2xl">
-            Browse verified AI applications, enterprise foundation models, and automation workflows.
-          </p>
+
+          <div className="flex items-center gap-2 text-xs">
+            <span className="text-slate-400">Page:</span>
+            <span className="font-mono text-cyan-400 font-bold">[{currentPage} / {totalPages}]</span>
+          </div>
         </header>
 
-        {/* 6-Column Responsive Grid matching Top 50 style */}
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-          {list.map((tool: any, index: number) => (
+          {toolList.map((tool: any, index: number) => (
             <DirectoryToolCard
               key={tool.id || index}
-              index={index}
+              index={offset + index}
               name={tool.name}
               slug={tool.slug}
               tagline={tool.tagline}
@@ -60,6 +91,74 @@ export default async function DirectoryPage() {
               websiteUrl={tool.website_url}
             />
           ))}
+        </div>
+
+        <div className="flex flex-wrap items-center justify-center gap-2 pt-8 border-t border-slate-800/80">
+          {currentPage > 1 ? (
+            <Link
+              href={`/tools?page=${currentPage - 1}`}
+              className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+            >
+              ← Prev
+            </Link>
+          ) : (
+            <span className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-900/40 border border-slate-800/40 cursor-not-allowed">
+              ← Prev
+            </span>
+          )}
+
+          {startPage > 1 && (
+            <>
+              <Link
+                href="/tools?page=1"
+                className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+              >
+                1
+              </Link>
+              {startPage > 2 && <span className="text-slate-600 px-1">...</span>}
+            </>
+          )}
+
+          {visiblePages.map((pageNum: number) => {
+            const activeClass = pageNum === currentPage
+              ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
+              : 'text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800';
+
+            return (
+              <Link
+                key={pageNum}
+                href={`/tools?page=${pageNum}`}
+                className={'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition ' + activeClass}
+              >
+                {pageNum}
+              </Link>
+            );
+          })}
+
+          {endPage < totalPages && (
+            <>
+              {endPage < totalPages - 1 && <span className="text-slate-600 px-1">...</span>}
+              <Link
+                href={`/tools?page=${totalPages}`}
+                className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+              >
+                {totalPages}
+              </Link>
+            </>
+          )}
+
+          {currentPage < totalPages ? (
+            <Link
+              href={`/tools?page=${currentPage + 1}`}
+              className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+            >
+              Next →
+            </Link>
+          ) : (
+            <span className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-900/40 border border-slate-800/40 cursor-not-allowed">
+              Next →
+            </span>
+          )}
         </div>
       </main>
     </div>
