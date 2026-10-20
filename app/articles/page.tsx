@@ -4,10 +4,19 @@ import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
   title: 'AI Articles & Empirical Benchmarks (2026) | Top AI Tools 2026',
-  description: 'In-depth empirical research, technical evaluations, reasoning latency benchmarks, and architectural breakdowns.',
+  description: 'In-depth empirical research, technical evaluations, reasoning latency benchmarks, and architectural breakdowns across technology sectors.',
 };
 
-const ARTICLES = [
+export interface ArticleItem {
+  slug: string;
+  title: string;
+  excerpt: string;
+  category: string;
+  date: string;
+  readTime: string;
+}
+
+export const ARTICLES: ArticleItem[] = [
   {
     slug: 'deepseek-r1-vs-o1-reasoning-benchmark',
     title: 'DeepSeek-R1 vs. OpenAI o1: The 2026 Reasoning Cost & Throughput Showdown',
@@ -64,7 +73,7 @@ export default function ArticlesPage() {
           {ARTICLES.map((art) => (
             <article
               key={art.slug}
-              className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-8 flex flex-col justify-between hover:border-slate-700 transition space-y-4"
+              className="bg-[#0b101b] border border-slate-800 hover:border-slate-700/80 rounded-3xl p-6 sm:p-8 flex flex-col justify-between transition-all duration-200 hover:shadow-xl hover:shadow-cyan-950/20 space-y-6"
             >
               <div className="space-y-3">
                 <div className="flex items-center justify-between text-xs">
@@ -73,17 +82,39 @@ export default function ArticlesPage() {
                   </span>
                   <span className="text-slate-500 font-mono">{art.date} • {art.readTime}</span>
                 </div>
-                <h2 className="text-xl font-bold text-white leading-snug hover:text-cyan-400 transition">
-                  {art.title}
-                </h2>
+                <Link href={`/articles/${art.slug}`} className="block group">
+                  <h2 className="text-xl font-bold text-white group-hover:text-cyan-400 transition leading-snug">
+                    {art.title}
+                  </h2>
+                </Link>
                 <p className="text-sm text-slate-400 leading-relaxed">
                   {art.excerpt}
                 </p>
               </div>
 
-              <div className="pt-2">
-                <span className="text-xs font-bold text-cyan-400 inline-flex items-center gap-1">
-                  Read Technical Breakdown →
+              {/* Styled Interactive Button */}
+              <div className="pt-4 border-t border-slate-800/60 flex items-center justify-between gap-4">
+                <Link
+                  href={`/articles/${art.slug}`}
+                  className="px-5 py-2.5 rounded-xl text-xs font-bold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-cyan-500/50 shadow-md transition-all inline-flex items-center gap-2 group"
+                >
+                  <span>Read Full Article</span>
+                  <svg
+                    className="w-4 h-4 text-cyan-400 group-hover:translate-x-1 transition-transform"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    strokeWidth="2.5"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M5 12h14" />
+                    <path d="m12 5 7 7-7 7" />
+                  </svg>
+                </Link>
+
+                <span className="text-[11px] text-slate-500 font-mono">
+                  Verified Analysis
                 </span>
               </div>
             </article>

@@ -30,7 +30,7 @@ export default async function ArticleDetailPage(props: ArticlePageProps) {
 
         <header className="space-y-4 border-b border-slate-800 pb-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-bold uppercase tracking-wider">
-            Empirical Benchmark Paper
+            Empirical Benchmark Paper • 2026
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight capitalize leading-tight">
             {cleanTitle}
