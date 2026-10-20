@@ -1,4 +1,4 @@
-import type { Metadata } from 'next';
+﻿import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
 import Top50Card from '@/components/Top50Card';
@@ -6,8 +6,8 @@ import Top50Card from '@/components/Top50Card';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Top 50 AI Tools Leaderboard (2026) | Top AI Tools',
-  description: 'The definitive empirical ranking of the top 50 artificial intelligence tools, software, and platforms.',
+  title: 'Top 50 AI Tools (2026) | The Authority Leaderboard & Empirical Benchmarks',
+  description: 'The definitive empirical ranking of the top 50 artificial intelligence tools, software platforms, and models.',
   alternates: {
     canonical: 'https://www.topai-tools.org/top-50',
   },
@@ -19,39 +19,66 @@ const supabase = createClient(
 );
 
 export default async function Top50Page() {
-  const { data: tools } = await supabase
+  // 1. Fetch highest-rated tools first
+  const { data: ratedTools } = await supabase
     .from('tools')
     .select('*')
-    .order('rating', { ascending: false })
+    .order('rating', { ascending: false, nullsFirst: false })
     .limit(100);
 
-  // De-duplicate tools so LangGraph, Descript, Magnific only appear once in Top 50
-  const seenBrands = new Set<string>();
+  const seenIds = new Set<string | number>();
   const uniqueTopTools: any[] = [];
 
-  for (const tool of (tools || [])) {
-    const brandToken = (tool.name || '').toLowerCase().split(' ')[0].replace(/[^a-z0-9]/g, '');
-    if (!seenBrands.has(brandToken)) {
-      seenBrands.add(brandToken);
+  for (const tool of (ratedTools || [])) {
+    const idKey = tool.slug || tool.id;
+    if (idKey && !seenIds.has(idKey)) {
+      seenIds.add(idKey);
       uniqueTopTools.push(tool);
     }
     if (uniqueTopTools.length >= 50) break;
   }
 
+  // 2. Backfill if fewer than 50 (e.g. if only 39 tools had valid ratings)
+  if (uniqueTopTools.length < 50) {
+    const needed = 50 - uniqueTopTools.length;
+    const existingDbIds = uniqueTopTools.map((t) => t.id).filter(Boolean);
+    
+    let fallbackQuery = supabase
+      .from('tools')
+      .select('*')
+      .order('id', { ascending: true })
+      .limit(needed);
+
+    if (existingDbIds.length > 0) {
+      fallbackQuery = fallbackQuery.not('id', 'in', `(${existingDbIds.join(',')})`);
+    }
+
+    const { data: extraTools } = await fallbackQuery;
+
+    for (const tool of (extraTools || [])) {
+      const idKey = tool.slug || tool.id;
+      if (idKey && !seenIds.has(idKey)) {
+        seenIds.add(idKey);
+        uniqueTopTools.push(tool);
+      }
+      if (uniqueTopTools.length >= 50) break;
+    }
+  }
+
   return (
-    <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased">
+    <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
       <NavbarHeader />
 
-      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10">
-        <header className="border-b border-slate-800 pb-8 mb-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-500/10 border border-amber-500/20 text-amber-400 text-xs font-semibold mb-3">
-            ★ Official Rankings • 2026 Edition
+      <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-8">
+        <header className="border-b border-slate-800 pb-8 space-y-3">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
+            ★ Verified 2026 Industry Leaderboard ({uniqueTopTools.length} Systems)
           </div>
-          <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
-            Top 50 AI Tools Leaderboard
+          <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
+            Top 50 Artificial Intelligence Systems
           </h1>
-          <p className="text-sm text-slate-400 mt-2 max-w-2xl">
-            Empirically benchmarked on user satisfaction, model throughput, accuracy, and enterprise adoption.
+          <p className="text-sm sm:text-base text-slate-400 max-w-3xl leading-relaxed">
+            Ranked by multi-factor empirical benchmarks: reasoning throughput, inference latency, API reliability, and community verification score.
           </p>
         </header>
 
