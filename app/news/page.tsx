@@ -7,7 +7,17 @@ export const metadata: Metadata = {
   description: 'Verified real-time updates on foundation models, generative AI platforms, developer tool ecosystems, and industry shifts.',
 };
 
-const NEWS_STORIES = [
+interface NewsStory {
+  id: string;
+  title: string;
+  tag: string;
+  date: string;
+  summary: string;
+  source: string;
+  sourceUrl: string;
+}
+
+const NEWS_STORIES: NewsStory[] = [
   {
     id: 'deepseek-r1-benchmark-lead',
     title: 'DeepSeek R1 Leads Reasoning Benchmarks Across Complex Legal & Math Proofs',
@@ -15,7 +25,7 @@ const NEWS_STORIES = [
     date: 'Oct 2026',
     summary: 'The open-weights architecture continues to demonstrate parity with proprietary frontier models, driving down production API reasoning costs by over 70% across production workflows.',
     source: 'DeepSeek Research',
-    sourceUrl: 'https://github.com/deepseek-ai',
+    sourceUrl: 'https://github.com/deepseek-ai'
   },
   {
     id: 'claude-3-5-sonnet-computer-use',
@@ -24,7 +34,7 @@ const NEWS_STORIES = [
     date: 'Oct 2026',
     summary: 'Developers now have granular permission controls and real-time screen verification tooling to automate multi-step web and desktop workflows safely.',
     source: 'Anthropic Newsroom',
-    sourceUrl: 'https://www.anthropic.com/news',
+    sourceUrl: 'https://www.anthropic.com/news'
   },
   {
     id: 'openai-o1-code-verification',
@@ -33,7 +43,7 @@ const NEWS_STORIES = [
     date: 'Oct 2026',
     summary: 'The new reasoning iteration adds automated static analysis and dynamic sandboxed unit tests before streaming code solutions back to client IDEs.',
     source: 'OpenAI Engineering',
-    sourceUrl: 'https://openai.com/index',
+    sourceUrl: 'https://openai.com/index'
   },
   {
     id: 'synthesia-expressive-avatars-2026',
@@ -42,7 +52,7 @@ const NEWS_STORIES = [
     date: 'Oct 2026',
     summary: 'Enhanced micro-expression modeling and phoneme-matching algorithms allow corporate video pipelines to generate studio-grade localization without studio re-shoots.',
     source: 'Synthesia Blog',
-    sourceUrl: 'https://www.synthesia.io/blog',
+    sourceUrl: 'https://www.synthesia.io/blog'
   },
   {
     id: 'cursor-aider-developer-velocity',
@@ -51,7 +61,7 @@ const NEWS_STORIES = [
     date: 'Oct 2026',
     summary: 'Multi-file context trees and Git-native branch isolation enable automated security patching and dependency upgrades directly within CI/CD pipelines.',
     source: 'Developer Index',
-    sourceUrl: 'https://aider.chat',
+    sourceUrl: 'https://aider.chat'
   },
   {
     id: 'edge-speech-low-latency-inference',
@@ -60,7 +70,7 @@ const NEWS_STORIES = [
     date: 'Oct 2026',
     summary: 'State-space audio models achieve human conversational timing, eliminating noticeable lag in telephony copilot and customer support automation.',
     source: 'AI Hardware Review',
-    sourceUrl: 'https://cartesia.ai',
+    sourceUrl: 'https://cartesia.ai'
   }
 ];
 
@@ -72,7 +82,7 @@ export default function NewsPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-10 space-y-10">
         <header className="border-b border-slate-800/80 pb-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-bold">
-            📰 Real-Time AI News &amp; Industry Archives
+            Real-Time AI News &amp; Industry Archives
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             Breaking AI News &amp; Dispatches
@@ -84,7 +94,7 @@ export default function NewsPage() {
 
         <div className="space-y-4">
           {NEWS_STORIES.map((news) => (
-            <div
+            <article
               key={news.id}
               className="bg-[#0b101b] border border-slate-800 hover:border-slate-700/80 rounded-2xl p-6 transition flex flex-col md:flex-row md:items-center justify-between gap-6"
             >
@@ -94,22 +104,28 @@ export default function NewsPage() {
                     {news.tag}
                   </span>
                   <span className="text-xs text-slate-500 font-mono">{news.date}</span>
+                  <span className="text-xs text-slate-500">•</span>
+                  <span className="text-xs text-slate-400 font-medium">Via {news.source}</span>
                 </div>
-                <h2 className="text-lg sm:text-xl font-bold text-white hover:text-cyan-400 transition">
-                  {news.title}
-                </h2>
+
+                <Link href={`/news/${news.id}`} className="block group">
+                  <h2 className="text-lg sm:text-xl font-bold text-white group-hover:text-cyan-400 transition">
+                    {news.title}
+                  </h2>
+                </Link>
+
                 <p className="text-sm text-slate-300 leading-relaxed">
                   {news.summary}
                 </p>
               </div>
 
-              {/* Action Buttons: Full Story & Source */}
+              {/* Explicit, Un-nested Action Buttons */}
               <div className="shrink-0 flex items-center gap-2.5">
                 <Link
                   href={`/news/${news.id}`}
                   className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 transition flex items-center gap-1.5 whitespace-nowrap"
                 >
-                  Full Story →
+                  Full Story &rarr;
                 </Link>
 
                 <a
@@ -118,10 +134,10 @@ export default function NewsPage() {
                   rel="noopener noreferrer"
                   className="px-4 py-2 rounded-xl text-xs font-bold text-cyan-400 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 transition flex items-center gap-1.5 whitespace-nowrap"
                 >
-                  Source ↗
+                  Source &#8599;
                 </a>
               </div>
-            </div>
+            </article>
           ))}
         </div>
       </main>
