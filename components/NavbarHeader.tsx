@@ -42,7 +42,7 @@ export default function NavbarHeader() {
           <Link href="/top-50" className="hover:text-amber-400 text-amber-400 flex items-center gap-1 transition">
             ★ Top 50 2026
           </Link>
-          <Link href="/tools?filter=new" className="hover:text-emerald-400 flex items-center gap-1.5 transition">
+          <Link href="/new-launches" className="hover:text-emerald-400 flex items-center gap-1.5 transition">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
             New Launched AI
           </Link>
@@ -97,7 +97,7 @@ export default function NavbarHeader() {
             </span>
           </Link>
           <Link
-            href="/tools?filter=new"
+            href="/new-launches"
             onClick={() => setMenuOpen(false)}
             className="flex items-center justify-between px-4 py-2.5 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-emerald-400"
           >

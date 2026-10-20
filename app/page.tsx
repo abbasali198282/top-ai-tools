@@ -105,7 +105,7 @@ export default async function HomePage(props: HomePageProps) {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               New Launched AI
             </Link>
-            <Link href="/news" className="hover:text-cyan-400 transition flex items-center gap-1.5">
+            <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
               <span className="px-1.5 py-0.2 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
               Articles &amp; Benchmarks
             </Link>
