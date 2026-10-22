@@ -160,7 +160,7 @@ function NewsContent() {
                     href={`/news/${news.id}`}
                     className="px-4 py-2 rounded-xl text-xs font-bold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 hover:border-slate-600 transition inline-flex items-center gap-1.5 whitespace-nowrap"
                   >
-                    <span>Full 1,000+ Word Story</span>
+                    <span>Full Story</span>
                     <svg className="w-3.5 h-3.5 text-cyan-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round">
                       <path d="M5 12h14" />
                       <path d="m12 5 7 7-7 7" />
