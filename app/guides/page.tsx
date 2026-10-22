@@ -98,7 +98,7 @@ export default function GuidesHubPage() {
           </div>
         </section>
 
-        {/* 2. Four Dedicated Comparison Cards (Screenshot 170 Style) */}
+        {/* 2. Four Dedicated Comparison Cards (Vertically Elongated + Vertical Feature Lists) */}
         <section className="space-y-6">
           <div className="space-y-1">
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
@@ -109,170 +109,257 @@ export default function GuidesHubPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
             {/* Card 1: Tavily */}
-            <div className="bg-white rounded-3xl p-5 sm:p-6 text-slate-900 flex flex-col justify-between shadow-2xl space-y-6">
-              <div className="space-y-4">
-                <div className="bg-[#0b101b] rounded-2xl p-4 text-white flex flex-col justify-between min-h-[140px]">
+            <div className="bg-white rounded-3xl p-6 sm:p-7 text-slate-900 flex flex-col justify-between shadow-2xl min-h-[660px] border border-slate-200 hover:shadow-cyan-900/10 transition-shadow">
+              <div className="space-y-5">
+                {/* Header Preview Box */}
+                <div className="bg-[#0b101b] rounded-2xl p-5 text-white flex flex-col justify-between min-h-[145px] shadow-inner">
                   <div className="flex justify-between items-center text-xs text-slate-400 font-mono">
-                    <span>01</span>
+                    <span className="font-bold">01</span>
                     <span>2026</span>
                   </div>
                   <div className="space-y-1 text-center py-2">
-                    <div className="text-lg font-black tracking-tight text-white">Tavily</div>
-                    <div className="text-[11px] text-slate-400 truncate">Agentic search &amp; RAG extraction...</div>
+                    <div className="text-xl font-black tracking-tight text-white">Tavily</div>
+                    <div className="text-xs text-slate-400 truncate">Agentic search &amp; RAG extraction...</div>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between">
-                  <h3 className="font-extrabold text-base text-slate-950">Tavily</h3>
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded border border-slate-300 bg-slate-100 text-slate-700">
+                {/* Title & Pricing Tier */}
+                <div className="flex items-center justify-between pt-1">
+                  <h3 className="font-extrabold text-lg text-slate-950">Tavily</h3>
+                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full border border-slate-300 bg-slate-100 text-slate-700">
                     FREEMIUM
                   </span>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5">
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Multi-Agent</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Clean Markdown</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">LangChain</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">LlamaIndex</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">SDK</span>
+                {/* Features Arranged Vertically */}
+                <div className="space-y-1.5 pt-1">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Key Capabilities</div>
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Multi-Agent Orchestration
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Clean Markdown Extraction
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      LangChain &amp; LlamaIndex Native
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Sub-600ms Real-Time RAG
+                    </div>
+                  </div>
                 </div>
 
-                <p className="text-xs text-slate-600 leading-relaxed">
+                {/* Description */}
+                <p className="text-xs text-slate-600 leading-relaxed pt-2">
                   Real-time search engine built specifically for autonomous AI agents, eliminating web scraping clutter and delivering clean markdown context.
                 </p>
               </div>
 
-              <Link
-                href="/guides/tavily-api"
-                className="w-full py-2.5 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg transition duration-200 block"
-              >
-                Full History →
-              </Link>
+              {/* Action Button */}
+              <div className="pt-6">
+                <Link
+                  href="/guides/tavily-api"
+                  className="w-full py-3 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg shadow-pink-600/20 transition duration-200 block"
+                >
+                  Full History →
+                </Link>
+              </div>
             </div>
 
             {/* Card 2: Exa.ai */}
-            <div className="bg-white rounded-3xl p-5 sm:p-6 text-slate-900 flex flex-col justify-between shadow-2xl space-y-6">
-              <div className="space-y-4">
-                <div className="bg-[#0b101b] rounded-2xl p-4 text-white flex flex-col justify-between min-h-[140px]">
+            <div className="bg-white rounded-3xl p-6 sm:p-7 text-slate-900 flex flex-col justify-between shadow-2xl min-h-[660px] border border-slate-200 hover:shadow-cyan-900/10 transition-shadow">
+              <div className="space-y-5">
+                {/* Header Preview Box */}
+                <div className="bg-[#0b101b] rounded-2xl p-5 text-white flex flex-col justify-between min-h-[145px] shadow-inner">
                   <div className="flex justify-between items-center text-xs text-slate-400 font-mono">
-                    <span>02</span>
+                    <span className="font-bold">02</span>
                     <span>2026</span>
                   </div>
                   <div className="space-y-1 text-center py-2">
-                    <div className="text-lg font-black tracking-tight text-white">Exa.ai</div>
-                    <div className="text-[11px] text-slate-400 truncate">Neural embeddings &amp; link graphs...</div>
+                    <div className="text-xl font-black tracking-tight text-white">Exa.ai</div>
+                    <div className="text-xs text-slate-400 truncate">Neural embeddings &amp; link graphs...</div>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between">
-                  <h3 className="font-extrabold text-base text-slate-950">Exa.ai</h3>
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded border border-slate-300 bg-slate-100 text-slate-700">
+                {/* Title & Pricing Tier */}
+                <div className="flex items-center justify-between pt-1">
+                  <h3 className="font-extrabold text-lg text-slate-950">Exa.ai</h3>
+                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full border border-slate-300 bg-slate-100 text-slate-700">
                     FREEMIUM
                   </span>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5">
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Neural Search</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Link Graphs</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Semantic Match</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Embeddings</span>
+                {/* Features Arranged Vertically */}
+                <div className="space-y-1.5 pt-1">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Key Capabilities</div>
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Neural Web Embeddings
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Global Link Similarity Graph
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Semantic Meaning Matching
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Direct Page Highlights &amp; Text
+                    </div>
+                  </div>
                 </div>
 
-                <p className="text-xs text-slate-600 leading-relaxed">
+                {/* Description */}
+                <p className="text-xs text-slate-600 leading-relaxed pt-2">
                   Deep neural search engine trained on internet links to retrieve documents based on semantic conceptual meaning rather than keyword matching.
                 </p>
               </div>
 
-              <Link
-                href="/guides/exa-api"
-                className="w-full py-2.5 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg transition duration-200 block"
-              >
-                Full History →
-              </Link>
+              {/* Action Button */}
+              <div className="pt-6">
+                <Link
+                  href="/guides/exa-api"
+                  className="w-full py-3 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg shadow-pink-600/20 transition duration-200 block"
+                >
+                  Full History →
+                </Link>
+              </div>
             </div>
 
             {/* Card 3: Brave Search API */}
-            <div className="bg-white rounded-3xl p-5 sm:p-6 text-slate-900 flex flex-col justify-between shadow-2xl space-y-6">
-              <div className="space-y-4">
-                <div className="bg-[#0b101b] rounded-2xl p-4 text-white flex flex-col justify-between min-h-[140px]">
+            <div className="bg-white rounded-3xl p-6 sm:p-7 text-slate-900 flex flex-col justify-between shadow-2xl min-h-[660px] border border-slate-200 hover:shadow-cyan-900/10 transition-shadow">
+              <div className="space-y-5">
+                {/* Header Preview Box */}
+                <div className="bg-[#0b101b] rounded-2xl p-5 text-white flex flex-col justify-between min-h-[145px] shadow-inner">
                   <div className="flex justify-between items-center text-xs text-slate-400 font-mono">
-                    <span>03</span>
+                    <span className="font-bold">03</span>
                     <span>2026</span>
                   </div>
                   <div className="space-y-1 text-center py-2">
-                    <div className="text-lg font-black tracking-tight text-white">Brave Search</div>
-                    <div className="text-[11px] text-slate-400 truncate">Independent index &amp; high QPS...</div>
+                    <div className="text-xl font-black tracking-tight text-white">Brave Search</div>
+                    <div className="text-xs text-slate-400 truncate">Independent index &amp; high QPS...</div>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between">
-                  <h3 className="font-extrabold text-base text-slate-950">Brave Search</h3>
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded border border-slate-300 bg-slate-100 text-slate-700">
+                {/* Title & Pricing Tier */}
+                <div className="flex items-center justify-between pt-1">
+                  <h3 className="font-extrabold text-lg text-slate-950">Brave Search</h3>
+                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full border border-slate-300 bg-slate-100 text-slate-700">
                     PAID / TIERED
                   </span>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5">
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Independent</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">50 QPS</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Raw SERP</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Privacy-First</span>
+                {/* Features Arranged Vertically */}
+                <div className="space-y-1.5 pt-1">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Key Capabilities</div>
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      100% Independent Index
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      50 QPS Concurrency Support
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Clean Structured JSON SERP
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Zero Tracking Privacy First
+                    </div>
+                  </div>
                 </div>
 
-                <p className="text-xs text-slate-600 leading-relaxed">
+                {/* Description */}
+                <p className="text-xs text-slate-600 leading-relaxed pt-2">
                   Billions of independently crawled web pages delivering unfiltered JSON search results at 50 requests per second with high reliability.
                 </p>
               </div>
 
-              <Link
-                href="/guides/brave-search-api"
-                className="w-full py-2.5 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg transition duration-200 block"
-              >
-                Full History →
-              </Link>
+              {/* Action Button */}
+              <div className="pt-6">
+                <Link
+                  href="/guides/brave-search-api"
+                  className="w-full py-3 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg shadow-pink-600/20 transition duration-200 block"
+                >
+                  Full History →
+                </Link>
+              </div>
             </div>
 
             {/* Card 4: Perplexity Sonar API */}
-            <div className="bg-white rounded-3xl p-5 sm:p-6 text-slate-900 flex flex-col justify-between shadow-2xl space-y-6">
-              <div className="space-y-4">
-                <div className="bg-[#0b101b] rounded-2xl p-4 text-white flex flex-col justify-between min-h-[140px]">
+            <div className="bg-white rounded-3xl p-6 sm:p-7 text-slate-900 flex flex-col justify-between shadow-2xl min-h-[660px] border border-slate-200 hover:shadow-cyan-900/10 transition-shadow">
+              <div className="space-y-5">
+                {/* Header Preview Box */}
+                <div className="bg-[#0b101b] rounded-2xl p-5 text-white flex flex-col justify-between min-h-[145px] shadow-inner">
                   <div className="flex justify-between items-center text-xs text-slate-400 font-mono">
-                    <span>04</span>
+                    <span className="font-bold">04</span>
                     <span>2026</span>
                   </div>
                   <div className="space-y-1 text-center py-2">
-                    <div className="text-lg font-black tracking-tight text-white">Perplexity Sonar</div>
-                    <div className="text-[11px] text-slate-400 truncate">Synthesized search &amp; citations...</div>
+                    <div className="text-xl font-black tracking-tight text-white">Perplexity Sonar</div>
+                    <div className="text-xs text-slate-400 truncate">Synthesized search &amp; citations...</div>
                   </div>
                 </div>
 
-                <div className="flex items-center justify-between">
-                  <h3 className="font-extrabold text-base text-slate-950">Perplexity</h3>
-                  <span className="text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded border border-slate-300 bg-slate-100 text-slate-700">
+                {/* Title & Pricing Tier */}
+                <div className="flex items-center justify-between pt-1">
+                  <h3 className="font-extrabold text-lg text-slate-950">Perplexity</h3>
+                  <span className="text-[10px] uppercase font-bold tracking-wider px-2.5 py-0.5 rounded-full border border-slate-300 bg-slate-100 text-slate-700">
                     PAID API
                   </span>
                 </div>
 
-                <div className="flex flex-wrap gap-1.5">
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Generative</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Citations</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Reasoning Pro</span>
-                  <span className="px-2 py-0.5 rounded bg-cyan-700 text-white font-semibold text-[10px]">Agent API</span>
+                {/* Features Arranged Vertically */}
+                <div className="space-y-1.5 pt-1">
+                  <div className="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-2">Key Capabilities</div>
+                  <div className="flex flex-col gap-2">
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Turnkey Generative Answers
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Verified Live URL Citations
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      Sonar Reasoning Pro Chain
+                    </div>
+                    <div className="flex items-center gap-2 px-3 py-1.5 rounded-xl bg-cyan-700/10 border border-cyan-700/20 text-cyan-900 font-semibold text-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-cyan-600"></span>
+                      OpenAI-Compatible Endpoint
+                    </div>
+                  </div>
                 </div>
 
-                <p className="text-xs text-slate-600 leading-relaxed">
+                {/* Description */}
+                <p className="text-xs text-slate-600 leading-relaxed pt-2">
                   Turnkey conversational search model combining frontier reasoning with real-time web citations, bypassing traditional RAG development.
                 </p>
               </div>
 
-              <Link
-                href="/guides/perplexity-sonar-api"
-                className="w-full py-2.5 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg transition duration-200 block"
-              >
-                Full History →
-              </Link>
+              {/* Action Button */}
+              <div className="pt-6">
+                <Link
+                  href="/guides/perplexity-sonar-api"
+                  className="w-full py-3 rounded-xl font-bold text-xs bg-[#e11d74] hover:bg-[#c71764] text-white text-center shadow-lg shadow-pink-600/20 transition duration-200 block"
+                >
+                  Full History →
+                </Link>
+              </div>
             </div>
           </div>
         </section>
