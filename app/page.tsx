@@ -110,6 +110,9 @@ export default async function HomePage(props: HomePageProps) {
               Articles &amp; Benchmarks
             </Link>
             <Link href="/news" className="hover:text-white transition">News</Link>
+            <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
+              Empirical AI Guides 2026
+            </Link>
                       </nav>
 
           <div className="flex items-center gap-3">
