@@ -1,4 +1,4 @@
-import ToolDeepDive from '@/components/ToolDeepDive';
+﻿import ToolDeepDive from '@/components/ToolDeepDive';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
@@ -149,7 +149,8 @@ const BRAND_METADATA: Record<string, {
       'Cohere offers flexible deployment topologies, enabling organizations to deploy models inside AWS Bedrock, Google Cloud, or private VPCs.'
     ],
     features: [
-      'Command R+', 'Embed 3 multimodal and multilingual embeddings',
+      'Command R+ frontier reasoning model with 128k context length',
+      'Embed 3 multimodal and multilingual embeddings',
       'Rerank 3 endpoint for dramatic accuracy gains in search pipelines',
       'Strict enterprise data privacy guarantees'
     ],
