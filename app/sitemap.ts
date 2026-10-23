@@ -8,6 +8,8 @@ const supabase = createClient(
 
 const BASE_URL = 'https://www.topai-tools.org';
 
+export const dynamic = 'force-dynamic';
+
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 1. Static Core Pages & High-Intent Guides
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -49,17 +51,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ];
 
-  // 2. Dynamic Authentic Tools from Supabase (Only clean slugs without numbers)
+  // 2. Dynamic Authentic Tools from Supabase (Selecting valid columns)
   const { data: tools } = await supabase
     .from('tools')
-    .select('slug, updated_at')
+    .select('slug, created_at')
     .not('slug', 'is', null);
 
   const toolRoutes: MetadataRoute.Sitemap = (tools || [])
-    .filter((t) => !/-\d+$/.test(t.slug)) // Safety check to prevent numbered duplicates
+    .filter((t) => !/-\d+$/.test(t.slug))
     .map((t) => ({
       url: `${BASE_URL}/tools/${t.slug}`,
-      lastModified: t.updated_at ? new Date(t.updated_at) : new Date(),
+      lastModified: t.created_at ? new Date(t.created_at) : new Date(),
       changeFrequency: 'weekly',
       priority: 0.7,
     }));
