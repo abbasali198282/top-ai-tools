@@ -1,4 +1,5 @@
 ﻿import ToolDeepDive from '@/components/ToolDeepDive';
+import EmbedBadgeModal from '@/components/EmbedBadgeModal';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
@@ -31,6 +32,14 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   return {
     title: (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools',
     description: tool.tagline || tool.description,
+    alternates: {
+      canonical: `/tools/${slug}`,
+    },
+    openGraph: {
+      title: (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026)',
+      description: tool.tagline || tool.description,
+      url: `https://www.topai-tools.org/tools/${slug}`,
+    },
   };
 }
 
@@ -327,7 +336,7 @@ export default async function ToolDetailPage(props: any) {
             </div>
           </div>
 
-          {/* MIDDLE COLUMN: Information + 1,200+ Word Editorial Deep Dive */}
+          {/* MIDDLE COLUMN: Information + Editorial Deep Dive + Embed Badge */}
           <div className="lg:col-span-5 bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-7 shadow-lg space-y-6">
             <div className="flex flex-wrap items-center gap-2">
               <span className="px-3 py-1 rounded-md text-xs font-bold bg-[#fef3c7] text-[#92400e] border border-[#fde68a]">
@@ -372,6 +381,11 @@ export default async function ToolDetailPage(props: any) {
             {/* In-Depth Architectural & Benchmark Review (SEO Anchor) */}
             <div className="pt-6 border-t border-slate-800">
               <ToolDeepDive tool={tool} />
+            </div>
+
+            {/* Embed Badge Widget to Drive Incoming Backlinks */}
+            <div className="pt-6 border-t border-slate-800">
+              <EmbedBadgeModal toolName={displayName} slug={tool.slug} />
             </div>
           </div>
 
