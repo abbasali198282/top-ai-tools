@@ -1,99 +1,80 @@
-import { MetadataRoute } from 'next';
+﻿import { MetadataRoute } from 'next';
 import { createClient } from '@supabase/supabase-js';
 
-export const dynamic = 'force-dynamic';
+const supabase = createClient(
+  process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
+  process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY || 'placeholder'
+);
+
+const BASE_URL = 'https://www.topai-tools.org';
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const supabase = createClient(
-    process.env.NEXT_PUBLIC_SUPABASE_URL!,
-    process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-  );
-
-  const siteUrl = 'https://www.topai-tools.org';
-
-  // 1. Fetch all tools
-  const { data: tools } = await supabase
-    .from('tools')
-    .select('slug, created_at')
-    .order('created_at', { ascending: false });
-
-  const toolEntries: MetadataRoute.Sitemap = (tools || []).map((t) => ({
-    url: `${siteUrl}/tools/${t.slug}`,
-    lastModified: new Date(t.created_at || Date.now()),
-    changeFrequency: 'weekly',
-    priority: 0.8,
-  }));
-
-  // 2. Fetch all published benchmark articles
-  const { data: articles } = await supabase
-    .from('articles')
-    .select('slug, published_at')
-    .order('published_at', { ascending: false });
-
-  const articleEntries: MetadataRoute.Sitemap = (articles || []).map((a) => ({
-    url: `${siteUrl}/articles/${a.slug}`,
-    lastModified: new Date(a.published_at || Date.now()),
-    changeFrequency: 'daily',
-    priority: 0.8,
-  }));
-
-  // 3. Core Static and Category Directory Pages
-  const staticPages: MetadataRoute.Sitemap = [
+  // 1. Static Core Pages & High-Intent Guides
+  const staticRoutes: MetadataRoute.Sitemap = [
     {
-      url: siteUrl,
+      url: `${BASE_URL}`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 1.0,
     },
     {
-      url: `${siteUrl}/tools`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.95,
-    },
-    {
-      url: `${siteUrl}/top-50`,
-      lastModified: new Date(),
-      changeFrequency: 'daily',
-      priority: 0.95,
-    },
-    {
-      url: `${siteUrl}/new-launches`,
-      lastModified: new Date(),
-      changeFrequency: 'hourly',
-      priority: 0.95,
-    },
-    {
-      url: `${siteUrl}/articles`,
+      url: `${BASE_URL}/news`,
       lastModified: new Date(),
       changeFrequency: 'daily',
       priority: 0.9,
     },
     {
-      url: `${siteUrl}/news`,
+      url: `${BASE_URL}/guides`,
       lastModified: new Date(),
-      changeFrequency: 'hourly',
-      priority: 0.8,
+      changeFrequency: 'weekly',
+      priority: 0.85,
     },
     {
-      url: `${siteUrl}/about`,
+      url: `${BASE_URL}/guides/tavily-api`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${BASE_URL}/guides/perplexity-sonar-api`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
+      url: `${BASE_URL}/about`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
       priority: 0.5,
     },
-    {
-      url: `${siteUrl}/privacy-policy`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.3,
-    },
-    {
-      url: `${siteUrl}/terms`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.3,
-    },
   ];
 
-  return [...staticPages, ...toolEntries, ...articleEntries];
+  // 2. Dynamic Authentic Tools from Supabase (Only clean slugs without numbers)
+  const { data: tools } = await supabase
+    .from('tools')
+    .select('slug, updated_at')
+    .not('slug', 'is', null);
+
+  const toolRoutes: MetadataRoute.Sitemap = (tools || [])
+    .filter((t) => !/-\d+$/.test(t.slug)) // Safety check to prevent numbered duplicates
+    .map((t) => ({
+      url: `${BASE_URL}/tools/${t.slug}`,
+      lastModified: t.updated_at ? new Date(t.updated_at) : new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
+    }));
+
+  // 3. Dynamic Permanent News Dispatches from Supabase
+  const { data: newsItems } = await supabase
+    .from('live_news')
+    .select('id, published_at');
+
+  const newsRoutes: MetadataRoute.Sitemap = (newsItems || []).map((n) => ({
+    url: `${BASE_URL}/news/${n.id}`,
+    lastModified: n.published_at ? new Date(n.published_at) : new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
+
+  return [...staticRoutes, ...toolRoutes, ...newsRoutes];
 }
