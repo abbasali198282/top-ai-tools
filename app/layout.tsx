@@ -15,8 +15,28 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Top AI Tools | Empirical Benchmarks & AI Software Directory",
+  metadataBase: new URL('https://www.topai-tools.org'),
+  title: {
+    default: "Top AI Tools | Empirical Benchmarks & AI Software Directory",
+    template: "%s | Top AI Tools"
+  },
   description: "Objective latency benchmarks, empirical evaluations, and architectural teardowns for 1,000+ AI tools.",
+  alternates: {
+    canonical: './',
+  },
+  openGraph: {
+    type: 'website',
+    locale: 'en_US',
+    url: 'https://www.topai-tools.org',
+    siteName: 'Top AI Tools',
+    title: 'Top AI Tools | Empirical Benchmarks & AI Software Directory',
+    description: 'Objective latency benchmarks, empirical evaluations, and architectural teardowns for 1,000+ AI tools.',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Top AI Tools | Empirical Benchmarks & AI Software Directory',
+    description: 'Objective latency benchmarks, empirical evaluations, and architectural teardowns for 1,000+ AI tools.',
+  },
 };
 
 export default function RootLayout({

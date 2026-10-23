@@ -1,4 +1,14 @@
-﻿export default function SubmitPage() {
+﻿import type { Metadata } from 'next';
+
+export const metadata: Metadata = {
+  title: "Submit an AI Tool or API for Empirical Benchmark Review",
+  description: "Submit your artificial intelligence software, reasoning model, or API endpoint for empirical testing and indexing on Top AI Tools.",
+  alternates: {
+    canonical: '/submit',
+  },
+};
+
+export default function SubmitPage() {
   return (
     <div className="max-w-2xl mx-auto py-16 px-4">
       <h1 className="text-3xl font-bold text-white mb-4">Submit Your AI Tool</h1>
