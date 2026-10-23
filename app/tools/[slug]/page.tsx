@@ -1,3 +1,4 @@
+import ToolDeepDive from '@/components/ToolDeepDive';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
@@ -148,8 +149,7 @@ const BRAND_METADATA: Record<string, {
       'Cohere offers flexible deployment topologies, enabling organizations to deploy models inside AWS Bedrock, Google Cloud, or private VPCs.'
     ],
     features: [
-      'Command R+ frontier reasoning model with 128k context length',
-      'Embed 3 multimodal and multilingual embeddings',
+      'Command R+', 'Embed 3 multimodal and multilingual embeddings',
       'Rerank 3 endpoint for dramatic accuracy gains in search pipelines',
       'Strict enterprise data privacy guarantees'
     ],
@@ -326,8 +326,8 @@ export default async function ToolDetailPage(props: any) {
             </div>
           </div>
 
-          {/* MIDDLE COLUMN: Information */}
-          <div className="lg:col-span-5 bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-7 shadow-lg space-y-5">
+          {/* MIDDLE COLUMN: Information + 1,200+ Word Editorial Deep Dive */}
+          <div className="lg:col-span-5 bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-7 shadow-lg space-y-6">
             <div className="flex flex-wrap items-center gap-2">
               <span className="px-3 py-1 rounded-md text-xs font-bold bg-[#fef3c7] text-[#92400e] border border-[#fde68a]">
                 {pricingType}
@@ -366,6 +366,11 @@ export default async function ToolDetailPage(props: any) {
                   )}
                 </p>
               ))}
+            </div>
+
+            {/* In-Depth Architectural & Benchmark Review (SEO Anchor) */}
+            <div className="pt-6 border-t border-slate-800">
+              <ToolDeepDive tool={tool} />
             </div>
           </div>
 
@@ -447,6 +452,7 @@ export default async function ToolDetailPage(props: any) {
 
         </div>
 
+        {/* Community Reviews Section */}
         <section className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-8 space-y-6 shadow-lg">
           <h2 className="text-xl font-bold text-white tracking-tight">Community Reviews</h2>
           {reviews && reviews.length > 0 ? (
