@@ -1,9 +1,10 @@
 ﻿import React from 'react';
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
-  // Verified, active official YouTube IDs
+  // Verified official YouTube video IDs
   const VIDEO_IDS: Record<string, string> = {
-    'superhuman-ai': 'zUCweoMODiU', // Official Superhuman AI walkthrough
+    'huggingface': 'qP9mbY3wuWk',       // Official Hugging Face: Models, Datasets & Spaces
+    'superhuman-ai': 'zUCweoMODiU',    // Official Superhuman AI walkthrough
     'superhuman': 'zUCweoMODiU',
     'chatgpt': '0x7e_2l_sD4',
     'claude-3-5-sonnet': '1L0bM4sJg38',
@@ -15,12 +16,12 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   if (!videoId) return null;
 
   return (
-    <div className="mt-8 p-5 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-3">
-      <h3 className="text-sm font-bold text-white flex items-center gap-2">
-        <span>🎬</span> Official Product Demo &amp; Feature Walkthrough
+    <div className="mt-4 p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-3">
+      <h3 className="text-xs font-bold text-white flex items-center gap-1.5">
+        <span>🎬</span> Product Demo &amp; Walkthrough
       </h3>
-      <p className="text-xs text-slate-400">
-        Watch {toolName} in action to see real-time performance and user interface workflows:
+      <p className="text-[11px] text-slate-400 leading-snug">
+        Watch {toolName} in action to explore real-time features and developer workflows:
       </p>
       <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black">
         <iframe

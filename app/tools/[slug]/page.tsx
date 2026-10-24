@@ -30,13 +30,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
 
   if (!tool) return {};
 
-  const pageTitle = slug === 'superhuman-ai'
-    ? 'Superhuman AI (superhuman.ai) Review, Features & Benchmarks (2026) | Top AI Tools'
-    : (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
+  let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
+  let pageDesc = tool.tagline || tool.description;
 
-  const pageDesc = slug === 'superhuman-ai'
-    ? 'Objective review of Superhuman AI (superhuman.ai). Explore split inbox workflows, instant reply drafting, auto labels, and speed benchmarks.'
-    : (tool.tagline || tool.description);
+  if (slug === 'huggingface') {
+    pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open source models, safetensors storage, inference endpoints, and spaces demo hosting.';
+  } else if (slug === 'superhuman-ai') {
+    pageTitle = 'Superhuman AI (superhuman.ai) Review, Features & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Superhuman AI (superhuman.ai). Discover split inbox workflows, instant reply drafting, auto labels, and speed benchmarks.';
+  }
 
   return {
     title: pageTitle,
@@ -61,6 +64,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'huggingface': {
+    domain: 'huggingface.co',
+    url: 'https://huggingface.co',
+    cleanName: 'Hugging Face Hub (huggingface.co)',
+    tagline: 'The open-source model repository and platform for modern AI builders.',
+    tags: ['Open Source Models', 'Model Repository', 'Safetensors', 'Inference Endpoints', 'Spaces Demo'],
+    paragraphs: [
+      'Hugging Face Hub (huggingface.co) is the primary model repository for open source models and machine learning teams. It hosts over one million checkpoints ready for production use.',
+      'Developers use Hugging Face to host, evaluate, and deploy models using the transformers library. With built-in safetensors format support, checkpoint downloads remain fast and completely safe from security vulnerabilities.',
+      'Teams launch scalable inference endpoints on dedicated cloud GPUs with one click. They also share interactive spaces demo applications to showcase models directly in the browser.'
+    ],
+    features: [
+      'Central model repository with over one million verified open source models',
+      'Secure safetensors format with zero-copy memory mapping and safe downloads',
+      'Scalable inference endpoints for production REST and WebSocket deployments',
+      'Interactive spaces demo hosting for Gradio, Streamlit, and Docker applications',
+      'Native integration with the popular Python transformers library and pipelines'
+    ],
+  },
   'superhuman': {
     domain: 'superhuman.com',
     url: 'https://superhuman.com',
@@ -175,7 +197,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://www.synthesia.io',
+    url: 'https://synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
@@ -344,7 +366,7 @@ export default async function ToolDetailPage(props: any) {
               </Link>
             </div>
 
-            {/* Video Demo Embedded Right Below Sidebar Details */}
+            {/* Video Demo Embedded Directly Below Sidebar Details */}
             <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
           </div>
 

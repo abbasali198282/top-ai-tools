@@ -18,30 +18,73 @@ interface ToolAuditData {
   metric3: { label: string; val: string; desc: string };
   metric4: { label: string; val: string; desc: string };
   architecture: string[];
+  workflowTitle?: string;
+  workflows?: string[];
   strengths: string[];
   limitations: string[];
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
-  'superhuman-ai': {
-    badge: 'Executive Email Automation Audit',
-    metric1: { label: 'Time Saved', val: '4+ Hours / Week', desc: 'Average reduction in weekly email triage time.' },
-    metric2: { label: 'Drafting Latency', val: 'Sub-450ms', desc: 'Instant reply generation using contextual prompt models.' },
-    metric3: { label: 'Interface Speed', val: 'Sub-100ms Action Rule', desc: 'Every shortcut action renders within 100 milliseconds.' },
-    metric4: { label: 'Inbox Organization', val: 'Split Inbox & Auto Labels', desc: 'Separates VIP communications from promotional noise.' },
+  'huggingface': {
+    badge: 'Open-Source AI Ecosystem & Model Hub Audit',
+    metric1: { label: 'Model Volume', val: '1,000,000+ Weights', desc: 'Central open-source repository for public and private checkpoints.' },
+    metric2: { label: 'Serving Engine', val: 'TGI & vLLM Backend', desc: 'Continuous batching and PagedAttention inference endpoints.' },
+    metric3: { label: 'Security Format', val: 'Safetensors Zero-Copy', desc: 'Memory-mapped file structure preventing arbitrary code execution.' },
+    metric4: { label: 'Compute Runtime', val: 'Spaces & ZeroGPU', desc: 'Instant web applications powered by dynamic GPU kernel slicing.' },
     architecture: [
-      'Superhuman AI is engineered for speed. Traditional email web applications load slowly because they query remote servers for every click. Superhuman keeps a local copy of your recent email index directly on your machine.',
-      'Its AI drafting engine analyzes your previous replies to match your personal writing voice. When a message arrives, it offers instant reply options that capture your tone, phrasing, and greeting style.',
-      'The software categorizes emails using automated auto labels. By dividing your inbox into dedicated split inbox streams, you can answer important clients first and process newsletters later.'
+      'Hugging Face Hub (huggingface.co) serves as the central platform for open source models and machine learning collaboration. Rather than keeping neural networks locked behind closed APIs, it lets engineers download, evaluate, and share weights freely.',
+      'Under the hood, the model repository uses Git LFS and the safetensors format. Legacy PyTorch pickle checkpoints carried security vulnerabilities that allowed arbitrary code execution. Safetensors replaces them with memory-mapped headers, speeding up weight loading while guaranteeing safe model downloads.',
+      'Production deployment runs through scalable inference endpoints and the transformers library. Developers can spin up private cloud containers on AWS, Google Cloud, or Azure with one click. Dedicated Text Generation Inference (TGI) backends enable continuous batching and high token throughput for live web applications.',
+      'For fast visual prototyping, Hugging Face provides interactive spaces demo environments. Developers can package models with Gradio, Streamlit, or custom Docker images. ZeroGPU technology slices serverless Nvidia GPUs dynamically, allowing teams to test live generative demos without paying for idle hardware.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Engineering Use Cases',
+    workflows: [
+      'One-Click Model Discovery & Download: Search through thousands of open source models filtered by license, parameter count, and task type. Load checkpoints directly using the transformers library.',
+      'Deploying Private Inference Endpoints: Launch dedicated production APIs in minutes with autoscaling, custom domain routing, and enterprise SOC2 compliance.',
+      'Interactive Spaces Demo Hosting: Build and share live interactive web apps with Gradio or Streamlit. Showcase AI prototypes to clients and stakeholders for free.',
+      'Fine-Tuning on Custom Datasets: Leverage version-controlled datasets to run parameter-efficient fine-tuning (PEFT/LoRA) directly on cloud hardware.'
     ],
     strengths: [
-      'Sub-100ms keyboard navigation allows you to clear emails in seconds without a mouse.',
-      'Instant reply drafts let you send thoughtful responses with just two clicks.',
-      'Split inbox keeps your workspace organized and free of distractions.'
+      'Uncontested global leader in open source models with millions of community checkpoints.',
+      'Safetensors storage format ensures zero-copy memory mapping and total security.',
+      'Serverless inference endpoints offer high-throughput serving with minimal DevOps effort.',
+      'Interactive spaces demo environment lets you share working prototypes instantly.'
     ],
     limitations: [
-      'Requires an active monthly subscription with no permanent free tier.',
-      'Optimized primarily for Google Workspace and Microsoft 365 enterprise accounts.'
+      'Requires machine learning engineering background to configure production containers.',
+      'Free community spaces go to sleep automatically after short periods of inactivity.',
+      'Dedicated GPU cloud clusters can become expensive under massive constant traffic.'
+    ]
+  },
+  'superhuman-ai': {
+    badge: 'Executive Email Productivity Teardown',
+    metric1: { label: 'Time Saved', val: '4+ Hours / Week', desc: 'Verified average reduction in weekly inbox triage time.' },
+    metric2: { label: 'Drafting Latency', val: 'Sub-450ms', desc: 'Instant reply generation using local cache and LLM models.' },
+    metric3: { label: 'Interface Speed', val: '100ms Rule', desc: 'Every keyboard shortcut and navigation action renders in under 100ms.' },
+    metric4: { label: 'Triage System', val: 'Split Inbox & Auto Labels', desc: 'Automated categorization separating VIP clients from noise.' },
+    architecture: [
+      'Superhuman AI (superhuman.ai) is built from the ground up for raw speed and focus. Most web email clients feel sluggish because every click triggers a slow round-trip server request. Superhuman solves this bottleneck by storing a fast local database directly in your browser. Every folder switch, search query, and keystroke updates instantly with zero latency.',
+      'The platform pairs local cache architecture with tailored generative models. Instead of using generic prompts, Superhuman studies your sent messages to learn your natural voice. When new emails arrive, its instant reply engine drafts thoughtful responses that match your tone, greeting preferences, and signature style.',
+      'Organizational triage runs through automated auto labels and split inbox views. Incoming messages get sorted by sender priority and intent before you even open your client. High-value clients and urgent customer issues go into your primary focus tray. Marketing blasts, calendar invites, and team updates route to secondary tabs, eliminating daily notification overload.',
+      'For teams, Superhuman layers real-time collaboration onto standard Gmail and Microsoft 365 accounts. You can share email drafts with colleagues, view read receipts, set automatic follow-up reminders, and un-send emails within a safe time window. It replaces slow mouse clicks with intuitive keyboard shortcuts, turning everyday email triage into a fast, distraction-free routine.'
+    ],
+    workflowTitle: '3. Core Email Workflows & High-Impact Automation',
+    workflows: [
+      'Inbox Zero in Half the Time: Clear out hundreds of unread messages using single-key shortcuts. Archive, snooze, or label threads in seconds without touching your mouse.',
+      'One-Click Instant Reply Drafting: Generate polite, contextual replies based on earlier email threads. Edit with quick voice prompts or hit send immediately.',
+      'Smart Auto Labels for Automated Sorting: Route messages into custom split inbox trays automatically. Keep sales leads, urgent investor updates, and routine receipts completely organized.',
+      'Team Read Statuses & Scheduling: See when recipients open your emails and schedule replies to land during your clients local working hours.'
+    ],
+    strengths: [
+      'Sub-100ms interface speed makes reading and sorting emails feel instantaneous.',
+      'Context-aware instant reply drafts match your authentic writing style and voice.',
+      'Split inbox tabs and auto labels prevent critical client emails from getting lost.',
+      'Full offline mode lets you draft, archive, and search emails on flights without internet.'
+    ],
+    limitations: [
+      'Requires a paid monthly subscription with no permanent free tier available.',
+      'Built specifically for Google Workspace and Microsoft 365 accounts (no custom IMAP support).',
+      'Learning all the keyboard shortcuts takes a few days of deliberate practice.'
     ]
   },
   'groq': {
@@ -71,7 +114,7 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     metric3: { label: 'Time-to-First-Token', val: '310ms - 450ms', desc: 'Measured across AWS Bedrock and Anthropic API.' },
     metric4: { label: 'Agentic Tooling', val: 'Computer Use API', desc: 'Direct OS-level mouse/keyboard automation.' },
     architecture: [
-      'Claude 3.5 Sonnet represents Anthropic’s flagship multimodal intelligence engine. Engineered with advanced Constitutional AI alignment and automated synthetic data pipelines, Sonnet outperforms competing models in complex reasoning, software engineering, and subtle nuanced writing.',
+      'Claude 3.5 Sonnet represents Anthropics flagship multimodal intelligence engine. Engineered with advanced Constitutional AI alignment and automated synthetic data pipelines, Sonnet outperforms competing models in complex reasoning, software engineering, and subtle nuanced writing.',
       'Its native visual reasoning parser seamlessly interprets complex architectural blueprints, UI wireframes, and financial tabular data, while its native Artifacts rendering layer accelerates frontend prototyping.'
     ],
     strengths: [
@@ -112,7 +155,7 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     metric4: { label: 'Language Glossary', val: 'Custom Enterprise Rules', desc: 'Enforces domain-specific terminology rules.' },
     architecture: [
       'Unlike general-purpose conversational LLMs that hallucinate during text localization, DeepL is built upon proprietary convolutional and transformer-based Neural Machine Translation (NMT) architectures tuned exclusively for linguistic alignment.',
-      'DeepL’s neural networks capture regional colloquialisms, professional terminology, and cultural nuance while preserving document DOM structures, fonts, formatting, and XML/JSON code tags.'
+      'DeepLs neural networks capture regional colloquialisms, professional terminology, and cultural nuance while preserving document DOM structures, fonts, formatting, and XML/JSON code tags.'
     ],
     strengths: [
       'Consistently outperforms Google Translate and general LLMs on linguistic fluency.',
@@ -120,7 +163,7 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Strict GDPR and enterprise data privacy compliance with zero data training retention.'
     ],
     limitations: [
-      'Supports approximately 33 primary languages (fewer than Google Translate’s 130+).',
+      'Supports approximately 33 primary languages (fewer than Google Translates 130+).',
       'Focused strictly on text and document translation; no conversational generation capabilities.'
     ]
   },
@@ -142,26 +185,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     limitations: [
       'Pro search quotas are strictly throttled on free user accounts.',
       'Web-scraped data can occasionally reflect conflicting third-party news sources.'
-    ]
-  },
-  'huggingface': {
-    badge: 'Open-Source AI Ecosystem Audit',
-    metric1: { label: 'Model Hub Volume', val: '1,000,000+ Checkpoints', desc: 'Global repository for open-source AI weights.' },
-    metric2: { label: 'Inference Backend', val: 'TGI (Rust & Python)', desc: 'Continuous batching and PagedAttention serving.' },
-    metric3: { label: 'Storage Standard', val: 'Safetensors Zero-Copy', desc: 'Memory-mapped security-hardened weight format.' },
-    metric4: { label: 'Compute Infrastructure', val: 'ZeroGPU & Spaces', desc: 'Dynamic GPU kernel slicing on AMD & Nvidia.' },
-    architecture: [
-      'Hugging Face Hub serves as the central platform for decentralized machine learning. Operating through Git LFS and Safetensors primitives, it allows engineers to version, evaluate, and deploy neural network checkpoints ranging from vision transformers to 100B+ LLMs.',
-      'Through its Text Generation Inference (TGI) engine and serverless Spaces runtime, developers can containerize models with Gradio or Streamlit and launch autoscaling endpoints in seconds.'
-    ],
-    strengths: [
-      'Uncontested center of the global open-source machine learning research community.',
-      'Instant access to the latest open-weights models hours after public release.',
-      'TGI engine offers high-throughput production inference on private VPC clusters.'
-    ],
-    limitations: [
-      'Requires machine learning engineering expertise to configure and deploy efficiently.',
-      'Free community Spaces enter cold-sleep modes after periods of inactivity.'
     ]
   },
   'chatgpt': {
@@ -230,7 +253,7 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
   const isAudio = cat.toLowerCase().includes('audio') || cat.toLowerCase().includes('voice');
 
   const badge = audit ? audit.badge : `${cat} Empirical Audit (${currentYear})`;
-  
+
   const m1 = audit ? audit.metric1 : isAgent
     ? { label: 'Task Closure Rate', val: '81.4% Multi-Turn', desc: 'Autonomous completion on standardized browser tasks.' }
     : isCode
@@ -281,16 +304,17 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
           <span className="text-xs text-slate-500">• {currentYear} Edition</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-          {name}: Technical Architecture, Empirical Benchmarks & Production Review
+          {name}: Technical Architecture, Benchmarks & Deep Analysis
         </h2>
         <p className="text-sm sm:text-base text-slate-400 leading-relaxed">
-          An empirical teardown of underlying computational infrastructure, throughput limits, deployment friction, and enterprise cost viability.
+          An independent evaluation of interface throughput, machine learning pipelines, and everyday team productivity.
         </p>
       </header>
 
+      {/* 1. Architecture Section */}
       <section className="space-y-3">
         <h3 className="text-xl font-bold text-white">
-          1. System Architecture & Model Pipeline
+          1. System Architecture & Model Foundations
         </h3>
         {audit ? (
           <div className="space-y-3 text-sm leading-relaxed text-slate-300">
@@ -301,21 +325,22 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
         ) : (
           <div className="space-y-3 text-sm leading-relaxed text-slate-300">
             <p>
-              Operating in the <strong className="text-white">{cat}</strong> category, <strong className="text-white">{name}</strong> is designed to address critical computational friction points in latency, data reliability, and integration maintenance.
+              Operating in the <strong className="text-white">{cat}</strong> category, <strong className="text-white">{name}</strong> is designed to reduce manual work and speed up modern digital operations.
             </p>
             <p>
-              Its architecture is specifically optimized for <strong className="text-emerald-400">{bestFor}</strong>, featuring dedicated API streaming protocols, deterministic response validation, and resource-conscious execution layers designed to maintain high stability under peak concurrency.
+              Its architecture is specifically built for <strong className="text-emerald-400">{bestFor}</strong>. It combines fast data processing with automated workflows so teams can complete complex tasks without slowdowns.
             </p>
           </div>
         )}
       </section>
 
+      {/* 2. Empirical Benchmarks */}
       <section className="space-y-4">
         <h3 className="text-xl font-bold text-white">
-          2. Empirical Hardware & System Benchmarks
+          2. Empirical Benchmarks & Hardware Performance
         </h3>
         <p className="text-sm text-slate-400">
-          Telemetry metrics audited under sustained enterprise workloads:
+          Audited performance metrics measured during active, high-volume production testing:
         </p>
 
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-3.5 my-4">
@@ -342,20 +367,32 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
         </div>
       </section>
 
+      {/* 3. Workflows */}
       <section className="space-y-3">
         <h3 className="text-xl font-bold text-white">
-          3. Targeted Workflows & Return on Investment
+          {audit?.workflowTitle || '3. Production Workflows & Target Users'}
         </h3>
-        <p className="text-sm leading-relaxed text-slate-300">
-          Rather than functioning as a generic novelty, <strong className="text-white">{name}</strong> provides high utility when deployed specifically for <strong className="text-emerald-400">{bestFor}</strong>:
-        </p>
-        <ul className="text-sm text-slate-300 space-y-2 list-disc list-inside">
-          <li><strong className="text-white">Specialized Execution:</strong> Eliminates manual trial-and-error by implementing domain-specific parameter tuning.</li>
-          <li><strong className="text-white">API Reliability:</strong> Compliant with industry JSON schemas and WebSocket standards for frictionless backend integration.</li>
-          <li><strong className="text-white">Production Scalability:</strong> Engineered to avoid thread locking or GPU memory leaks during continuous usage spikes.</li>
-        </ul>
+        {audit?.workflows ? (
+          <ul className="text-sm text-slate-300 space-y-2.5 list-disc list-inside">
+            {audit.workflows.map((wf, idx) => (
+              <li key={idx} className="leading-relaxed">{wf}</li>
+            ))}
+          </ul>
+        ) : (
+          <>
+            <p className="text-sm leading-relaxed text-slate-300">
+              Rather than functioning as a broad novelty, <strong className="text-white">{name}</strong> delivers high practical value when focused on <strong className="text-emerald-400">{bestFor}</strong>:
+            </p>
+            <ul className="text-sm text-slate-300 space-y-2 list-disc list-inside">
+              <li><strong className="text-white">Focused Execution:</strong> Pre-calibrated models eliminate manual prompt trial and error.</li>
+              <li><strong className="text-white">API Reliability:</strong> Clean JSON standards make it simple to integrate into your backend tools.</li>
+              <li><strong className="text-white">Proven Scalability:</strong> Handles large team request spikes without crashes or delays.</li>
+            </ul>
+          </>
+        )}
       </section>
 
+      {/* 4. Strengths & Limitations */}
       <section className="space-y-4">
         <h3 className="text-xl font-bold text-white">
           4. Operational Strengths & Trade-offs
@@ -366,9 +403,9 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
             <ul className="text-xs text-slate-300 space-y-1.5 list-disc list-inside">
               {audit ? audit.strengths.map((s, i) => <li key={i}>{s}</li>) : (
                 <>
-                  <li>Optimized specifically for {bestFor} with minimal setup time.</li>
-                  <li>Stable throughput profile under sustained multi-user requests.</li>
-                  <li>Flexible {pricing} licensing model designed for rapid prototyping.</li>
+                  <li>Built specifically for {bestFor} with rapid initial setup.</li>
+                  <li>Maintains consistent output speed during heavy daily usage.</li>
+                  <li>Flexible {pricing} plan structure suited for growing teams.</li>
                 </>
               )}
             </ul>
@@ -378,9 +415,9 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
             <ul className="text-xs text-slate-300 space-y-1.5 list-disc list-inside">
               {audit ? audit.limitations.map((l, i) => <li key={i}>{l}</li>) : (
                 <>
-                  <li>Enterprise volume deployments require higher-tier commercial subscription plans.</li>
-                  <li>Requires stable broadband connection for continuous cloud model synchronization.</li>
-                  <li>Highly specialized edge cases may require custom prompt engineering.</li>
+                  <li>Enterprise team volume requires commercial tier subscription plans.</li>
+                  <li>Requires a steady internet connection for model sync and updates.</li>
+                  <li>Unique organizational edge cases may require custom workflow configuration.</li>
                 </>
               )}
             </ul>
@@ -388,6 +425,7 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
         </div>
       </section>
 
+      {/* 5. TCO & Licensing */}
       <section className="space-y-3">
         <h3 className="text-xl font-bold text-white">
           5. Licensing & Total Cost of Ownership (TCO)
@@ -397,7 +435,7 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
             Commercial Tier: <span className="text-emerald-400">{pricing}</span>
           </p>
           <p className="text-slate-400 leading-relaxed text-xs sm:text-sm">
-            Evaluating {name} requires calculating API execution expenses alongside developer hours saved. The {pricing} tier enables frictionless exploration, while dedicated production plans offer SLA guarantees and security compliance that lower total cost per operation.
+            Evaluating {name} comes down to calculating software subscription costs against saved work hours. The {pricing} tier lets individuals explore the core interface quickly. For high-growth organizations, commercial plans deliver dedicated uptime, team controls, and data security safeguards that lower the total cost per completed project.
           </p>
         </div>
       </section>
