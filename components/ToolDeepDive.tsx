@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'groq': {
+    badge: 'LPU Silicon Inference & Deterministic Hardware Audit',
+    metric1: { label: 'Inference Throughput', val: '520 - 750 tokens/sec', desc: 'Hardware-level SRAM compiler streaming throughput on Llama 3 models.' },
+    metric2: { label: 'Time-to-First-Token', val: 'Sub-90ms P95', desc: 'Zero memory bus choking with instant conversational response turnaround.' },
+    metric3: { label: 'Processor Topology', val: 'GroqChip LPU Architecture', desc: 'Deterministic Tensor Streaming processor without dynamic branch overhead.' },
+    metric4: { label: 'Memory Bus Speed', val: '80 TB/s On-Die SRAM', desc: 'Eliminates traditional high-bandwidth memory (HBM) latency bottlenecks.' },
+    architecture: [
+      'Groq LPU Inference Engine (groq.com) is a custom hardware platform built specifically for ultra-fast artificial intelligence inference. While traditional GPU clusters suffer from memory bandwidth chokepoints, Groqs Language Processing Unit (LPU) uses on-die SRAM memory.',
+      'Traditional graphics cards transfer data back and forth across external High Bandwidth Memory (HBM) buses. Groq eliminates this external bus entirely by embedding fast static RAM directly next to execution units. This achieves an unprecedented internal memory bandwidth of over 80 terabytes per second.',
+      'The platform relies on a software-first deterministic compiler. Rather than managing unpredictable hardware execution queues at runtime, the compiler plans every matrix multiplication ahead of time. This guarantees that token streaming latency remains predictable and free of execution jitter under heavy user traffic.',
+      'Developers connect using an OpenAI-compatible API format. You can switch existing application endpoints to Groq in minutes by simply swapping your base URL and API key. It enables conversational voice bots, real-time code autocomplete, and instantaneous agent workflows to run without perceptible latency.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Low-Latency Applications',
+    workflows: [
+      'Full-Duplex Conversational Voice Agents: Stream tokens fast enough to match human conversational rhythm with sub-100 millisecond time-to-first-token turnaround.',
+      'High-Throughput RAG Search Pipelines: Retrieve and synthesize facts across long documents instantly with streaming rates exceeding 500 tokens per second.',
+      'Drop-In OpenAI API Replacement: Route production Python or TypeScript LLM pipelines to Groq endpoints by modifying just two lines of client configuration.',
+      'Interactive Code Completion: Power real-time editor autocomplete tools that display multi-line suggestions as quickly as a developer types.'
+    ],
+    strengths: [
+      'Fastest production inference speed in the industry, streaming up to 750 tokens per second.',
+      'Deterministic execution ensures consistent response times with zero latency spikes.',
+      'Standard OpenAI-compatible API allows instant migration with existing software packages.',
+      'On-die SRAM memory architecture completely eliminates external memory bus slowdowns.'
+    ],
+    limitations: [
+      'Engineered exclusively for inference execution; cannot be used for training or fine-tuning models.',
+      'Limited memory per single chip requires multi-chip clusters to host massive parameter models.',
+      'Supports popular open-weights models (such as Llama and Gemma) rather than proprietary closed weights.'
+    ]
+  },
   'deepseek-v3': {
     badge: 'Open-Weights MoE & Deep Reasoning Architecture Audit',
     metric1: { label: 'Active Parameters', val: '37B / 671B Total', desc: 'Sparse Mixture-of-Experts routing 37B active parameters per token.' },
@@ -302,26 +333,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Requires a paid monthly subscription with no permanent free tier available.',
       'Built specifically for Google Workspace and Microsoft 365 accounts (no custom IMAP support).',
       'Learning all the keyboard shortcuts takes a few days of deliberate practice.'
-    ]
-  },
-  'groq': {
-    badge: 'LPU Silicon Inference Teardown',
-    metric1: { label: 'Inference Speed', val: '520 - 750 tokens/sec', desc: 'Hardware-level SRAM compiler throughput.' },
-    metric2: { label: 'Time-to-First-Token', val: 'Sub-90ms (P95)', desc: 'Zero GPU memory bus bandwidth choking.' },
-    metric3: { label: 'Processor Topology', val: 'GroqChip LPU v1/v2', desc: 'Deterministic Tensor Streaming Architecture.' },
-    metric4: { label: 'Context Window', val: '128K on Llama-3.3-70B', desc: 'Compiled execution graph without HBM latency.' },
-    architecture: [
-      'Groq completely departs from standard Nvidia GPU architectures by replacing high-bandwidth memory (HBM) with ultra-fast on-die SRAM. The compiler statically schedules memory allocations at compile-time rather than dynamically managing execution queues.',
-      'This deterministic compute approach eliminates non-deterministic CUDA kernel overhead, making Groq the fastest production inference engine for interactive voice agents, real-time translation, and low-latency API pipelines.'
-    ],
-    strengths: [
-      'Unrivaled token streaming speeds exceeding 500+ tokens/second on Llama 3 models.',
-      'Deterministic latency with virtually zero jitter under concurrent enterprise load.',
-      'OpenAI-compatible API format allowing drop-in replacement in existing codebases.'
-    ],
-    limitations: [
-      'Limited on-chip memory per LPU requires clustering hundreds of chips for massive parameter models.',
-      'Focused strictly on inference execution; cannot be used for model fine-tuning or training.'
     ]
   },
   'autogpt': {

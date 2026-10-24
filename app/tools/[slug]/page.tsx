@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'deepseek-v3' || slug === 'deepseek-r1') {
+  if (slug === 'groq') {
+    pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
+  } else if (slug === 'deepseek-v3' || slug === 'deepseek-r1') {
     pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
   } else if (slug === 'perplexity') {
@@ -85,6 +88,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'groq': {
+    domain: 'groq.com',
+    url: 'https://groq.com',
+    cleanName: 'Groq LPU Inference Engine (groq.com)',
+    tagline: 'Ultra-fast language processing unit delivering deterministic real-time LLM inference.',
+    tags: ['LPU Silicon', 'SRAM Architecture', '750 Tokens/Sec', 'Sub-100ms Latency', 'OpenAI-Compatible API'],
+    paragraphs: [
+      'Groq LPU Inference Engine (groq.com) is the fastest artificial intelligence inference platform available today. It runs open-weights models like Llama 3 and Gemma at speeds exceeding 500 to 750 tokens per second.',
+      'Unlike standard GPUs that choke on external High Bandwidth Memory buses, Groqs Language Processing Unit (LPU) places fast SRAM memory directly on the chip. This architecture delivers an internal bandwidth of over 80 terabytes per second with virtually zero execution latency.',
+      'Developers migrate existing applications to Groq in minutes using standard OpenAI-compatible API endpoints. It delivers the sub-100 millisecond response times required for full-duplex conversational voice agents, live code autocomplete, and high-throughput enterprise pipelines.'
+    ],
+    features: [
+      'Record-breaking inference throughput streaming 520 to 750 tokens per second on Llama models',
+      'Ultra-fast on-die SRAM memory architecture delivering 80 TB/s internal memory bandwidth',
+      'Sub-90 millisecond time-to-first-token turnaround for instant conversational interactions',
+      'Deterministic compiler that schedules matrix computations ahead of runtime without latency jitter',
+      'Standard OpenAI-compatible REST API for drop-in integration into existing application codebases'
+    ],
+  },
   'deepseek': {
     domain: 'deepseek.com',
     url: 'https://www.deepseek.com',

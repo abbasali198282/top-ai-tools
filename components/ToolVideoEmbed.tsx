@@ -9,6 +9,13 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'groq': [
+      { id: 'gpe9kFhyu70', title: '1. LPU vs GPU vs TPU: Jonathan Ross from Groq Explains' },
+      { id: 'ygvVJNqtI-k', title: '2. Groq LPU Architecture & Fast Inference Principles' },
+      { id: 'ne-lrm0n0bg', title: '3. Superfast RAG Pipelines with Llama 3 and Groq' },
+      { id: 'PFQNFTiwKk0', title: '4. Groq API Setup & LangChain Integration Guide' },
+      { id: 'CUYgr4ao6ng', title: '5. Fastest LLM Inference with Groq Cloud API' },
+    ],
     'deepseek-v3': [
       { id: '7TR-FLWNVHY', title: '1. The ONLY Way to Run DeepSeek (Full Setup Guide)' },
       { id: '0PxbXnIlRno', title: '2. How to Try DeepSeek R1 & V3 (Hosted vs Local)' },
@@ -63,7 +70,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
     'huggingface': [{ id: 'qP9mbY3wuWk', title: 'What is Hugging Face?' }],
     'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
     'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
-    'groq': [{ id: 'y3lF9m8Q2wE', title: 'Groq LPU Architecture' }],
   };
 
   const videos = VIDEO_LIBRARY[slug];
