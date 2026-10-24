@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'cursor': {
+    badge: 'AI-Native IDE & Codebase Synthesis Audit',
+    metric1: { label: 'Autocomplete Latency', val: 'Sub-90ms Speculative', desc: 'Custom speculative decoding predicting multi-line edits as you type.' },
+    metric2: { label: 'Codebase Indexing', val: 'Full Local AST & Embeddings', desc: 'Indexes entire workspace repositories for instant semantic symbol search.' },
+    metric3: { label: 'Multi-File Synthesis', val: 'Cursor Composer (Ctrl+I)', desc: 'Generates and refactors code diffs across dozens of files simultaneously.' },
+    metric4: { label: 'IDE Foundation', val: 'VS Code Native Fork', desc: '100% compatibility with all VS Code extensions, themes, and keybindings.' },
+    architecture: [
+      'Cursor (cursor.com) is an AI-first code editor built as a native fork of Visual Studio Code. Rather than acting as a simple sidebar extension, it integrates machine learning directly into editor internals.',
+      'A key architectural advantage is local codebase indexing. Cursor computes abstract syntax trees (ASTs) and vector embeddings across your entire project. When you ask questions or trigger code changes, the editor references exact functions, classes, and types from your repository automatically.',
+      'For complex multi-file engineering, Cursor includes Composer (Ctrl+I or Cmd+I). You can describe an entire feature or architectural refactor in natural language. Composer plans the changes and writes clean in-line diffs across multiple files at the same time.',
+      'The custom Copilot++ autocomplete engine uses speculative decoding to predict your next multi-line edits. Cursor also includes strict Privacy Mode settings, ensuring proprietary enterprise source code is never stored on external servers or used for model training.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Engineering Tasks',
+    workflows: [
+      'Multi-File Feature Generation with Composer: Press Cmd+I to prompt complete feature implementations. Composer updates models, API routes, and frontend views together.',
+      'Context-Aware In-Line Code Generation: Highlight code and press Cmd+K to refactor functions, write unit tests, or fix type errors with side-by-side diff review.',
+      'Semantic Codebase Q&A: Use @codebase in chat to query unfamiliar libraries or complex workflows. Cursor pinpoints exact file paths and line numbers instantly.',
+      'Instant One-Click Migration from VS Code: Import your complete extension library, customized keybindings, and themes with a single click during initial setup.'
+    ],
+    strengths: [
+      'Native VS Code fork ensures complete compatibility with existing extensions and keybindings.',
+      'Composer enables rapid multi-file generation and refactoring across complex architectures.',
+      'Speculative autocomplete predicts multi-line code modifications with sub-90ms response times.',
+      'Privacy Mode guarantees that private enterprise code is never saved or used for AI training.'
+    ],
+    limitations: [
+      'Requires paid Pro subscription for unlimited fast requests on frontier reasoning models.',
+      'Massive monorepos can require initial indexing time before semantic search becomes active.',
+      'Heavily automated multi-file changes still require manual developer code review before merging.'
+    ]
+  },
   'elevenlabs': {
     badge: 'Neural Speech Synthesis & Voice Cloning Audit',
     metric1: { label: 'Streaming Latency', val: 'Sub-150ms Turnaround', desc: 'Real-time WebSocket conversational audio streaming for interactive agents.' },
@@ -88,6 +119,37 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     ]
   },
   'whisper': {
+    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
+    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
+    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
+    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
+    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
+    architecture: [
+      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
+      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
+      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
+      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
+    workflows: [
+      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
+      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
+      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
+      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
+    ],
+    strengths: [
+      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
+      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
+      'Native support for multilingual transcription across more than 90 global languages.',
+      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
+    ],
+    limitations: [
+      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
+      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
+      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
+    ]
+  },
+  'openai-whisper': {
     badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
     metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
     metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },

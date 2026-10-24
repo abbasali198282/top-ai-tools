@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'elevenlabs' || slug === 'eleven-labs') {
+  if (slug === 'cursor' || slug === 'cursor-ai') {
+    pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Cursor (cursor.com). Explore AI code editing, multi-file Composer, codebase indexing, speculative autocomplete, and VS Code migration.';
+  } else if (slug === 'elevenlabs' || slug === 'eleven-labs') {
     pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ElevenLabs (elevenlabs.io). Explore AI voice cloning, text-to-speech synthesis, multilingual dubbing, and real-time voice agent streaming.';
   } else if (slug === 'aider' || slug === 'aider-ai') {
@@ -97,6 +100,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'cursor': {
+    domain: 'cursor.com',
+    url: 'https://cursor.com',
+    cleanName: 'Cursor (cursor.com)',
+    tagline: 'AI-first code editor built for pair programming and multi-file software engineering.',
+    tags: ['AI Code Editor', 'Multi-File Composer', 'Codebase Indexing', 'Copilot++ Autocomplete', 'VS Code Native Fork'],
+    paragraphs: [
+      'Cursor (cursor.com) is an AI-first integrated development environment built as a native fork of VS Code. It pairs software developers with frontier language models directly inside their local workspace.',
+      'The editor builds a local semantic index using abstract syntax trees to understand your complete repository. With Composer (Cmd+I), developers generate, edit, and refactor multi-file diffs simultaneously using plain natural language.',
+      'Features like Copilot++ autocomplete predict multi-line edits as you type with sub-90ms latency. Strict Privacy Mode guarantees that proprietary company source code is never stored on external servers or used for model training.'
+    ],
+    features: [
+      'Native VS Code fork providing seamless compatibility with all extensions, themes, and keybindings',
+      'Cursor Composer (Cmd+I) for generating and refactoring multi-file code diffs simultaneously',
+      'Local codebase indexing using abstract syntax trees and vector embeddings for instant symbol search',
+      'Copilot++ speculative autocomplete that predicts multi-line edits with sub-90ms response times',
+      'Strict Privacy Mode ensuring your proprietary code is never stored on disk or trained upon'
+    ],
+  },
   'elevenlabs': {
     domain: 'elevenlabs.io',
     url: 'https://elevenlabs.io',
@@ -439,7 +461,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://www.synthesia.io',
+    url: 'https://synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],

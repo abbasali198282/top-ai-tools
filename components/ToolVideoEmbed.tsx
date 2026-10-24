@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'cursor': [
+      { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
+      { id: 'Tv8mLrLtyxo', title: '2. Cursor Full Course for Beginners' },
+      { id: 'eMyTGLq_NJQ', title: '3. Cursor Crash Course: Learn Cursor Fast' },
+      { id: 'zhFYKkNr3j8', title: '4. Cursor Tutorial for Beginners & Setup' },
+      { id: 'amk94YcrXxo', title: '5. How to Build an Entire App with Cursor' },
+    ],
+    'cursor-ai': [
+      { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
+      { id: 'Tv8mLrLtyxo', title: '2. Cursor Full Course for Beginners' },
+      { id: 'eMyTGLq_NJQ', title: '3. Cursor Crash Course: Learn Cursor Fast' },
+      { id: 'zhFYKkNr3j8', title: '4. Cursor Tutorial for Beginners & Setup' },
+      { id: 'amk94YcrXxo', title: '5. How to Build an Entire App with Cursor' },
+    ],
     'elevenlabs': [
       { id: 'AiRksVoiUAI', title: '1. How to Clone Your Voice with AI (Official ElevenLabs Tutorial)' },
       { id: 'z0sD2BvUfM0', title: '2. Complete Guide: Best Text to Speech AI Voices' },
