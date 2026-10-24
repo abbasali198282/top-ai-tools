@@ -1,9 +1,10 @@
 ﻿import React from 'react';
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
-  // Curated demo video IDs for flagship tools
+  // Verified, active official YouTube IDs
   const VIDEO_IDS: Record<string, string> = {
-    'superhuman-ai': 'k7C8yWJ5g04', // Superhuman AI walkthrough
+    'superhuman-ai': 'zUCweoMODiU', // Official Superhuman AI walkthrough
+    'superhuman': 'zUCweoMODiU',
     'chatgpt': '0x7e_2l_sD4',
     'claude-3-5-sonnet': '1L0bM4sJg38',
     'perplexity': 'd1b9j2vW3dM',
@@ -24,7 +25,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black">
         <iframe
           className="absolute inset-0 w-full h-full"
-          src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+          src={`https://www.youtube.com/embed/${videoId}`}
           title={`${toolName} Video Walkthrough`}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
