@@ -315,7 +315,7 @@ export default async function ToolDetailPage(props: any) {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
-          {/* LEFT COLUMN: Unified Brand Squircle Badge matching Top 50 Card */}
+          {/* LEFT COLUMN: Unified Brand Squircle Badge, Action CTA, and Sidebar Video */}
           <div className="lg:col-span-3 flex flex-col space-y-4 sticky top-6">
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-2.5 shadow-lg">
               <ToolBrandSquircle
@@ -343,9 +343,12 @@ export default async function ToolDetailPage(props: any) {
                 Find Alternatives →
               </Link>
             </div>
+
+            {/* Video Demo Embedded Right Below Sidebar Details */}
+            <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
           </div>
 
-          {/* MIDDLE COLUMN: Information + Editorial Deep Dive + Video Demo + Embed Badge */}
+          {/* MIDDLE COLUMN: Information + Editorial Deep Dive + Embed Badge */}
           <div className="lg:col-span-5 bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-7 shadow-lg space-y-6">
             <div className="flex flex-wrap items-center gap-2">
               <span className="px-3 py-1 rounded-md text-xs font-bold bg-[#fef3c7] text-[#92400e] border border-[#fde68a]">
@@ -391,9 +394,6 @@ export default async function ToolDetailPage(props: any) {
             <div className="pt-6 border-t border-slate-800">
               <ToolDeepDive tool={tool} />
             </div>
-
-            {/* Video Demo (Resolves Semrush Video Usage Factor) */}
-            <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
 
             {/* Embed Badge Widget to Drive Incoming Backlinks */}
             <div className="pt-6 border-t border-slate-800">
