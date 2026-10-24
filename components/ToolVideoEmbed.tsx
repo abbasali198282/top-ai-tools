@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'elevenlabs': [
+      { id: 'AiRksVoiUAI', title: '1. How to Clone Your Voice with AI (Official ElevenLabs Tutorial)' },
+      { id: 'z0sD2BvUfM0', title: '2. Complete Guide: Best Text to Speech AI Voices' },
+      { id: 'aMKeRfhZkuU', title: '3. Clone Your Voice for AI Voiceovers Fast' },
+      { id: '5i04KFo-UWE', title: '4. ElevenLabs Voice Cloning for Beginners' },
+      { id: 'jrlC3TDKJx4', title: '5. Voice Cloning in Under 10 Minutes Walkthrough' },
+    ],
+    'eleven-labs': [
+      { id: 'AiRksVoiUAI', title: '1. How to Clone Your Voice with AI (Official ElevenLabs Tutorial)' },
+      { id: 'z0sD2BvUfM0', title: '2. Complete Guide: Best Text to Speech AI Voices' },
+      { id: 'aMKeRfhZkuU', title: '3. Clone Your Voice for AI Voiceovers Fast' },
+      { id: '5i04KFo-UWE', title: '4. ElevenLabs Voice Cloning for Beginners' },
+      { id: 'jrlC3TDKJx4', title: '5. Voice Cloning in Under 10 Minutes Walkthrough' },
+    ],
     'aider': [
       { id: '_m6rpy0-Lrk', title: '1. Why You Should Use Aider for AI Coding' },
       { id: 'cTSvN0YLMgw', title: '2. I Let Aider AI Refactor My Entire App' },

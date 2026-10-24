@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'aider' || slug === 'aider-ai') {
+  if (slug === 'elevenlabs' || slug === 'eleven-labs') {
+    pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of ElevenLabs (elevenlabs.io). Explore AI voice cloning, text-to-speech synthesis, multilingual dubbing, and real-time voice agent streaming.';
+  } else if (slug === 'aider' || slug === 'aider-ai') {
     pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
   } else if (slug === 'whisper' || slug === 'openai-whisper') {
@@ -94,6 +97,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'elevenlabs': {
+    domain: 'elevenlabs.io',
+    url: 'https://elevenlabs.io',
+    cleanName: 'ElevenLabs (elevenlabs.io)',
+    tagline: 'World-leading generative voice AI for realistic speech synthesis and voice cloning.',
+    tags: ['AI Voice Cloning', 'Text to Speech Synthesis', 'Conversational Voice Agents', 'Multilingual Dubbing', 'Voice Design Library'],
+    paragraphs: [
+      'ElevenLabs (elevenlabs.io) is the premier generative voice artificial intelligence platform for audio creators, video editors, and game studios. It converts written text into lifelike speech with natural human pacing and emotion.',
+      'The platform analyzes paragraph context to apply authentic breath pauses, vocal inflection, and nuanced cadence. With Instant Voice Cloning and 32-language dubbing, creators localize podcasts and videos while preserving the original speakers distinctive vocal timbre.',
+      'Developers integrate the ElevenLabs WebSocket API to power conversational customer service bots and interactive game characters. Sub-150ms streaming response times ensure voice conversations feel smooth and natural.'
+    ],
+    features: [
+      'Lifelike text-to-speech synthesis capturing subtle human emotional inflection and cadence',
+      'Instant and professional AI voice cloning from short audio reference files',
+      'Multilingual video dubbing across 32 languages preserving original speaker timbre',
+      'Sub-150ms real-time WebSocket API endpoints for conversational voice agents',
+      'Extensive community voice library featuring thousands of customizable character voices'
+    ],
+  },
   'aider': {
     domain: 'aider.chat',
     url: 'https://aider.chat',
@@ -417,7 +439,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://synthesia.io',
+    url: 'https://www.synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
