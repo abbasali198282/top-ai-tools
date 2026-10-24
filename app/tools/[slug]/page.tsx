@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'huggingface') {
+  if (slug === 'v0' || slug === 'v0-by-vercel') {
+    pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Generate production React components with shadcn/ui, Tailwind CSS, live previews, and 1-click deployments.';
+  } else if (slug === 'huggingface') {
     pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open source models, safetensors storage, inference endpoints, and spaces demo hosting.';
   } else if (slug === 'superhuman-ai') {
@@ -64,6 +67,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'v0': {
+    domain: 'v0.dev',
+    url: 'https://v0.dev',
+    cleanName: 'v0 by Vercel (v0.dev)',
+    tagline: 'Generative UI system crafting production React components with Tailwind CSS.',
+    tags: ['Generative UI', 'React Components', 'shadcn/ui', 'Tailwind CSS', 'Next.js App'],
+    paragraphs: [
+      'v0 by Vercel (v0.dev) is an AI generative UI platform built for frontend developers and designers. It turns natural language prompts and Figma mockups into clean React components.',
+      'The system uses shadcn/ui primitives and Tailwind CSS utility classes to build accessible interfaces. Every prompt generates modular, readable code that you can copy directly into your project.',
+      'Developers test interfaces in an interactive in-browser compiler before deploying. With native Vercel integration, you can publish working fullstack web applications with one click.'
+    ],
+    features: [
+      'Instant React components styled cleanly with Tailwind CSS and shadcn/ui',
+      'Interactive in-browser preview compiler with live hot-reloading',
+      'Targeted fast edit mode to change specific sub-components with natural prompts',
+      'One-click deployment to Vercel hosting with automatic environment variable setup',
+      'Direct Figma to code import for converting wireframes into responsive interfaces'
+    ],
+  },
   'huggingface': {
     domain: 'huggingface.co',
     url: 'https://huggingface.co',
@@ -197,7 +219,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://synthesia.io',
+    url: 'https://www.synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],

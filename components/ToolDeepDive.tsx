@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'v0': {
+    badge: 'Generative UI & Frontend Synthesis Audit',
+    metric1: { label: 'Code Standard', val: 'React & Tailwind CSS', desc: 'Outputs modular, accessible JSX ready for production apps.' },
+    metric2: { label: 'Design System', val: 'shadcn/ui Primitives', desc: 'Clean Radix UI headless components with zero custom CSS lock-in.' },
+    metric3: { label: 'Render Latency', val: 'Sub-3s Live Preview', desc: 'Real-time in-browser compilation with instant visual hot reloading.' },
+    metric4: { label: 'Deployment Hook', val: '1-Click Vercel Deploy', desc: 'Direct git synchronization and serverless preview hosting.' },
+    architecture: [
+      'v0 by Vercel (v0.dev) is a generative UI platform built specifically for modern frontend engineers. Instead of producing static image mockups or messy HTML snippets, it outputs clean, copy-pasteable React components.',
+      'The underlying engine translates natural language prompts into structured JSX using Tailwind CSS and shadcn/ui primitives. It parses input designs, screenshots, and Figma mockups directly into functional code. A sandboxed browser runtime renders live visual previews in seconds so you can interact with buttons, forms, and dialogs before exporting.',
+      'For iterative editing, v0 features a targeted fast edit mode. Instead of regenerating entire files and wasting time, you can click on specific sub-components and prompt changes locally. You can tweak color palettes, toggle dark mode, swap font families, or add client-side state hooks with precision.',
+      'Deployment connects natively into the Vercel ecosystem. When you finish prototyping, you can copy the code via npx CLI commands or trigger a one-click deployment. It connects to Supabase databases, API routes, and environment variables seamlessly, making it viable for fullstack Next.js app prototypes.'
+    ],
+    workflowTitle: '3. Core Development Workflows & Prototyping Tasks',
+    workflows: [
+      'Figma to Code Generation: Paste Figma design frames or UI screenshots directly into v0. It inspects layouts and converts them into production-ready React components.',
+      'Rapid shadcn/ui Component Prototyping: Build complex dashboards, authentication modals, and data tables styled entirely with Tailwind CSS utility classes.',
+      'Interactive State & Theme Exploration: Test light and dark theme variants live in the browser. Add functional form validation and micro-animations on the fly.',
+      'One-Click Next.js Deployment: Export components directly into your local codebase using npx v0 add or push to live Vercel production hosting.'
+    ],
+    strengths: [
+      'Generates clean, modular React components built on shadcn/ui and Tailwind CSS.',
+      'Interactive in-browser preview compiler allows real-time UI testing and fast edits.',
+      'Native integration with Next.js, Vercel hosting, and fullstack backend providers.',
+      'Drastically reduces frontend design and boilerplate coding time from hours to minutes.'
+    ],
+    limitations: [
+      'Monthly generation credits are consumed quickly when working on complex multi-file layouts.',
+      'Complex backend business logic still requires manual developer configuration and testing.',
+      'Specialized CSS custom properties occasionally require manual stylesheet tuning.'
+    ]
+  },
   'huggingface': {
     badge: 'Open-Source AI Ecosystem & Model Hub Audit',
     metric1: { label: 'Model Volume', val: '1,000,000+ Weights', desc: 'Central open-source repository for public and private checkpoints.' },

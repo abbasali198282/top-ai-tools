@@ -3,6 +3,8 @@
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   // Verified official YouTube video IDs
   const VIDEO_IDS: Record<string, string> = {
+    'v0': 'cyFVtaLy-bA',               // Official Vercel: Build a fullstack app with v0
+    'v0-by-vercel': 'cyFVtaLy-bA',
     'huggingface': 'qP9mbY3wuWk',       // Official Hugging Face: Models, Datasets & Spaces
     'superhuman-ai': 'zUCweoMODiU',    // Official Superhuman AI walkthrough
     'superhuman': 'zUCweoMODiU',
