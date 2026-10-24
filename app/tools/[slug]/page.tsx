@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'midjourney') {
+  if (slug === 'claude-3-5-sonnet') {
+    pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
+  } else if (slug === 'midjourney') {
     pageTitle = 'Midjourney (midjourney.com) Review, Prompts & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Midjourney (midjourney.com). Explore photorealistic rendering, style reference flags, character consistency, and web canvas editing.';
   } else if (slug === 'v0' || slug === 'v0-by-vercel') {
@@ -70,6 +73,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'claude-3-5-sonnet': {
+    domain: 'claude.ai',
+    url: 'https://claude.ai',
+    cleanName: 'Claude 3.5 Sonnet (claude.ai)',
+    tagline: 'Frontier AI reasoning engine excelling at software engineering, coding, and deep analysis.',
+    tags: ['Claude Artifacts', 'Code Refactoring', '200K Context Window', 'Computer Use API', 'Frontier LLM'],
+    paragraphs: [
+      'Claude 3.5 Sonnet (claude.ai) is Anthropics flagship reasoning model engineered for developers, technical writers, and enterprises. It sets industry benchmarks for code generation and multi-step logic.',
+      'The platform introduces Claude Artifacts, a dedicated side-by-side workspace for previewing React components, diagrams, and live websites. With a 200K context window, it ingests entire codebases and legal documents without losing retrieval precision.',
+      'Teams deploy Claude through the web chat interface or cloud APIs on AWS Bedrock and Google Cloud Vertex AI. Its experimental Computer Use API enables autonomous desktop automation, mouse navigation, and automated software testing.'
+    ],
+    features: [
+      'Frontier coding accuracy with top-tier scores on HumanEval and real-world refactoring',
+      'Interactive Claude Artifacts workspace for live frontend previews and code iterations',
+      'Expansive 200,000 token context window for seamless analysis of massive codebases',
+      'Autonomous Computer Use API capability for operating system desktop automation',
+      'Enterprise API availability through AWS Bedrock, Google Cloud Vertex, and Anthropic'
+    ],
+  },
   'midjourney': {
     domain: 'midjourney.com',
     url: 'https://www.midjourney.com',
@@ -241,7 +263,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://synthesia.io',
+    url: 'https://www.synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
@@ -410,7 +432,7 @@ export default async function ToolDetailPage(props: any) {
               </Link>
             </div>
 
-            {/* Video Demo Embedded Directly Below Sidebar Details (5 Videos for Midjourney) */}
+            {/* Video Demo Embedded Directly Below Sidebar Details (Interactive 5-Video Switcher) */}
             <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
           </div>
 

@@ -8,8 +8,14 @@ interface VideoItem {
 }
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
-  // Support single videos or full multi-video playlists
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'claude-3-5-sonnet': [
+      { id: 'WSPChlfxJyA', title: '1. Full Claude Tutorial (Beginner to Advanced)' },
+      { id: '9YGg4JaVN4w', title: '2. Claude Artifacts Masterclass' },
+      { id: 'r2vYObllqJU', title: '3. Step-by-Step Claude AI Guide' },
+      { id: '1PRcdCu8n6M', title: '4. How to Use Artifacts for Code & UI' },
+      { id: 'kyB68hS-vco', title: '5. Complete Anthropic Claude Walkthrough' },
+    ],
     'midjourney': [
       { id: 'xoZG5WQbgMw', title: '1. Midjourney 2026 Beginner Guide' },
       { id: 'hZv1KGDHW7c', title: '2. Master Midjourney Full Course' },
@@ -23,7 +29,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
     'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
     'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
     'chatgpt': [{ id: '0x7e_2l_sD4', title: 'ChatGPT Omni Features' }],
-    'claude-3-5-sonnet': [{ id: '1L0bM4sJg38', title: 'Claude 3.5 Artifacts & Coding' }],
     'perplexity': [{ id: 'd1b9j2vW3dM', title: 'Perplexity AI Search Deep Dive' }],
     'groq': [{ id: 'y3lF9m8Q2wE', title: 'Groq LPU Architecture' }],
   };
@@ -49,7 +54,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       </div>
 
       <p className="text-[11px] text-slate-400 leading-snug">
-        Watch {toolName} in action to explore real-time features and creative workflows:
+        Watch {toolName} in action to explore real-time features and developer workflows:
       </p>
 
       {/* Responsive Video Frame */}
@@ -64,7 +69,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
         />
       </div>
 
-      {/* Multi-Video Selector (Shows for Midjourney's 5 Videos) */}
+      {/* Multi-Video Selector for 5 Videos */}
       {videos.length > 1 && (
         <div className="pt-2 border-t border-slate-800/60 space-y-1.5">
           <p className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">Select Tutorial:</p>

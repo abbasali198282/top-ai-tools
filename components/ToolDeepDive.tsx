@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'claude-3-5-sonnet': {
+    badge: 'Frontier Reasoning & Code Architecture Audit',
+    metric1: { label: 'Coding Benchmark', val: '93.7% HumanEval', desc: 'Pass@1 score on standardized multi-file software engineering tasks.' },
+    metric2: { label: 'Context Horizon', val: '200,000 Tokens', desc: 'Lossless needle-in-a-haystack retrieval across massive repositories.' },
+    metric3: { label: 'Workspace UI', val: 'Claude Artifacts', desc: 'Real-time rendering canvas for React components, SVG, and markdown.' },
+    metric4: { label: 'Agent Protocol', val: 'Computer Use API', desc: 'Direct operating system desktop automation and browser mouse control.' },
+    architecture: [
+      'Claude 3.5 Sonnet (claude.ai) is Anthropics premier frontier intelligence engine. It is engineered specifically for software development, technical analysis, and nuanced natural language tasks.',
+      'A key innovation is the interactive Claude Artifacts window. When Claude writes React code, SVG illustrations, or full HTML websites, it renders them in a side-by-side workspace. Developers can view, edit, and iterate on visual components without copying snippets into an external IDE.',
+      'The model features an expansive 200K context window. It analyzes complete codebases, technical manuals, and multi-year financial statements in a single prompt. Thanks to Constitutional AI alignment, Claude maintains high adherence to instructions without robotic refusal loops or excessive verbosity.',
+      'Developers integrate Sonnet through the Anthropic API, AWS Bedrock, and Google Cloud Vertex AI. With the experimental Computer Use API, Claude can autonomously navigate desktop operating systems, click UI buttons, fill out forms, and automate complex browser tasks.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Engineering Capabilities',
+    workflows: [
+      'Full-Stack Code Refactoring: Paste complete application folders into Claude. It identifies security vulnerabilities, refactors legacy code, and writes unit tests in seconds.',
+      'Prototyping with Claude Artifacts: Generate interactive web apps, dashboard widgets, and diagrams. Preview live interactive UI elements side-by-side inside your chat session.',
+      'Visual Reasoning & Architecture Audits: Upload system architecture diagrams, database schemas, or screenshots of UI bugs. Claude interprets visual layouts and pinpoints structural issues.',
+      'Autonomous Desktop Automation: Use the Computer Use API to let Claude control mouse clicks, keyboard strokes, and browser testing loops automatically.'
+    ],
+    strengths: [
+      'Industry-leading coding accuracy and multi-file code refactoring capabilities.',
+      'Claude Artifacts provides an instant visual sandbox for running React and HTML code.',
+      'Large 200K context window retains complex project details without hallucination.',
+      'Nuanced writing voice that avoids repetitive AI clichés and robotic phrasing.'
+    ],
+    limitations: [
+      'Strict message rate limits apply on free accounts during peak global traffic hours.',
+      'API token pricing per million output tokens is higher than open-weights alternatives.',
+      'Web interface requires an active internet connection with no offline local execution.'
+    ]
+  },
   'midjourney': {
     badge: 'Generative Visual Diffusion & Photorealism Audit',
     metric1: { label: 'Aesthetic Quality', val: 'V6 Photorealism', desc: 'Industry-standard texture, micro-detail, and cinematic lighting.' },
@@ -167,26 +198,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     limitations: [
       'Limited on-chip memory per LPU requires clustering hundreds of chips for massive parameter models.',
       'Focused strictly on inference execution; cannot be used for model fine-tuning or training.'
-    ]
-  },
-  'claude-3-5-sonnet': {
-    badge: 'Frontier Reasoning & Coding Audit',
-    metric1: { label: 'HumanEval / Coding', val: '93.7% Pass@1', desc: 'Frontier software architecture benchmark.' },
-    metric2: { label: 'Context Window', val: '200,000 Tokens', desc: 'Lossless needle-in-a-haystack retrieval.' },
-    metric3: { label: 'Time-to-First-Token', val: '310ms - 450ms', desc: 'Measured across AWS Bedrock and Anthropic API.' },
-    metric4: { label: 'Agentic Tooling', val: 'Computer Use API', desc: 'Direct OS-level mouse/keyboard automation.' },
-    architecture: [
-      'Claude 3.5 Sonnet represents Anthropics flagship multimodal intelligence engine. Engineered with advanced Constitutional AI alignment and automated synthetic data pipelines, Sonnet outperforms competing models in complex reasoning, software engineering, and subtle nuanced writing.',
-      'Its native visual reasoning parser seamlessly interprets complex architectural blueprints, UI wireframes, and financial tabular data, while its native Artifacts rendering layer accelerates frontend prototyping.'
-    ],
-    strengths: [
-      'Recognized industry benchmark for frontend coding, multi-file refactoring, and AST generation.',
-      'Exceptional tone calibration with low robotic verbosity compared to standard LLMs.',
-      '200K token window with virtually flawless semantic retention across long context.'
-    ],
-    limitations: [
-      'Tiered rate limits on the web interface during peak developer traffic hours.',
-      'Pricing per million output tokens is higher than open-weights alternative endpoints.'
     ]
   },
   'deepseek-v3': {
