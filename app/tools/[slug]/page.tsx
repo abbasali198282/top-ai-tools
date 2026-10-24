@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'claude-3-5-sonnet') {
+  if (slug === 'chatgpt') {
+    pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
+  } else if (slug === 'claude-3-5-sonnet') {
     pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
   } else if (slug === 'midjourney') {
@@ -73,6 +76,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'chatgpt': {
+    domain: 'chatgpt.com',
+    url: 'https://chatgpt.com',
+    cleanName: 'ChatGPT (GPT-4o) (chatgpt.com)',
+    tagline: 'Leading omni multimodal intelligence platform for text, voice, and visual analysis.',
+    tags: ['Omni Multimodal Intelligence', 'Advanced Voice Mode', 'ChatGPT Canvas', 'Custom GPTs', 'Code Interpreter'],
+    paragraphs: [
+      'ChatGPT (chatgpt.com), powered by OpenAI flagship GPT-4o model, is the most widely adopted conversational AI system globally. It processes text, spoken audio, and visual inputs across a unified neural network.',
+      'The platform features Advanced Voice Mode for real-time natural conversations with sub-300ms audio turnaround. With ChatGPT Canvas and the sandboxed Python Code Interpreter, users write articles, refactor code, and analyze large databases directly inside the browser.',
+      'Professionals and businesses build custom GPTs to automate workflows. Enterprise plans include SOC2 compliance, team collaboration workspaces, and administrative analytics.'
+    ],
+    features: [
+      'Omni multimodal intelligence supporting text, visual imagery, and real-time audio reasoning',
+      'Advanced Voice Mode offering human-like vocal inflection, tone changes, and live interruptions',
+      'Interactive ChatGPT Canvas workspace for side-by-side writing and software development',
+      'Built-in Python Code Interpreter for automated data science, statistical analysis, and graphing',
+      'Custom GPT marketplace with over three million specialized community assistants and tools'
+    ],
+  },
   'claude-3-5-sonnet': {
     domain: 'claude.ai',
     url: 'https://claude.ai',

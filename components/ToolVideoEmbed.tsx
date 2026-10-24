@@ -9,6 +9,13 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'chatgpt': [
+      { id: 'poM2n8fBcag', title: '1. ChatGPT 2026 Full Beginner Guide' },
+      { id: 'Zv6ez_v0Gk8', title: '2. Advanced Voice Mode Demo & Setup' },
+      { id: 'uB4mdwa7KXM', title: '3. Complete GPT-4o Deep Dive Tutorial' },
+      { id: 'RiRGzV47cbM', title: '4. GPT-4o Multimodal Walkthrough' },
+      { id: 'h159eK6Ho-c', title: '5. Advanced Productivity & Canvas Tricks' },
+    ],
     'claude-3-5-sonnet': [
       { id: 'WSPChlfxJyA', title: '1. Full Claude Tutorial (Beginner to Advanced)' },
       { id: '9YGg4JaVN4w', title: '2. Claude Artifacts Masterclass' },
@@ -28,7 +35,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
     'huggingface': [{ id: 'qP9mbY3wuWk', title: 'What is Hugging Face?' }],
     'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
     'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
-    'chatgpt': [{ id: '0x7e_2l_sD4', title: 'ChatGPT Omni Features' }],
     'perplexity': [{ id: 'd1b9j2vW3dM', title: 'Perplexity AI Search Deep Dive' }],
     'groq': [{ id: 'y3lF9m8Q2wE', title: 'Groq LPU Architecture' }],
   };
@@ -69,7 +75,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
         />
       </div>
 
-      {/* Multi-Video Selector for 5 Videos */}
+      {/* Multi-Video Selector */}
       {videos.length > 1 && (
         <div className="pt-2 border-t border-slate-800/60 space-y-1.5">
           <p className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">Select Tutorial:</p>

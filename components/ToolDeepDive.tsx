@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'chatgpt': {
+    badge: 'Omni Multimodal Transformer & Reasoning Audit',
+    metric1: { label: 'Audio Latency', val: '232ms Real-Time', desc: 'Average response turnaround during natural voice conversations.' },
+    metric2: { label: 'Context Window', val: '128,000 Tokens', desc: 'Sustained memory retention for books, manuals, and data tables.' },
+    metric3: { label: 'Execution Sandbox', val: 'Python Code Interpreter', desc: 'Isolated runtime for data science, mathematics, and plotting.' },
+    metric4: { label: 'Ecosystem Scale', val: 'Custom GPT Store', desc: 'Over three million tailored community agents and workflows.' },
+    architecture: [
+      'ChatGPT (chatgpt.com), powered by OpenAI flagship GPT-4o architecture, represents a major leap in omni multimodal intelligence. Unlike previous AI systems that passed voice inputs through separate speech-to-text models, GPT-4o processes audio, visual pixels, and text simultaneously across a single unified neural network.',
+      'This native multimodal design brings conversational latency down to an average of 232 milliseconds. In Advanced Voice Mode, conversations sound fluid and human. The model laughs, adjusts emotional inflections, and accepts live interruptions without stuttering or losing conversational context.',
+      'For complex analysis and writing, ChatGPT features a dedicated ChatGPT Canvas workspace. Users can highlight specific paragraphs, request targeted revisions, or adjust reading levels directly on screen. In software coding tasks, the built-in Code Interpreter executes real-time Python scripts, cleans messy datasets, and outputs production charts on demand.',
+      'Enterprises integrate ChatGPT via the official OpenAI API and dedicated workspace environments. With custom GPTs, teams can connect proprietary company knowledge bases, configure custom actions, and streamline internal operations with strict SOC2 enterprise data privacy guardrails.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Daily Use Cases',
+    workflows: [
+      'Natural Voice Brainstorming & Language Practice: Engage in full-duplex conversations using Advanced Voice Mode. Practice interview questions or learn foreign languages with instant vocal feedback.',
+      'Collaborative Writing with ChatGPT Canvas: Draft long essays, marketing proposals, and software specs in a dedicated side-by-side editing canvas.',
+      'Automated Data Analysis via Code Interpreter: Upload large Excel spreadsheets or CSV databases. Let ChatGPT run Python scripts to compute statistics and plot interactive charts.',
+      'Building Custom GPTs for Team Productivity: Package internal company documentation, prompt rules, and API triggers into reusable private team assistants.'
+    ],
+    strengths: [
+      'Unified omni multimodal transformer offers natural real-time voice and vision reasoning.',
+      'ChatGPT Canvas workspace makes iterating on long articles and code clean and intuitive.',
+      'Sandboxed Python Code Interpreter executes code, solves math, and analyzes files reliably.',
+      'Massive global user ecosystem with universal API tooling and software integrations.'
+    ],
+    limitations: [
+      'Advanced Voice Mode has weekly usage quotas that temporarily throttle during peak server load.',
+      'Underlying model weights are closed-source with limited visibility into internal safety filtering.',
+      'Complex mathematical reasoning can occasionally require manual verification with o1/o3 reasoning models.'
+    ]
+  },
   'claude-3-5-sonnet': {
     badge: 'Frontier Reasoning & Code Architecture Audit',
     metric1: { label: 'Coding Benchmark', val: '93.7% HumanEval', desc: 'Pass@1 score on standardized multi-file software engineering tasks.' },
@@ -258,26 +289,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     limitations: [
       'Pro search quotas are strictly throttled on free user accounts.',
       'Web-scraped data can occasionally reflect conflicting third-party news sources.'
-    ]
-  },
-  'chatgpt': {
-    badge: 'Frontier Omni-Model Intelligence Audit',
-    metric1: { label: 'Multimodal Latency', val: 'Sub-320ms Real-Time', desc: 'Native audio, vision, and text tokenization.' },
-    metric2: { label: 'Context Window', val: '128,000 Tokens', desc: 'High-density memory for books, manuals, and datasets.' },
-    metric3: { label: 'Execution Sandbox', val: 'Python REPL & Canvas', desc: 'In-browser code execution and data science analysis.' },
-    metric4: { label: 'Ecosystem Scale', val: '300M+ Active Users', desc: 'Industry-standard ecosystem with Custom GPT store.' },
-    architecture: [
-      'ChatGPT (powered by GPT-4o and OpenAI reasoning series) operates on a natively multimodal transformer architecture. Instead of piping audio through separate Whisper and TTS models, GPT-4o processes voice, vision, and text across a single unified neural network.',
-      'The platform features sandboxed Python execution for dynamic data science visualization, web search orchestration, and deep reasoning distillation via Reinforcement Learning.'
-    ],
-    strengths: [
-      'Benchmark-setting conversational fluency and natural language instruction-following.',
-      'Advanced Code Interpreter executes complex statistical analyses and charts on uploaded files.',
-      'Vast third-party ecosystem and universal developer SDK support.'
-    ],
-    limitations: [
-      'Closed-source weights offer zero insight into internal safety filtering and fine-tuning.',
-      'Peak traffic periods occasionally force fallback to lower compute profiles.'
     ]
   },
   'autogpt': {
