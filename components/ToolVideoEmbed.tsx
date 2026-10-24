@@ -9,19 +9,19 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
-    'windsurf': [
-      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
-      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
-      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
-      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
-      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
+    'firefly': [
+      { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
+      { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly (Commercial Safety Deep Dive)' },
+      { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging' },
+      { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly 2026 Beginner Guide & Tools' },
+      { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
     ],
-    'codeium': [
-      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
-      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
-      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
-      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
-      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
+    'adobe-firefly': [
+      { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
+      { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly (Commercial Safety Deep Dive)' },
+      { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging' },
+      { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly 2026 Beginner Guide & Tools' },
+      { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
     ],
     'cursor': [
       { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
@@ -36,6 +36,20 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'eMyTGLq_NJQ', title: '3. Cursor Crash Course: Learn Cursor Fast' },
       { id: 'zhFYKkNr3j8', title: '4. Cursor Tutorial for Beginners & Setup' },
       { id: 'amk94YcrXxo', title: '5. How to Build an Entire App with Cursor' },
+    ],
+    'windsurf': [
+      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
+      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
+      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
+      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
+      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
+    ],
+    'codeium': [
+      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
+      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
+      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
+      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
+      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
     ],
     'elevenlabs': [
       { id: 'AiRksVoiUAI', title: '1. How to Clone Your Voice with AI (Official ElevenLabs Tutorial)' },

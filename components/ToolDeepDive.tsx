@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'firefly': {
+    badge: 'Enterprise Generative Visual & Commercial IP Safety Audit',
+    metric1: { label: 'Commercial Safety', val: '100% Adobe Stock Data', desc: 'Trained exclusively on licensed Adobe Stock and public domain assets.' },
+    metric2: { label: 'Layer Non-Destructive', val: 'Native PSD Masking', desc: 'Outputs editable layer masks directly inside Photoshop and Illustrator.' },
+    metric3: { label: 'Vector Rendering', val: 'Native SVG Vector Paths', desc: 'Generates clean editable vector groups rather than flat raster pixels.' },
+    metric4: { label: 'Provenance Standard', val: 'Content Credentials (C2PA)', desc: 'Cryptographically binds attribution and generative metadata to every file.' },
+    architecture: [
+      'Adobe Firefly (firefly.adobe.com) is Adobes generative artificial intelligence engine built specifically for commercial design workflows. Unlike open-web scrapers that face copyright disputes, Firefly is trained exclusively on licensed Adobe Stock assets and expired copyright content.',
+      'This strict training standard allows Adobe to offer complete intellectual property indemnification to enterprise customers. Creative agencies, publishing houses, and global brands can deploy generated imagery, vector graphics, and advertising assets with zero copyright infringement liability.',
+      'Firefly integrates directly into Creative Cloud desktop tools. In Photoshop, Generative Fill lets designers paint over distractions, change outfits, or add props using non-destructive layer masks. Generative Expand stretches canvas backgrounds seamlessly, matching perspective, lighting, and camera depth-of-field automatically.',
+      'In Adobe Illustrator, Firefly generates editable vector paths, flat icons, and scalable patterns. Every asset embeds Content Credentials metadata based on Coalition for Content Provenance and Authenticity (C2PA) standards, ensuring complete transparency regarding AI generation history.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Commercial Creative Tasks',
+    workflows: [
+      'Photoshop Generative Fill & Object Replacement: Select unwanted items in a photograph and describe replacements. Firefly matches lighting, shadows, and textures seamlessly.',
+      'Canvas Generative Expand for Multi-Ratio Formats: Expand vertical photo shoots into widescreen website banners without cropping or distorting original subjects.',
+      'Text to Scalable Vector Graphics in Illustrator: Generate clean, fully grouped SVG vector art, icons, and repeat patterns ready for brand identity design.',
+      'AI Product Staging & Commercial Advertising: Place studio product cutouts onto photorealistic generated backgrounds for high-converting marketing campaigns.'
+    ],
+    strengths: [
+      'Commercially safe training pipeline backed by enterprise copyright indemnification.',
+      'Native integration with Photoshop, Illustrator, and Adobe Express layers and masks.',
+      'Outputs editable vector paths in SVG format rather than flat pixel bitmaps.',
+      'Content Credentials metadata ensures compliance with digital media attribution standards.'
+    ],
+    limitations: [
+      'Generation credits are consumed per render across Creative Cloud subscriber accounts.',
+      'Aesthetic style tends toward polished commercial stock photography rather than raw avant-garde art.',
+      'Requires an active Creative Cloud subscription for high-resolution bulk exports.'
+    ]
+  },
   'windsurf': {
     badge: 'Agentic AI IDE & Flow State Code Synthesis Audit',
     metric1: { label: 'Agent Engine', val: 'Cascade Flow Agent', desc: 'Collaborative AI agent executing terminal commands and multi-file code diffs.' },
@@ -150,37 +181,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     ]
   },
   'whisper': {
-    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
-    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
-    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
-    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
-    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
-    architecture: [
-      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
-      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
-      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
-      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
-    workflows: [
-      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
-      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
-      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
-      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
-    ],
-    strengths: [
-      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
-      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
-      'Native support for multilingual transcription across more than 90 global languages.',
-      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
-    ],
-    limitations: [
-      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
-      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
-      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
-    ]
-  },
-  'openai-whisper': {
     badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
     metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
     metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },

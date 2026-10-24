@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'windsurf' || slug === 'codeium') {
+  if (slug === 'firefly' || slug === 'adobe-firefly') {
+    pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
+  } else if (slug === 'windsurf' || slug === 'codeium') {
     pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
   } else if (slug === 'cursor' || slug === 'cursor-ai') {
@@ -103,6 +106,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'firefly': {
+    domain: 'adobe.com',
+    url: 'https://firefly.adobe.com',
+    cleanName: 'Adobe Firefly (firefly.adobe.com)',
+    tagline: 'Commercially safe generative AI visual engine integrated across Creative Cloud apps.',
+    tags: ['Commercially Safe Generative AI', 'Generative Fill', 'Generative Expand', 'Text to Vector', 'Content Credentials'],
+    paragraphs: [
+      'Adobe Firefly (firefly.adobe.com) is Adobes generative AI visual model family engineered for commercial safety. Unlike web-scraped generators, Firefly is trained exclusively on licensed Adobe Stock images and public domain assets.',
+      'The platform powers Generative Fill and Generative Expand directly within Adobe Photoshop and Illustrator. Designers generate, edit, and expand graphics on non-destructive layers that match original perspective, lighting, and texture.',
+      'Creative teams produce editable SVG vector artwork, text effects, and brand backdrops with full IP indemnification. Every generation cryptographically attaches Content Credentials metadata to guarantee transparent attribution.'
+    ],
+    features: [
+      'Commercially safe generative AI backed by full Adobe enterprise intellectual property indemnification',
+      'Seamless Generative Fill and Expand directly inside Adobe Photoshop on non-destructive layers',
+      'Text to Vector graphic synthesis outputting clean, fully editable SVG anchor paths in Illustrator',
+      'Cryptographic Content Credentials (C2PA) metadata embedded into every generated digital asset',
+      'AI product photography and backdrop staging tools built into the browser and Adobe Express'
+    ],
+  },
   'windsurf': {
     domain: 'codeium.com',
     url: 'https://codeium.com/windsurf',
