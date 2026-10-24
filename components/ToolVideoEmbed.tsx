@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'deepseek-v3': [
+      { id: '7TR-FLWNVHY', title: '1. The ONLY Way to Run DeepSeek (Full Setup Guide)' },
+      { id: '0PxbXnIlRno', title: '2. How to Try DeepSeek R1 & V3 (Hosted vs Local)' },
+      { id: 'iEQja9xS8pY', title: '3. DeepSeek R1 Local Install with Ollama' },
+      { id: 'GU0PuCsxoYk', title: '4. Run DeepSeek Locally in Minutes' },
+      { id: 'UV1WDNe4J5w', title: '5. DeepSeek Architecture & Honest Review' },
+    ],
+    'deepseek-r1': [
+      { id: '7TR-FLWNVHY', title: '1. The ONLY Way to Run DeepSeek (Full Setup Guide)' },
+      { id: '0PxbXnIlRno', title: '2. How to Try DeepSeek R1 & V3 (Hosted vs Local)' },
+      { id: 'iEQja9xS8pY', title: '3. DeepSeek R1 Local Install with Ollama' },
+      { id: 'GU0PuCsxoYk', title: '4. Run DeepSeek Locally in Minutes' },
+      { id: 'UV1WDNe4J5w', title: '5. DeepSeek Architecture & Honest Review' },
+    ],
     'perplexity': [
       { id: 'YoWdogtZRw8', title: '1. Learn 80% of Perplexity in Under 10 Minutes' },
       { id: 'hHfbBEuE6Rs', title: '2. Master 95% of Perplexity (Complete Guide)' },
@@ -18,7 +32,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
     ],
     'deepl': [
       { id: 'JVlSxtcMqPs', title: '1. Official DeepL Translator Walkthrough' },
-      { id: 'N5lY9bPU_iA', title: '2. DeepL Beginner Tutorial (Step-by-Step)' },
+      { id: 'N5lY9bPU_iA', title: '2. DeepL Beginner Tutorial (Step-By-Step)' },
       { id: 'bL_EjyBaUoc', title: '3. DeepL API Integration & Multilingual Workflows' },
       { id: '6g0N9G_F-sw', title: '4. Python & Automated Translation with DeepL' },
       { id: 'LPymoWlW4dc', title: '5. DeepL Translator Comprehensive Review' },
@@ -74,7 +88,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
       {/* Videos stacked in a clean vertical column */}
       <div className="flex flex-col space-y-4">
-        {videos.map((vid, idx) => (
+        {videos.map((vid) => (
           <div key={vid.id} className="space-y-1.5 bg-[#07090e] p-2.5 rounded-xl border border-slate-800/60">
             <p className="text-[11px] font-semibold text-slate-200 truncate">
               {vid.title}

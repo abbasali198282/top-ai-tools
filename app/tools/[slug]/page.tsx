@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'perplexity') {
+  if (slug === 'deepseek-v3' || slug === 'deepseek-r1') {
+    pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
+  } else if (slug === 'perplexity') {
     pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
   } else if (slug === 'deepl') {
@@ -82,6 +85,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'deepseek': {
+    domain: 'deepseek.com',
+    url: 'https://www.deepseek.com',
+    cleanName: 'DeepSeek V3 & R1 (deepseek.com)',
+    tagline: 'Frontier open-weights reasoning model with high-efficiency Mixture-of-Experts architecture.',
+    tags: ['Mixture-of-Experts (MoE)', 'Multi-Head Latent Attention', 'Deep Reasoning Tokens', 'Open Weights', 'Local Ollama Hosting'],
+    paragraphs: [
+      'DeepSeek V3 & R1 (deepseek.com) is an open-weights frontier artificial intelligence model built for developers, mathematicians, and researchers. It delivers closed-frontier performance at a small fraction of traditional inference compute costs.',
+      'The architecture utilizes a sparse Mixture-of-Experts (MoE) system where only 37 billion parameters activate per token out of 671 billion total. By incorporating Multi-Head Latent Attention (MLA), the model compresses memory-hungry Key-Value caches to sustain high token throughput.',
+      'With deep reasoning tokens trained through large-scale reinforcement learning, DeepSeek R1 excels at software coding, complex mathematics, and multi-step logic. Teams query the model via affordable cloud APIs or run distilled checkpoints locally on private workstations using Ollama.'
+    ],
+    features: [
+      'Sparse Mixture-of-Experts (MoE) routing 37B active parameters out of 671B total per token',
+      'Multi-Head Latent Attention (MLA) compressing Key-Value memory bandwidth by over 80%',
+      'Deep reasoning tokens trained via pure reinforcement learning without supervised training bias',
+      'Affordable REST API endpoints with full OpenAI-compatible software SDK integration',
+      'Permissive open weights for private sovereign hosting via Ollama, vLLM, and TensorRT-LLM'
+    ],
+  },
   'perplexity': {
     domain: 'perplexity.ai',
     url: 'https://perplexity.ai',
@@ -103,7 +125,7 @@ const BRAND_METADATA: Record<string, {
   },
   'deepl': {
     domain: 'deepl.com',
-    url: 'https://www.deepl.com',
+    url: 'https://deepl.com',
     cleanName: 'DeepL Translator (deepl.com)',
     tagline: 'World-leading neural machine translation with unmatched linguistic accuracy.',
     tags: ['Neural Machine Translation', 'Document Translation', 'Custom Glossaries', 'Formality Adjustment', 'DeepL API'],

@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'deepseek-v3': {
+    badge: 'Open-Weights MoE & Deep Reasoning Architecture Audit',
+    metric1: { label: 'Active Parameters', val: '37B / 671B Total', desc: 'Sparse Mixture-of-Experts routing 37B active parameters per token.' },
+    metric2: { label: 'Attention Mechanism', val: 'Multi-Head Latent (MLA)', desc: 'Compresses KV cache by 80% to lower server memory bandwidth costs.' },
+    metric3: { label: 'API Price Efficiency', val: '$0.14 / $0.28 per M', desc: 'Industry-disrupting cost efficiency compared to closed frontier APIs.' },
+    metric4: { label: 'Context Window', val: '128,000 Tokens', desc: 'Native context window trained using native FP8 mixed precision.' },
+    architecture: [
+      'DeepSeek V3 & R1 (deepseek.com) represent an open-weights breakthrough in machine learning efficiency. Rather than executing heavy dense models, DeepSeek uses a sparse Mixture-of-Experts (MoE) topology. Out of 671 billion total parameters, only 37 billion activate for any individual token.',
+      'A key architectural innovation is Multi-Head Latent Attention (MLA). Traditional transformer attention mechanisms store massive Key-Value (KV) caches that choke GPU memory bandwidth. MLA projects these vectors into a low-dimensional latent space, reducing memory overhead by more than fourfold.',
+      'The reasoning engine, DeepSeek R1, incorporates deep reasoning tokens using reinforcement learning. Trained without human-labeled supervised demonstration data, it develops self-verification and reflection loops autonomously. It reasons through complex mathematical formulas and logic puzzles step by step before outputting a final answer.',
+      'Developers can query DeepSeek through its low-cost REST API or self-host models locally via Ollama and vLLM. Open weights allow organizations to deploy distilled models on private local workstations without sharing proprietary data with external cloud vendors.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Local Deployment Tasks',
+    workflows: [
+      'Cost-Effective Enterprise API Automation: Run high-volume customer support and document extraction pipelines at a fraction of closed frontier model costs.',
+      'Local Workstation Self-Hosting via Ollama: Run quantized 1.5B, 7B, 14B, or 32B distilled checkpoints directly on personal Mac or Linux hardware with zero cloud latency.',
+      'Complex Mathematical & Algorithmic Problem Solving: Leverage deep reasoning tokens to verify code correctness, formal logic, and competitive programming problems.',
+      'Private Sovereign Enterprise Deployments: Host full unquantized weights inside private VPC clusters using vLLM and TensorRT-LLM with full data governance.'
+    ],
+    strengths: [
+      'Unmatched cost-to-performance ratio across commercial API endpoints and local runs.',
+      'Open weights available with MIT license permissions for private commercial deployment.',
+      'Multi-Head Latent Attention dramatically cuts memory bandwidth bottlenecks during serving.',
+      'Deep reasoning tokens excel at coding, competitive mathematics, and formal logic verification.'
+    ],
+    limitations: [
+      'Full 671B checkpoint requires multi-node GPU clusters (8x H100 or A100 GPUs) for unquantized serving.',
+      'Public web interface encounters sporadic traffic throttling during peak global demand.',
+      'Consumer hardware must run quantized distilled models rather than the full foundational weights.'
+    ]
+  },
   'perplexity': {
     badge: 'Neural Retrieval & Grounded Search Engine Audit',
     metric1: { label: 'Synthesis Latency', val: '1.2s - 2.1s P95', desc: 'Live multi-index scraping and factual RAG synthesis.' },
@@ -291,26 +322,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     limitations: [
       'Limited on-chip memory per LPU requires clustering hundreds of chips for massive parameter models.',
       'Focused strictly on inference execution; cannot be used for model fine-tuning or training.'
-    ]
-  },
-  'deepseek-v3': {
-    badge: 'Open-Weights MoE Architecture',
-    metric1: { label: 'Active Parameters', val: '37B / 671B Total', desc: 'Sparse Mixture-of-Experts routing topology.' },
-    metric2: { label: 'Attention Mechanism', val: 'Multi-Head Latent (MLA)', desc: 'Compresses KV cache overhead by 80%.' },
-    metric3: { label: 'API Pricing', val: '$0.14 / $0.28 per M', desc: 'Industry-disrupting price-to-performance ratio.' },
-    metric4: { label: 'Context Capacity', val: '128K Native Window', desc: 'Supports FP8 low-precision training and serving.' },
-    architecture: [
-      'DeepSeek V3 and R1 utilize an advanced Mixture-of-Experts (MoE) topology combined with Multi-Head Latent Attention (MLA). By projecting the Key-Value (KV) cache into a low-dimensional latent space, memory footprint during inference is reduced by over fourfold.',
-      'Trained using FP8 mixed precision across a massive cluster without reliance on proprietary foreign cloud compilers, it demonstrates parity with closed American frontier models while offering radical cost efficiency.'
-    ],
-    strengths: [
-      'Unprecedented price-to-performance ratio for commercial production deployments.',
-      'Deep mathematical, algorithmic, and competitive programming logic capabilities.',
-      'Open weights available for self-hosting on private sovereign infrastructure.'
-    ],
-    limitations: [
-      'High concurrency on public web endpoints can cause sporadic response throttling.',
-      'Self-hosting full 671B checkpoints requires multi-node GPU clusters (8x H100/A100 minimum).'
     ]
   },
   'autogpt': {
