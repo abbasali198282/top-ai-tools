@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'deepl': {
+    badge: 'Neural Machine Translation & Linguistic AI Audit',
+    metric1: { label: 'Translation Latency', val: '45ms - 80ms API', desc: 'Average turnaround across high-throughput neural translation pipelines.' },
+    metric2: { label: 'BLEU Accuracy Score', val: '46.8 BLEU Rating', desc: 'Superior idiomatic precision and natural phrasing over general LLMs.' },
+    metric3: { label: 'Layout Preservation', val: '100% Native Format', desc: 'Translates PDF, DOCX, and PPTX with zero design distortion.' },
+    metric4: { label: 'Glossary Compliance', val: 'Custom Rule Engine', desc: 'Enforces brand terms and technical jargon with zero deviations.' },
+    architecture: [
+      'DeepL Translator (deepl.com) is the premier linguistic artificial intelligence platform engineered for neural machine translation. While general conversational models often hallucinate subtle nuances, DeepL trains dedicated transformer networks exclusively on high-precision multilingual parallel corpora.',
+      'A core architectural advantage is its sub-100 millisecond response time. DeepL processes sentences as complete conceptual units rather than translating word by word. This allows the engine to capture regional idioms, cultural tone, and precise professional vocabulary with natural fluency.',
+      'For enterprise workflows, DeepL integrates custom glossary management and formality tone adjustment. Translators can define brand vocabulary, ensuring proprietary names and industry terms remain identical across global releases. Users can switch between formal and informal tone with one click to match their target audience.',
+      'Document translation preserves original typography, fonts, tables, and images across PDF, Word, and PowerPoint files. DeepL Pro operates under strict European GDPR standards. It guarantees that corporate text and uploaded documents are never retained or used to train public machine learning models.'
+    ],
+    workflowTitle: '3. Core Enterprise Translation Workflows',
+    workflows: [
+      'Full Document Translation with Zero Layout Loss: Upload complete Word, PDF, or PowerPoint presentations. DeepL translates the entire text while keeping images and formatting intact.',
+      'Enforcing Custom Brand Glossaries: Set company-specific translation rules for products, slogans, and technical jargon so messaging remains uniform worldwide.',
+      'Formality Tone Adjustment: Seamlessly toggle translations between formal address (for legal contracts and corporate emails) and informal tone (for social media).',
+      'Automated Website & App Localization: Connect the DeepL Pro API directly to your CMS, software repos, or customer support desk for real-time multilingual routing.'
+    ],
+    strengths: [
+      'Consistently beats Google Translate and standard LLMs in double-blind linguistic evaluations.',
+      'Keeps 100% of formatting, tables, and layout intact on PDF, DOCX, and PPTX files.',
+      'Custom glossaries guarantee corporate terminology and brand names are never altered.',
+      'Strict GDPR compliance ensures corporate translation data is never stored on disk.'
+    ],
+    limitations: [
+      'Supports approximately 33 primary languages, fewer than Google Translates 130+ options.',
+      'Dedicated strictly to translation and writing polish; lacks conversational chatbot features.',
+      'Full document volume and batch translation quotas require a DeepL Pro paid plan.'
+    ]
+  },
   'chatgpt': {
     badge: 'Omni Multimodal Transformer & Reasoning Audit',
     metric1: { label: 'Audio Latency', val: '232ms Real-Time', desc: 'Average response turnaround during natural voice conversations.' },
@@ -249,26 +280,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     limitations: [
       'High concurrency on public web endpoints can cause sporadic response throttling.',
       'Self-hosting full 671B checkpoints requires multi-node GPU clusters (8x H100/A100 minimum).'
-    ]
-  },
-  'deepl': {
-    badge: 'Neural Machine Translation Audit',
-    metric1: { label: 'Translation Latency', val: '45ms - 80ms', desc: 'Specialized NMT encoder-decoder pipeline.' },
-    metric2: { label: 'Translation Score', val: '46.8 BLEU Benchmark', desc: 'Superior idiomatic precision over general LLMs.' },
-    metric3: { label: 'Document Preservation', val: '100% Layout Retention', desc: 'Translates PDF, DOCX, and PPTX with zero design loss.' },
-    metric4: { label: 'Language Glossary', val: 'Custom Enterprise Rules', desc: 'Enforces domain-specific terminology rules.' },
-    architecture: [
-      'Unlike general-purpose conversational LLMs that hallucinate during text localization, DeepL is built upon proprietary convolutional and transformer-based Neural Machine Translation (NMT) architectures tuned exclusively for linguistic alignment.',
-      'DeepLs neural networks capture regional colloquialisms, professional terminology, and cultural nuance while preserving document DOM structures, fonts, formatting, and XML/JSON code tags.'
-    ],
-    strengths: [
-      'Consistently outperforms Google Translate and general LLMs on linguistic fluency.',
-      'Enterprise glossaries guarantee that brand names and technical terms never get mistranslated.',
-      'Strict GDPR and enterprise data privacy compliance with zero data training retention.'
-    ],
-    limitations: [
-      'Supports approximately 33 primary languages (fewer than Google Translates 130+).',
-      'Focused strictly on text and document translation; no conversational generation capabilities.'
     ]
   },
   'perplexity': {

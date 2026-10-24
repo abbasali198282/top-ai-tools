@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'chatgpt') {
+  if (slug === 'deepl') {
+    pageTitle = 'DeepL Translator (deepl.com) Review, Accuracy & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of DeepL Translator (deepl.com). Explore neural machine translation accuracy, document translation formatting, custom glossaries, and API speed.';
+  } else if (slug === 'chatgpt') {
     pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
   } else if (slug === 'claude-3-5-sonnet') {
@@ -76,6 +79,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'deepl': {
+    domain: 'deepl.com',
+    url: 'https://www.deepl.com',
+    cleanName: 'DeepL Translator (deepl.com)',
+    tagline: 'World-leading neural machine translation with unmatched linguistic accuracy.',
+    tags: ['Neural Machine Translation', 'Document Translation', 'Custom Glossaries', 'Formality Adjustment', 'DeepL API'],
+    paragraphs: [
+      'DeepL Translator (deepl.com) is the premier linguistic artificial intelligence platform for neural machine translation. It captures subtle linguistic nuances, regional idioms, and natural phrasing far better than legacy translators.',
+      'The platform preserves original formatting when translating complete Word documents, PDFs, and PowerPoint decks. With custom glossaries and formality tone controls, business teams maintain consistent corporate terminology and brand voice across all international markets.',
+      'Developers integrate the DeepL API directly into websites, software apps, and customer service ticketing workflows. DeepL Pro provides enterprise GDPR compliance and guarantees that confidential text is never stored on disk.'
+    ],
+    features: [
+      'High-precision neural machine translation with industry-leading BLEU accuracy scores',
+      'Full document translation preserving formatting, fonts, and layout on PDF, DOCX, and PPTX',
+      'Custom glossary rules to enforce brand names and technical jargon across all languages',
+      'Instant formality adjustment toggling between formal and casual speech on demand',
+      'Enterprise REST API with sub-100ms response times and GDPR data privacy standards'
+    ],
+  },
   'chatgpt': {
     domain: 'chatgpt.com',
     url: 'https://chatgpt.com',

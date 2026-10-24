@@ -9,6 +9,13 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'deepl': [
+      { id: 'JVlSxtcMqPs', title: '1. Official DeepL Translator Walkthrough' },
+      { id: 'N5lY9bPU_iA', title: '2. DeepL Beginner Tutorial (Step-by-Step)' },
+      { id: 'bL_EjyBaUoc', title: '3. DeepL API Integration & Multilingual Workflows' },
+      { id: '6g0N9G_F-sw', title: '4. Python & Automated Translation with DeepL' },
+      { id: 'LPymoWlW4dc', title: '5. DeepL Translator Comprehensive Review' },
+    ],
     'chatgpt': [
       { id: 'poM2n8fBcag', title: '1. ChatGPT 2026 Full Beginner Guide' },
       { id: 'Zv6ez_v0Gk8', title: '2. Advanced Voice Mode Demo & Setup' },
