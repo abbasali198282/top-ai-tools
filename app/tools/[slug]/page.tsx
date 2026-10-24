@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'whisper' || slug === 'openai-whisper') {
+  if (slug === 'aider' || slug === 'aider-ai') {
+    pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
+  } else if (slug === 'whisper' || slug === 'openai-whisper') {
     pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
   } else if (slug === 'groq') {
@@ -91,6 +94,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'aider': {
+    domain: 'aider.chat',
+    url: 'https://aider.chat',
+    cleanName: 'Aider AI (aider.chat)',
+    tagline: 'Terminal pair programming agent editing code directly in your local git repository.',
+    tags: ['Terminal Pair Programming', 'Git Integration', 'Repo Map', 'Multi-File Editing', 'AST Code Search'],
+    paragraphs: [
+      'Aider AI (aider.chat) is an open-source command line tool that pairs with you to write code in your local repository. It edits files directly on your disk rather than requiring you to copy code snippets manually.',
+      'The engine builds a specialized tree-sitter repo map to understand classes, method signatures, and project dependencies. It automatically creates git commits with clear semantic messages after each edit, allowing you to review or revert changes effortlessly.',
+      'Developers connect Aider to Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically tests your code, fixes compiler errors, and refactors complex multi-file features directly inside your terminal.'
+    ],
+    features: [
+      'Terminal pair programming that applies multi-file code diffs directly to your local workspace',
+      'Tree-sitter repo map providing deep codebase context while strictly conserving token usage',
+      'Automatic atomic git commits with descriptive messages created for every completed task',
+      'Automated test runner loops that inspect error logs and fix failing unit tests autonomously',
+      'Compatible with leading AI models including Claude 3.5 Sonnet, OpenAI o1, DeepSeek, and Ollama'
+    ],
+  },
   'whisper': {
     domain: 'openai.com',
     url: 'https://openai.com/research/whisper',

@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'aider': {
+    badge: 'Terminal Pair Programming & Git Automation Audit',
+    metric1: { label: 'SWE-bench Benchmark', val: 'Top 5 Tier Pass Rate', desc: 'Industry benchmark on resolving real-world GitHub issues autonomously.' },
+    metric2: { label: 'Repository Indexing', val: 'Tree-Sitter Repo Map', desc: 'Extracts classes, functions, and call graphs via AST parsing.' },
+    metric3: { label: 'Git Workflow Engine', val: 'Automatic Atomic Commits', desc: 'Commits multi-file code diffs with descriptive semantic messages.' },
+    metric4: { label: 'Model Interop', val: 'Claude 3.5 & OpenAI o1', desc: 'Supports leading proprietary APIs alongside local models via Ollama.' },
+    architecture: [
+      'Aider AI (aider.chat) is an open-source terminal pair programming tool designed to edit code in your local repository. Instead of copying and pasting code from web chat windows, Aider applies diffs directly to your files.',
+      'Under the hood, Aider uses tree-sitter to build a lightweight repo map. It maps classes, method signatures, and dependencies across your entire codebase without overloading model context windows. A PageRank algorithm identifies which files are most relevant to your current prompt.',
+      'Aider features native git integration. Every completed edit creates an automatic git commit with a clear, descriptive message. If a suggested edit introduces bugs, you can roll back instantly using git reset commands right from the chat prompt.',
+      'Developers connect Aider to frontier reasoning models like Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically runs local test suites, detects syntax errors, and refactors failing code in an autonomous self-correction loop.'
+    ],
+    workflowTitle: '3. Core Terminal Development Workflows',
+    workflows: [
+      'Multi-File Feature Development: Instruct Aider to implement new backend endpoints. It updates schema files, controllers, and routing tables simultaneously.',
+      'Automated Test-Driven Bug Fixing: Run your test suite directly inside the session. Aider reads error stack traces and edits code until all unit tests pass.',
+      'Git Rollback & Clean Branch History: Revert problematic changes in one step with automatic git rollback. Keep your version control history clean and structured.',
+      'Refactoring Legacy Codebases: Point Aider at legacy scripts to modernize function signatures, add TypeScript types, and generate documentation automatically.'
+    ],
+    strengths: [
+      'Edits local code files directly with zero manual copy-pasting from chat windows.',
+      'Repo map provides deep codebase awareness while strictly minimizing API token usage.',
+      'Automatic git commits make tracking changes and reverting mistakes effortless.',
+      'Works with all major LLM providers including Anthropic, OpenAI, DeepSeek, and local Ollama.'
+    ],
+    limitations: [
+      'Operates exclusively in the command line interface without a visual GUI editor.',
+      'Requires developers to manage their own API keys and third-party token expenses.',
+      'Massive enterprise monorepos require manual file scoping to prevent context bloat.'
+    ]
+  },
   'whisper': {
     badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
     metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },

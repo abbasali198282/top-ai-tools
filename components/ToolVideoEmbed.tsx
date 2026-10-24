@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'aider': [
+      { id: '_m6rpy0-Lrk', title: '1. Why You Should Use Aider for AI Coding' },
+      { id: 'cTSvN0YLMgw', title: '2. I Let Aider AI Refactor My Entire App' },
+      { id: '9A4Ybl-qibU', title: '3. Aider Git Integration, Context & Rollbacks' },
+      { id: 'Eoi29QlOowU', title: '4. Full-Stack App Generation with Aider' },
+      { id: 'KcqC5nKDrTk', title: '5. What is Aider? AI Pair Programming in Your Terminal' },
+    ],
+    'aider-ai': [
+      { id: '_m6rpy0-Lrk', title: '1. Why You Should Use Aider for AI Coding' },
+      { id: 'cTSvN0YLMgw', title: '2. I Let Aider AI Refactor My Entire App' },
+      { id: '9A4Ybl-qibU', title: '3. Aider Git Integration, Context & Rollbacks' },
+      { id: 'Eoi29QlOowU', title: '4. Full-Stack App Generation with Aider' },
+      { id: 'KcqC5nKDrTk', title: '5. What is Aider? AI Pair Programming in Your Terminal' },
+    ],
     'whisper': [
       { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Speech to Text' },
       { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Whisper Install Guide' },
