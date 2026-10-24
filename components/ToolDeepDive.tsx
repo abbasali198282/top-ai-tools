@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'windsurf': {
+    badge: 'Agentic AI IDE & Flow State Code Synthesis Audit',
+    metric1: { label: 'Agent Engine', val: 'Cascade Flow Agent', desc: 'Collaborative AI agent executing terminal commands and multi-file code diffs.' },
+    metric2: { label: 'Codebase Indexing', val: 'Real-Time Semantic Graph', desc: 'Continuous symbol indexing with zero lag on large enterprise repositories.' },
+    metric3: { label: 'Autocomplete Speed', val: 'Supercomplete Sub-70ms', desc: 'Proactive next-edit prediction anticipating cursor movements and refactors.' },
+    metric4: { label: 'Platform Stability', val: 'VS Code Native Parity', desc: 'Complete compatibility with Visual Studio Code extensions, themes, and configs.' },
+    architecture: [
+      'Windsurf by Codeium (codeium.com/windsurf) is the first agentic AI IDE engineered to keep developers in flow state. Rather than treating artificial intelligence as an isolated sidebar assistant, Windsurf merges developer intent and autonomous agent execution.',
+      'The core of Windsurf is the Cascade engine. Cascade acts as a collaborative pair programmer that can inspect files, run terminal commands, and apply code diffs across multiple files simultaneously. It sees what you are editing in real time and automatically gathers relevant context from your workspace.',
+      'For code completion, Windsurf features Supercomplete. Traditional autocompletes only predict the next few tokens at your current cursor position. Supercomplete predicts your entire next logical step, suggesting multi-line edits, function calls, and associated imports before you even type them.',
+      'Built upon Codeiums battle-tested enterprise infrastructure, Windsurf prioritizes data security. Enterprise tiers offer self-hosted deployment options, SOC2 Type II compliance, and strict guarantees that your private proprietary code is never used for model training.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Flow State Engineering Tasks',
+    workflows: [
+      'Autonomous Multi-File Feature Building with Cascade: Instruct Cascade to implement complete features. It creates new modules, updates configuration files, and executes build scripts automatically.',
+      'Proactive Terminal Execution & Error Recovery: Let Cascade run tests and package managers directly in your integrated terminal. It reads command outputs and fixes compiler errors without manual intervention.',
+      'Deep Codebase Q&A with Real-Time Context: Ask questions about complex legacy codebases. Cascade references exact symbol definitions, call hierarchies, and architectural patterns instantly.',
+      'Supercomplete Intelligent Multi-Line Autocomplete: Accept proactive code predictions that update multiple related lines and imports with a single press of the Tab key.'
+    ],
+    strengths: [
+      'Cascade collaborative agent seamlessly bridges conversational prompts with real terminal execution.',
+      'Supercomplete anticipates multi-line refactoring and next-step actions with sub-70ms speed.',
+      'Full VS Code ecosystem parity allows one-click migration of extensions, keybindings, and themes.',
+      'Enterprise-grade security guarantees that confidential enterprise source code is never stored or trained on.'
+    ],
+    limitations: [
+      'Advanced autonomous Cascade workflows require a paid Pro or Enterprise tier subscription.',
+      'Proactive terminal command execution requires developer oversight on production database migrations.',
+      'Deep codebase indexing requires an initial indexing pass when first opening very large monorepos.'
+    ]
+  },
   'cursor': {
     badge: 'AI-Native IDE & Codebase Synthesis Audit',
     metric1: { label: 'Autocomplete Latency', val: 'Sub-90ms Speculative', desc: 'Custom speculative decoding predicting multi-line edits as you type.' },
@@ -246,7 +277,7 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     badge: 'Neural Retrieval & Grounded Search Engine Audit',
     metric1: { label: 'Synthesis Latency', val: '1.2s - 2.1s P95', desc: 'Live multi-index scraping and factual RAG synthesis.' },
     metric2: { label: 'Citation Verifiability', val: '100% Inline Grounding', desc: 'Every factual statement anchored to active public URL citations.' },
-    metric3: { label: 'Reasoning Core', val: 'Sonar 70B & DeepSeek R1', desc: 'Dynamic model routing optimized for specific search intent.' },
+    metric3: { label: 'Reasoning Core', val: 'Sonar 70B & DeepSeek R1', desc: 'Dynamic model routing optimized for query intent.' },
     metric4: { label: 'Academic Indexing', val: 'PubMed & arXiv Modes', desc: 'Specialized deep research mode with peer-reviewed publication filters.' },
     architecture: [
       'Perplexity AI (perplexity.ai) operates as an autonomous conversational answer engine. While traditional search engines return ten blue links stuffed with affiliate ads, Perplexity reads live websites and synthesizes direct answers.',

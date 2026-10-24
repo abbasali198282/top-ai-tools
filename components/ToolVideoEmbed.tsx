@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'windsurf': [
+      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
+      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
+      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
+      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
+      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
+    ],
+    'codeium': [
+      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
+      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
+      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
+      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
+      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
+    ],
     'cursor': [
       { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
       { id: 'Tv8mLrLtyxo', title: '2. Cursor Full Course for Beginners' },

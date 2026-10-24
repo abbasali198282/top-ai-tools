@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'cursor' || slug === 'cursor-ai') {
+  if (slug === 'windsurf' || slug === 'codeium') {
+    pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
+  } else if (slug === 'cursor' || slug === 'cursor-ai') {
     pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Cursor (cursor.com). Explore AI code editing, multi-file Composer, codebase indexing, speculative autocomplete, and VS Code migration.';
   } else if (slug === 'elevenlabs' || slug === 'eleven-labs') {
@@ -100,6 +103,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'windsurf': {
+    domain: 'codeium.com',
+    url: 'https://codeium.com/windsurf',
+    cleanName: 'Windsurf by Codeium (codeium.com)',
+    tagline: 'The first agentic AI IDE keeping developers in flow state with Cascade.',
+    tags: ['AI Flow State IDE', 'Cascade Collaborative Agent', 'Supercomplete Autocomplete', 'Multi-File Code Synthesis', 'VS Code Extension Parity'],
+    paragraphs: [
+      'Windsurf by Codeium (codeium.com) is the premier agentic integrated development environment designed to keep software engineers in flow state. It integrates machine learning directly into editor workflows.',
+      'The platform is powered by Cascade, an autonomous pair programming agent that edits multiple files, runs terminal commands, and tracks workspace changes. With Supercomplete, it predicts full multi-line edits and code refactors before you type.',
+      'Developers enjoy complete parity with Visual Studio Code extensions, themes, and configurations. Enterprise plans feature SOC2 compliance and guarantee private proprietary source code is never stored on disk.'
+    ],
+    features: [
+      'Cascade collaborative AI agent executing terminal commands and multi-file code diffs autonomously',
+      'Supercomplete next-step autocomplete anticipating multi-line code changes with sub-70ms latency',
+      'Real-time semantic codebase indexing that tracks functions, classes, and call graphs with zero lag',
+      'Seamless Visual Studio Code extension compatibility allowing immediate one-click setup migration',
+      'Strict enterprise data privacy guarantees ensuring proprietary codebase code is never trained on'
+    ],
+  },
   'cursor': {
     domain: 'cursor.com',
     url: 'https://cursor.com',
@@ -292,7 +314,7 @@ const BRAND_METADATA: Record<string, {
   },
   'midjourney': {
     domain: 'midjourney.com',
-    url: 'https://www.midjourney.com',
+    url: 'https://midjourney.com',
     cleanName: 'Midjourney (midjourney.com)',
     tagline: 'Leading generative AI art engine producing photorealistic visuals and digital media.',
     tags: ['Photorealistic Rendering', 'Style Reference', 'Web Canvas Editor', 'Character Consistency', 'Generative Art'],
