@@ -1,0 +1,36 @@
+﻿import React from 'react';
+
+export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
+  // Curated demo video IDs for flagship tools
+  const VIDEO_IDS: Record<string, string> = {
+    'superhuman-ai': 'k7C8yWJ5g04', // Superhuman AI walkthrough
+    'chatgpt': '0x7e_2l_sD4',
+    'claude-3-5-sonnet': '1L0bM4sJg38',
+    'perplexity': 'd1b9j2vW3dM',
+    'groq': 'y3lF9m8Q2wE',
+  };
+
+  const videoId = VIDEO_IDS[slug];
+  if (!videoId) return null;
+
+  return (
+    <div className="mt-8 p-5 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-3">
+      <h3 className="text-sm font-bold text-white flex items-center gap-2">
+        <span>🎬</span> Official Product Demo &amp; Feature Walkthrough
+      </h3>
+      <p className="text-xs text-slate-400">
+        Watch {toolName} in action to see real-time performance and user interface workflows:
+      </p>
+      <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black">
+        <iframe
+          className="absolute inset-0 w-full h-full"
+          src={`https://www.youtube-nocookie.com/embed/${videoId}`}
+          title={`${toolName} Video Walkthrough`}
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowFullScreen
+          loading="lazy"
+        />
+      </div>
+    </div>
+  );
+}

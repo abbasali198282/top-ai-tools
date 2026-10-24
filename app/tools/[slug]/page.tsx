@@ -1,4 +1,5 @@
-﻿import ToolDeepDive from '@/components/ToolDeepDive';
+﻿import ToolVideoEmbed from '@/components/ToolVideoEmbed';
+import ToolDeepDive from '@/components/ToolDeepDive';
 import EmbedBadgeModal from '@/components/EmbedBadgeModal';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -29,15 +30,23 @@ export async function generateMetadata(props: any): Promise<Metadata> {
 
   if (!tool) return {};
 
+  const pageTitle = slug === 'superhuman-ai'
+    ? 'Superhuman AI (superhuman.ai) Review, Features & Benchmarks (2026) | Top AI Tools'
+    : (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
+
+  const pageDesc = slug === 'superhuman-ai'
+    ? 'Objective review of Superhuman AI (superhuman.ai). Explore split inbox workflows, instant reply drafting, auto labels, and speed benchmarks.'
+    : (tool.tagline || tool.description);
+
   return {
-    title: (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools',
-    description: tool.tagline || tool.description,
+    title: pageTitle,
+    description: pageDesc,
     alternates: {
       canonical: `/tools/${slug}`,
     },
     openGraph: {
-      title: (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026)',
-      description: tool.tagline || tool.description,
+      title: pageTitle,
+      description: pageDesc,
       url: `https://www.topai-tools.org/tools/${slug}`,
     },
   };
@@ -52,6 +61,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'superhuman': {
+    domain: 'superhuman.com',
+    url: 'https://superhuman.com',
+    cleanName: 'Superhuman AI (superhuman.ai)',
+    tagline: 'Blazing fast AI email client engineered to save 4+ hours each week.',
+    tags: ['Email Automation', 'Instant Reply', 'Split Inbox', 'Auto Labels', 'Productivity'],
+    paragraphs: [
+      'Superhuman AI (superhuman.ai) is an ultra-fast email client built for founders, executives, and high-volume teams. It helps professionals process their inboxes twice as fast.',
+      'The platform learns your personal writing cadence to generate context-aware instant reply drafts. With built-in split inbox organization and automated auto labels, high-priority threads stand out immediately.',
+      'Keyboard shortcuts, automated thread summarization, and team read statuses remove friction from daily communication across Gmail and Outlook.'
+    ],
+    features: [
+      'Context-aware instant reply generation matching your natural tone',
+      'Automated auto labels and split inbox triage for VIP threads',
+      'One-click instant thread summarization for long message chains',
+      'Voice dictation with automated grammar and punctuation formatting',
+      'Sub-100ms keyboard navigation with full offline capability'
+    ],
+  },
   'ideogram': {
     domain: 'ideogram.ai',
     url: 'https://ideogram.ai',
@@ -107,25 +135,6 @@ const BRAND_METADATA: Record<string, {
       'Non-destructive studio audio stems and multi-track rendering',
       'Real-time voice transformation API with sub-200ms latency',
       'Ethical voice verification and synthetic media watermarking'
-    ],
-  },
-  'superhuman': {
-    domain: 'superhuman.com',
-    url: 'https://superhuman.com',
-    cleanName: 'Superhuman AI',
-    tagline: 'Save 4+ hours each week with mail...',
-    tags: ['Email Automation', 'AI Writer', 'Productivity', 'Smart Inbox', 'Executive Assistant'],
-    paragraphs: [
-      'Superhuman AI is a blazing fast email productivity suite engineered to help founders, executives, and teams get through their inbox twice as fast.',
-      'By analyzing your personal writing cadence, Superhuman AI drafts complete emails from short prompts and generates instant thread summaries.',
-      'Integrated keyboard shortcuts, split inboxes, read statuses, and calendar scheduling transform email into an automated high-throughput workflow.'
-    ],
-    features: [
-      'Context-aware email auto-drafting matching your personal tone',
-      'One-click instantaneous thread summarization',
-      'Voice-to-email dictation with automated punctuation',
-      'Smart triage with automatic classification of VIP threads',
-      'End-to-end encryption across Gmail and Outlook enterprise suites'
     ],
   },
   'exa': {
@@ -336,7 +345,7 @@ export default async function ToolDetailPage(props: any) {
             </div>
           </div>
 
-          {/* MIDDLE COLUMN: Information + Editorial Deep Dive + Embed Badge */}
+          {/* MIDDLE COLUMN: Information + Editorial Deep Dive + Video Demo + Embed Badge */}
           <div className="lg:col-span-5 bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-7 shadow-lg space-y-6">
             <div className="flex flex-wrap items-center gap-2">
               <span className="px-3 py-1 rounded-md text-xs font-bold bg-[#fef3c7] text-[#92400e] border border-[#fde68a]">
@@ -382,6 +391,9 @@ export default async function ToolDetailPage(props: any) {
             <div className="pt-6 border-t border-slate-800">
               <ToolDeepDive tool={tool} />
             </div>
+
+            {/* Video Demo (Resolves Semrush Video Usage Factor) */}
+            <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
 
             {/* Embed Badge Widget to Drive Incoming Backlinks */}
             <div className="pt-6 border-t border-slate-800">

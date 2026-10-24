@@ -23,6 +23,27 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'superhuman-ai': {
+    badge: 'Executive Email Automation Audit',
+    metric1: { label: 'Time Saved', val: '4+ Hours / Week', desc: 'Average reduction in weekly email triage time.' },
+    metric2: { label: 'Drafting Latency', val: 'Sub-450ms', desc: 'Instant reply generation using contextual prompt models.' },
+    metric3: { label: 'Interface Speed', val: 'Sub-100ms Action Rule', desc: 'Every shortcut action renders within 100 milliseconds.' },
+    metric4: { label: 'Inbox Organization', val: 'Split Inbox & Auto Labels', desc: 'Separates VIP communications from promotional noise.' },
+    architecture: [
+      'Superhuman AI is engineered for speed. Traditional email web applications load slowly because they query remote servers for every click. Superhuman keeps a local copy of your recent email index directly on your machine.',
+      'Its AI drafting engine analyzes your previous replies to match your personal writing voice. When a message arrives, it offers instant reply options that capture your tone, phrasing, and greeting style.',
+      'The software categorizes emails using automated auto labels. By dividing your inbox into dedicated split inbox streams, you can answer important clients first and process newsletters later.'
+    ],
+    strengths: [
+      'Sub-100ms keyboard navigation allows you to clear emails in seconds without a mouse.',
+      'Instant reply drafts let you send thoughtful responses with just two clicks.',
+      'Split inbox keeps your workspace organized and free of distractions.'
+    ],
+    limitations: [
+      'Requires an active monthly subscription with no permanent free tier.',
+      'Optimized primarily for Google Workspace and Microsoft 365 enterprise accounts.'
+    ]
+  },
   'groq': {
     badge: 'LPU Silicon Inference Teardown',
     metric1: { label: 'Inference Speed', val: '520 - 750 tokens/sec', desc: 'Hardware-level SRAM compiler throughput.' },
