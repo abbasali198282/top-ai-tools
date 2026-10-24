@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'askcodi': {
+    badge: 'AI Developer Assistant & Code Synthesis Workspace Audit',
+    metric1: { label: 'Language Coverage', val: '50+ Languages & Frameworks', desc: 'Pre-trained syntax models supporting Python, JS, Go, Rust, and SQL.' },
+    metric2: { label: 'Workspace Tools', val: 'Codi Workbooks & Chat', desc: 'Interactive notebook-style coding scratchpad for testing and documentation.' },
+    metric3: { label: 'IDE Ecosystem', val: 'VS Code, JetBrains, Sublime', desc: 'Native plugins embedding AI code assistance directly in code editors.' },
+    metric4: { label: 'Testing Engine', val: 'Automated Unit Test Synthesizer', desc: 'Generates comprehensive test fixtures and edge-case mocks in seconds.' },
+    architecture: [
+      'AskCodi (askcodi.com) is an artificial intelligence coding assistant built to speed up software engineering workflows. It combines web-based interactive workspaces with native IDE plugins for VS Code, JetBrains, and Sublime Text.',
+      'A primary feature is Codi Workbooks. Rather than forcing developers to test snippets in temporary terminal windows, Workbooks provide an interactive notebook interface. Developers can generate code, write documentation, and test syntax step by step in one central dashboard.',
+      'The platform includes specialized tools for daily development hurdles. The Codi Chat interface answers architecture questions, the SQL generator translates natural questions into database queries, and the test generator outputs unit tests for frameworks like PyTest, Jest, and JUnit.',
+      'Designed with team collaboration in mind, AskCodi allows engineers to share prompts and workbooks across organizations. Strict privacy controls ensure that proprietary team source code is never used to train public foundational AI models.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Engineering Capabilities',
+    workflows: [
+      'Interactive Code Prototyping with Workbooks: Draft complete functions, backend logic, and API calls inside shareable interactive workbooks before committing code.',
+      'Automated Unit Test & Mock Generation: Highlight existing functions to automatically create unit tests that cover critical edge cases and failure scenarios.',
+      'Natural Language to SQL Query Synthesis: Ask plain-English questions about your database schema to receive optimized SQL queries ready for production databases.',
+      'Automated Code Explanation & Documentation: Generate comprehensive docstrings, README files, and markdown architecture guides from existing source files.'
+    ],
+    strengths: [
+      'Comprehensive language support across frontend frameworks, backend runtimes, and databases.',
+      'Codi Workbooks offer a clean, notebook-style scratchpad for planning and testing code.',
+      'Native extensions integrate cleanly with Visual Studio Code, IntelliJ, PyCharm, and Sublime.',
+      'Includes dedicated specialized modules for SQL queries, regex generation, and unit tests.'
+    ],
+    limitations: [
+      'Free plan has monthly credit limitations on advanced model generation requests.',
+      'Does not feature full autonomous terminal execution comparable to terminal-only CLI agents.',
+      'Large enterprise monorepos require manual context selection for best accuracy.'
+    ]
+  },
   'suno': {
     badge: 'Generative Audio Diffusion & AI Song Synthesis Audit',
     metric1: { label: 'Track Generation', val: 'Sub-30s / 2 Full Songs', desc: 'Dual-stream diffusion engine synthesizing complete multi-part musical arrangements.' },
@@ -212,6 +243,37 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     ]
   },
   'whisper': {
+    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
+    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
+    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
+    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
+    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
+    architecture: [
+      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
+      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
+      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
+      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
+    workflows: [
+      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
+      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
+      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
+      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
+    ],
+    strengths: [
+      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
+      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
+      'Native support for multilingual transcription across more than 90 global languages.',
+      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
+    ],
+    limitations: [
+      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
+      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
+      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
+    ]
+  },
+  'openai-whisper': {
     badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
     metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
     metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },

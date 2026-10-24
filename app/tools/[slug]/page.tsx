@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'suno' || slug === 'suno-ai') {
+  if (slug === 'askcodi') {
+    pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
+  } else if (slug === 'suno' || slug === 'suno-ai') {
     pageTitle = 'Suno (suno.com) Review, AI Music Generation & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Suno (suno.com). Explore generative AI music, text-to-song synthesis, vocal harmonization, stem separation, and commercial music licensing.';
   } else if (slug === 'firefly' || slug === 'adobe-firefly') {
@@ -109,6 +112,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'askcodi': {
+    domain: 'askcodi.com',
+    url: 'https://www.askcodi.com',
+    cleanName: 'AskCodi (askcodi.com)',
+    tagline: 'AI coding assistant and interactive workbook platform designed to accelerate development.',
+    tags: ['AI Coding Assistant', 'Codi Workbooks', 'Multi-Language Code Generator', 'Unit Test Generation', 'SQL Query Builder'],
+    paragraphs: [
+      'AskCodi (askcodi.com) is an AI-powered developer companion built to streamline code generation, testing, and documentation. It supports over 50 programming languages, frameworks, and database query syntaxes.',
+      'The platform features Codi Workbooks, an interactive notebook-style scratchpad for drafting and running functions before adding them to projects. It integrates with code editors like VS Code, JetBrains IDEs, and Sublime Text.',
+      'Developers leverage specialized tools for generating unit tests, writing regex patterns, crafting complex SQL queries, and producing clean docstrings. Enterprise features ensure private team code is protected and never retained for public model training.'
+    ],
+    features: [
+      'Multi-language code generation supporting over 50 programming languages, runtimes, and frameworks',
+      'Interactive Codi Workbooks providing a shareable scratchpad environment for prototyping code',
+      'Automated unit test synthesizer creating comprehensive test fixtures and edge-case mocks',
+      'Specialized SQL query generator translating natural language requirements into database queries',
+      'Native editor extensions for Visual Studio Code, IntelliJ, PyCharm, and Sublime Text'
+    ],
+  },
   'suno': {
     domain: 'suno.com',
     url: 'https://suno.com',
@@ -454,7 +476,7 @@ const BRAND_METADATA: Record<string, {
   'deepgram': {
     domain: 'deepgram.com',
     url: 'https://deepgram.com',
-    cleanName: 'Deepgram',
+    cleanName: 'DeepGram',
     tagline: 'Lightning fast speech-to-text API...',
     tags: ['Speech-to-Text', 'Nova-2 Model', 'Voice AI Agent', 'Real-Time Audio', 'Audio API'],
     paragraphs: [

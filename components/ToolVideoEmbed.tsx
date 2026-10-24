@@ -9,6 +9,13 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'askcodi': [
+      { id: 'GiWhYJhdyNo', title: '1. AskCodi 101: Complete Platform Walkthrough' },
+      { id: 'SS6NVh2YheM', title: '2. AskCodi Codespaces: AI-Powered Coding Environment' },
+      { id: 'U5youWySeNY', title: '3. AskCodi AI VS Code Extension Review & Demo' },
+      { id: 'Rw8ZVlvQgD8', title: '4. AI Code Generator & Multi-Language Assistance' },
+      { id: 'asm_DYtsLhw', title: '5. Writing & Testing Code with AskCodi AI' },
+    ],
     'suno': [
       { id: '72R1NjNaUnE', title: '1. Suno AI Tutorial: Complete Beginner Guide' },
       { id: 'QyIuRvQyK4k', title: '2. How to Make a Hit Song in Suno AI' },
