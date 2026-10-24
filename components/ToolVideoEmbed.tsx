@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'suno': [
+      { id: '72R1NjNaUnE', title: '1. Suno AI Tutorial: Complete Beginner Guide' },
+      { id: 'QyIuRvQyK4k', title: '2. How to Make a Hit Song in Suno AI' },
+      { id: 'j7ue2Hri688', title: '3. Suno Studio 2.0: Create AI Music (Beginner to Pro)' },
+      { id: 'BVR4rb5aDGE', title: '4. Free AI Music Generator Setup & Song Creation' },
+      { id: 'u-ZuCHAufqs', title: '5. Advanced Suno Prompting: Memorable & Emotional Songs' },
+    ],
+    'suno-ai': [
+      { id: '72R1NjNaUnE', title: '1. Suno AI Tutorial: Complete Beginner Guide' },
+      { id: 'QyIuRvQyK4k', title: '2. How to Make a Hit Song in Suno AI' },
+      { id: 'j7ue2Hri688', title: '3. Suno Studio 2.0: Create AI Music (Beginner to Pro)' },
+      { id: 'BVR4rb5aDGE', title: '4. Free AI Music Generator Setup & Song Creation' },
+      { id: 'u-ZuCHAufqs', title: '5. Advanced Suno Prompting: Memorable & Emotional Songs' },
+    ],
     'firefly': [
       { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
       { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly (Commercial Safety Deep Dive)' },

@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'firefly' || slug === 'adobe-firefly') {
+  if (slug === 'suno' || slug === 'suno-ai') {
+    pageTitle = 'Suno (suno.com) Review, AI Music Generation & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Suno (suno.com). Explore generative AI music, text-to-song synthesis, vocal harmonization, stem separation, and commercial music licensing.';
+  } else if (slug === 'firefly' || slug === 'adobe-firefly') {
     pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
   } else if (slug === 'windsurf' || slug === 'codeium') {
@@ -106,6 +109,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'suno': {
+    domain: 'suno.com',
+    url: 'https://suno.com',
+    cleanName: 'Suno (suno.com)',
+    tagline: 'Leading generative AI music studio creating radio-ready songs from text prompts.',
+    tags: ['Generative AI Music', 'Text to Song Synthesis', 'Stem Separation', 'Vocal Harmonization', 'Custom Lyrics & Metatags'],
+    paragraphs: [
+      'Suno (suno.com) is the premier generative audio intelligence platform for musical artists, content creators, and hobbyists. It turns simple text descriptions or original written lyrics into complete, broadcast-quality songs.',
+      'The engine uses a dual-stream diffusion transformer to model singing vocals and instrumental tracks simultaneously. By using structural metatags like [Verse], [Chorus], and [Bridge], creators control the exact pacing, tempo shifts, and musical transitions.',
+      'With built-in stem separation, audio producers isolate acapellas and instrumentals for external DAW mixing. Paid plans grant commercial monetization rights for releasing original AI-generated music across Spotify, YouTube, and commercial soundtracks.'
+    ],
+    features: [
+      'Dual-stream diffusion transformer generating vocals and full multi-instrument arrangements simultaneously',
+      'Flexible Custom Mode with metatag syntax ([Verse], [Chorus], [Bridge]) for exact song structure control',
+      'Built-in audio stem separation to isolate clean vocals and instrumental tracks for DAW production',
+      'Full commercial monetization rights included on paid Pro and Premier subscription tiers',
+      'Rapid song generation synthesizing two full-length musical arrangements in under 30 seconds'
+    ],
+  },
   'firefly': {
     domain: 'adobe.com',
     url: 'https://firefly.adobe.com',

@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'suno': {
+    badge: 'Generative Audio Diffusion & AI Song Synthesis Audit',
+    metric1: { label: 'Track Generation', val: 'Sub-30s / 2 Full Songs', desc: 'Dual-stream diffusion engine synthesizing complete multi-part musical arrangements.' },
+    metric2: { label: 'Audio Fidelity', val: '44.1kHz Stereo Broadcast', desc: 'High-definition instrumental mastering with humanlike vocal harmonization.' },
+    metric3: { label: 'Stem Separation', val: 'Vocals & Instrumental', desc: 'Isolates vocal tracks and individual instruments for professional DAW editing.' },
+    metric4: { label: 'Arrangement Control', val: 'Metatag Dynamic Syntax', desc: 'Follows verse, chorus, bridge, solo, and drop structural commands precisely.' },
+    architecture: [
+      'Suno (suno.com) is the premier generative artificial intelligence platform for text-to-song synthesis. It transforms short descriptive prompts or custom lyrics into radio-ready, multi-instrument songs in seconds.',
+      'Under the hood, Suno uses a dual-stream diffusion transformer architecture. One stream generates coherent vocal melodies, authentic vocal inflections, and phonetic pronunciation. The second stream arranges complementary acoustic or electronic instrumentation across drums, bass, keys, and guitars.',
+      'A key operational strength is its structural metatag syntax. Songwriters structure songs into distinct sections using bracketed tags like [Verse], [Chorus], [Bridge], and [Guitar Solo]. Suno respects these cues, building dynamic tension, crescendo transitions, and authentic musical endings.',
+      'For professional music producers, Suno includes built-in audio stem separation. Creators can separate clean acapella vocal lines from instrumental stems and import them into digital audio workstations (DAWs) like Ableton, Logic Pro, or FL Studio with commercial streaming rights.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Music Creation Tasks',
+    workflows: [
+      'Text-to-Full Song Creation: Type a genre, mood, or storyline to generate two complete two-minute musical variants with singing and full instrumentation.',
+      'Custom Lyric Writing with Metatags: Paste your own written verses and choruses with structural cues ([Verse], [Pre-Chorus], [Chorus]) for precise song pacing.',
+      'Audio Stem Separation for DAWs: Split finished songs into isolated vocal stems and backing tracks for custom mixing, mastering, and remixing.',
+      'Extending and Inpainting Songs: Add subsequent verses, bridge sections, or outro fades seamlessly to turn initial snippets into full five-minute tracks.'
+    ],
+    strengths: [
+      'Unmatched musicality and lyrical coherence spanning pop, rock, electronic, jazz, and hip hop.',
+      'Generates complete, radio-ready songs with vocals and instrumentation in under 30 seconds.',
+      'Built-in stem separation lets producers remix and edit tracks inside external audio DAWs.',
+      'Commercial ownership rights provided on paid subscription tiers for monetized streaming.'
+    ],
+    limitations: [
+      'Free plan grants non-commercial personal usage rights and consumes daily credit pools.',
+      'Vocal timbre can occasionally exhibit minor robotic artifacts on dense, fast-paced lyrical verses.',
+      'Precision MIDI export of individual note velocities is not natively supported.'
+    ]
+  },
   'firefly': {
     badge: 'Enterprise Generative Visual & Commercial IP Safety Audit',
     metric1: { label: 'Commercial Safety', val: '100% Adobe Stock Data', desc: 'Trained exclusively on licensed Adobe Stock and public domain assets.' },
