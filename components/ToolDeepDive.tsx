@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'perplexity': {
+    badge: 'Neural Retrieval & Grounded Search Engine Audit',
+    metric1: { label: 'Synthesis Latency', val: '1.2s - 2.1s P95', desc: 'Live multi-index scraping and factual RAG synthesis.' },
+    metric2: { label: 'Citation Verifiability', val: '100% Inline Grounding', desc: 'Every factual statement anchored to active public URL citations.' },
+    metric3: { label: 'Reasoning Core', val: 'Sonar 70B & DeepSeek R1', desc: 'Dynamic model routing optimized for specific search intent.' },
+    metric4: { label: 'Academic Indexing', val: 'PubMed & arXiv Modes', desc: 'Specialized deep research mode with peer-reviewed publication filters.' },
+    architecture: [
+      'Perplexity AI (perplexity.ai) operates as an autonomous conversational answer engine. While traditional search engines return ten blue links stuffed with affiliate ads, Perplexity reads live websites and synthesizes direct answers.',
+      'Under the hood, an orchestration layer breaks queries into parallel search paths. It strips commercial clutter and advertorial tracking scripts, extracting clean text into memory. A fine-tuned reasoning model reviews the extracted facts to draft a concise summary with verified inline source citations.',
+      'For complex multi-step analysis, Pro Search mode carries out iterative deep research. It generates clarifying follow-up queries, explores alternative viewpoints, and reconciles conflicting reports across multiple sources. Users can narrow their scope to academic publications, YouTube transcripts, GitHub code, or general news.',
+      'Developers connect to the index using the official Sonar API. This gives external applications access to grounded real-time web retrieval without building custom scraping pipelines or managing proxy pools.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Research Capabilities',
+    workflows: [
+      'Ad-Free Live Web Research: Ask open-ended questions on current events, market shifts, and software libraries to receive concise summaries with clickable source citations.',
+      'Multi-Step Agentic Pro Search: Run deep competitive benchmarks that autonomously search across dozens of industry whitepapers and technical specs.',
+      'Academic Literature Reviews: Filter search intent to arXiv and PubMed to extract verified mathematical formulas, medical findings, and peer-reviewed quotes.',
+      'API-Powered Fact Grounding via Sonar: Integrate the Sonar API into customer support and research agents to prevent AI hallucinations with verified live facts.'
+    ],
+    strengths: [
+      'Completely eliminates search engine optimization spam, cookie paywalls, and ad clutter.',
+      'Every factual claim includes clickable numbered citations for effortless fact-checking.',
+      'Pro Search conducts recursive multi-query research without requiring manual prompt engineering.',
+      'Sonar API provides dependable real-time grounded search for developers and AI agents.'
+    ],
+    limitations: [
+      'Pro Search usage quotas are strictly capped on free tier accounts during peak hours.',
+      'Occasionally synthesizes conflicting claims when conflicting third-party news reports exist.',
+      'Web-scraped paywalled content can sometimes be inaccessible if publishers block crawler IPs.'
+    ]
+  },
   'deepl': {
     badge: 'Neural Machine Translation & Linguistic AI Audit',
     metric1: { label: 'Translation Latency', val: '45ms - 80ms API', desc: 'Average turnaround across high-throughput neural translation pipelines.' },
@@ -280,26 +311,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
     limitations: [
       'High concurrency on public web endpoints can cause sporadic response throttling.',
       'Self-hosting full 671B checkpoints requires multi-node GPU clusters (8x H100/A100 minimum).'
-    ]
-  },
-  'perplexity': {
-    badge: 'Agentic Search & Factuality Audit',
-    metric1: { label: 'Search Synthesis Latency', val: '1.2s - 2.1s', desc: 'Live web scraping + neural RAG synthesis.' },
-    metric2: { label: 'Citation Verifiability', val: '100% Inline Grounding', desc: 'Every claim anchored to public web URL citations.' },
-    metric3: { label: 'Underlying Models', val: 'Sonar 70B & DeepSeek R1', desc: 'Multi-model routing optimized for query intent.' },
-    metric4: { label: 'Academic Index', val: 'PubMed, arXiv, Wolfram', desc: 'Deep academic search mode with peer-reviewed filters.' },
-    architecture: [
-      'Perplexity functions as an autonomous conversational answer engine. When a query is initiated, an orchestration layer parses search intent, fires parallel multi-query web scrapers, strips advertorial HTML noise, and feeds the factual context into a fine-tuned reasoning model.',
-      'The result is a direct synthesis rather than a ten-blue-links page, providing verifiable inline citations and dynamic follow-up prompts that enable continuous exploratory research.'
-    ],
-    strengths: [
-      'Eliminates SEO spam and affiliate ad clutter from search discovery.',
-      'Pro Search mode conducts multi-step agentic deep research autonomously.',
-      'Sonar API allows developers to incorporate real-time grounded search into applications.'
-    ],
-    limitations: [
-      'Pro search quotas are strictly throttled on free user accounts.',
-      'Web-scraped data can occasionally reflect conflicting third-party news sources.'
     ]
   },
   'autogpt': {

@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'deepl') {
+  if (slug === 'perplexity') {
+    pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
+  } else if (slug === 'deepl') {
     pageTitle = 'DeepL Translator (deepl.com) Review, Accuracy & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of DeepL Translator (deepl.com). Explore neural machine translation accuracy, document translation formatting, custom glossaries, and API speed.';
   } else if (slug === 'chatgpt') {
@@ -79,6 +82,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'perplexity': {
+    domain: 'perplexity.ai',
+    url: 'https://perplexity.ai',
+    cleanName: 'Perplexity AI (perplexity.ai)',
+    tagline: 'Conversational answer engine delivering real-time answers with verified citations.',
+    tags: ['Conversational Answer Engine', 'Pro Search Mode', 'Inline Citations', 'Sonar API', 'Academic Research'],
+    paragraphs: [
+      'Perplexity AI (perplexity.ai) is an autonomous conversational answer engine built for researchers, developers, and knowledge workers. It bypasses sponsored links to synthesize direct factual answers from live web sources.',
+      'The platform uses an advanced retrieval pipeline that parses user intent and queries authoritative web sources. Every claim includes clickable inline citations, making fact-checking transparent and reliable.',
+      'With Pro Search mode and specialized academic filters, users conduct deep multi-step research effortlessly. Developers also leverage the Sonar API to integrate real-time grounded search directly into autonomous agents.'
+    ],
+    features: [
+      'Conversational answer engine providing synthesized answers with 100% inline source citations',
+      'Autonomous Pro Search mode conducting multi-step research and query expansions automatically',
+      'Specialized search domain filters including Academic (PubMed & arXiv), YouTube, and GitHub',
+      'Grounded Sonar API endpoints for integrating live real-time web facts into developer applications',
+      'Interactive Collections for organizing research threads, PDF documents, and collaborative workspaces'
+    ],
+  },
   'deepl': {
     domain: 'deepl.com',
     url: 'https://www.deepl.com',
@@ -447,7 +469,7 @@ export default async function ToolDetailPage(props: any) {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
-          {/* LEFT COLUMN: Unified Brand Squircle Badge, Action CTA, and Sidebar Video Selector */}
+          {/* LEFT COLUMN: Unified Brand Squircle Badge, Action CTA, and Stacked Video Column */}
           <div className="lg:col-span-3 flex flex-col space-y-4 sticky top-6">
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-2.5 shadow-lg">
               <ToolBrandSquircle
@@ -476,7 +498,7 @@ export default async function ToolDetailPage(props: any) {
               </Link>
             </div>
 
-            {/* Video Demo Embedded Directly Below Sidebar Details (Interactive 5-Video Switcher) */}
+            {/* Video Demos Stacked in Vertical Column */}
             <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
           </div>
 

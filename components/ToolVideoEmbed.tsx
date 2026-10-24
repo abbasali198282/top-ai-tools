@@ -1,6 +1,6 @@
 ﻿'use client';
 
-import React, { useState } from 'react';
+import React from 'react';
 
 interface VideoItem {
   id: string;
@@ -9,6 +9,13 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'perplexity': [
+      { id: 'YoWdogtZRw8', title: '1. Learn 80% of Perplexity in Under 10 Minutes' },
+      { id: 'hHfbBEuE6Rs', title: '2. Master 95% of Perplexity (Complete Guide)' },
+      { id: 'edbKMwddwBU', title: '3. Perplexity AI: Beginner to Pro Masterclass' },
+      { id: 'tzsvWErdK50', title: '4. In-Depth Perplexity Research Tutorial' },
+      { id: 'VUo3PfoCLU8', title: '5. Fast Setup & Pro Search Features' },
+    ],
     'deepl': [
       { id: 'JVlSxtcMqPs', title: '1. Official DeepL Translator Walkthrough' },
       { id: 'N5lY9bPU_iA', title: '2. DeepL Beginner Tutorial (Step-by-Step)' },
@@ -42,22 +49,17 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
     'huggingface': [{ id: 'qP9mbY3wuWk', title: 'What is Hugging Face?' }],
     'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
     'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
-    'perplexity': [{ id: 'd1b9j2vW3dM', title: 'Perplexity AI Search Deep Dive' }],
     'groq': [{ id: 'y3lF9m8Q2wE', title: 'Groq LPU Architecture' }],
   };
 
   const videos = VIDEO_LIBRARY[slug];
-  const [activeVideoIndex, setActiveVideoIndex] = useState(0);
-
   if (!videos || videos.length === 0) return null;
 
-  const currentVideo = videos[activeVideoIndex] || videos[0];
-
   return (
-    <div className="mt-4 p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-3">
-      <div className="flex items-center justify-between">
+    <div className="mt-4 p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-4">
+      <div className="flex items-center justify-between border-b border-slate-800/60 pb-2">
         <h3 className="text-xs font-bold text-white flex items-center gap-1.5">
-          <span>🎬</span> Product Demos &amp; Tutorials
+          <span>🎬</span> Product Demos &amp; Video Guides
         </h3>
         {videos.length > 1 && (
           <span className="text-[10px] font-semibold text-cyan-400 bg-cyan-950/60 border border-cyan-800/60 px-2 py-0.5 rounded-full">
@@ -67,43 +69,29 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       </div>
 
       <p className="text-[11px] text-slate-400 leading-snug">
-        Watch {toolName} in action to explore real-time features and developer workflows:
+        Watch these curated walkthroughs to master {toolName} from beginner setup to advanced features:
       </p>
 
-      {/* Responsive Video Frame */}
-      <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black">
-        <iframe
-          className="absolute inset-0 w-full h-full"
-          src={`https://www.youtube.com/embed/${currentVideo.id}`}
-          title={currentVideo.title}
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-          allowFullScreen
-          loading="lazy"
-        />
-      </div>
-
-      {/* Multi-Video Selector */}
-      {videos.length > 1 && (
-        <div className="pt-2 border-t border-slate-800/60 space-y-1.5">
-          <p className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">Select Tutorial:</p>
-          <div className="flex flex-col gap-1 max-h-36 overflow-y-auto pr-1">
-            {videos.map((vid, idx) => (
-              <button
-                key={vid.id}
-                onClick={() => setActiveVideoIndex(idx)}
-                className={`text-left text-[11px] px-2.5 py-1.5 rounded-lg transition-colors flex items-center justify-between ${
-                  activeVideoIndex === idx
-                    ? 'bg-cyan-500/20 text-cyan-300 font-bold border border-cyan-500/30'
-                    : 'bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800/60'
-                }`}
-              >
-                <span className="truncate">{vid.title}</span>
-                {activeVideoIndex === idx && <span className="text-[10px] text-cyan-400">Playing</span>}
-              </button>
-            ))}
+      {/* Videos stacked in a clean vertical column */}
+      <div className="flex flex-col space-y-4">
+        {videos.map((vid, idx) => (
+          <div key={vid.id} className="space-y-1.5 bg-[#07090e] p-2.5 rounded-xl border border-slate-800/60">
+            <p className="text-[11px] font-semibold text-slate-200 truncate">
+              {vid.title}
+            </p>
+            <div className="relative w-full aspect-video rounded-lg overflow-hidden border border-slate-800 bg-black">
+              <iframe
+                className="absolute inset-0 w-full h-full"
+                src={`https://www.youtube.com/embed/${vid.id}`}
+                title={vid.title}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+                loading="lazy"
+              />
+            </div>
           </div>
-        </div>
-      )}
+        ))}
+      </div>
     </div>
   );
 }
