@@ -1,40 +1,91 @@
-﻿import React from 'react';
+﻿'use client';
+
+import React, { useState } from 'react';
+
+interface VideoItem {
+  id: string;
+  title: string;
+}
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
-  // Verified official YouTube video IDs
-  const VIDEO_IDS: Record<string, string> = {
-    'v0': 'cyFVtaLy-bA',               // Official Vercel: Build a fullstack app with v0
-    'v0-by-vercel': 'cyFVtaLy-bA',
-    'huggingface': 'qP9mbY3wuWk',       // Official Hugging Face: Models, Datasets & Spaces
-    'superhuman-ai': 'zUCweoMODiU',    // Official Superhuman AI walkthrough
-    'superhuman': 'zUCweoMODiU',
-    'chatgpt': '0x7e_2l_sD4',
-    'claude-3-5-sonnet': '1L0bM4sJg38',
-    'perplexity': 'd1b9j2vW3dM',
-    'groq': 'y3lF9m8Q2wE',
+  // Support single videos or full multi-video playlists
+  const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'midjourney': [
+      { id: 'xoZG5WQbgMw', title: '1. Midjourney 2026 Beginner Guide' },
+      { id: 'hZv1KGDHW7c', title: '2. Master Midjourney Full Course' },
+      { id: 'aodE4be2t-g', title: '3. Complete Web Editor Walkthrough' },
+      { id: 'E2XJgyWARW8', title: '4. ChatGPT + Midjourney Prompting' },
+      { id: '3IofQap_86k', title: '5. Book Illustration & Consistent Characters' },
+    ],
+    'v0': [{ id: 'cyFVtaLy-bA', title: 'Build Fullstack Apps with v0' }],
+    'v0-by-vercel': [{ id: 'cyFVtaLy-bA', title: 'Build Fullstack Apps with v0' }],
+    'huggingface': [{ id: 'qP9mbY3wuWk', title: 'What is Hugging Face?' }],
+    'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
+    'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
+    'chatgpt': [{ id: '0x7e_2l_sD4', title: 'ChatGPT Omni Features' }],
+    'claude-3-5-sonnet': [{ id: '1L0bM4sJg38', title: 'Claude 3.5 Artifacts & Coding' }],
+    'perplexity': [{ id: 'd1b9j2vW3dM', title: 'Perplexity AI Search Deep Dive' }],
+    'groq': [{ id: 'y3lF9m8Q2wE', title: 'Groq LPU Architecture' }],
   };
 
-  const videoId = VIDEO_IDS[slug];
-  if (!videoId) return null;
+  const videos = VIDEO_LIBRARY[slug];
+  const [activeVideoIndex, setActiveVideoIndex] = useState(0);
+
+  if (!videos || videos.length === 0) return null;
+
+  const currentVideo = videos[activeVideoIndex] || videos[0];
 
   return (
     <div className="mt-4 p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-3">
-      <h3 className="text-xs font-bold text-white flex items-center gap-1.5">
-        <span>🎬</span> Product Demo &amp; Walkthrough
-      </h3>
+      <div className="flex items-center justify-between">
+        <h3 className="text-xs font-bold text-white flex items-center gap-1.5">
+          <span>🎬</span> Product Demos &amp; Tutorials
+        </h3>
+        {videos.length > 1 && (
+          <span className="text-[10px] font-semibold text-cyan-400 bg-cyan-950/60 border border-cyan-800/60 px-2 py-0.5 rounded-full">
+            {videos.length} Videos
+          </span>
+        )}
+      </div>
+
       <p className="text-[11px] text-slate-400 leading-snug">
-        Watch {toolName} in action to explore real-time features and developer workflows:
+        Watch {toolName} in action to explore real-time features and creative workflows:
       </p>
+
+      {/* Responsive Video Frame */}
       <div className="relative w-full aspect-video rounded-xl overflow-hidden border border-slate-800 bg-black">
         <iframe
           className="absolute inset-0 w-full h-full"
-          src={`https://www.youtube.com/embed/${videoId}`}
-          title={`${toolName} Video Walkthrough`}
+          src={`https://www.youtube.com/embed/${currentVideo.id}`}
+          title={currentVideo.title}
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowFullScreen
           loading="lazy"
         />
       </div>
+
+      {/* Multi-Video Selector (Shows for Midjourney's 5 Videos) */}
+      {videos.length > 1 && (
+        <div className="pt-2 border-t border-slate-800/60 space-y-1.5">
+          <p className="text-[10px] uppercase font-bold text-slate-500 tracking-wider">Select Tutorial:</p>
+          <div className="flex flex-col gap-1 max-h-36 overflow-y-auto pr-1">
+            {videos.map((vid, idx) => (
+              <button
+                key={vid.id}
+                onClick={() => setActiveVideoIndex(idx)}
+                className={`text-left text-[11px] px-2.5 py-1.5 rounded-lg transition-colors flex items-center justify-between ${
+                  activeVideoIndex === idx
+                    ? 'bg-cyan-500/20 text-cyan-300 font-bold border border-cyan-500/30'
+                    : 'bg-slate-900/60 text-slate-400 hover:text-white hover:bg-slate-800/60'
+                }`}
+              >
+                <span className="truncate">{vid.title}</span>
+                {activeVideoIndex === idx && <span className="text-[10px] text-cyan-400">Playing</span>}
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

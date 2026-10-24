@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'v0' || slug === 'v0-by-vercel') {
+  if (slug === 'midjourney') {
+    pageTitle = 'Midjourney (midjourney.com) Review, Prompts & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Midjourney (midjourney.com). Explore photorealistic rendering, style reference flags, character consistency, and web canvas editing.';
+  } else if (slug === 'v0' || slug === 'v0-by-vercel') {
     pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Generate production React components with shadcn/ui, Tailwind CSS, live previews, and 1-click deployments.';
   } else if (slug === 'huggingface') {
@@ -67,6 +70,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'midjourney': {
+    domain: 'midjourney.com',
+    url: 'https://www.midjourney.com',
+    cleanName: 'Midjourney (midjourney.com)',
+    tagline: 'Leading generative AI art engine producing photorealistic visuals and digital media.',
+    tags: ['Photorealistic Rendering', 'Style Reference', 'Web Canvas Editor', 'Character Consistency', 'Generative Art'],
+    paragraphs: [
+      'Midjourney (midjourney.com) is the recognized industry standard for generative visual art and photorealistic image synthesis. It creates studio-quality visuals from short descriptive text prompts.',
+      'The platform features a modern web canvas editor alongside its classic Discord bot. Designers use style reference (--sref) and character reference (--cref) tags to maintain exact visual styles and consistent characters across varied scenes.',
+      'Creative teams leverage inpainting, outpainting, and custom aspect ratio controls to create marketing banners, book illustrations, concept art, and high-resolution commercial media.'
+    ],
+    features: [
+      'State-of-the-art photorealistic rendering with cinematic lighting and realistic textures',
+      'Intuitive web canvas editor featuring visual aspect ratio sliders and private image galleries',
+      'Advanced style reference (--sref) parameters for repeatable brand aesthetic matching',
+      'Character consistency (--cref) controls for multi-scene narrative storyboarding',
+      'Precise inpainting and pan expansion for selective regional image editing'
+    ],
+  },
   'v0': {
     domain: 'v0.dev',
     url: 'https://v0.dev',
@@ -219,7 +241,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://www.synthesia.io',
+    url: 'https://synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
@@ -359,7 +381,7 @@ export default async function ToolDetailPage(props: any) {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
           
-          {/* LEFT COLUMN: Unified Brand Squircle Badge, Action CTA, and Sidebar Video */}
+          {/* LEFT COLUMN: Unified Brand Squircle Badge, Action CTA, and Sidebar Video Selector */}
           <div className="lg:col-span-3 flex flex-col space-y-4 sticky top-6">
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-2.5 shadow-lg">
               <ToolBrandSquircle
@@ -388,7 +410,7 @@ export default async function ToolDetailPage(props: any) {
               </Link>
             </div>
 
-            {/* Video Demo Embedded Directly Below Sidebar Details */}
+            {/* Video Demo Embedded Directly Below Sidebar Details (5 Videos for Midjourney) */}
             <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
           </div>
 

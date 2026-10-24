@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'midjourney': {
+    badge: 'Generative Visual Diffusion & Photorealism Audit',
+    metric1: { label: 'Aesthetic Quality', val: 'V6 Photorealism', desc: 'Industry-standard texture, micro-detail, and cinematic lighting.' },
+    metric2: { label: 'Generation Time', val: '25s - 45s / 4 Grid', desc: 'GPU cluster rendering across standard fast compute hours.' },
+    metric3: { label: 'Style Consistency', val: '--sref & --cref', desc: 'Deterministic style and character preservation across generations.' },
+    metric4: { label: 'Canvas Tools', val: 'Vary & Inpainting', desc: 'Fine-grained regional repainting and canvas panning in web editor.' },
+    architecture: [
+      'Midjourney (midjourney.com) is the premier generative AI platform for digital art and photorealistic imagery. It uses proprietary latent diffusion models fine-tuned to capture cinematic lighting, subtle facial textures, and complex artistic aesthetics.',
+      'Unlike legacy versions that required using Discord commands, Midjourney now features an intuitive web canvas editor. Users can drag and drop style reference images, adjust aspect ratios with visual sliders, and organize generation archives in private personal galleries.',
+      'A key strength is its parameter system for visual consistency. Designers use style reference flags (--sref) to lock in specific artistic palettes across an entire campaign. With character reference flags (--cref), production teams maintain consistent characters across varied scenes, storyboards, and graphic novels.',
+      'The platform includes versatile regional editing tools. Designers can use inpainting to regenerate small flaws, pan the canvas outward to expand scenes, or upscale outputs for high-resolution print production with commercial usage rights.'
+    ],
+    workflowTitle: '3. Core Creative Workflows & Production Use Cases',
+    workflows: [
+      'Photorealistic Commercial Photography: Generate studio-lit product photos, editorial portraits, and architecture concepts without camera gear or studio rentals.',
+      'Brand Style Matching with --sref: Pass reference image codes to guarantee every generated banner, social post, and asset adheres strictly to your brand aesthetic.',
+      'Consistent Character Storyboarding: Use character reference tags (--cref) to produce graphic novels, comics, and video storyboard frames with matching character faces.',
+      'Web Canvas Inpainting & Pan Expansion: Select specific regions of an image to change props, swap outfits, or expand the camera frame horizontally and vertically.'
+    ],
+    strengths: [
+      'Recognized market benchmark for photorealistic skin textures, reflections, and cinematic lighting.',
+      'Web canvas editor eliminates Discord chat complexity with clean visual sliders.',
+      'Style reference (--sref) and character reference (--cref) allow repeatable, consistent results.',
+      'Generates commercial-grade visual assets suitable for print, advertising, and concept design.'
+    ],
+    limitations: [
+      'No free tier available; requires a paid monthly subscription for image generation.',
+      'Public image feed on standard plans; private generation requires the Pro or Mega plan.',
+      'Direct REST developer API is not publicly offered for programmatic automated integrations.'
+    ]
+  },
   'v0': {
     badge: 'Generative UI & Frontend Synthesis Audit',
     metric1: { label: 'Code Standard', val: 'React & Tailwind CSS', desc: 'Outputs modular, accessible JSX ready for production apps.' },
