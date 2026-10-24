@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'whisper': [
+      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Speech to Text' },
+      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Whisper Install Guide' },
+      { id: 'ABFqbY_rmEk', title: '3. How to Install & Use Whisper AI Voice to Text' },
+      { id: 'biGenzir6Lk', title: '4. Whisper Setup & Real-World Accuracy Tests' },
+      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper' },
+    ],
+    'openai-whisper': [
+      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Speech to Text' },
+      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Whisper Install Guide' },
+      { id: 'ABFqbY_rmEk', title: '3. How to Install & Use Whisper AI Voice to Text' },
+      { id: 'biGenzir6Lk', title: '4. Whisper Setup & Real-World Accuracy Tests' },
+      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper' },
+    ],
     'groq': [
       { id: 'gpe9kFhyu70', title: '1. LPU vs GPU vs TPU: Jonathan Ross from Groq Explains' },
       { id: 'ygvVJNqtI-k', title: '2. Groq LPU Architecture & Fast Inference Principles' },

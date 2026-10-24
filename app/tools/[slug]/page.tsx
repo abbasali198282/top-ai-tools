@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'groq') {
+  if (slug === 'whisper' || slug === 'openai-whisper') {
+    pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
+  } else if (slug === 'groq') {
     pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
   } else if (slug === 'deepseek-v3' || slug === 'deepseek-r1') {
@@ -88,6 +91,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'whisper': {
+    domain: 'openai.com',
+    url: 'https://openai.com/research/whisper',
+    cleanName: 'OpenAI Whisper (openai.com)',
+    tagline: 'Robust speech recognition and translation model trained on 680,000 hours of multilingual audio.',
+    tags: ['Automatic Speech Recognition (ASR)', 'Word-Level Timestamps', 'Multilingual Translation', 'Encoder-Decoder Transformer', 'Offline Python Setup'],
+    paragraphs: [
+      'OpenAI Whisper (openai.com) is the premier open-source speech-to-text recognition model. Trained on 680,000 hours of diverse audio, it delivers exceptional transcription accuracy across multiple languages and heavy background noise.',
+      'The architecture converts audio into log-Mel spectrograms before processing tokens through an encoder-decoder transformer. It outputs clean transcriptions, translates foreign speech to English, and generates millisecond-accurate word-level timestamps.',
+      'Developers deploy Whisper via OpenAI managed cloud APIs or run checkpoints locally using Python and faster-whisper. Running locally ensures complete audio privacy with zero compute subscription fees.'
+    ],
+    features: [
+      'Automatic Speech Recognition (ASR) trained on 680,000 hours of multilingual and multitask audio data',
+      'Word-level timestamps for precise subtitle synchronization, video captions, and audio search indexing',
+      'Direct multilingual speech translation to English in a single autoregressive decoding step',
+      'Flexible open-weights family ranging from Tiny (39M) to Large-v3 (1.5B parameters)',
+      'Full offline capability running on local GPUs and Apple Silicon with zero external API fees'
+    ],
+  },
   'groq': {
     domain: 'groq.com',
     url: 'https://groq.com',
@@ -109,7 +131,7 @@ const BRAND_METADATA: Record<string, {
   },
   'deepseek': {
     domain: 'deepseek.com',
-    url: 'https://www.deepseek.com',
+    url: 'https://deepseek.com',
     cleanName: 'DeepSeek V3 & R1 (deepseek.com)',
     tagline: 'Frontier open-weights reasoning model with high-efficiency Mixture-of-Experts architecture.',
     tags: ['Mixture-of-Experts (MoE)', 'Multi-Head Latent Attention', 'Deep Reasoning Tokens', 'Open Weights', 'Local Ollama Hosting'],
@@ -373,7 +395,7 @@ const BRAND_METADATA: Record<string, {
   },
   'synthesia': {
     domain: 'synthesia.io',
-    url: 'https://www.synthesia.io',
+    url: 'https://synthesia.io',
     cleanName: 'Synthesia',
     tagline: 'AI video & avatar platform for business...',
     tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
