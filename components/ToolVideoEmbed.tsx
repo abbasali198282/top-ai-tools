@@ -11,6 +11,34 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'claude-3-5-sonnet': [
+      { id: '0j42PyBV5fI', title: '1. Claude 3.5 Sonnet Tutorial: Tips & Complete Beginner Guide' },
+      { id: '1PRcdCu8n6M', title: '2. How to Use Claude Artifacts for Code, React & Diagrams' },
+      { id: '9YGg4JaVN4w', title: '3. Claude Artifacts Masterclass: What They Are & How to Use Them' },
+      { id: 'WSPChlfxJyA', title: '4. Full Claude Tutorial: Beginner to Advanced Masterclass' },
+      { id: 'eKbR-Pf-Nbc', title: '5. How to Use Claude Sonnet Artifacts (Workflow Guide)' },
+    ],
+    'claude': [
+      { id: '0j42PyBV5fI', title: '1. Claude 3.5 Sonnet Tutorial: Tips & Complete Beginner Guide' },
+      { id: '1PRcdCu8n6M', title: '2. How to Use Claude Artifacts for Code, React & Diagrams' },
+      { id: '9YGg4JaVN4w', title: '3. Claude Artifacts Masterclass: What They Are & How to Use Them' },
+      { id: 'WSPChlfxJyA', title: '4. Full Claude Tutorial: Beginner to Advanced Masterclass' },
+      { id: 'eKbR-Pf-Nbc', title: '5. How to Use Claude Sonnet Artifacts (Workflow Guide)' },
+    ],
+    'chatgpt': [
+      { id: 'poM2n8fBcag', title: '1. ChatGPT Tutorial for Beginners: Actually Get Work Done' },
+      { id: 'h159eK6Ho-c', title: '2. These Advanced ChatGPT Features Save Me Hours Every Week' },
+      { id: '7coWgqORu4Q', title: '3. ChatGPT 4o with Canvas: Interactive Writing & Coding Workspace' },
+      { id: 'ttUdFAiRl0Q', title: '4. Top Productivity Hacks & Hidden Features in ChatGPT' },
+      { id: 'JmVWz2PFVA0', title: '5. Automated Documents, Presentations & Workflows with ChatGPT' },
+    ],
+    'deepl': [
+      { id: 'yQ_Dhx3Rl14', title: '1. How to Use DeepL: Full Beginner Guide (Translate, Write & Voice)' },
+      { id: '6g0N9G_F-sw', title: '2. How to Use DeepL and Python for Automated Translation' },
+      { id: 'z4-JBb_BGGc', title: '3. Batch Document & Text Translation Using Free DeepL API' },
+      { id: 'yRy7p6eloBs', title: '4. Mass Document Translation Tool: Large-Scale DeepL Workflow' },
+      { id: 'WIkgaFE3C2M', title: '5. Translate Full Documents Seamlessly with DeepL Pro' },
+    ],
     'huggingface': [
       { id: '3kRB2TXewus', title: '1. What Is Hugging Face and How To Use It (Full Guide)' },
       { id: 'QEaBAZQCtwE', title: '2. Getting Started with Hugging Face: Transformers & Models' },
@@ -197,7 +225,13 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('huggingface') || currentSlug.includes('hugging-face')) {
+    if (currentSlug.includes('claude')) {
+      videos = VIDEO_LIBRARY['claude-3-5-sonnet'];
+    } else if (currentSlug.includes('chatgpt') || currentSlug.includes('gpt')) {
+      videos = VIDEO_LIBRARY['chatgpt'];
+    } else if (currentSlug.includes('deepl')) {
+      videos = VIDEO_LIBRARY['deepl'];
+    } else if (currentSlug.includes('huggingface') || currentSlug.includes('hugging-face')) {
       videos = VIDEO_LIBRARY['huggingface'];
     } else if (currentSlug.includes('v0')) {
       videos = VIDEO_LIBRARY['v0'];

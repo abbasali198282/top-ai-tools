@@ -25,97 +25,109 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
-  'huggingface': {
-    badge: 'Open-Source AI Ecosystem & Model Hub Audit',
-    metric1: { label: 'Model Volume', val: '1,000,000+ Weights', desc: 'Central open-source repository for public and private checkpoints.' },
-    metric2: { label: 'Serving Engine', val: 'TGI & vLLM Backend', desc: 'Continuous batching and PagedAttention inference endpoints.' },
-    metric3: { label: 'Security Format', val: 'Safetensors Zero-Copy', desc: 'Memory-mapped file structure preventing arbitrary code execution.' },
-    metric4: { label: 'Compute Runtime', val: 'Spaces & ZeroGPU', desc: 'Instant web applications powered by dynamic GPU kernel slicing.' },
+  'claude-3-5-sonnet': {
+    badge: 'Frontier Reasoning & Code Architecture Audit',
+    metric1: { label: 'Coding Benchmark', val: '93.7% HumanEval', desc: 'Pass@1 score on standardized multi-file software engineering tasks.' },
+    metric2: { label: 'Context Horizon', val: '200,000 Tokens', desc: 'Lossless needle-in-a-haystack retrieval across massive repositories.' },
+    metric3: { label: 'Workspace UI', val: 'Claude Artifacts', desc: 'Real-time rendering canvas for React components, SVG, and markdown.' },
+    metric4: { label: 'Agent Protocol', val: 'Computer Use API', desc: 'Direct operating system desktop automation and browser mouse control.' },
     architecture: [
-      'Hugging Face Hub (huggingface.co) serves as the primary ecosystem for open-source machine learning collaboration. Rather than keeping neural networks locked behind closed APIs, it lets researchers download, evaluate, and deploy models freely.',
-      'Under the hood, the platform combines Git LFS version control with the safetensors format. Legacy PyTorch pickle files had major security vulnerabilities that allowed arbitrary code execution. Safetensors replaces them with fast, memory-mapped binary headers, speeding up model downloads while ensuring total security.',
-      'For serving models, Hugging Face provides scalable Inference Endpoints. Developers deploy dedicated microservices across AWS, Google Cloud, and Azure with one click. The underlying Text Generation Inference (TGI) engine applies continuous batching and PagedAttention to maximize throughput under heavy traffic.',
-      'Developers build interactive web demos using Hugging Face Spaces. Using Gradio, Streamlit, or custom Docker images, teams share prototypes in seconds. ZeroGPU technology slices serverless Nvidia GPUs dynamically, allowing community apps to run without paying for idle compute.'
+      'Claude 3.5 Sonnet (claude.ai) is Anthropics flagship reasoning model engineered for developers, technical writers, and enterprises. It sets industry benchmarks for code generation and multi-step logic.',
+      'A key innovation is the interactive Claude Artifacts window. When Claude writes React code, SVG illustrations, or full HTML websites, it renders them in a side-by-side workspace. Developers can view, edit, and iterate on visual components without copying snippets into an external IDE.',
+      'The model features an expansive 200K context window. It analyzes complete codebases, technical manuals, and multi-year financial statements in a single prompt. Thanks to Constitutional AI alignment, Claude maintains high adherence to instructions without robotic refusal loops or excessive verbosity.',
+      'Developers integrate Sonnet through the Anthropic API, AWS Bedrock, and Google Cloud Vertex AI. With the experimental Computer Use API, Claude can autonomously navigate desktop operating systems, click UI buttons, fill out forms, and automate complex browser tasks.',
+      'Security and data privacy are core pillars of the Claude architecture. Anthropic enforces strict enterprise controls, ensuring customer API data is never used to train foundational AI models.'
     ],
-    workflowTitle: '3. Core Production Workflows & Engineering Use Cases',
+    workflowTitle: '3. Core Production Workflows & Engineering Capabilities',
     workflows: [
-      'Model Discovery & Local Pipeline Integration: Search through thousands of verified open-weights checkpoints and instantiate them locally using the Python transformers library.',
-      'Deploying Autoscaling Enterprise Inference Endpoints: Launch dedicated production APIs in minutes with built-in SOC2 compliance, custom routing, and token monitoring.',
-      'Interactive Web Demo Hosting with Spaces: Build and publish live generative web applications using Gradio or Streamlit to showcase prototypes to clients.',
-      'Dataset Management & Version-Controlled Training: Store and version large multimodal datasets for fine-tuning models with parameter-efficient techniques like LoRA.'
+      'Full-Stack Code Refactoring: Paste complete application folders into Claude. It identifies security vulnerabilities, refactors legacy code, and writes unit tests in seconds.',
+      'Prototyping with Claude Artifacts: Generate interactive web apps, dashboard widgets, and diagrams. Preview live interactive UI elements side-by-side inside your chat session.',
+      'Visual Reasoning & Architecture Audits: Upload system architecture diagrams, database schemas, or screenshots of UI bugs. Claude interprets visual layouts and pinpoints structural issues.',
+      'Autonomous Desktop Automation: Use the Computer Use API to let Claude control mouse clicks, keyboard strokes, and browser testing loops automatically.',
+      'Technical Documentation & RFC Synthesis: Convert messy whiteboards and verbal discussions into structured engineering design documents and API specifications.',
+      'Mathematical Modeling & Algorithmic Design: Solve competitive programming challenges and formal mathematical logic puzzles step by step with verified derivations.'
     ],
     strengths: [
-      'Global leader in open-source AI with millions of community checkpoints and datasets.',
-      'Safetensors storage ensures zero-copy memory mapping and protection from malicious code.',
-      'Serverless inference endpoints offer high-throughput serving with minimal DevOps effort.',
-      'Interactive spaces demo environment lets you share working prototypes instantly.'
+      'Industry-leading coding accuracy and multi-file code refactoring capabilities.',
+      'Claude Artifacts provides an instant visual sandbox for running React and HTML code.',
+      'Large 200K context window retains complex project details without hallucination.',
+      'Nuanced writing voice that avoids repetitive AI clichés and robotic phrasing.',
+      'Computer Use API enables automated desktop interaction and UI test verification.'
     ],
     limitations: [
-      'Requires machine learning engineering background to configure custom production containers.',
-      'Free community spaces go to sleep automatically after short periods of inactivity.',
-      'Dedicated GPU cloud clusters can become expensive under massive constant traffic.'
+      'Strict message rate limits apply on free accounts during peak global traffic hours.',
+      'API token pricing per million output tokens is higher than open-weights alternatives.',
+      'Web interface requires an active internet connection with no offline local execution.'
     ]
   },
-  'v0': {
-    badge: 'Generative UI & Frontend Synthesis Audit',
-    metric1: { label: 'Code Standard', val: 'React & Tailwind CSS', desc: 'Outputs modular, accessible JSX ready for production apps.' },
-    metric2: { label: 'Design System', val: 'shadcn/ui Primitives', desc: 'Clean Radix UI headless components with zero custom CSS lock-in.' },
-    metric3: { label: 'Render Latency', val: 'Sub-3s Live Preview', desc: 'Real-time in-browser compilation with instant visual hot reloading.' },
-    metric4: { label: 'Deployment Hook', val: '1-Click Vercel Deploy', desc: 'Direct git synchronization and serverless preview hosting.' },
+  'chatgpt': {
+    badge: 'Omni Multimodal Transformer & Reasoning Audit',
+    metric1: { label: 'Audio Latency', val: '232ms Real-Time', desc: 'Average response turnaround during natural voice conversations.' },
+    metric2: { label: 'Context Window', val: '128,000 Tokens', desc: 'Sustained memory retention for books, manuals, and data tables.' },
+    metric3: { label: 'Execution Sandbox', val: 'Python Code Interpreter', desc: 'Isolated runtime for data science, mathematics, and plotting.' },
+    metric4: { label: 'Ecosystem Scale', val: 'Custom GPT Store', desc: 'Over three million tailored community agents and workflows.' },
     architecture: [
-      'v0 by Vercel (v0.dev) is a generative UI platform built specifically for modern frontend engineers. Instead of producing static image mockups or messy HTML snippets, it outputs clean, copy-pasteable React components.',
-      'The underlying engine translates natural language prompts into structured JSX using Tailwind CSS and shadcn/ui primitives. It parses input designs, screenshots, and Figma mockups directly into functional code. A sandboxed browser runtime renders live visual previews in seconds so you can interact with buttons, forms, and dialogs before exporting.',
-      'For iterative editing, v0 features a targeted fast edit mode. Instead of regenerating entire files and wasting time, you can click on specific sub-components and prompt changes locally. You can tweak color palettes, toggle dark mode, swap font families, or add client-side state hooks with precision.',
-      'Deployment connects natively into the Vercel ecosystem. When you finish prototyping, you can copy the code via npx CLI commands or trigger a one-click deployment. It connects to Supabase databases, API routes, and environment variables seamlessly, making it viable for fullstack Next.js app prototypes.'
+      'ChatGPT (chatgpt.com), powered by OpenAI flagship GPT-4o architecture, represents a major leap in omni multimodal intelligence. Unlike previous AI systems that passed voice inputs through separate speech-to-text models, GPT-4o processes audio, visual pixels, and text simultaneously across a single unified neural network.',
+      'This native multimodal design brings conversational latency down to an average of 232 milliseconds. In Advanced Voice Mode, conversations sound fluid and human. The model laughs, adjusts emotional inflections, and accepts live interruptions without stuttering or losing conversational context.',
+      'For complex analysis and writing, ChatGPT features a dedicated ChatGPT Canvas workspace. Users can highlight specific paragraphs, request targeted revisions, or adjust reading levels directly on screen. In software coding tasks, the built-in Code Interpreter executes real-time Python scripts, cleans messy datasets, and outputs production charts on demand.',
+      'Enterprises integrate ChatGPT via the official OpenAI API and dedicated workspace environments. With custom GPTs, teams can connect proprietary company knowledge bases, configure custom actions, and streamline internal operations with strict SOC2 enterprise data privacy guardrails.',
+      'The platform pairs foundational frontier capabilities with high server availability. OpenAI global inference infrastructure delivers steady throughput even during peak global business hours.'
     ],
-    workflowTitle: '3. Core Development Workflows & Prototyping Tasks',
+    workflowTitle: '3. Core Production Workflows & Daily Use Cases',
     workflows: [
-      'Figma to Code Generation: Paste Figma design frames or UI screenshots directly into v0. It inspects layouts and converts them into production-ready React components.',
-      'Rapid shadcn/ui Component Prototyping: Build complex dashboards, authentication modals, and data tables styled entirely with Tailwind CSS utility classes.',
-      'Interactive State & Theme Exploration: Test light and dark theme variants live in the browser. Add functional form validation and micro-animations on the fly.',
-      'One-Click Next.js Deployment: Export components directly into your local codebase using npx v0 add or push to live Vercel production hosting.'
+      'Natural Voice Brainstorming & Language Practice: Engage in full-duplex conversations using Advanced Voice Mode. Practice interview questions or learn foreign languages with instant vocal feedback.',
+      'Collaborative Writing with ChatGPT Canvas: Draft long essays, marketing proposals, and software specs in a dedicated side-by-side editing canvas.',
+      'Automated Data Analysis via Code Interpreter: Upload large Excel spreadsheets or CSV databases. Let ChatGPT run Python scripts to compute statistics and plot interactive charts.',
+      'Building Custom GPTs for Team Productivity: Package internal company documentation, prompt rules, and API triggers into reusable private team assistants.',
+      'Multimodal Visual Inspection & Math Solving: Photograph handwritten equations, whiteboards, or hardware components to receive instant technical explanations.',
+      'Automated Spreadsheet Cleaning & Formula Synthesis: Paste corrupted data tables to automatically normalize date formats, extract entities, and write Excel formulas.'
     ],
     strengths: [
-      'Generates clean, modular React components built on shadcn/ui and Tailwind CSS.',
-      'Interactive in-browser preview compiler allows real-time UI testing and fast edits.',
-      'Native integration with Next.js, Vercel hosting, and fullstack backend providers.',
-      'Drastically reduces frontend design and boilerplate coding time from hours to minutes.'
+      'Unified omni multimodal transformer offers natural real-time voice and vision reasoning.',
+      'ChatGPT Canvas workspace makes iterating on long articles and code clean and intuitive.',
+      'Sandboxed Python Code Interpreter executes code, solves math, and analyzes files reliably.',
+      'Massive global user ecosystem with universal API tooling and software integrations.',
+      'High-throughput serving architecture ensures minimal wait times across mobile and web.'
     ],
     limitations: [
-      'Monthly generation credits are consumed quickly when working on complex multi-file layouts.',
-      'Complex backend business logic still requires manual developer configuration and testing.',
-      'Specialized CSS custom properties occasionally require manual stylesheet tuning.'
+      'Advanced Voice Mode has weekly usage quotas that temporarily throttle during peak server load.',
+      'Underlying model weights are closed-source with limited visibility into internal safety filtering.',
+      'Complex mathematical reasoning can occasionally require manual verification with o1/o3 reasoning models.'
     ]
   },
-  'midjourney': {
-    badge: 'Generative Visual Diffusion & Photorealism Audit',
-    metric1: { label: 'Aesthetic Quality', val: 'V6.1 Photorealism', desc: 'Industry-standard texture, micro-detail, and cinematic lighting.' },
-    metric2: { label: 'Generation Time', val: '25s - 45s / 4 Grid', desc: 'GPU cluster rendering across standard fast compute hours.' },
-    metric3: { label: 'Style Consistency', val: '--sref & --cref', desc: 'Deterministic style and character preservation across generations.' },
-    metric4: { label: 'Canvas Tools', val: 'Vary & Inpainting', desc: 'Fine-grained regional repainting and canvas panning in web editor.' },
+  'deepl': {
+    badge: 'Neural Machine Translation & Linguistic AI Audit',
+    metric1: { label: 'Translation Latency', val: '45ms - 80ms API', desc: 'Average turnaround across high-throughput neural translation pipelines.' },
+    metric2: { label: 'BLEU Accuracy Score', val: '46.8 BLEU Rating', desc: 'Superior idiomatic precision and natural phrasing over general LLMs.' },
+    metric3: { label: 'Layout Preservation', val: '100% Native Format', desc: 'Translates PDF, DOCX, and PPTX with zero design distortion.' },
+    metric4: { label: 'Glossary Compliance', val: 'Custom Rule Engine', desc: 'Enforces brand terms and technical jargon with zero deviations.' },
     architecture: [
-      'Midjourney v6.1 (midjourney.com) is the premier generative AI platform for digital art and photorealistic imagery. It uses proprietary latent diffusion models fine-tuned to capture cinematic lighting, subtle facial textures, and complex artistic aesthetics.',
-      'Unlike legacy versions that required using Discord commands, Midjourney now features an intuitive web canvas editor. Users can drag and drop style reference images, adjust aspect ratios with visual sliders, and organize generation archives in private personal galleries.',
-      'A key strength is its parameter system for visual consistency. Designers use style reference flags (--sref) to lock in specific artistic palettes across an entire campaign. With character reference flags (--cref), production teams maintain consistent characters across varied scenes, storyboards, and graphic novels.',
-      'The platform includes versatile regional editing tools. Designers can use inpainting to regenerate small flaws, pan the canvas outward to expand scenes, or upscale outputs for high-resolution print production with commercial usage rights.'
+      'DeepL Translator (deepl.com) is the premier linguistic artificial intelligence platform engineered for neural machine translation. While general conversational models often hallucinate subtle nuances, DeepL trains dedicated transformer networks exclusively on high-precision multilingual parallel corpora.',
+      'A core architectural advantage is its sub-100 millisecond response time. DeepL processes sentences as complete conceptual units rather than translating word by word. This allows the engine to capture regional idioms, cultural tone, and precise professional vocabulary with natural fluency.',
+      'For enterprise workflows, DeepL integrates custom glossary management and formality tone adjustment. Translators can define brand vocabulary, ensuring proprietary names and industry terms remain identical across global releases. Users can switch between formal and informal tone with one click to match their target audience.',
+      'Document translation preserves original typography, fonts, tables, and images across PDF, Word, and PowerPoint files. DeepL Pro operates under strict European GDPR standards. It guarantees that corporate text and uploaded documents are never retained or used to train public machine learning models.',
+      'The DeepL Write assistant polishes native grammar and vocabulary. Writers refine sentence rhythm, style, and clarity across emails and academic papers in real time.'
     ],
-    workflowTitle: '3. Core Creative Workflows & Production Use Cases',
+    workflowTitle: '3. Core Enterprise Translation Workflows',
     workflows: [
-      'Photorealistic Commercial Photography: Generate studio-lit product photos, editorial portraits, and architecture concepts without camera gear or studio rentals.',
-      'Brand Style Matching with --sref: Pass reference image codes to guarantee every generated banner, social post, and asset adheres strictly to your brand aesthetic.',
-      'Consistent Character Storyboarding: Use character reference tags (--cref) to produce graphic novels, comics, and video storyboard frames with matching character faces.',
-      'Web Canvas Inpainting & Pan Expansion: Select specific regions of an image to change props, swap outfits, or expand the camera frame horizontally and vertically.'
+      'Full Document Translation with Zero Layout Loss: Upload complete Word, PDF, or PowerPoint presentations. DeepL translates the entire text while keeping images and formatting intact.',
+      'Enforcing Custom Brand Glossaries: Set company-specific translation rules for products, slogans, and technical jargon so messaging remains uniform worldwide.',
+      'Formality Tone Adjustment: Seamlessly toggle translations between formal address (for legal contracts and corporate emails) and informal tone (for social media).',
+      'Automated Website & App Localization: Connect the DeepL Pro API directly to your CMS, software repos, or customer support desk for real-time multilingual routing.',
+      'Real-Time Text Polish with DeepL Write: Refine business proposals and executive memos with intelligent suggestions for style, tone, and grammatical flow.',
+      'Sub-100ms API Ingestion for Global Customer Support: Route live support tickets through DeepL endpoints to converse with international clients in their native language.'
     ],
     strengths: [
-      'Recognized market benchmark for photorealistic skin textures, reflections, and cinematic lighting.',
-      'Web canvas editor eliminates Discord chat complexity with clean visual sliders.',
-      'Style reference (--sref) and character reference (--cref) allow repeatable, consistent results.',
-      'Generates commercial-grade visual assets suitable for print, advertising, and concept design.'
+      'Consistently beats Google Translate and standard LLMs in double-blind linguistic evaluations.',
+      'Keeps 100% of formatting, tables, and layout intact on PDF, DOCX, and PPTX files.',
+      'Custom glossaries guarantee corporate terminology and brand names are never altered.',
+      'Strict GDPR compliance ensures corporate translation data is never stored on disk.',
+      'High-speed API endpoints translate thousands of words per second with sub-100ms latency.'
     ],
     limitations: [
-      'No free tier available; requires a paid monthly subscription for image generation.',
-      'Public image feed on standard plans; private generation requires the Pro or Mega plan.',
-      'Direct REST developer API is not publicly offered for programmatic automated integrations.'
+      'Supports approximately 33 primary languages, fewer than Google Translates 130+ options.',
+      'Dedicated strictly to translation and writing polish; lacks conversational chatbot features.',
+      'Full document volume and batch translation quotas require a DeepL Pro paid plan.'
     ]
   },
   'perplexity': {
@@ -409,7 +421,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+    if (slug.includes('claude')) {
+      audit = FLAGSHIP_REVIEWS['claude-3-5-sonnet'];
+    } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
+      audit = FLAGSHIP_REVIEWS['chatgpt'];
+    } else if (slug.includes('deepl')) {
+      audit = FLAGSHIP_REVIEWS['deepl'];
+    } else if (slug.includes('huggingface') || slug.includes('hugging-face')) {
       audit = FLAGSHIP_REVIEWS['huggingface'];
     } else if (slug.includes('v0')) {
       audit = FLAGSHIP_REVIEWS['v0'];
@@ -445,7 +463,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+  if (slug.includes('claude')) {
+    headingName = 'Claude 3.5 Sonnet (claude.ai)';
+  } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
+    headingName = 'ChatGPT (GPT-4o) (chatgpt.com)';
+  } else if (slug.includes('deepl')) {
+    headingName = 'DeepL Translator (deepl.com)';
+  } else if (slug.includes('huggingface') || slug.includes('hugging-face')) {
     headingName = 'Hugging Face Hub (huggingface.co)';
   } else if (slug.includes('v0')) {
     headingName = 'v0 by Vercel (v0.dev)';

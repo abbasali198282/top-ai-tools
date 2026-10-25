@@ -33,7 +33,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+  if (slug.includes('claude')) {
+    pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
+  } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
+    pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
+  } else if (slug.includes('deepl')) {
+    pageTitle = 'DeepL Translator (deepl.com) Review, Accuracy & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of DeepL Translator (deepl.com). Explore neural machine translation accuracy, document translation formatting, custom glossaries, and API speed.';
+  } else if (slug.includes('huggingface') || slug.includes('hugging-face')) {
     pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open-source models, safetensors storage, inference endpoints, and spaces demo hosting.';
   } else if (slug.includes('v0')) {
@@ -127,6 +136,63 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'claude': {
+    domain: 'claude.ai',
+    url: 'https://claude.ai',
+    cleanName: 'Claude 3.5 Sonnet (claude.ai)',
+    tagline: 'Frontier AI reasoning engine excelling at software engineering, coding, and deep analysis.',
+    tags: ['Claude Artifacts', 'Code Refactoring', '200K Context Window', 'Computer Use API', 'Frontier LLM'],
+    paragraphs: [
+      'Claude 3.5 Sonnet (claude.ai) is Anthropics flagship reasoning model engineered for developers, technical writers, and enterprises. It sets industry benchmarks for code generation and multi-step logic.',
+      'The platform introduces Claude Artifacts, a dedicated side-by-side workspace for previewing React components, diagrams, and live websites. With a 200K context window, it ingests entire codebases and legal documents without losing retrieval precision.',
+      'Teams deploy Claude through the web chat interface or cloud APIs on AWS Bedrock and Google Cloud Vertex AI. Its experimental Computer Use API enables autonomous desktop automation, mouse navigation, and automated software testing.'
+    ],
+    features: [
+      'Frontier coding accuracy with top-tier scores on HumanEval and real-world refactoring',
+      'Interactive Claude Artifacts workspace for live frontend previews and code iterations',
+      'Expansive 200,000 token context window for seamless analysis of massive codebases',
+      'Autonomous Computer Use API capability for operating system desktop automation',
+      'Enterprise API availability through AWS Bedrock, Google Cloud Vertex, and Anthropic'
+    ],
+  },
+  'chatgpt': {
+    domain: 'chatgpt.com',
+    url: 'https://chatgpt.com',
+    cleanName: 'ChatGPT (GPT-4o) (chatgpt.com)',
+    tagline: 'Leading omni multimodal intelligence platform for text, voice, and visual analysis.',
+    tags: ['Omni Multimodal Intelligence', 'Advanced Voice Mode', 'ChatGPT Canvas', 'Custom GPTs', 'Code Interpreter'],
+    paragraphs: [
+      'ChatGPT (chatgpt.com), powered by OpenAI flagship GPT-4o model, is the most widely adopted conversational AI system globally. It processes text, spoken audio, and visual inputs across a unified neural network.',
+      'The platform features Advanced Voice Mode for real-time natural conversations with sub-300ms audio turnaround. With ChatGPT Canvas and the sandboxed Python Code Interpreter, users write articles, refactor code, and analyze large databases directly inside the browser.',
+      'Professionals and businesses build custom GPTs to automate workflows. Enterprise plans include SOC2 compliance, team collaboration workspaces, and administrative analytics.'
+    ],
+    features: [
+      'Omni multimodal intelligence supporting text, visual imagery, and real-time audio reasoning',
+      'Advanced Voice Mode offering human-like vocal inflection, tone changes, and live interruptions',
+      'Interactive ChatGPT Canvas workspace for side-by-side writing and software development',
+      'Built-in Python Code Interpreter for automated data science, statistical analysis, and graphing',
+      'Custom GPT marketplace with over three million specialized community assistants and tools'
+    ],
+  },
+  'deepl': {
+    domain: 'deepl.com',
+    url: 'https://deepl.com',
+    cleanName: 'DeepL Translator (deepl.com)',
+    tagline: 'World-leading neural machine translation with unmatched linguistic accuracy.',
+    tags: ['Neural Machine Translation', 'Document Translation', 'Custom Glossaries', 'Formality Adjustment', 'DeepL API'],
+    paragraphs: [
+      'DeepL Translator (deepl.com) is the premier linguistic artificial intelligence platform for neural machine translation. It captures subtle linguistic nuances, regional idioms, and natural phrasing far better than legacy translators.',
+      'The platform preserves original formatting when translating complete Word documents, PDFs, and PowerPoint decks. With custom glossaries and formality tone controls, business teams maintain consistent corporate terminology and brand voice across all international markets.',
+      'Developers integrate the DeepL API directly into websites, software apps, and customer service ticketing workflows. DeepL Pro provides enterprise GDPR compliance and guarantees that confidential text is never stored on disk.'
+    ],
+    features: [
+      'High-precision neural machine translation with industry-leading BLEU accuracy scores',
+      'Full document translation preserving formatting, fonts, and layout on PDF, DOCX, and PPTX',
+      'Custom glossary rules to enforce brand names and technical jargon across all languages',
+      'Instant formality adjustment toggling between formal and casual speech on demand',
+      'Enterprise REST API with sub-100ms response times and GDPR data privacy standards'
+    ],
+  },
   'huggingface': {
     domain: 'huggingface.co',
     url: 'https://huggingface.co',
@@ -360,6 +426,21 @@ const BRAND_METADATA: Record<string, {
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Claude 3.5 Sonnet
+  if (slug.includes('claude') || name.includes('claude')) {
+    return BRAND_METADATA['claude'];
+  }
+
+  // ChatGPT
+  if (slug.includes('chatgpt') || slug.includes('gpt') || name.includes('chatgpt') || name.includes('gpt')) {
+    return BRAND_METADATA['chatgpt'];
+  }
+
+  // DeepL
+  if (slug.includes('deepl') || name.includes('deepl')) {
+    return BRAND_METADATA['deepl'];
+  }
 
   // Hugging Face Hub
   if (slug.includes('huggingface') || slug.includes('hugging-face') || name.includes('hugging face')) {
