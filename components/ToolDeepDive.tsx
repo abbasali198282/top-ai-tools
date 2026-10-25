@@ -25,6 +25,102 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'boomy': {
+    badge: 'Generative AI Song Creation & Streaming Royalty Audit',
+    metric1: { label: 'Track Generation', val: 'Sub-45s per Song', desc: 'Algorithmic composition engine generating complete multi-instrument arrangements.' },
+    metric2: { label: 'Platform Scope', val: 'Direct Streaming Distribution', desc: 'Distributes original tracks directly to Spotify, Apple Music, and Amazon.' },
+    metric3: { label: 'Vocal Processing', val: 'Custom Vocal Overdubs', desc: 'Auto-tunes and aligns user microphone recordings over backing tracks.' },
+    metric4: { label: 'Royalty Topology', val: 'Automated Revenue Share', desc: 'Collects streaming earnings and pays royalties out to creator accounts.' },
+    architecture: [
+      'Boomy (boomy.com) is an artificial intelligence music generation and distribution platform. It lets creators produce original songs in seconds and submit them directly to global streaming services.',
+      'The composition engine uses procedural music theory models to generate harmonic progressions, basslines, and percussion tracks. Users select styles such as EDM, rap, lofi, or ambient, and the engine arranges a complete track in under a minute.',
+      'A core differentiator is its integrated distribution network. Once a track is finalized, Boomy packages metadata and audio files for delivery to Spotify, Apple Music, YouTube Music, and TikTok without third-party distributor fees.',
+      'Creators can record custom vocals using a built-in microphone tool. The software applies pitch correction, spatial reverb, and dynamic compression to blend vocals into the generated mix smoothly.',
+      'Revenue collection is handled automatically through global digital service providers. Boomy collects streaming royalties and deposits the creators earnings directly into their dashboard account.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Distribution Tasks',
+    workflows: [
+      'Prompt-to-Streaming Track Generation: Select genre presets like Lofi or Hip Hop to generate two complete instrumental arrangements in under 45 seconds.',
+      'Custom Vocal Recording & Audio Mastering: Sing or rap into your computer microphone. Boomy auto-tunes and masters the vocal over the backing beat.',
+      'Direct Global Streaming Distribution: Submit original AI tracks to Spotify, Apple Music, and Amazon Music with automated metadata filing.',
+      'Catalog Monetization & Streaming Royalties: Monitor stream counts across platforms and collect royalty payouts directly inside the user dashboard.'
+    ],
+    strengths: [
+      'Creates full multi-instrument songs in seconds with zero musical training required.',
+      'One-click digital distribution to major global streaming services like Spotify.',
+      'Integrated vocal recording suite with pitch correction and automatic mastering.',
+      'Enables non-musicians to build and monetize streaming audio catalogs easily.'
+    ],
+    limitations: [
+      'Song arrangement flexibility is constrained by predefined genre templates.',
+      'Boomy retains a percentage of streaming royalty revenue collected from DSPs.',
+      'Streaming platforms enforce strict anti-fraud spam filters on automated uploads.'
+    ]
+  },
+  'beyondwords': {
+    badge: 'AI Audio Publishing & Dynamic Text-to-Speech CMS Audit',
+    metric1: { label: 'Voice Fidelity', val: 'Neural Speech Library', desc: 'Natural breath cadence and pronunciation for news and editorial content.' },
+    metric2: { label: 'CMS Automation', val: 'WordPress & Ghost Integrations', desc: 'Converts articles into audio players automatically upon article publication.' },
+    metric3: { label: 'Custom Voice Cloning', val: 'Journalist Voice Clones', desc: 'Creates bespoke neural voice clones for staff writers and publication hosts.' },
+    metric4: { label: 'Monetization Hook', val: 'Programmatic Audio Ads', desc: 'Inserts dynamic audio ads and programmatic sponsorships into player feeds.' },
+    architecture: [
+      'BeyondWords (beyondwords.io) is an enterprise audio publishing platform that converts written text into high-quality audio. It helps newsrooms, digital publications, and corporate blogs engage audiences with automated audio articles.',
+      'Under the hood, BeyondWords combines neural text-to-speech models with a sophisticated text parsing engine. It automatically identifies headlines, author bylines, pull quotes, and links, ensuring that articles are read with appropriate journalistic pacing.',
+      'A key operational advantage is its seamless CMS integration. With dedicated plugins for WordPress, Ghost, and custom headless CMSs, audio versions of articles are synthesized and embedded with interactive players the moment an article is published.',
+      'The platform includes custom voice cloning capabilities. Publishing houses can clone the voices of top editors or staff journalists, creating an authentic audio brand identity across all spoken content.',
+      'BeyondWords supports audio monetization through programmatic ad insertion. Publishers can connect audio ad servers to monetize article streams with targeted pre-roll and mid-roll audio commercials.'
+    ],
+    workflowTitle: '3. Core Enterprise Audio Publishing Workflows',
+    workflows: [
+      'Automated Article-to-Audio Conversion: Publish a written article in WordPress to generate and embed an interactive audio player automatically.',
+      'Voice Cloning for Publication Brands: Train a custom neural voice clone of your podcast host or editor-in-chief for all article narrations.',
+      'Programmatic Audio Ad Monetization: Connect your VAST-compliant ad server to insert pre-roll advertisements and sponsor tags into audio streams.',
+      'Podcast Feed Distribution: Convert website audio articles into automated RSS podcast feeds for distribution on Spotify and Apple Podcasts.'
+    ],
+    strengths: [
+      'Fully automated article conversion workflow through native WordPress and Ghost plugins.',
+      'High-quality neural speech engine fine-tuned for journalistic and editorial prose.',
+      'Custom voice cloning allows news organizations to establish unique vocal branding.',
+      'Built-in audio monetization tools support programmatic ads and sponsor segments.'
+    ],
+    limitations: [
+      'Enterprise voice cloning requires high-quality audio training data and setup time.',
+      'Monthly character limits apply across free and entry-level subscription plans.',
+      'Complex technical terminology occasionally requires manual phonetic spelling rules.'
+    ]
+  },
+  'anyword': {
+    badge: 'Performance Copywriting & Predictive Scoring AI Audit',
+    metric1: { label: 'Predictive Scoring', val: 'Performance Prediction Score', desc: 'Grades ad copy variations by estimated conversion rates before launch.' },
+    metric2: { label: 'Audience Modeling', val: 'Demographic Tone Tuning', desc: 'Tailors copy phrasing to specific buyer personas, ages, and pain points.' },
+    metric3: { label: 'Ad Platform Interop', val: 'Meta, Google & LinkedIn Ads', desc: 'Generates compliant high-converting copy across all major digital ad networks.' },
+    metric4: { label: 'Brand Voice Engine', val: 'Custom Brand Guidelines', desc: 'Enforces corporate brand vocabulary, tone rules, and banned words across teams.' },
+    architecture: [
+      'Anyword (anyword.com) is an AI copywriting platform engineered for performance marketing and growth teams. Unlike generic writing tools, Anyword trains machine learning models on billions of dollars in real marketing ad spend.',
+      'The platform evaluates copy with its proprietary Predictive Performance Score. It analyzes copy variations across historical conversion data, predicting which headline or call to action will achieve the highest click-through rate before launching ad campaigns.',
+      'Anyword personalizes copy using customer demographic profiles. Marketers can generate copy targeted to specific customer personas, tailoring vocabulary to appeal to different buyer motives.',
+      'For enterprise marketing teams, Anyword features a comprehensive Brand Voice engine. Teams upload existing brand assets, landing pages, and style guides. The system enforces approved brand phrasing and filters out unapproved claims across marketing collateral.',
+      'The tool integrates directly with Meta Ads Manager and Google Ads. Marketers can analyze active ad creative, detect copy fatigue, and generate high-performing replacement copy in real time.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Marketing Operations',
+    workflows: [
+      'High-Converting Ad Copy Generation: Create Facebook, Instagram, and Google ad headlines ranked by predictive click-through performance scores.',
+      'Landing Page Headline & Value Prop Optimization: Generate and test hero copy variations targeted to specific buyer demographics and industry verticals.',
+      'Brand Voice Enforcement across Marketing Teams: Set corporate tone guidelines and custom brand rules to maintain uniform messaging across all channels.',
+      'Automated Email Subject Line Scoring: Test marketing email subject lines against historical open-rate models to maximize open rates and engagement.'
+    ],
+    strengths: [
+      'Predictive Performance Score provides empirical conversion forecasting before publishing.',
+      'Trained on extensive real-world advertising spend and historical conversion data.',
+      'Robust Brand Voice tools ensure uniform messaging across distributed marketing teams.',
+      'Direct integration with Meta Ads and Google Ads allows instant copy replacement.'
+    ],
+    limitations: [
+      'Pricing is positioned for professional marketers and agencies rather than casual users.',
+      'Predictive scores reflect general performance models and require empirical validation.',
+      'Optimized marketing copy can occasionally feel formulaic without creative human editing.'
+    ]
+  },
   'claude-3-5-sonnet': {
     badge: 'Frontier Reasoning & Code Architecture Audit',
     metric1: { label: 'Coding Benchmark', val: '93.7% HumanEval', desc: 'Pass@1 score on standardized multi-file software engineering tasks.' },
@@ -264,20 +360,24 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Bito AI (bito.ai) is an enterprise developer assistant engineered to automate code reviews and test generation. Unlike basic prompt wrappers, Bito operates directly within VS Code, JetBrains IDEs, and Git CI/CD pipelines.',
       'The platform uses an AI Code Review Agent that inspects GitHub and GitLab pull requests automatically. It identifies syntax flaws, OWASP security vulnerabilities, code smells, and performance bottlenecks before human engineers spend time reviewing code diffs.',
       'For test engineering, Bito includes automated unit test generation. Developers highlight functions and generate mock dependencies, assertions, and boundary checks in seconds. This significantly improves branch test coverage across complex legacy repositories.',
-      'Security is central to Bitos design. Bito guarantees zero code storage and strict SOC2 Type II compliance. Enterprise source code is processed in volatile memory and never retained or used to train foundational AI models.'
+      'Security is central to Bitos design. Bito guarantees zero code storage and strict SOC2 Type II compliance. Enterprise source code is processed in volatile memory and never retained or used to train foundational AI models.',
+      'The system uses abstract syntax tree (AST) code indexing to understand full repository relationships. When reviewing diffs or answering architectural questions, Bito references exact functions, classes, and types across the entire project repository.'
     ],
     workflowTitle: '3. Core Production Workflows & Engineering Tasks',
     workflows: [
       'Automated Pull Request Code Reviews: Connect Bito to GitHub or GitLab to review code diffs, flag security bugs, and suggest optimizations automatically.',
       'Automated Unit Test & Mock Generation: Highlight existing classes to generate unit test suites covering edge cases, null checks, and error exceptions.',
       'Context-Aware In-IDE Code Completion: Receive fast multi-line code suggestions in VS Code and IntelliJ IDEA matching project patterns.',
-      'Legacy Code Refactoring & Documentation: Generate comprehensive docstrings, explain complex algorithms, and refactor legacy code directly inside your editor.'
+      'Legacy Code Refactoring & Documentation: Generate comprehensive docstrings, explain complex algorithms, and refactor legacy code directly inside your editor.',
+      'Static Security Vulnerability Scanning: Automatically identify OWASP Top 10 vulnerabilities, unescaped queries, and memory leaks before pushing code to production.',
+      'Automated Release Note & PR Summary Generation: Synthesize pull request commits into structured release notes for technical leads and QA engineers.'
     ],
     strengths: [
       'Automated Git pull request code reviews catch bugs before human code reviews begin.',
       'Fast unit test generator creates production test cases with mock dependencies.',
       'Native plugin support across both Visual Studio Code and all JetBrains IDEs.',
-      'Enterprise data privacy with zero code retention guarantees code security.'
+      'Enterprise data privacy with zero code retention guarantees code security.',
+      'Understands multi-file AST relationships across complex software architectures.'
     ],
     limitations: [
       'Free tier has monthly request limits on advanced AI model generations.',
@@ -421,7 +521,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('claude')) {
+    if (slug.includes('boomy')) {
+      audit = FLAGSHIP_REVIEWS['boomy'];
+    } else if (slug.includes('beyondwords')) {
+      audit = FLAGSHIP_REVIEWS['beyondwords'];
+    } else if (slug.includes('anyword')) {
+      audit = FLAGSHIP_REVIEWS['anyword'];
+    } else if (slug.includes('claude')) {
       audit = FLAGSHIP_REVIEWS['claude-3-5-sonnet'];
     } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
       audit = FLAGSHIP_REVIEWS['chatgpt'];
@@ -463,7 +569,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('claude')) {
+  if (slug.includes('boomy')) {
+    headingName = 'Boomy (boomy.com)';
+  } else if (slug.includes('beyondwords')) {
+    headingName = 'BeyondWords (beyondwords.io)';
+  } else if (slug.includes('anyword')) {
+    headingName = 'Anyword (anyword.com)';
+  } else if (slug.includes('claude')) {
     headingName = 'Claude 3.5 Sonnet (claude.ai)';
   } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
     headingName = 'ChatGPT (GPT-4o) (chatgpt.com)';

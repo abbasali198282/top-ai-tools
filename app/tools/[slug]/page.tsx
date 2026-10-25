@@ -33,7 +33,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('claude')) {
+  if (slug.includes('boomy')) {
+    pageTitle = 'Boomy (boomy.com) Review, AI Music Generation & Streaming (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Boomy (boomy.com). Explore instant song generation, vocal recording, direct Spotify distribution, and automated streaming royalties.';
+  } else if (slug.includes('beyondwords')) {
+    pageTitle = 'BeyondWords (beyondwords.io) Review, Audio Publishing & CMS (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of BeyondWords (beyondwords.io). Explore automated text-to-speech article conversion, WordPress plugins, custom voice cloning, and audio ads.';
+  } else if (slug.includes('anyword')) {
+    pageTitle = 'Anyword (anyword.com) Review, Performance Copywriting & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Anyword (anyword.com). Explore Predictive Performance Scores, demographic audience modeling, and enterprise Brand Voice enforcement.';
+  } else if (slug.includes('claude')) {
     pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
   } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
@@ -78,39 +87,6 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
     pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
-  } else if (slug.includes('bing') || slug.includes('designer')) {
-    pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
-  } else if (slug.includes('baby')) {
-    pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of BabyAGI (babyagi.org). Explore autonomous AI agent loops, vector task planning, LangChain integrations, and recursive execution.';
-  } else if (slug.includes('codi')) {
-    pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
-  } else if (slug.includes('suno')) {
-    pageTitle = 'Suno (suno.com) Review, AI Music Generation & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Suno (suno.com). Explore generative AI music, text-to-song synthesis, vocal harmonization, stem separation, and commercial music licensing.';
-  } else if (slug.includes('firefly')) {
-    pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
-  } else if (slug.includes('windsurf') || slug.includes('codeium')) {
-    pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
-  } else if (slug.includes('cursor')) {
-    pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Cursor (cursor.com). Explore AI code editing, multi-file Composer, codebase indexing, speculative autocomplete, and VS Code migration.';
-  } else if (slug.includes('eleven')) {
-    pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of ElevenLabs (elevenlabs.io). Explore AI voice cloning, text-to-speech synthesis, multilingual dubbing, and real-time voice agent streaming.';
-  } else if (slug.includes('aider')) {
-    pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
-  } else if (slug.includes('groq')) {
-    pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
-  } else if (slug.includes('deepseek')) {
-    pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
   }
 
   return {
@@ -136,6 +112,63 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'boomy': {
+    domain: 'boomy.com',
+    url: 'https://boomy.com',
+    cleanName: 'Boomy (boomy.com)',
+    tagline: 'AI music generator creating original songs in seconds with direct streaming distribution.',
+    tags: ['AI Song Generator', 'Spotify Distribution', 'Vocal Recording', 'Royalty Sharing', 'Music Automation'],
+    paragraphs: [
+      'Boomy (boomy.com) is an AI-powered music creation and distribution platform. It lets creators produce original songs in seconds without requiring music production equipment.',
+      'The platform uses generative composition algorithms to assemble drums, basslines, and melodies across multiple genres. Users can record vocal overdubs with built-in pitch correction and automatic mastering.',
+      'Boomy submits completed tracks directly to global streaming platforms including Spotify and Apple Music. The system collects streaming royalties and shares earnings directly with creators.'
+    ],
+    features: [
+      'Generate full original songs across multiple genres in under 45 seconds',
+      'Direct distribution to major streaming services including Spotify, Apple Music, and TikTok',
+      'Built-in vocal recording tool with automated pitch correction and mastering',
+      'Automated royalty collection and payout system directly into user accounts',
+      'Custom track editing with control over tempo, instrumentation, and arrangements'
+    ],
+  },
+  'beyondwords': {
+    domain: 'beyondwords.io',
+    url: 'https://beyondwords.io',
+    cleanName: 'BeyondWords (beyondwords.io)',
+    tagline: 'AI voice publishing platform converting written articles into engaging audio player embeds.',
+    tags: ['Audio Publishing', 'Text to Speech CMS', 'WordPress Audio Plugin', 'Voice Cloning', 'Audio Advertising'],
+    paragraphs: [
+      'BeyondWords (beyondwords.io) is an AI text-to-speech platform built for newsrooms, publishers, and content creators. It converts written articles into professional audio broadcasts automatically.',
+      'The platform integrates with major CMSs including WordPress and Ghost. When you publish an article, BeyondWords automatically creates an audio version and embeds a customizable player.',
+      'Publishers can clone staff voices to create consistent audio branding across editorial content. The system also supports programmatic audio ad insertion to monetize content streams.'
+    ],
+    features: [
+      'Automated article-to-audio conversion via native WordPress and Ghost CMS plugins',
+      'High-fidelity neural speech library fine-tuned for journalistic and editorial prose',
+      'Custom voice cloning to match the voices of staff journalists and podcast hosts',
+      'Programmatic audio ad insertion supporting VAST tags for monetization',
+      'Interactive embeddable audio player with playback speed and playlist controls'
+    ],
+  },
+  'anyword': {
+    domain: 'anyword.com',
+    url: 'https://anyword.com',
+    cleanName: 'Anyword (anyword.com)',
+    tagline: 'Performance copywriting platform scoring and generating copy using predictive analytics.',
+    tags: ['Performance Copywriting', 'Predictive Performance Score', 'Ad Copy Generator', 'Brand Voice Engine', 'Conversion Optimization'],
+    paragraphs: [
+      'Anyword (anyword.com) is an AI copywriting platform designed specifically for performance marketers and growth teams. It generates copy backed by predictive conversion analytics.',
+      'The platform evaluates copy variations with its Predictive Performance Score. It analyzes headlines and calls to action against billions of marketing data points to predict conversion rates before launch.',
+      'Marketing teams use Anyword to enforce brand guidelines and generate high-converting ad copy. It integrates with Meta Ads and Google Ads to refresh fatigued campaigns in seconds.'
+    ],
+    features: [
+      'Predictive Performance Score evaluating conversion probability before campaign launch',
+      'Generates high-converting ad copy tailored for Meta, Google, LinkedIn, and email',
+      'Brand Voice engine enforcing approved corporate vocabulary and messaging rules',
+      'Audience demographic modeling to tailor copy to specific buyer personas and pain points',
+      'Direct ad platform integrations for automated creative analysis and copy updates'
+    ],
+  },
   'claude': {
     domain: 'claude.ai',
     url: 'https://claude.ai',
@@ -426,6 +459,21 @@ const BRAND_METADATA: Record<string, {
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Boomy
+  if (slug.includes('boomy') || name.includes('boomy')) {
+    return BRAND_METADATA['boomy'];
+  }
+
+  // BeyondWords
+  if (slug.includes('beyondwords') || name.includes('beyondwords')) {
+    return BRAND_METADATA['beyondwords'];
+  }
+
+  // Anyword
+  if (slug.includes('anyword') || name.includes('anyword')) {
+    return BRAND_METADATA['anyword'];
+  }
 
   // Claude 3.5 Sonnet
   if (slug.includes('claude') || name.includes('claude')) {

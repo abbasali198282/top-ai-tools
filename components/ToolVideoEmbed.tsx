@@ -11,6 +11,27 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'boomy': [
+      { id: 'T6Xsh0I8LvI', title: '1. How to Make Viral Music Tracks in Minutes Using Boomy AI' },
+      { id: '1Rnohmwwwkg', title: '2. Generate Original Songs & Stream on Spotify with Boomy' },
+      { id: 'x_OMdDt1Ycs', title: '3. Generate Music and Get Paid with Boomy AI (Overview)' },
+      { id: '9s18aQ_uwTc', title: '4. Boomy.com: Create Original AI Music in Seconds' },
+      { id: 'qIJpwZFA1y8', title: '5. Complete Boomy AI Music Creation & Distribution Tutorial' },
+    ],
+    'beyondwords': [
+      { id: '7qQ17-2mJXM', title: '1. How To Use BeyondWords AI: Bulk Voice Generator & Publishing' },
+      { id: 'kXQtDkfpi-0', title: '2. BeyondWords Audio Publishing Strategy & CMS Workflows' },
+      { id: 'leUK65JXnfI', title: '3. Natural Text To Speech WordPress Plugin & Audio Embedding' },
+      { id: 'kNLwMjuWzX4', title: '4. BeyondWords AI Audio Publishing Platform Overview' },
+      { id: 'pvCanp3T9nQ', title: '5. Digital Audio Publishing & Copyright Guidelines for Creators' },
+    ],
+    'anyword': [
+      { id: 'xwf7yd65qg0', title: "1. Understanding Anyword's Predictive Performance Score" },
+      { id: 'cT57OW75EQc', title: '2. Anyword In-Depth Walkthrough: Performance Marketing Copy' },
+      { id: 'japEvdKL-FQ', title: '3. AI Copywriting: Lift Ad Conversions by 20% with Anyword' },
+      { id: 'HOPa9qbK-jA', title: '4. Anyword: Best AI Writing Tool for Marketers & Ad Copy' },
+      { id: 'S1no9Lt0KYc', title: '5. Anyword AI Content Generator & Data-Driven Copy Tour' },
+    ],
     'claude-3-5-sonnet': [
       { id: '0j42PyBV5fI', title: '1. Claude 3.5 Sonnet Tutorial: Tips & Complete Beginner Guide' },
       { id: '1PRcdCu8n6M', title: '2. How to Use Claude Artifacts for Code, React & Diagrams' },
@@ -225,7 +246,13 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('claude')) {
+    if (currentSlug.includes('boomy')) {
+      videos = VIDEO_LIBRARY['boomy'];
+    } else if (currentSlug.includes('beyondwords')) {
+      videos = VIDEO_LIBRARY['beyondwords'];
+    } else if (currentSlug.includes('anyword')) {
+      videos = VIDEO_LIBRARY['anyword'];
+    } else if (currentSlug.includes('claude')) {
       videos = VIDEO_LIBRARY['claude-3-5-sonnet'];
     } else if (currentSlug.includes('chatgpt') || currentSlug.includes('gpt')) {
       videos = VIDEO_LIBRARY['chatgpt'];
@@ -255,24 +282,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       videos = VIDEO_LIBRARY['agentgpt'];
     } else if (currentSlug.includes('whisper') || currentSlug.includes('amazon-codewhisperer')) {
       videos = VIDEO_LIBRARY['whisper'];
-    } else if (currentSlug.includes('bing') || currentSlug.includes('designer')) {
-      videos = VIDEO_LIBRARY['bing-image-creator'];
-    } else if (currentSlug.includes('baby')) {
-      videos = VIDEO_LIBRARY['babyagi'];
-    } else if (currentSlug.includes('codi')) {
-      videos = VIDEO_LIBRARY['askcodi'];
-    } else if (currentSlug.includes('suno')) {
-      videos = VIDEO_LIBRARY['suno'];
-    } else if (currentSlug.includes('firefly')) {
-      videos = VIDEO_LIBRARY['firefly'];
-    } else if (currentSlug.includes('cursor')) {
-      videos = VIDEO_LIBRARY['cursor'];
-    } else if (currentSlug.includes('windsurf') || currentSlug.includes('codeium')) {
-      videos = VIDEO_LIBRARY['windsurf'];
-    } else if (currentSlug.includes('eleven')) {
-      videos = VIDEO_LIBRARY['elevenlabs'];
-    } else if (currentSlug.includes('aider')) {
-      videos = VIDEO_LIBRARY['aider'];
     }
   }
 
