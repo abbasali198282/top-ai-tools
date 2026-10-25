@@ -11,6 +11,13 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'perplexity': [
+      { id: 'YoWdogtZRw8', title: '1. Learn 80% of Perplexity in Under 10 Minutes (Jeff Su)' },
+      { id: 'hHfbBEuE6Rs', title: '2. Master 95% of Perplexity: Complete Pro Search Guide' },
+      { id: 'ZCEGRXR2inI', title: '3. Perplexity AI Complete Guide: Stop Googling & Get Verified Answers' },
+      { id: 'U0Q7Xomtbw0', title: '4. The Ultimate Perplexity AI Setup for Serious Researchers' },
+      { id: 'uudFiA6O6Fc', title: '5. Perplexity Sonar API Client Integration & Developer Guide' },
+    ],
     'audiopen': [
       { id: 'TaPk6tSIl5I', title: '1. Make Writing a Breeze with AudioPen AI (Full Review)' },
       { id: 'JdtbGBLkuaM', title: '2. AudioPen AI: Transform Messy Voice Notes into Organized Text' },
@@ -60,6 +67,13 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
       { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
     ],
+    'openai-sora': [
+      { id: '7DwdKcAyvH0', title: '1. OpenAI Sora 2 Tutorial: How to Generate Videos Easily' },
+      { id: 'tPx6bCDa5GE', title: '2. How to Use Sora by OpenAI: Step-by-Step Guide' },
+      { id: 'i8_Pz7sBp_M', title: '3. Sora AI Tutorial: Create Stunning Photorealistic Videos' },
+      { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
+      { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
+    ],
     'bolt-new': [
       { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
       { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
@@ -67,7 +81,21 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
       { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
     ],
+    'bolt': [
+      { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
+      { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
+      { id: '4DnAHDk9Iyc', title: '3. Develop a Full-Stack App with Auth & Database on Bolt.new' },
+      { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
+      { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
+    ],
     'agentgpt': [
+      { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
+      { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
+      { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
+      { id: 'PxCtmmB64t8', title: '4. Run Autonomous AI Directly in Browser with AgentGPT' },
+      { id: 'LzVce5FfJfk', title: '5. How to Use Auto-GPT in Browser for Beginners' },
+    ],
+    'agent-gpt': [
       { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
       { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
       { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
@@ -162,7 +190,9 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('audiopen')) {
+    if (currentSlug.includes('perplexity')) {
+      videos = VIDEO_LIBRARY['perplexity'];
+    } else if (currentSlug.includes('audiopen')) {
       videos = VIDEO_LIBRARY['audiopen'];
     } else if (currentSlug.includes('beatoven')) {
       videos = VIDEO_LIBRARY['beatoven-ai'];

@@ -25,6 +25,41 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'perplexity': {
+    badge: 'Neural Retrieval & Grounded Search Engine Audit',
+    metric1: { label: 'Synthesis Latency', val: '1.2s - 2.1s P95', desc: 'Live multi-index scraping and factual RAG synthesis.' },
+    metric2: { label: 'Citation Verifiability', val: '100% Inline Grounding', desc: 'Every factual statement anchored to active public URL citations.' },
+    metric3: { label: 'Reasoning Core', val: 'Sonar 70B & DeepSeek R1', desc: 'Dynamic model routing optimized for specific search intent.' },
+    metric4: { label: 'Academic Indexing', val: 'PubMed & arXiv Modes', desc: 'Specialized deep research mode with peer-reviewed publication filters.' },
+    architecture: [
+      'Perplexity AI (perplexity.ai) operates as an autonomous conversational answer engine. While traditional search engines return ten blue links stuffed with affiliate ads, Perplexity reads live websites and synthesizes direct answers.',
+      'Under the hood, an orchestration layer breaks queries into parallel search paths. It strips commercial clutter and advertorial tracking scripts, extracting clean text into memory. A fine-tuned reasoning model reviews the extracted facts to draft a concise summary with verified inline source citations.',
+      'For complex multi-step analysis, Pro Search mode carries out iterative deep research. It generates clarifying follow-up queries, explores alternative viewpoints, and reconciles conflicting reports across multiple sources. Users can narrow their scope to academic publications, YouTube transcripts, GitHub code, or general news.',
+      'Developers connect to the index using the official Sonar API. This gives external applications access to grounded real-time web retrieval without building custom scraping pipelines or managing proxy pools.',
+      'Perplexity includes interactive Collections to organize research projects. Users can group related search threads, upload reference PDF documents, and share curated knowledge bases with team members. Enterprise tiers provide SOC2 Type II compliance and strict data privacy, ensuring corporate queries are never stored or used to train foundational AI models.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Research Capabilities',
+    workflows: [
+      'Ad-Free Live Web Research: Ask open-ended questions on current events, market shifts, and software libraries to receive concise summaries with clickable source citations.',
+      'Multi-Step Agentic Pro Search: Run deep competitive benchmarks that autonomously search across dozens of industry whitepapers and technical specs.',
+      'Academic Literature Reviews: Filter search intent to arXiv and PubMed to extract verified mathematical formulas, medical findings, and peer-reviewed quotes.',
+      'API-Powered Fact Grounding via Sonar: Integrate the Sonar API into customer support and research agents to prevent AI hallucinations with verified live facts.',
+      'Code & GitHub Technical Discovery: Search directly within code repositories and documentation to extract syntactically correct functions and implementation examples.',
+      'Collaborative Team Knowledge Hubs via Collections: Curate research threads into organized folders with customized system prompts to maintain consistent project context.'
+    ],
+    strengths: [
+      'Completely eliminates search engine optimization spam, cookie paywalls, and ad clutter.',
+      'Every factual claim includes clickable numbered citations for effortless fact-checking.',
+      'Pro Search conducts recursive multi-query research without requiring manual prompt engineering.',
+      'Sonar API provides dependable real-time grounded search for developers and AI agents.',
+      'Domain filters allow instant narrowing to peer-reviewed academic literature or code repositories.'
+    ],
+    limitations: [
+      'Pro Search usage quotas are strictly capped on free tier accounts during peak hours.',
+      'Occasionally synthesizes conflicting claims when conflicting third-party news reports exist.',
+      'Web-scraped paywalled content can sometimes be inaccessible if publishers block crawler IPs.'
+    ]
+  },
   'audiopen': {
     badge: 'Neural Voice Note Synthesis & Style Rewriting Audit',
     metric1: { label: 'Transcription Engine', val: 'OpenAI Whisper Backend', desc: 'Converts unstructured, rambling voice memos into clean text.' },
@@ -289,7 +324,9 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('audiopen')) {
+    if (slug.includes('perplexity')) {
+      audit = FLAGSHIP_REVIEWS['perplexity'];
+    } else if (slug.includes('audiopen')) {
       audit = FLAGSHIP_REVIEWS['audiopen'];
     } else if (slug.includes('beatoven')) {
       audit = FLAGSHIP_REVIEWS['beatoven-ai'];
@@ -317,7 +354,9 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('audiopen')) {
+  if (slug.includes('perplexity')) {
+    headingName = 'Perplexity AI (perplexity.ai)';
+  } else if (slug.includes('audiopen')) {
     headingName = 'AudioPen (audiopen.ai)';
   } else if (slug.includes('beatoven')) {
     headingName = 'Beatoven.ai (beatoven.ai)';

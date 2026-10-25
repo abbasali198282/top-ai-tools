@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('audiopen')) {
+  if (slug.includes('perplexity')) {
+    pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
+  } else if (slug.includes('audiopen')) {
     pageTitle = 'AudioPen (audiopen.ai) Review, Voice Notes & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AudioPen (audiopen.ai). Explore voice note transcription, filler word removal, custom rewrite styles, and Whisper AI integration.';
   } else if (slug.includes('beatoven')) {
@@ -115,6 +118,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'perplexity': {
+    domain: 'perplexity.ai',
+    url: 'https://perplexity.ai',
+    cleanName: 'Perplexity AI (perplexity.ai)',
+    tagline: 'Conversational answer engine delivering real-time answers with verified citations.',
+    tags: ['Conversational Answer Engine', 'Pro Search Mode', 'Inline Citations', 'Sonar API', 'Academic Research'],
+    paragraphs: [
+      'Perplexity AI (perplexity.ai) is an autonomous conversational answer engine built for researchers, developers, and knowledge workers. It bypasses sponsored links to synthesize direct factual answers from live web sources.',
+      'The platform uses an advanced retrieval pipeline that parses user intent and queries authoritative web sources. Every claim includes clickable inline citations, making fact-checking transparent and reliable.',
+      'With Pro Search mode and specialized academic filters, users conduct deep multi-step research effortlessly. Developers also leverage the Sonar API to integrate real-time grounded search directly into autonomous agents.'
+    ],
+    features: [
+      'Conversational answer engine providing synthesized answers with 100% inline source citations',
+      'Autonomous Pro Search mode conducting multi-step research and query expansions automatically',
+      'Specialized search domain filters including Academic (PubMed & arXiv), YouTube, and GitHub',
+      'Grounded Sonar API endpoints for integrating live real-time web facts into developer applications',
+      'Interactive Collections for organizing research threads, PDF documents, and collaborative workspaces'
+    ],
+  },
   'audiopen': {
     domain: 'audiopen.ai',
     url: 'https://audiopen.ai',
@@ -272,6 +294,11 @@ const BRAND_METADATA: Record<string, {
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Perplexity AI
+  if (slug.includes('perplexity') || name.includes('perplexity')) {
+    return BRAND_METADATA['perplexity'];
+  }
 
   // AudioPen
   if (slug.includes('audiopen') || name.includes('audiopen')) {
