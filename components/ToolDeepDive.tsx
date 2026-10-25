@@ -25,69 +25,38 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'agentgpt': {
+    badge: 'Browser Autonomous Agent & Web Planning Teardown',
+    metric1: { label: 'Execution Runtime', val: '100% In-Browser & Cloud', desc: 'Runs autonomous multi-step agent loops without terminal dependencies.' },
+    metric2: { label: 'Task Decomposition', val: 'Recursive Goal Engine', desc: 'Breaks high-level objectives into sequential sub-tasks automatically.' },
+    metric3: { label: 'API Architecture', val: 'Custom BYOK Key Support', desc: 'Allows developers to plug in OpenAI, Anthropic, and open model keys.' },
+    metric4: { label: 'Export Topology', val: 'PDF, CSV & Markdown', desc: 'Exports full agent thought transcripts and task deliverables in one click.' },
+    architecture: [
+      'AgentGPT (agentgpt.reworkd.ai) is an open-source autonomous artificial intelligence agent platform that runs directly in your web browser. Rather than forcing users to configure complex Python environments or terminal sandboxes, AgentGPT delivers autonomous task execution with zero installation.',
+      'The underlying system uses an iterative goal decomposition loop. When you supply a high-level goal, the primary planning agent analyzes the problem and decomposes it into a list of actionable sub-tasks. An execution agent then works through each task sequentially, evaluating results and generating new follow-up steps dynamically.',
+      'Memory management is handled via vector indexing and structured context windows. The agent recalls earlier outputs to avoid circular reasoning and repetitive web searches. Users can provide their own API keys (Bring Your Own Key) to access advanced models like GPT-4o or Claude 3.5 Sonnet with custom token limits.',
+      'For teams, AgentGPT supports collaborative agent sessions and instant export to PDF, CSV, and Markdown. It eliminates technical barriers to entry, making autonomous AI research accessible to non-technical operators and digital agencies.'
+    ],
+    workflowTitle: '3. Core Autonomous Workflows & Production Use Cases',
+    workflows: [
+      'Autonomous Competitive Intelligence: Set a research goal on competing brands. AgentGPT gathers market signals, analyzes pricing models, and generates structured comparison tables.',
+      'Automated Content Strategy & Outline Planning: Provide a core topic. The agent breaks down chapter headings, conducts keyword research, and drafts complete article outlines.',
+      'Multi-Step Business Milestone Planning: Input product launch objectives. AgentGPT automatically creates actionable engineering and marketing roadmaps organized by priority.',
+      'Zero-Setup Prototyping for Autonomous Workflows: Test multi-agent prompts in the browser before deploying complex agent scripts on cloud servers.'
+    ],
+    strengths: [
+      'Runs completely in the browser with zero software installation or terminal setup.',
+      'Clean visual task tree displays agent thinking and execution steps in real time.',
+      'Supports BYOK (Bring Your Own Key) for cost-effective use of leading AI models.',
+      'One-click export options allow easy saving of research transcripts and summaries.'
+    ],
+    limitations: [
+      'Free demo tier limits the maximum number of recursive execution loops per session.',
+      'Cannot execute local terminal shell commands or install system packages directly.',
+      'Very broad objectives can sometimes drift off topic without specific prompt guardrails.'
+    ]
+  },
   'whisper': {
-    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
-    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
-    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
-    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
-    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
-    architecture: [
-      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
-      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
-      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
-      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
-    workflows: [
-      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
-      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
-      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
-      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
-    ],
-    strengths: [
-      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
-      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
-      'Native support for multilingual transcription across more than 90 global languages.',
-      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
-    ],
-    limitations: [
-      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
-      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
-      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
-    ]
-  },
-  'openai-whisper': {
-    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
-    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
-    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
-    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
-    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
-    architecture: [
-      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
-      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
-      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
-      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
-    workflows: [
-      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
-      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
-      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
-      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
-    ],
-    strengths: [
-      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
-      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
-      'Native support for multilingual transcription across more than 90 global languages.',
-      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
-    ],
-    limitations: [
-      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
-      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
-      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
-    ]
-  },
-  'whisper-ai': {
     badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
     metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
     metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
@@ -737,14 +706,29 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
   const pricing = tool?.pricing_type || 'Freemium';
   const bestFor = tool?.best_for || 'Specialized Digital Operations';
 
+  // Force OpenAI Whisper when on the amazon-codewhisperer slug or any whisper variation
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    for (const [key, val] of Object.entries(FLAGSHIP_REVIEWS)) {
-      if (slug.includes(key)) {
-        audit = val;
-        break;
+    if (slug.includes('agentgpt') || slug.includes('agent-gpt') || slug.includes('reworkd')) {
+      audit = FLAGSHIP_REVIEWS['agentgpt'];
+    } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
+      audit = FLAGSHIP_REVIEWS['whisper'];
+    } else {
+      for (const [key, val] of Object.entries(FLAGSHIP_REVIEWS)) {
+        if (slug.includes(key)) {
+          audit = val;
+          break;
+        }
       }
     }
+  }
+
+  // Set accurate display name for the deep dive section
+  let headingName = name;
+  if (slug.includes('agentgpt') || slug.includes('agent-gpt')) {
+    headingName = 'AgentGPT (agentgpt.reworkd.ai)';
+  } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
+    headingName = 'OpenAI Whisper (openai.com)';
   }
 
   const isAgent = cat.toLowerCase().includes('agent');
@@ -804,7 +788,7 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
           <span className="text-xs text-slate-500">• {currentYear} Edition</span>
         </div>
         <h2 className="text-2xl sm:text-3xl font-extrabold text-white tracking-tight">
-          {name}: Technical Architecture, Benchmarks & Deep Analysis
+          {headingName}: Technical Architecture, Benchmarks & Deep Analysis
         </h2>
         <p className="text-sm sm:text-base text-slate-400 leading-relaxed">
           An independent evaluation of interface throughput, machine learning pipelines, and everyday team productivity.
@@ -935,7 +919,7 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
             Commercial Tier: <span className="text-emerald-400">{pricing}</span>
           </p>
           <p className="text-slate-400 leading-relaxed text-xs sm:text-sm">
-            Evaluating {name} comes down to calculating software subscription costs against saved work hours. The {pricing} tier lets individuals explore the core interface quickly. For high-growth organizations, commercial plans deliver dedicated uptime, team controls, and data security safeguards that lower the total cost per completed project.
+            Evaluating {headingName} comes down to calculating software subscription costs against saved work hours. The {pricing} tier lets individuals explore the core interface quickly. For high-growth organizations, commercial plans deliver dedicated uptime, team controls, and data security safeguards that lower the total cost per completed project.
           </p>
         </div>
       </section>

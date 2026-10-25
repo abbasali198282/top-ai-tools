@@ -8,22 +8,24 @@ interface VideoItem {
 }
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
+  const currentSlug = (slug || '').toLowerCase();
+
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'agentgpt': [
+      { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
+      { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
+      { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
+      { id: 'PxCtmmB64t8', title: '4. Run Autonomous AI Directly in Browser with AgentGPT' },
+      { id: 'LzVce5FfJfk', title: '5. How to Use Auto-GPT in Browser for Beginners' },
+    ],
+    'agent-gpt': [
+      { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
+      { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
+      { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
+      { id: 'PxCtmmB64t8', title: '4. Run Autonomous AI Directly in Browser with AgentGPT' },
+      { id: 'LzVce5FfJfk', title: '5. How to Use Auto-GPT in Browser for Beginners' },
+    ],
     'whisper': [
-      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Convert Speech to Text' },
-      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Full Whisper Install Guide' },
-      { id: 'biGenzir6Lk', title: '3. Best Free Offline Speech-to-Text Setup & Accuracy Tests' },
-      { id: 'k6nIxWGdrS4', title: '4. Super Fast Real-Time Speech Recognition with Faster-Whisper' },
-      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper in Python' },
-    ],
-    'openai-whisper': [
-      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Convert Speech to Text' },
-      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Full Whisper Install Guide' },
-      { id: 'biGenzir6Lk', title: '3. Best Free Offline Speech-to-Text Setup & Accuracy Tests' },
-      { id: 'k6nIxWGdrS4', title: '4. Super Fast Real-Time Speech Recognition with Faster-Whisper' },
-      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper in Python' },
-    ],
-    'whisper-ai': [
       { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Convert Speech to Text' },
       { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Full Whisper Install Guide' },
       { id: 'biGenzir6Lk', title: '3. Best Free Offline Speech-to-Text Setup & Accuracy Tests' },
@@ -37,21 +39,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: '9m_p00bFpCA', title: '4. Crafting Prompts for Microsoft Designer & DALL-E' },
       { id: 'FN6TZgbVNN8', title: '5. How to Access and Use DALL-E 3 for Free' },
     ],
-    'image-creator-from-microsoft-designer': [
-      { id: 'QaMQgu5REOY', title: '1. Ultimate Guide to Bing AI Copilot & DALL-E 3 Image Generator' },
-      { id: 'XN6-uRemSkY', title: "2. How to Use Bing's AI Image Creator from Words" },
-      { id: 'dznRyGdBudU', title: '3. How to Use DALL-E 3: Best Prompting Results' },
-      { id: '9m_p00bFpCA', title: '4. Crafting Prompts for Microsoft Designer & DALL-E' },
-      { id: 'FN6TZgbVNN8', title: '5. How to Access and Use DALL-E 3 for Free' },
-    ],
     'babyagi': [
-      { id: 'WosPGHPObx8', title: '1. Run BabyAGI with LangChain Agents & Python Code' },
-      { id: 'wnM1FBxzTlc', title: '2. BabyAGI Autonomous AI Setup with GPT-4' },
-      { id: 'rKBxtSA6omY', title: '3. Conversation with BabyAGI Founder Yohei Nakajima' },
-      { id: '1AB41kHUJZA', title: '4. Autonomous Agent Architecture: BabyAGI & AutoGPT' },
-      { id: 'VbwztfygewM', title: '5. BabyAGI + LangChain: Running Autonomous Agent Loops' },
-    ],
-    'baby-agi': [
       { id: 'WosPGHPObx8', title: '1. Run BabyAGI with LangChain Agents & Python Code' },
       { id: 'wnM1FBxzTlc', title: '2. BabyAGI Autonomous AI Setup with GPT-4' },
       { id: 'rKBxtSA6omY', title: '3. Conversation with BabyAGI Founder Yohei Nakajima' },
@@ -72,40 +60,12 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'BVR4rb5aDGE', title: '4. Free AI Music Generator Setup & Song Creation' },
       { id: 'u-ZuCHAufqs', title: '5. Advanced Suno Prompting: Memorable & Emotional Songs' },
     ],
-    'suno-ai': [
-      { id: '72R1NjNaUnE', title: '1. Suno AI Tutorial: Complete Beginner Guide' },
-      { id: 'QyIuRvQyK4k', title: '2. How to Make a Hit Song in Suno AI' },
-      { id: 'j7ue2Hri688', title: '3. Suno Studio 2.0: Create AI Music (Beginner to Pro)' },
-      { id: 'BVR4rb5aDGE', title: '4. Free AI Music Generator Setup & Song Creation' },
-      { id: 'u-ZuCHAufqs', title: '5. Advanced Suno Prompting: Memorable & Emotional Songs' },
-    ],
     'firefly': [
       { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
       { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly (Commercial Safety Deep Dive)' },
       { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging' },
       { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly 2026 Beginner Guide & Tools' },
       { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
-    ],
-    'adobe-firefly': [
-      { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
-      { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly (Commercial Safety Deep Dive)' },
-      { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging' },
-      { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly 2026 Beginner Guide & Tools' },
-      { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
-    ],
-    'cursor': [
-      { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
-      { id: 'Tv8mLrLtyxo', title: '2. Cursor Full Course for Beginners' },
-      { id: 'eMyTGLq_NJQ', title: '3. Cursor Crash Course: Learn Cursor Fast' },
-      { id: 'zhFYKkNr3j8', title: '4. Cursor Tutorial for Beginners & Setup' },
-      { id: 'amk94YcrXxo', title: '5. How to Build an Entire App with Cursor' },
-    ],
-    'cursor-ai': [
-      { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
-      { id: 'Tv8mLrLtyxo', title: '2. Cursor Full Course for Beginners' },
-      { id: 'eMyTGLq_NJQ', title: '3. Cursor Crash Course: Learn Cursor Fast' },
-      { id: 'zhFYKkNr3j8', title: '4. Cursor Tutorial for Beginners & Setup' },
-      { id: 'amk94YcrXxo', title: '5. How to Build an Entire App with Cursor' },
     ],
     'windsurf': [
       { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
@@ -114,12 +74,12 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
       { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
     ],
-    'codeium': [
-      { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
-      { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
-      { id: '-cqNkk2cRGw', title: '3. Windsurf IDE: Autonomous Multi-File Projects' },
-      { id: 'x1VCmB__TDo', title: '4. Windsurf AI Full Walkthrough & Setup' },
-      { id: 'DREqX76oOLc', title: '5. Building Apps Fast with Codeium Windsurf' },
+    'cursor': [
+      { id: 'ilBsHSKUO3g', title: '1. Master Cursor in 10 Minutes (Step-by-Step)' },
+      { id: 'Tv8mLrLtyxo', title: '2. Cursor Full Course for Beginners' },
+      { id: 'eMyTGLq_NJQ', title: '3. Cursor Crash Course: Learn Cursor Fast' },
+      { id: 'zhFYKkNr3j8', title: '4. Cursor Tutorial for Beginners & Setup' },
+      { id: 'amk94YcrXxo', title: '5. How to Build an Entire App with Cursor' },
     ],
     'elevenlabs': [
       { id: 'AiRksVoiUAI', title: '1. How to Clone Your Voice with AI (Official ElevenLabs Tutorial)' },
@@ -128,21 +88,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: '5i04KFo-UWE', title: '4. ElevenLabs Voice Cloning for Beginners' },
       { id: 'jrlC3TDKJx4', title: '5. Voice Cloning in Under 10 Minutes Walkthrough' },
     ],
-    'eleven-labs': [
-      { id: 'AiRksVoiUAI', title: '1. How to Clone Your Voice with AI (Official ElevenLabs Tutorial)' },
-      { id: 'z0sD2BvUfM0', title: '2. Complete Guide: Best Text to Speech AI Voices' },
-      { id: 'aMKeRfhZkuU', title: '3. Clone Your Voice for AI Voiceovers Fast' },
-      { id: '5i04KFo-UWE', title: '4. ElevenLabs Voice Cloning for Beginners' },
-      { id: 'jrlC3TDKJx4', title: '5. Voice Cloning in Under 10 Minutes Walkthrough' },
-    ],
     'aider': [
-      { id: '_m6rpy0-Lrk', title: '1. Why You Should Use Aider for AI Coding' },
-      { id: 'cTSvN0YLMgw', title: '2. I Let Aider AI Refactor My Entire App' },
-      { id: '9A4Ybl-qibU', title: '3. Aider Git Integration, Context & Rollbacks' },
-      { id: 'Eoi29QlOowU', title: '4. Full-Stack App Generation with Aider' },
-      { id: 'KcqC5nKDrTk', title: '5. What is Aider? AI Pair Programming in Your Terminal' },
-    ],
-    'aider-ai': [
       { id: '_m6rpy0-Lrk', title: '1. Why You Should Use Aider for AI Coding' },
       { id: 'cTSvN0YLMgw', title: '2. I Let Aider AI Refactor My Entire App' },
       { id: '9A4Ybl-qibU', title: '3. Aider Git Integration, Context & Rollbacks' },
@@ -157,13 +103,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'CUYgr4ao6ng', title: '5. Fastest LLM Inference with Groq Cloud API' },
     ],
     'deepseek-v3': [
-      { id: '7TR-FLWNVHY', title: '1. The ONLY Way to Run DeepSeek (Full Setup Guide)' },
-      { id: '0PxbXnIlRno', title: '2. How to Try DeepSeek R1 & V3 (Hosted vs Local)' },
-      { id: 'iEQja9xS8pY', title: '3. DeepSeek R1 Local Install with Ollama' },
-      { id: 'GU0PuCsxoYk', title: '4. Run DeepSeek Locally in Minutes' },
-      { id: 'UV1WDNe4J5w', title: '5. DeepSeek Architecture & Honest Review' },
-    ],
-    'deepseek-r1': [
       { id: '7TR-FLWNVHY', title: '1. The ONLY Way to Run DeepSeek (Full Setup Guide)' },
       { id: '0PxbXnIlRno', title: '2. How to Try DeepSeek R1 & V3 (Hosted vs Local)' },
       { id: 'iEQja9xS8pY', title: '3. DeepSeek R1 Local Install with Ollama' },
@@ -206,13 +145,41 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: '3IofQap_86k', title: '5. Book Illustration & Consistent Characters' },
     ],
     'v0': [{ id: 'cyFVtaLy-bA', title: 'Build Fullstack Apps with v0' }],
-    'v0-by-vercel': [{ id: 'cyFVtaLy-bA', title: 'Build Fullstack Apps with v0' }],
     'huggingface': [{ id: 'qP9mbY3wuWk', title: 'What is Hugging Face?' }],
     'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
     'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
   };
 
-  const videos = VIDEO_LIBRARY[slug];
+  // Find exact key or alias
+  let videos = VIDEO_LIBRARY[currentSlug];
+  if (!videos) {
+    if (currentSlug.includes('agentgpt') || currentSlug.includes('agent-gpt') || currentSlug.includes('reworkd')) {
+      videos = VIDEO_LIBRARY['agentgpt'];
+    } else if (currentSlug.includes('whisper') || currentSlug.includes('amazon-codewhisperer')) {
+      videos = VIDEO_LIBRARY['whisper'];
+    } else if (currentSlug.includes('bing') || currentSlug.includes('designer')) {
+      videos = VIDEO_LIBRARY['bing-image-creator'];
+    } else if (currentSlug.includes('baby')) {
+      videos = VIDEO_LIBRARY['babyagi'];
+    } else if (currentSlug.includes('codi')) {
+      videos = VIDEO_LIBRARY['askcodi'];
+    } else if (currentSlug.includes('suno')) {
+      videos = VIDEO_LIBRARY['suno'];
+    } else if (currentSlug.includes('firefly')) {
+      videos = VIDEO_LIBRARY['firefly'];
+    } else if (currentSlug.includes('cursor')) {
+      videos = VIDEO_LIBRARY['cursor'];
+    } else if (currentSlug.includes('windsurf') || currentSlug.includes('codeium')) {
+      videos = VIDEO_LIBRARY['windsurf'];
+    } else if (currentSlug.includes('eleven')) {
+      videos = VIDEO_LIBRARY['elevenlabs'];
+    } else if (currentSlug.includes('aider')) {
+      videos = VIDEO_LIBRARY['aider'];
+    } else if (currentSlug.includes('deepseek')) {
+      videos = VIDEO_LIBRARY['deepseek-v3'];
+    }
+  }
+
   if (!videos || videos.length === 0) return null;
 
   return (
