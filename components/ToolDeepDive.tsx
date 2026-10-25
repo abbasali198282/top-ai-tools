@@ -25,6 +25,68 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'sora': {
+    badge: 'Generative Video Diffusion & Spacetime Physics Audit',
+    metric1: { label: 'Model Topology', val: 'Diffusion Transformer (DiT)', desc: 'Processes 3D spacetime video patches across latent representations.' },
+    metric2: { label: 'Temporal Length', val: 'Up to 60s Continuous', desc: 'Maintains object persistence and subject tracking without warping.' },
+    metric3: { label: 'Maximum Resolution', val: '1080p Widescreen & Vertical', desc: 'Sharp cinematic rendering adhering to intricate prompt directions.' },
+    metric4: { label: 'Provenance Metadata', val: 'C2PA Content Credentials', desc: 'Cryptographically certifies AI creation history and OpenAI origin.' },
+    architecture: [
+      'OpenAI Sora (sora.com) is a breakthrough generative video model capable of generating full-minute videos with temporal consistency. While legacy video models produced jittery three-second loops, Sora simulates physical world dynamics with high fidelity.',
+      'Under the hood, Sora functions as a diffusion transformer (DiT). It operates on visual patches that act like word tokens in language models. By decomposing videos across spatial and temporal dimensions into 3D spacetime patches, the transformer plans complete scenes before generating frames.',
+      'This architecture gives Sora an understanding of 3D geometry and motion persistence. When characters turn around or objects pass behind pillars, the model remembers their visual appearance without morphing or disappearing.',
+      'Sora supports text-to-video, image-to-video, and video-to-video editing. To uphold safety and intellectual property standards, every generation embeds cryptographic C2PA Content Credentials metadata verifying model origin and creation timestamp.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Generative Video Tasks',
+    workflows: [
+      'Photorealistic Cinematic Video Generation: Produce complex camera pans, drone flyovers, and character interactions from descriptive natural language prompts.',
+      'Image-to-Video Animation: Breathe motion into static digital artwork, historical photographs, and product renders while maintaining exact character fidelity.',
+      'Looping Video & Seamless Scene Extension: Extend video clips backward or forward in time to build seamless background loops and narrative sequences.',
+      'Advertising Concept Storyboarding: Create realistic prototype video commercials, mood boards, and film scene pitch decks without physical camera equipment.'
+    ],
+    strengths: [
+      'Industry-leading temporal consistency preventing characters and objects from morphing.',
+      'Generates up to 60 seconds of fluid high-definition video in a single inference pass.',
+      'Understands 3D physical world camera geometry, reflections, and lighting persistence.',
+      'C2PA Content Credentials provide cryptographic verification and media provenance.'
+    ],
+    limitations: [
+      'Generating high-definition 60-second video requires substantial cloud compute allocation.',
+      'Complex physical cause-and-effect interactions (such as eating food or breaking glass) can occasionally fail.',
+      'Public access rollout is gated by strict compute capacity tiers and enterprise quotas.'
+    ]
+  },
+  'bolt-new': {
+    badge: 'In-Browser Fullstack WebContainer & AI IDE Audit',
+    metric1: { label: 'Runtime Engine', val: 'StackBlitz WebContainers', desc: 'Executes complete Node.js environments and npm servers directly in browser.' },
+    metric2: { label: 'Code Execution', val: 'Zero Setup In-Browser', desc: 'No local terminal installation or cloud virtual machine required.' },
+    metric3: { label: 'Deployment Hook', val: '1-Click Netlify & Supabase', desc: 'Instantly deploys functional databases, authentication, and frontend code.' },
+    metric4: { label: 'Hot Reloading', val: 'Sub-100ms Browser Loop', desc: 'Live preview updates immediately with zero remote container lag.' },
+    architecture: [
+      'Bolt.new by StackBlitz (bolt.new) is an AI-powered fullstack development environment that runs completely inside your web browser. Rather than generating static UI mockups or disconnected code snippets, Bolt.new builds production-ready applications with live backend servers.',
+      'The core technology powering Bolt.new is StackBlitz WebContainers. WebContainers execute a full Node.js POSIX-compatible runtime inside browser WebAssembly sandboxes. The AI agent can install npm packages, spin up Vite development servers, compile databases, and run unit tests without relying on cloud virtual machines.',
+      'When prompted, the AI plans application file trees, writes modular components, and manages environment variables. A real-time preview panel hot-reloads your app instantly, allowing you to click buttons, test authentication forms, and verify responsive styling on the fly.',
+      'Bolt.new connects natively to modern cloud deployment providers. With one click, developers can push their codebase to GitHub repositories or trigger live production deployments on Netlify and Supabase.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Fullstack Prototyping',
+    workflows: [
+      'Prompt-to-Fullstack App Synthesis: Type a description of your desired web app. Bolt.new scaffolds the project, installs dependencies, and boots the backend in seconds.',
+      'Interactive Browser Debugging & Error Fixing: The AI monitors browser console and server error logs, automatically writing code patches until the build compiles.',
+      'Database & Auth Integration with Supabase: Connect backend tables, authentication flows, and API endpoints directly through interactive prompts.',
+      'One-Click GitHub Sync & Live Hosting: Push completed web projects directly to GitHub or deploy live to Netlify without opening a local terminal.'
+    ],
+    strengths: [
+      'WebContainers execute real Node.js servers and npm dependencies inside the browser with zero setup.',
+      'Builds both frontend and backend code simultaneously, creating complete functional applications.',
+      'Instant live preview window hot-reloads changes with sub-100ms turnaround.',
+      'One-click synchronization with GitHub, Netlify, and Supabase for immediate production hosting.'
+    ],
+    limitations: [
+      'Free credit allowances deplete quickly on complex multi-file iterative prompts.',
+      'Very large monorepos with native C++ binaries cannot run inside browser WebAssembly.',
+      'Complex custom backend architectures still require manual developer configuration.'
+    ]
+  },
   'agentgpt': {
     badge: 'Browser Autonomous Agent & Web Planning Teardown',
     metric1: { label: 'Execution Runtime', val: '100% In-Browser & Cloud', desc: 'Runs autonomous multi-step agent loops without terminal dependencies.' },
@@ -706,10 +768,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
   const pricing = tool?.pricing_type || 'Freemium';
   const bestFor = tool?.best_for || 'Specialized Digital Operations';
 
-  // Force OpenAI Whisper when on the amazon-codewhisperer slug or any whisper variation
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('agentgpt') || slug.includes('agent-gpt') || slug.includes('reworkd')) {
+    if (slug.includes('sora')) {
+      audit = FLAGSHIP_REVIEWS['sora'];
+    } else if (slug.includes('bolt')) {
+      audit = FLAGSHIP_REVIEWS['bolt-new'];
+    } else if (slug.includes('agentgpt') || slug.includes('agent-gpt') || slug.includes('reworkd')) {
       audit = FLAGSHIP_REVIEWS['agentgpt'];
     } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
       audit = FLAGSHIP_REVIEWS['whisper'];
@@ -725,7 +790,11 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('agentgpt') || slug.includes('agent-gpt')) {
+  if (slug.includes('sora')) {
+    headingName = 'OpenAI Sora (sora.com)';
+  } else if (slug.includes('bolt')) {
+    headingName = 'Bolt.new by StackBlitz (bolt.new)';
+  } else if (slug.includes('agentgpt') || slug.includes('agent-gpt')) {
     headingName = 'AgentGPT (agentgpt.reworkd.ai)';
   } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
     headingName = 'OpenAI Whisper (openai.com)';

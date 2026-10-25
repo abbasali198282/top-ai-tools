@@ -11,6 +11,34 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'sora': [
+      { id: '7DwdKcAyvH0', title: '1. OpenAI Sora 2 Tutorial: How to Generate Videos Easily' },
+      { id: 'tPx6bCDa5GE', title: '2. How to Use Sora by OpenAI: Step-by-Step Guide' },
+      { id: 'i8_Pz7sBp_M', title: '3. Sora AI Tutorial: Create Stunning Photorealistic Videos' },
+      { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
+      { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
+    ],
+    'openai-sora': [
+      { id: '7DwdKcAyvH0', title: '1. OpenAI Sora 2 Tutorial: How to Generate Videos Easily' },
+      { id: 'tPx6bCDa5GE', title: '2. How to Use Sora by OpenAI: Step-by-Step Guide' },
+      { id: 'i8_Pz7sBp_M', title: '3. Sora AI Tutorial: Create Stunning Photorealistic Videos' },
+      { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
+      { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
+    ],
+    'bolt-new': [
+      { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
+      { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
+      { id: '4DnAHDk9Iyc', title: '3. Develop a Full-Stack App with Auth & Database on Bolt.new' },
+      { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
+      { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
+    ],
+    'bolt': [
+      { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
+      { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
+      { id: '4DnAHDk9Iyc', title: '3. Develop a Full-Stack App with Auth & Database on Bolt.new' },
+      { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
+      { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
+    ],
     'agentgpt': [
       { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
       { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
@@ -153,7 +181,11 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   // Find exact key or alias
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('agentgpt') || currentSlug.includes('agent-gpt') || currentSlug.includes('reworkd')) {
+    if (currentSlug.includes('sora')) {
+      videos = VIDEO_LIBRARY['sora'];
+    } else if (currentSlug.includes('bolt')) {
+      videos = VIDEO_LIBRARY['bolt-new'];
+    } else if (currentSlug.includes('agentgpt') || currentSlug.includes('agent-gpt') || currentSlug.includes('reworkd')) {
       videos = VIDEO_LIBRARY['agentgpt'];
     } else if (currentSlug.includes('whisper') || currentSlug.includes('amazon-codewhisperer')) {
       videos = VIDEO_LIBRARY['whisper'];

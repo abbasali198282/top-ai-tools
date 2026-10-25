@@ -33,7 +33,13 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('agentgpt') || slug.includes('agent-gpt')) {
+  if (slug.includes('sora')) {
+    pageTitle = 'OpenAI Sora (sora.com) Review, Video Generation & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of OpenAI Sora (sora.com). Explore 60-second video diffusion transformer architecture, spacetime latent patches, and C2PA credentials.';
+  } else if (slug.includes('bolt')) {
+    pageTitle = 'Bolt.new by StackBlitz (bolt.new) Review, WebContainers & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Bolt.new by StackBlitz (bolt.new). Explore in-browser WebContainer development, fullstack prompt execution, and Netlify deployment.';
+  } else if (slug.includes('agentgpt') || slug.includes('agent-gpt')) {
     pageTitle = 'AgentGPT (agentgpt.reworkd.ai) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AgentGPT (agentgpt.reworkd.ai). Explore browser-based AutoGPT execution, recursive goal decomposition, and BYOK model orchestration.';
   } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
@@ -112,6 +118,44 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'sora': {
+    domain: 'sora.com',
+    url: 'https://sora.com',
+    cleanName: 'OpenAI Sora (sora.com)',
+    tagline: 'Breakthrough generative video diffusion model simulating the physical world in motion.',
+    tags: ['Video Diffusion Transformer', 'Spacetime Latent Patches', '60-Second Video', 'Temporal Consistency', 'C2PA Content Credentials'],
+    paragraphs: [
+      'OpenAI Sora (sora.com) is the premier artificial intelligence video generation model developed by OpenAI. It creates realistic and imaginative video scenes from simple text instructions.',
+      'The model is architected as a diffusion transformer that operates on 3D spacetime latent patches. This enables Sora to maintain temporal continuity, realistic physics, and complex camera movements over videos up to a full minute long.',
+      'Designers, filmmakers, and marketing teams use Sora for rapid visual storyboarding, concept generation, and animation. Every generation incorporates cryptographic C2PA Content Credentials metadata to ensure digital authenticity and origin tracking.'
+    ],
+    features: [
+      'Generates up to 60 seconds of high-definition photorealistic video from natural text prompts',
+      'Diffusion transformer (DiT) architecture operating on 3D spacetime latent visual patches',
+      'Accurate simulation of real-world physical dynamics, reflections, and persistent lighting',
+      'Supports image-to-video animation, text-to-video synthesis, and seamless scene extensions',
+      'Embedded C2PA Content Credentials metadata cryptographically verifying OpenAI origin'
+    ],
+  },
+  'bolt': {
+    domain: 'bolt.new',
+    url: 'https://bolt.new',
+    cleanName: 'Bolt.new by StackBlitz (bolt.new)',
+    tagline: 'In-browser AI web development environment executing fullstack Node.js via WebContainers.',
+    tags: ['In-Browser WebContainers', 'Fullstack App Builder', 'Node.js Execution', 'Zero-Config Setup', 'One-Click Deploy'],
+    paragraphs: [
+      'Bolt.new by StackBlitz (bolt.new) is an AI-powered fullstack development sandbox that runs entirely inside your web browser. It transforms natural language prompts into working fullstack applications with live servers.',
+      'Powered by StackBlitz WebContainers, Bolt.new executes a real Node.js runtime and npm package manager inside browser WebAssembly. The AI plans file structures, writes code, installs packages, and fixes runtime errors without remote server dependencies.',
+      'Developers test live interactive previews in real time with sub-100ms hot reloading. Finished applications deploy directly to GitHub, Netlify, or Supabase with a single click.'
+    ],
+    features: [
+      'Runs fullstack Node.js web applications directly inside your web browser via WebContainers',
+      'Prompt-to-application generator that scaffolds frontend, backend, and database components',
+      'Automated terminal error detection that inspects console output and applies code fixes live',
+      'Real-time interactive preview compiler offering instant visual testing and hot reloading',
+      'Seamless one-click export and deployment to GitHub, Netlify, and Supabase cloud providers'
+    ],
+  },
   'agentgpt': {
     domain: 'reworkd.ai',
     url: 'https://agentgpt.reworkd.ai',
@@ -308,12 +352,22 @@ function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
 
-  // 1. Precise Check for OpenAI Whisper & Amazon CodeWhisperer URL mapping
+  // Precise Check for Sora
+  if (slug.includes('sora') || name.includes('sora')) {
+    return BRAND_METADATA['sora'];
+  }
+
+  // Precise Check for Bolt.new
+  if (slug.includes('bolt') || name.includes('bolt')) {
+    return BRAND_METADATA['bolt'];
+  }
+
+  // Precise Check for OpenAI Whisper & Amazon CodeWhisperer URL mapping
   if (slug.includes('whisper') || slug.includes('amazon-codewhisperer') || name.includes('whisper')) {
     return BRAND_METADATA['whisper'];
   }
 
-  // 2. Precise Check for AgentGPT
+  // Precise Check for AgentGPT
   if (slug.includes('agentgpt') || slug.includes('agent-gpt') || name.includes('agentgpt')) {
     return BRAND_METADATA['agentgpt'];
   }
