@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'babyagi': {
+    badge: 'Autonomous Agent Loop & Vector Task Planning Audit',
+    metric1: { label: 'Task Execution Loop', val: 'Recursive Tri-Agent', desc: 'Continuous task creation, execution, and reprioritization cycles.' },
+    metric2: { label: 'Vector Memory Store', val: 'Chroma & Pinecone', desc: 'Semantic similarity search preventing duplicate task generation.' },
+    metric3: { label: 'Framework Interop', val: 'Native LangChain Support', desc: 'Plugs directly into external web scrapers, APIs, and Python REPLs.' },
+    metric4: { label: 'Code Footprint', val: '< 150 Lines Core Python', desc: 'Minimalist architecture allowing simple customization and auditing.' },
+    architecture: [
+      'BabyAGI (babyagi.org) is an open-source autonomous artificial intelligence agent created by Yohei Nakajima. While traditional chatbots respond once and stop, BabyAGI continuously executes tasks until an overarching objective is met.',
+      'The architecture divides responsibilities across three distinct language model agents. The Execution Agent completes the current highest-priority task. The Task Creation Agent evaluates results and generates new logical next steps. The Prioritization Agent reorganizes the active task queue so urgent actions run first.',
+      'To prevent redundant work, BabyAGI connects to vector databases like ChromaDB or Pinecone. Every completed result is converted into an embedding and stored in long-term memory. Before creating new tasks, the agent queries the vector index to ensure it does not repeat completed research.',
+      'Developers leverage BabyAGI through standalone Python scripts or LangChain integrations. By attaching web search tools, database scrapers, and terminal sandboxes, engineers build autonomous research agents that operate independently for hours.'
+    ],
+    workflowTitle: '3. Core Autonomous Workflows & Agent Operations',
+    workflows: [
+      'Autonomous Market Research & Analysis: Define a high-level research goal. BabyAGI generates search tasks, aggregates web data, and writes comprehensive market summaries.',
+      'Recursive Task Planning & Queue Management: Break complex multi-week business milestones into manageable daily sub-tasks organized automatically by priority.',
+      'Autonomous Code Generation & Debugging: Connect BabyAGI to local development environments to create files, test functionality, and fix syntax errors iteratively.',
+      'Integrating Custom Tools via LangChain: Attach specialized API tools, calculator modules, and vector search stores to expand the agents operational capabilities.'
+    ],
+    strengths: [
+      'Pioneering open-source autonomous agent framework with a clean, readable Python codebase.',
+      'Tri-agent loop ensures tasks are continuously reprioritized based on empirical execution results.',
+      'Vector memory integration prevents circular loops and redundant task generation.',
+      'Highly extensible architecture compatible with LangChain, LlamaIndex, and local Ollama models.'
+    ],
+    limitations: [
+      'Unsupervised execution loops can consume significant API token credits if not given strict exit bounds.',
+      'Requires developers to provide their own OpenAI, Anthropic, or local model API endpoints.',
+      'Complex real-world tasks can drift from the primary objective without clear termination conditions.'
+    ]
+  },
   'askcodi': {
     badge: 'AI Developer Assistant & Code Synthesis Workspace Audit',
     metric1: { label: 'Language Coverage', val: '50+ Languages & Frameworks', desc: 'Pre-trained syntax models supporting Python, JS, Go, Rust, and SQL.' },

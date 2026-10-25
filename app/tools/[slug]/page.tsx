@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'askcodi') {
+  if (slug === 'babyagi' || slug === 'baby-agi') {
+    pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of BabyAGI (babyagi.org). Explore autonomous AI agent loops, vector task planning, LangChain integrations, and recursive execution.';
+  } else if (slug === 'askcodi') {
     pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
   } else if (slug === 'suno' || slug === 'suno-ai') {
@@ -112,6 +115,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'babyagi': {
+    domain: 'babyagi.org',
+    url: 'https://babyagi.org',
+    cleanName: 'BabyAGI (babyagi.org)',
+    tagline: 'Autonomous AI task planning and execution system powered by vector memory.',
+    tags: ['Autonomous AI Agent', 'Task Prioritization Agent', 'Vector Memory Search', 'LangChain Integration', 'Recursive Execution Loop'],
+    paragraphs: [
+      'BabyAGI (babyagi.org) is an open-source autonomous task execution framework created by Yohei Nakajima. It breaks high-level goals into sequential tasks and executes them recursively without human intervention.',
+      'The architecture pairs three dedicated agents: an Execution Agent, a Task Creation Agent, and a Prioritization Agent. By storing results in vector databases like ChromaDB or Pinecone, it remembers completed work and eliminates redundant queries.',
+      'Developers integrate BabyAGI via Python scripts or LangChain orchestrators. It automates multi-step market analysis, recursive software testing, and autonomous research workflows with complete execution transparency.'
+    ],
+    features: [
+      'Autonomous tri-agent loop continuously creating, executing, and reprioritizing tasks',
+      'Vector memory indexing with Chroma and Pinecone preventing repetitive task loops',
+      'Lightweight Python architecture with full compatibility for LangChain and LlamaIndex',
+      'Plugs into external tools, web search scrapers, and terminal sandboxes seamlessly',
+      'Open-source MIT license enabling customized private deployments on local workstations'
+    ],
+  },
   'askcodi': {
     domain: 'askcodi.com',
     url: 'https://www.askcodi.com',

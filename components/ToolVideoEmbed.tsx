@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'babyagi': [
+      { id: 'WosPGHPObx8', title: '1. Run BabyAGI with LangChain Agents & Python Code' },
+      { id: 'wnM1FBxzTlc', title: '2. BabyAGI Autonomous AI Setup with GPT-4' },
+      { id: 'rKBxtSA6omY', title: '3. Conversation with BabyAGI Founder Yohei Nakajima' },
+      { id: '1AB41kHUJZA', title: '4. Autonomous Agent Architecture: BabyAGI & AutoGPT' },
+      { id: 'VbwztfygewM', title: '5. BabyAGI + LangChain: Running Autonomous Agent Loops' },
+    ],
+    'baby-agi': [
+      { id: 'WosPGHPObx8', title: '1. Run BabyAGI with LangChain Agents & Python Code' },
+      { id: 'wnM1FBxzTlc', title: '2. BabyAGI Autonomous AI Setup with GPT-4' },
+      { id: 'rKBxtSA6omY', title: '3. Conversation with BabyAGI Founder Yohei Nakajima' },
+      { id: '1AB41kHUJZA', title: '4. Autonomous Agent Architecture: BabyAGI & AutoGPT' },
+      { id: 'VbwztfygewM', title: '5. BabyAGI + LangChain: Running Autonomous Agent Loops' },
+    ],
     'askcodi': [
       { id: 'GiWhYJhdyNo', title: '1. AskCodi 101: Complete Platform Walkthrough' },
       { id: 'SS6NVh2YheM', title: '2. AskCodi Codespaces: AI-Powered Coding Environment' },
