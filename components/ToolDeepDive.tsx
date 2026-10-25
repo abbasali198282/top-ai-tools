@@ -25,6 +25,37 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'bing-image-creator': {
+    badge: 'Neural Image Diffusion & Prompt Adherence Audit',
+    metric1: { label: 'Underlying Model', val: 'OpenAI DALL-E 3', desc: 'State-of-the-art text-to-image transformer capturing nuanced details.' },
+    metric2: { label: 'Generation Speed', val: '8s - 15s / 4-Grid', desc: 'Rapid rendering backed by Microsoft Azure high-performance cloud clusters.' },
+    metric3: { label: 'Boost System', val: 'Daily Boost Credits', desc: 'Instant fast generation credits that automatically refill for free.' },
+    metric4: { label: 'Provenance Standard', val: 'C2PA Watermarking', desc: 'Cryptographic metadata embedding digital signatures into generated images.' },
+    architecture: [
+      'Bing Image Creator (bing.com/create), powered by Microsoft Designer and OpenAI DALL-E 3 engine, is a free generative artificial intelligence image generator. While older diffusion models required complex negative prompt strings, DALL-E 3 follows natural conversational prompts accurately.',
+      'The architecture pairs advanced language understanding with high-resolution latent diffusion. It captures exact camera angles, lighting conditions, artistic textures, and legible text lettering inside generated images. It understands subtle prepositions and relationships between multiple objects in a scene.',
+      'A key operational element is the Boost system. Users receive daily boost credits that render four distinct image variations in under 15 seconds. If boosts run out, generations continue at a steady standard queue speed for free without requiring a paid subscription.',
+      'To promote digital media transparency, every image embeds Content Credentials based on C2PA standards. It cryptographically certifies the image creation date, model version, and AI origin, helping creators comply with digital publishing requirements.'
+    ],
+    workflowTitle: '3. Core Creative Workflows & Everyday Use Cases',
+    workflows: [
+      'Prompt-to-Image Generation with Text Lettering: Generate logos, signs, posters, and book covers featuring legible on-canvas text and accurate spelling.',
+      'Rapid Visual Concept Prototyping: Explore photorealistic portraits, 3D character renders, and concept art variations for creative pitches in seconds.',
+      'Seamless Microsoft Designer Integration: Import generated visuals directly into Microsoft Designer to add typography, social media templates, and marketing graphics.',
+      'Grounded Visual Search Exploration: Use natural language descriptions to generate stock-like imagery for blogs, educational slides, and presentation decks for free.'
+    ],
+    strengths: [
+      'Completely free to use with daily boost credits that continuously replenish.',
+      'DALL-E 3 architecture offers exceptional prompt adherence and legible text spelling.',
+      'Direct integration with Microsoft Copilot, Edge browser, and Microsoft Designer.',
+      'C2PA Content Credentials provide verifiable digital provenance on all exported assets.'
+    ],
+    limitations: [
+      'Standard output resolution is fixed at 1024x1024 pixels without native canvas upscaling.',
+      'Automated content safety filters can occasionally trigger false positives on benign prompts.',
+      'Advanced regional inpainting and outpainting controls require switching to Microsoft Designer.'
+    ]
+  },
   'babyagi': {
     badge: 'Autonomous Agent Loop & Vector Task Planning Audit',
     metric1: { label: 'Task Execution Loop', val: 'Recursive Tri-Agent', desc: 'Continuous task creation, execution, and reprioritization cycles.' },

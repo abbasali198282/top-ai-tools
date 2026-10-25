@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'babyagi' || slug === 'baby-agi') {
+  if (slug === 'bing-image-creator' || slug === 'image-creator-from-microsoft-designer') {
+    pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
+  } else if (slug === 'babyagi' || slug === 'baby-agi') {
     pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of BabyAGI (babyagi.org). Explore autonomous AI agent loops, vector task planning, LangChain integrations, and recursive execution.';
   } else if (slug === 'askcodi') {
@@ -115,6 +118,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'bing': {
+    domain: 'bing.com',
+    url: 'https://www.bing.com/create',
+    cleanName: 'Bing Image Creator (bing.com)',
+    tagline: 'Free AI image generator powered by OpenAI DALL-E 3 and Microsoft Designer.',
+    tags: ['DALL-E 3 Engine', 'Microsoft Designer', 'Free AI Image Generator', 'Daily Boosts', 'C2PA Content Credentials'],
+    paragraphs: [
+      'Bing Image Creator (bing.com/create), powered by OpenAI DALL-E 3 and Microsoft Designer, is a free text-to-image generator. It transforms descriptive prompts into vivid, high-resolution visual artwork in seconds.',
+      'The platform excels at complex spatial prompt adherence, cinematic lighting, and legible on-canvas text rendering. Users receive daily boost credits that render four distinct image variations quickly without requiring paid subscriptions.',
+      'Generations integrate directly into Microsoft Copilot and Microsoft Designer for instant graphic styling. Every asset embeds C2PA Content Credentials metadata to guarantee transparent digital provenance.'
+    ],
+    features: [
+      'State-of-the-art OpenAI DALL-E 3 generative engine providing industry-leading prompt adherence',
+      'Daily free Boost credits that render four high-resolution variations in under 15 seconds',
+      'Accurate text rendering and typography capability inside generated graphics and banners',
+      'Direct one-click export into Microsoft Designer for social media formatting and layouts',
+      'Embedded C2PA Content Credentials metadata cryptographically verifying AI generation'
+    ],
+  },
   'babyagi': {
     domain: 'babyagi.org',
     url: 'https://babyagi.org',

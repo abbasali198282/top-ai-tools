@@ -9,6 +9,20 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'bing-image-creator': [
+      { id: 'QaMQgu5REOY', title: '1. Ultimate Guide to Bing AI Copilot & DALL-E 3 Image Generator' },
+      { id: 'XN6-uRemSkY', title: "2. How to Use Bing's AI Image Creator from Words" },
+      { id: 'dznRyGdBudU', title: '3. How to Use DALL-E 3: Best Prompting Results' },
+      { id: '9m_p00bFpCA', title: '4. Crafting Prompts for Microsoft Designer & DALL-E' },
+      { id: 'FN6TZgbVNN8', title: '5. How to Access and Use DALL-E 3 for Free' },
+    ],
+    'image-creator-from-microsoft-designer': [
+      { id: 'QaMQgu5REOY', title: '1. Ultimate Guide to Bing AI Copilot & DALL-E 3 Image Generator' },
+      { id: 'XN6-uRemSkY', title: "2. How to Use Bing's AI Image Creator from Words" },
+      { id: 'dznRyGdBudU', title: '3. How to Use DALL-E 3: Best Prompting Results' },
+      { id: '9m_p00bFpCA', title: '4. Crafting Prompts for Microsoft Designer & DALL-E' },
+      { id: 'FN6TZgbVNN8', title: '5. How to Access and Use DALL-E 3 for Free' },
+    ],
     'babyagi': [
       { id: 'WosPGHPObx8', title: '1. Run BabyAGI with LangChain Agents & Python Code' },
       { id: 'wnM1FBxzTlc', title: '2. BabyAGI Autonomous AI Setup with GPT-4' },
