@@ -25,6 +25,99 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'whisper': {
+    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
+    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
+    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
+    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
+    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
+    architecture: [
+      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
+      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
+      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
+      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
+    workflows: [
+      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
+      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
+      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
+      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
+    ],
+    strengths: [
+      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
+      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
+      'Native support for multilingual transcription across more than 90 global languages.',
+      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
+    ],
+    limitations: [
+      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
+      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
+      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
+    ]
+  },
+  'openai-whisper': {
+    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
+    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
+    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
+    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
+    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
+    architecture: [
+      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
+      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
+      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
+      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
+    workflows: [
+      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
+      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
+      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
+      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
+    ],
+    strengths: [
+      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
+      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
+      'Native support for multilingual transcription across more than 90 global languages.',
+      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
+    ],
+    limitations: [
+      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
+      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
+      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
+    ]
+  },
+  'whisper-ai': {
+    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
+    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
+    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
+    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
+    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
+    architecture: [
+      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
+      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
+      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
+      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
+    workflows: [
+      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
+      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
+      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
+      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
+    ],
+    strengths: [
+      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
+      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
+      'Native support for multilingual transcription across more than 90 global languages.',
+      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
+    ],
+    limitations: [
+      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
+      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
+      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
+    ]
+  },
   'bing-image-creator': {
     badge: 'Neural Image Diffusion & Prompt Adherence Audit',
     metric1: { label: 'Underlying Model', val: 'OpenAI DALL-E 3', desc: 'State-of-the-art text-to-image transformer capturing nuanced details.' },
@@ -76,7 +169,7 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Integrating Custom Tools via LangChain: Attach specialized API tools, calculator modules, and vector search stores to expand the agents operational capabilities.'
     ],
     strengths: [
-      'Pioneering open-source autonomous agent framework with a clean, readable Python codebase.',
+      'Pioneering open-source autonomous task decomposition framework.',
       'Tri-agent loop ensures tasks are continuously reprioritized based on empirical execution results.',
       'Vector memory integration prevents circular loops and redundant task generation.',
       'Highly extensible architecture compatible with LangChain, LlamaIndex, and local Ollama models.'
@@ -302,68 +395,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Operates exclusively in the command line interface without a visual GUI editor.',
       'Requires developers to manage their own API keys and third-party token expenses.',
       'Massive enterprise monorepos require manual file scoping to prevent context bloat.'
-    ]
-  },
-  'whisper': {
-    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
-    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
-    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
-    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
-    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
-    architecture: [
-      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
-      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
-      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
-      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
-    workflows: [
-      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
-      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
-      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
-      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
-    ],
-    strengths: [
-      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
-      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
-      'Native support for multilingual transcription across more than 90 global languages.',
-      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
-    ],
-    limitations: [
-      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
-      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
-      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
-    ]
-  },
-  'openai-whisper': {
-    badge: 'Neural Speech Recognition & Acoustic Architecture Audit',
-    metric1: { label: 'Training Volume', val: '680,000 Hours Audio', desc: 'Trained on massive multilingual and multitask supervised web data.' },
-    metric2: { label: 'Word Error Rate', val: '< 4.2% Common Voice', desc: 'Superior acoustic robustness against background noise and accents.' },
-    metric3: { label: 'Model Topology', val: 'Encoder-Decoder Transformer', desc: 'Converts 80-channel log-Mel spectrograms directly into clean text tokens.' },
-    metric4: { label: 'Alignment Precision', val: 'Word-Level Timestamps', desc: 'Exact millisecond audio boundary alignment for subtitles and captions.' },
-    architecture: [
-      'OpenAI Whisper (openai.com) is an open-weights Automatic Speech Recognition (ASR) system engineered for high-accuracy voice transcription and translation. While legacy voice engines fail in noisy environments, Whisper is trained on 680,000 hours of diverse, real-world audio recordings.',
-      'The system operates as an encoder-decoder transformer. Audio files are resampled to 16 kilohertz and split into 30-second chunks. The acoustic encoder converts these waveforms into 80-channel log-Mel spectrograms. The autoregressive decoder then predicts text tokens alongside specialized timestamp tokens.',
-      'A notable technical capability is word-level timestamp generation. Developers can build automated subtitle generators and podcast transcripts with exact subtitle alignment. Special conditioning tokens allow users to guide capitalization, technical terminology, and punctuation without retraining the model.',
-      'Whisper offers flexible deployment choices. Engineers can query the managed OpenAI cloud API or install open-source weights locally using Python and faster-whisper. Running locally ensures complete audio privacy, zero API bills, and reliable offline execution on personal laptops.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Voice Processing Tasks',
-    workflows: [
-      'Automated Video Subtitling & Captioning: Transcribe video files into perfectly timed SRT and VTT caption files using precise word-level timestamps.',
-      'Multilingual Speech Translation to English: Automatically detect non-English spoken languages and translate the content directly into English text in a single pass.',
-      'Local Offline Meeting Transcription: Process confidential executive interviews and medical recordings locally via Python with zero data leaving your hardware.',
-      'Powering Real-Time Voice Agents: Pipe streaming microphone audio into Whisper endpoints to generate immediate text input for LLMs and conversational assistants.'
-    ],
-    strengths: [
-      'Industry benchmark for acoustic robustness across heavy accents, mumbling, and background noise.',
-      'Open-source checkpoints (Tiny, Base, Small, Medium, Large) allow flexible compute scaling.',
-      'Native support for multilingual transcription across more than 90 global languages.',
-      'Runs completely offline on local consumer GPUs and CPUs with zero API fees.'
-    ],
-    limitations: [
-      'Large model checkpoints require significant VRAM (8GB+) for fast GPU execution.',
-      'Long periods of silence or background music can occasionally trigger repetitive hallucination loops.',
-      'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
     ]
   },
   'groq': {

@@ -9,6 +9,27 @@ interface VideoItem {
 
 export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; slug: string }) {
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'whisper': [
+      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Convert Speech to Text' },
+      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Full Whisper Install Guide' },
+      { id: 'biGenzir6Lk', title: '3. Best Free Offline Speech-to-Text Setup & Accuracy Tests' },
+      { id: 'k6nIxWGdrS4', title: '4. Super Fast Real-Time Speech Recognition with Faster-Whisper' },
+      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper in Python' },
+    ],
+    'openai-whisper': [
+      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Convert Speech to Text' },
+      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Full Whisper Install Guide' },
+      { id: 'biGenzir6Lk', title: '3. Best Free Offline Speech-to-Text Setup & Accuracy Tests' },
+      { id: 'k6nIxWGdrS4', title: '4. Super Fast Real-Time Speech Recognition with Faster-Whisper' },
+      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper in Python' },
+    ],
+    'whisper-ai': [
+      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Convert Speech to Text' },
+      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Full Whisper Install Guide' },
+      { id: 'biGenzir6Lk', title: '3. Best Free Offline Speech-to-Text Setup & Accuracy Tests' },
+      { id: 'k6nIxWGdrS4', title: '4. Super Fast Real-Time Speech Recognition with Faster-Whisper' },
+      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper in Python' },
+    ],
     'bing-image-creator': [
       { id: 'QaMQgu5REOY', title: '1. Ultimate Guide to Bing AI Copilot & DALL-E 3 Image Generator' },
       { id: 'XN6-uRemSkY', title: "2. How to Use Bing's AI Image Creator from Words" },
@@ -127,20 +148,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: '9A4Ybl-qibU', title: '3. Aider Git Integration, Context & Rollbacks' },
       { id: 'Eoi29QlOowU', title: '4. Full-Stack App Generation with Aider' },
       { id: 'KcqC5nKDrTk', title: '5. What is Aider? AI Pair Programming in Your Terminal' },
-    ],
-    'whisper': [
-      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Speech to Text' },
-      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Whisper Install Guide' },
-      { id: 'ABFqbY_rmEk', title: '3. How to Install & Use Whisper AI Voice to Text' },
-      { id: 'biGenzir6Lk', title: '4. Whisper Setup & Real-World Accuracy Tests' },
-      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper' },
-    ],
-    'openai-whisper': [
-      { id: 'HbY51mVKrcE', title: '1. OpenAI Whisper Python Demo: Speech to Text' },
-      { id: 'XX-ET_-onYU', title: '2. Free & Offline Audio to Text: Whisper Install Guide' },
-      { id: 'ABFqbY_rmEk', title: '3. How to Install & Use Whisper AI Voice to Text' },
-      { id: 'biGenzir6Lk', title: '4. Whisper Setup & Real-World Accuracy Tests' },
-      { id: 'R8qEo3ahEqs', title: '5. Voice Recording to Text with Local Whisper' },
     ],
     'groq': [
       { id: 'gpe9kFhyu70', title: '1. LPU vs GPU vs TPU: Jonathan Ross from Groq Explains' },

@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug === 'bing-image-creator' || slug === 'image-creator-from-microsoft-designer') {
+  if (slug === 'whisper' || slug === 'openai-whisper' || slug === 'whisper-ai') {
+    pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
+  } else if (slug === 'bing-image-creator' || slug === 'image-creator-from-microsoft-designer') {
     pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
   } else if (slug === 'babyagi' || slug === 'baby-agi') {
@@ -60,9 +63,6 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug === 'aider' || slug === 'aider-ai') {
     pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
-  } else if (slug === 'whisper' || slug === 'openai-whisper') {
-    pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
   } else if (slug === 'groq') {
     pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
@@ -118,6 +118,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'whisper': {
+    domain: 'openai.com',
+    url: 'https://openai.com/research/whisper',
+    cleanName: 'OpenAI Whisper (openai.com)',
+    tagline: 'Robust speech recognition and translation model trained on 680,000 hours of multilingual audio.',
+    tags: ['Automatic Speech Recognition (ASR)', 'Word-Level Timestamps', 'Multilingual Translation', 'Encoder-Decoder Transformer', 'Offline Python Setup'],
+    paragraphs: [
+      'OpenAI Whisper (openai.com) is the premier open-source speech-to-text recognition model. Trained on 680,000 hours of diverse audio, it delivers exceptional transcription accuracy across multiple languages and heavy background noise.',
+      'The architecture converts audio into log-Mel spectrograms before processing tokens through an encoder-decoder transformer. It outputs clean transcriptions, translates foreign speech to English, and generates millisecond-accurate word-level timestamps.',
+      'Developers deploy Whisper via OpenAI managed cloud APIs or run checkpoints locally using Python and faster-whisper. Running locally ensures complete audio privacy with zero compute subscription fees.'
+    ],
+    features: [
+      'Automatic Speech Recognition (ASR) trained on 680,000 hours of multilingual and multitask audio data',
+      'Word-level timestamps for precise subtitle synchronization, video captions, and audio search indexing',
+      'Direct multilingual speech translation to English in a single autoregressive decoding step',
+      'Flexible open-weights family ranging from Tiny (39M) to Large-v3 (1.5B parameters)',
+      'Full offline capability running on local GPUs and Apple Silicon with zero external API fees'
+    ],
+  },
   'bing': {
     domain: 'bing.com',
     url: 'https://www.bing.com/create',
@@ -287,25 +306,6 @@ const BRAND_METADATA: Record<string, {
       'Automatic atomic git commits with descriptive messages created for every completed task',
       'Automated test runner loops that inspect error logs and fix failing unit tests autonomously',
       'Compatible with leading AI models including Claude 3.5 Sonnet, OpenAI o1, DeepSeek, and Ollama'
-    ],
-  },
-  'whisper': {
-    domain: 'openai.com',
-    url: 'https://openai.com/research/whisper',
-    cleanName: 'OpenAI Whisper (openai.com)',
-    tagline: 'Robust speech recognition and translation model trained on 680,000 hours of multilingual audio.',
-    tags: ['Automatic Speech Recognition (ASR)', 'Word-Level Timestamps', 'Multilingual Translation', 'Encoder-Decoder Transformer', 'Offline Python Setup'],
-    paragraphs: [
-      'OpenAI Whisper (openai.com) is the premier open-source speech-to-text recognition model. Trained on 680,000 hours of diverse audio, it delivers exceptional transcription accuracy across multiple languages and heavy background noise.',
-      'The architecture converts audio into log-Mel spectrograms before processing tokens through an encoder-decoder transformer. It outputs clean transcriptions, translates foreign speech to English, and generates millisecond-accurate word-level timestamps.',
-      'Developers deploy Whisper via OpenAI managed cloud APIs or run checkpoints locally using Python and faster-whisper. Running locally ensures complete audio privacy with zero compute subscription fees.'
-    ],
-    features: [
-      'Automatic Speech Recognition (ASR) trained on 680,000 hours of multilingual and multitask audio data',
-      'Word-level timestamps for precise subtitle synchronization, video captions, and audio search indexing',
-      'Direct multilingual speech translation to English in a single autoregressive decoding step',
-      'Flexible open-weights family ranging from Tiny (39M) to Large-v3 (1.5B parameters)',
-      'Full offline capability running on local GPUs and Apple Silicon with zero external API fees'
     ],
   },
   'groq': {
