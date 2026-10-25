@@ -25,6 +25,99 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'huggingface': {
+    badge: 'Open-Source AI Ecosystem & Model Hub Audit',
+    metric1: { label: 'Model Volume', val: '1,000,000+ Weights', desc: 'Central open-source repository for public and private checkpoints.' },
+    metric2: { label: 'Serving Engine', val: 'TGI & vLLM Backend', desc: 'Continuous batching and PagedAttention inference endpoints.' },
+    metric3: { label: 'Security Format', val: 'Safetensors Zero-Copy', desc: 'Memory-mapped file structure preventing arbitrary code execution.' },
+    metric4: { label: 'Compute Runtime', val: 'Spaces & ZeroGPU', desc: 'Instant web applications powered by dynamic GPU kernel slicing.' },
+    architecture: [
+      'Hugging Face Hub (huggingface.co) serves as the primary ecosystem for open-source machine learning collaboration. Rather than keeping neural networks locked behind closed APIs, it lets researchers download, evaluate, and deploy models freely.',
+      'Under the hood, the platform combines Git LFS version control with the safetensors format. Legacy PyTorch pickle files had major security vulnerabilities that allowed arbitrary code execution. Safetensors replaces them with fast, memory-mapped binary headers, speeding up model downloads while ensuring total security.',
+      'For serving models, Hugging Face provides scalable Inference Endpoints. Developers deploy dedicated microservices across AWS, Google Cloud, and Azure with one click. The underlying Text Generation Inference (TGI) engine applies continuous batching and PagedAttention to maximize throughput under heavy traffic.',
+      'Developers build interactive web demos using Hugging Face Spaces. Using Gradio, Streamlit, or custom Docker images, teams share prototypes in seconds. ZeroGPU technology slices serverless Nvidia GPUs dynamically, allowing community apps to run without paying for idle compute.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Engineering Use Cases',
+    workflows: [
+      'Model Discovery & Local Pipeline Integration: Search through thousands of verified open-weights checkpoints and instantiate them locally using the Python transformers library.',
+      'Deploying Autoscaling Enterprise Inference Endpoints: Launch dedicated production APIs in minutes with built-in SOC2 compliance, custom routing, and token monitoring.',
+      'Interactive Web Demo Hosting with Spaces: Build and publish live generative web applications using Gradio or Streamlit to showcase prototypes to clients.',
+      'Dataset Management & Version-Controlled Training: Store and version large multimodal datasets for fine-tuning models with parameter-efficient techniques like LoRA.'
+    ],
+    strengths: [
+      'Global leader in open-source AI with millions of community checkpoints and datasets.',
+      'Safetensors storage ensures zero-copy memory mapping and protection from malicious code.',
+      'Serverless inference endpoints offer high-throughput serving with minimal DevOps effort.',
+      'Interactive spaces demo environment lets you share working prototypes instantly.'
+    ],
+    limitations: [
+      'Requires machine learning engineering background to configure custom production containers.',
+      'Free community spaces go to sleep automatically after short periods of inactivity.',
+      'Dedicated GPU cloud clusters can become expensive under massive constant traffic.'
+    ]
+  },
+  'v0': {
+    badge: 'Generative UI & Frontend Synthesis Audit',
+    metric1: { label: 'Code Standard', val: 'React & Tailwind CSS', desc: 'Outputs modular, accessible JSX ready for production apps.' },
+    metric2: { label: 'Design System', val: 'shadcn/ui Primitives', desc: 'Clean Radix UI headless components with zero custom CSS lock-in.' },
+    metric3: { label: 'Render Latency', val: 'Sub-3s Live Preview', desc: 'Real-time in-browser compilation with instant visual hot reloading.' },
+    metric4: { label: 'Deployment Hook', val: '1-Click Vercel Deploy', desc: 'Direct git synchronization and serverless preview hosting.' },
+    architecture: [
+      'v0 by Vercel (v0.dev) is a generative UI platform built specifically for modern frontend engineers. Instead of producing static image mockups or messy HTML snippets, it outputs clean, copy-pasteable React components.',
+      'The underlying engine translates natural language prompts into structured JSX using Tailwind CSS and shadcn/ui primitives. It parses input designs, screenshots, and Figma mockups directly into functional code. A sandboxed browser runtime renders live visual previews in seconds so you can interact with buttons, forms, and dialogs before exporting.',
+      'For iterative editing, v0 features a targeted fast edit mode. Instead of regenerating entire files and wasting time, you can click on specific sub-components and prompt changes locally. You can tweak color palettes, toggle dark mode, swap font families, or add client-side state hooks with precision.',
+      'Deployment connects natively into the Vercel ecosystem. When you finish prototyping, you can copy the code via npx CLI commands or trigger a one-click deployment. It connects to Supabase databases, API routes, and environment variables seamlessly, making it viable for fullstack Next.js app prototypes.'
+    ],
+    workflowTitle: '3. Core Development Workflows & Prototyping Tasks',
+    workflows: [
+      'Figma to Code Generation: Paste Figma design frames or UI screenshots directly into v0. It inspects layouts and converts them into production-ready React components.',
+      'Rapid shadcn/ui Component Prototyping: Build complex dashboards, authentication modals, and data tables styled entirely with Tailwind CSS utility classes.',
+      'Interactive State & Theme Exploration: Test light and dark theme variants live in the browser. Add functional form validation and micro-animations on the fly.',
+      'One-Click Next.js Deployment: Export components directly into your local codebase using npx v0 add or push to live Vercel production hosting.'
+    ],
+    strengths: [
+      'Generates clean, modular React components built on shadcn/ui and Tailwind CSS.',
+      'Interactive in-browser preview compiler allows real-time UI testing and fast edits.',
+      'Native integration with Next.js, Vercel hosting, and fullstack backend providers.',
+      'Drastically reduces frontend design and boilerplate coding time from hours to minutes.'
+    ],
+    limitations: [
+      'Monthly generation credits are consumed quickly when working on complex multi-file layouts.',
+      'Complex backend business logic still requires manual developer configuration and testing.',
+      'Specialized CSS custom properties occasionally require manual stylesheet tuning.'
+    ]
+  },
+  'midjourney': {
+    badge: 'Generative Visual Diffusion & Photorealism Audit',
+    metric1: { label: 'Aesthetic Quality', val: 'V6.1 Photorealism', desc: 'Industry-standard texture, micro-detail, and cinematic lighting.' },
+    metric2: { label: 'Generation Time', val: '25s - 45s / 4 Grid', desc: 'GPU cluster rendering across standard fast compute hours.' },
+    metric3: { label: 'Style Consistency', val: '--sref & --cref', desc: 'Deterministic style and character preservation across generations.' },
+    metric4: { label: 'Canvas Tools', val: 'Vary & Inpainting', desc: 'Fine-grained regional repainting and canvas panning in web editor.' },
+    architecture: [
+      'Midjourney v6.1 (midjourney.com) is the premier generative AI platform for digital art and photorealistic imagery. It uses proprietary latent diffusion models fine-tuned to capture cinematic lighting, subtle facial textures, and complex artistic aesthetics.',
+      'Unlike legacy versions that required using Discord commands, Midjourney now features an intuitive web canvas editor. Users can drag and drop style reference images, adjust aspect ratios with visual sliders, and organize generation archives in private personal galleries.',
+      'A key strength is its parameter system for visual consistency. Designers use style reference flags (--sref) to lock in specific artistic palettes across an entire campaign. With character reference flags (--cref), production teams maintain consistent characters across varied scenes, storyboards, and graphic novels.',
+      'The platform includes versatile regional editing tools. Designers can use inpainting to regenerate small flaws, pan the canvas outward to expand scenes, or upscale outputs for high-resolution print production with commercial usage rights.'
+    ],
+    workflowTitle: '3. Core Creative Workflows & Production Use Cases',
+    workflows: [
+      'Photorealistic Commercial Photography: Generate studio-lit product photos, editorial portraits, and architecture concepts without camera gear or studio rentals.',
+      'Brand Style Matching with --sref: Pass reference image codes to guarantee every generated banner, social post, and asset adheres strictly to your brand aesthetic.',
+      'Consistent Character Storyboarding: Use character reference tags (--cref) to produce graphic novels, comics, and video storyboard frames with matching character faces.',
+      'Web Canvas Inpainting & Pan Expansion: Select specific regions of an image to change props, swap outfits, or expand the camera frame horizontally and vertically.'
+    ],
+    strengths: [
+      'Recognized market benchmark for photorealistic skin textures, reflections, and cinematic lighting.',
+      'Web canvas editor eliminates Discord chat complexity with clean visual sliders.',
+      'Style reference (--sref) and character reference (--cref) allow repeatable, consistent results.',
+      'Generates commercial-grade visual assets suitable for print, advertising, and concept design.'
+    ],
+    limitations: [
+      'No free tier available; requires a paid monthly subscription for image generation.',
+      'Public image feed on standard plans; private generation requires the Pro or Mega plan.',
+      'Direct REST developer API is not publicly offered for programmatic automated integrations.'
+    ]
+  },
   'perplexity': {
     badge: 'Neural Retrieval & Grounded Search Engine Audit',
     metric1: { label: 'Synthesis Latency', val: '1.2s - 2.1s P95', desc: 'Live multi-index scraping and factual RAG synthesis.' },
@@ -35,24 +128,20 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Perplexity AI (perplexity.ai) operates as an autonomous conversational answer engine. While traditional search engines return ten blue links stuffed with affiliate ads, Perplexity reads live websites and synthesizes direct answers.',
       'Under the hood, an orchestration layer breaks queries into parallel search paths. It strips commercial clutter and advertorial tracking scripts, extracting clean text into memory. A fine-tuned reasoning model reviews the extracted facts to draft a concise summary with verified inline source citations.',
       'For complex multi-step analysis, Pro Search mode carries out iterative deep research. It generates clarifying follow-up queries, explores alternative viewpoints, and reconciles conflicting reports across multiple sources. Users can narrow their scope to academic publications, YouTube transcripts, GitHub code, or general news.',
-      'Developers connect to the index using the official Sonar API. This gives external applications access to grounded real-time web retrieval without building custom scraping pipelines or managing proxy pools.',
-      'Perplexity includes interactive Collections to organize research projects. Users can group related search threads, upload reference PDF documents, and share curated knowledge bases with team members. Enterprise tiers provide SOC2 Type II compliance and strict data privacy, ensuring corporate queries are never stored or used to train foundational AI models.'
+      'Developers connect to the index using the official Sonar API. This gives external applications access to grounded real-time web retrieval without building custom scraping pipelines or managing proxy pools.'
     ],
     workflowTitle: '3. Core Production Workflows & Research Capabilities',
     workflows: [
       'Ad-Free Live Web Research: Ask open-ended questions on current events, market shifts, and software libraries to receive concise summaries with clickable source citations.',
       'Multi-Step Agentic Pro Search: Run deep competitive benchmarks that autonomously search across dozens of industry whitepapers and technical specs.',
       'Academic Literature Reviews: Filter search intent to arXiv and PubMed to extract verified mathematical formulas, medical findings, and peer-reviewed quotes.',
-      'API-Powered Fact Grounding via Sonar: Integrate the Sonar API into customer support and research agents to prevent AI hallucinations with verified live facts.',
-      'Code & GitHub Technical Discovery: Search directly within code repositories and documentation to extract syntactically correct functions and implementation examples.',
-      'Collaborative Team Knowledge Hubs via Collections: Curate research threads into organized folders with customized system prompts to maintain consistent project context.'
+      'API-Powered Fact Grounding via Sonar: Integrate the Sonar API into customer support and research agents to prevent AI hallucinations with verified live facts.'
     ],
     strengths: [
       'Completely eliminates search engine optimization spam, cookie paywalls, and ad clutter.',
       'Every factual claim includes clickable numbered citations for effortless fact-checking.',
       'Pro Search conducts recursive multi-query research without requiring manual prompt engineering.',
-      'Sonar API provides dependable real-time grounded search for developers and AI agents.',
-      'Domain filters allow instant narrowing to peer-reviewed academic literature or code repositories.'
+      'Sonar API provides dependable real-time grounded search for developers and AI agents.'
     ],
     limitations: [
       'Pro Search usage quotas are strictly capped on free tier accounts during peak hours.',
@@ -163,24 +252,20 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Bito AI (bito.ai) is an enterprise developer assistant engineered to automate code reviews and test generation. Unlike basic prompt wrappers, Bito operates directly within VS Code, JetBrains IDEs, and Git CI/CD pipelines.',
       'The platform uses an AI Code Review Agent that inspects GitHub and GitLab pull requests automatically. It identifies syntax flaws, OWASP security vulnerabilities, code smells, and performance bottlenecks before human engineers spend time reviewing code diffs.',
       'For test engineering, Bito includes automated unit test generation. Developers highlight functions and generate mock dependencies, assertions, and boundary checks in seconds. This significantly improves branch test coverage across complex legacy repositories.',
-      'Security is central to Bitos design. Bito guarantees zero code storage and strict SOC2 Type II compliance. Enterprise source code is processed in volatile memory and never retained or used to train foundational AI models.',
-      'The system uses abstract syntax tree (AST) code indexing to understand full repository relationships. When reviewing diffs or answering architectural questions, Bito references exact functions, classes, and types across the entire project repository.'
+      'Security is central to Bitos design. Bito guarantees zero code storage and strict SOC2 Type II compliance. Enterprise source code is processed in volatile memory and never retained or used to train foundational AI models.'
     ],
     workflowTitle: '3. Core Production Workflows & Engineering Tasks',
     workflows: [
       'Automated Pull Request Code Reviews: Connect Bito to GitHub or GitLab to review code diffs, flag security bugs, and suggest optimizations automatically.',
       'Automated Unit Test & Mock Generation: Highlight existing classes to generate unit test suites covering edge cases, null checks, and error exceptions.',
       'Context-Aware In-IDE Code Completion: Receive fast multi-line code suggestions in VS Code and IntelliJ IDEA matching project patterns.',
-      'Legacy Code Refactoring & Documentation: Generate comprehensive docstrings, explain complex algorithms, and refactor legacy code directly inside your editor.',
-      'Static Security Vulnerability Scanning: Automatically identify OWASP Top 10 vulnerabilities, unescaped queries, and memory leaks before pushing code to production.',
-      'Automated Release Note & PR Summary Generation: Synthesize pull request commits into structured release notes for technical leads and QA engineers.'
+      'Legacy Code Refactoring & Documentation: Generate comprehensive docstrings, explain complex algorithms, and refactor legacy code directly inside your editor.'
     ],
     strengths: [
       'Automated Git pull request code reviews catch bugs before human code reviews begin.',
       'Fast unit test generator creates production test cases with mock dependencies.',
       'Native plugin support across both Visual Studio Code and all JetBrains IDEs.',
-      'Enterprise data privacy with zero code retention guarantees code security.',
-      'Understands multi-file AST relationships across complex software architectures.'
+      'Enterprise data privacy with zero code retention guarantees code security.'
     ],
     limitations: [
       'Free tier has monthly request limits on advanced AI model generations.',
@@ -324,7 +409,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('perplexity')) {
+    if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+      audit = FLAGSHIP_REVIEWS['huggingface'];
+    } else if (slug.includes('v0')) {
+      audit = FLAGSHIP_REVIEWS['v0'];
+    } else if (slug.includes('midjourney')) {
+      audit = FLAGSHIP_REVIEWS['midjourney'];
+    } else if (slug.includes('perplexity')) {
       audit = FLAGSHIP_REVIEWS['perplexity'];
     } else if (slug.includes('audiopen')) {
       audit = FLAGSHIP_REVIEWS['audiopen'];
@@ -354,7 +445,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('perplexity')) {
+  if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+    headingName = 'Hugging Face Hub (huggingface.co)';
+  } else if (slug.includes('v0')) {
+    headingName = 'v0 by Vercel (v0.dev)';
+  } else if (slug.includes('midjourney')) {
+    headingName = 'Midjourney v6.1 (midjourney.com)';
+  } else if (slug.includes('perplexity')) {
     headingName = 'Perplexity AI (perplexity.ai)';
   } else if (slug.includes('audiopen')) {
     headingName = 'AudioPen (audiopen.ai)';

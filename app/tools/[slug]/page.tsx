@@ -33,7 +33,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('perplexity')) {
+  if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+    pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open-source models, safetensors storage, inference endpoints, and spaces demo hosting.';
+  } else if (slug.includes('v0')) {
+    pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Generate production React components with shadcn/ui, Tailwind CSS, live previews, and 1-click deployments.';
+  } else if (slug.includes('midjourney')) {
+    pageTitle = 'Midjourney v6.1 (midjourney.com) Review, Prompts & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Midjourney v6.1 (midjourney.com). Explore photorealistic rendering, style reference flags (--sref), character consistency (--cref), and web canvas editing.';
+  } else if (slug.includes('perplexity')) {
     pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
   } else if (slug.includes('audiopen')) {
@@ -118,6 +127,63 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'huggingface': {
+    domain: 'huggingface.co',
+    url: 'https://huggingface.co',
+    cleanName: 'Hugging Face Hub (huggingface.co)',
+    tagline: 'The open-source model repository and platform for modern AI builders.',
+    tags: ['Open Source Models', 'Model Repository', 'Safetensors', 'Inference Endpoints', 'Spaces Demo'],
+    paragraphs: [
+      'Hugging Face Hub (huggingface.co) is the primary model repository for open source models and machine learning teams. It hosts over one million checkpoints ready for production use.',
+      'Developers use Hugging Face to host, evaluate, and deploy models using the transformers library. With built-in safetensors format support, checkpoint downloads remain fast and completely safe from security vulnerabilities.',
+      'Teams launch scalable inference endpoints on dedicated cloud GPUs with one click. They also share interactive spaces demo applications to showcase models directly in the browser.'
+    ],
+    features: [
+      'Central model repository with over one million verified open source models',
+      'Secure safetensors format with zero-copy memory mapping and safe downloads',
+      'Scalable inference endpoints for production REST and WebSocket deployments',
+      'Interactive spaces demo hosting for Gradio, Streamlit, and Docker applications',
+      'Native integration with the popular Python transformers library and pipelines'
+    ],
+  },
+  'v0': {
+    domain: 'v0.dev',
+    url: 'https://v0.dev',
+    cleanName: 'v0 by Vercel (v0.dev)',
+    tagline: 'Generative UI system crafting production React components with Tailwind CSS.',
+    tags: ['Generative UI', 'React Components', 'shadcn/ui', 'Tailwind CSS', 'Next.js App'],
+    paragraphs: [
+      'v0 by Vercel (v0.dev) is an AI generative UI platform built for frontend developers and designers. It turns natural language prompts and Figma mockups into clean React components.',
+      'The system uses shadcn/ui primitives and Tailwind CSS utility classes to build accessible interfaces. Every prompt generates modular, readable code that you can copy directly into your project.',
+      'Developers test interfaces in an interactive in-browser compiler before deploying. With native Vercel integration, you can publish working fullstack web applications with one click.'
+    ],
+    features: [
+      'Instant React components styled cleanly with Tailwind CSS and shadcn/ui',
+      'Interactive in-browser preview compiler with live hot-reloading',
+      'Targeted fast edit mode to change specific sub-components with natural prompts',
+      'One-click deployment to Vercel hosting with automatic environment variable setup',
+      'Direct Figma to code import for converting wireframes into responsive interfaces'
+    ],
+  },
+  'midjourney': {
+    domain: 'midjourney.com',
+    url: 'https://midjourney.com',
+    cleanName: 'Midjourney v6.1 (midjourney.com)',
+    tagline: 'Leading generative AI art engine producing photorealistic visuals and digital media.',
+    tags: ['Photorealistic Rendering', 'Style Reference', 'Web Canvas Editor', 'Character Consistency', 'Generative Art'],
+    paragraphs: [
+      'Midjourney v6.1 (midjourney.com) is the recognized industry standard for generative visual art and photorealistic image synthesis. It creates studio-quality visuals from short descriptive text prompts.',
+      'The platform features a modern web canvas editor alongside its classic Discord bot. Designers use style reference (--sref) and character reference (--cref) tags to maintain exact visual styles and consistent characters across varied scenes.',
+      'Creative teams leverage inpainting, outpainting, and custom aspect ratio controls to create marketing banners, book illustrations, concept art, and high-resolution commercial media.'
+    ],
+    features: [
+      'State-of-the-art photorealistic rendering with cinematic lighting and realistic textures',
+      'Intuitive web canvas editor featuring visual aspect ratio sliders and private image galleries',
+      'Advanced style reference (--sref) parameters for repeatable brand aesthetic matching',
+      'Character consistency (--cref) controls for multi-scene narrative storyboarding',
+      'Precise inpainting and pan expansion for selective regional image editing'
+    ],
+  },
   'perplexity': {
     domain: 'perplexity.ai',
     url: 'https://perplexity.ai',
@@ -294,6 +360,21 @@ const BRAND_METADATA: Record<string, {
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Hugging Face Hub
+  if (slug.includes('huggingface') || slug.includes('hugging-face') || name.includes('hugging face')) {
+    return BRAND_METADATA['huggingface'];
+  }
+
+  // v0 by Vercel
+  if (slug.includes('v0') || name.includes('v0')) {
+    return BRAND_METADATA['v0'];
+  }
+
+  // Midjourney
+  if (slug.includes('midjourney') || name.includes('midjourney')) {
+    return BRAND_METADATA['midjourney'];
+  }
 
   // Perplexity AI
   if (slug.includes('perplexity') || name.includes('perplexity')) {

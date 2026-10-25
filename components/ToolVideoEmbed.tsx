@@ -11,6 +11,34 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'huggingface': [
+      { id: '3kRB2TXewus', title: '1. What Is Hugging Face and How To Use It (Full Guide)' },
+      { id: 'QEaBAZQCtwE', title: '2. Getting Started with Hugging Face: Transformers & Models' },
+      { id: '1h6lfzJ0wZw', title: '3. Run 1,000s of AI Models Locally with Hugging Face' },
+      { id: 'zuhuh1ZSwSg', title: '4. Everything You Need to Know About Hugging Face Hub' },
+      { id: 'qbT15rcsPlU', title: '5. Models, Datasets, and Spaces Deep Dive Tutorial' },
+    ],
+    'v0': [
+      { id: 'cyFVtaLy-bA', title: '1. Build a Full-Stack App in 7 Minutes with v0 (Official Vercel Demo)' },
+      { id: '4MuezpikAqc', title: '2. Vercel v0 Full Course: Generate React UI with AI' },
+      { id: '-RebeFiPGH8', title: '3. Build Full Web Apps with Vercel v0 (Prompt to Production)' },
+      { id: 'P85WmFOanV4', title: '4. Describe Your UI & Get React Code Instantly with v0' },
+      { id: 'q2rZZyVTiMc', title: '5. Vercel v0 AI Tutorial for Complete Beginners' },
+    ],
+    'v0-by-vercel': [
+      { id: 'cyFVtaLy-bA', title: '1. Build a Full-Stack App in 7 Minutes with v0 (Official Vercel Demo)' },
+      { id: '4MuezpikAqc', title: '2. Vercel v0 Full Course: Generate React UI with AI' },
+      { id: '-RebeFiPGH8', title: '3. Build Full Web Apps with Vercel v0 (Prompt to Production)' },
+      { id: 'P85WmFOanV4', title: '4. Describe Your UI & Get React Code Instantly with v0' },
+      { id: 'q2rZZyVTiMc', title: '5. Vercel v0 AI Tutorial for Complete Beginners' },
+    ],
+    'midjourney': [
+      { id: 'xoZG5WQbgMw', title: '1. How to Use Midjourney for Beginners (Complete Guide)' },
+      { id: '802QDNMb_9M', title: '2. Midjourney V6.1 Complete Guide: Style Reference & Prompts' },
+      { id: 'u17M_KgpXIU', title: '3. Midjourney v6.1 vs v6.0: SREF, Rendering & New Codes' },
+      { id: 'UQ8o0qiNz5k', title: '4. How to Create Consistent Characters in Midjourney (--cref)' },
+      { id: 'YghqTNAbKF8', title: '5. Web Alpha Canvas Editing with --cref and --sref' },
+    ],
     'perplexity': [
       { id: 'YoWdogtZRw8', title: '1. Learn 80% of Perplexity in Under 10 Minutes (Jeff Su)' },
       { id: 'hHfbBEuE6Rs', title: '2. Master 95% of Perplexity: Complete Pro Search Guide' },
@@ -67,13 +95,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
       { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
     ],
-    'openai-sora': [
-      { id: '7DwdKcAyvH0', title: '1. OpenAI Sora 2 Tutorial: How to Generate Videos Easily' },
-      { id: 'tPx6bCDa5GE', title: '2. How to Use Sora by OpenAI: Step-by-Step Guide' },
-      { id: 'i8_Pz7sBp_M', title: '3. Sora AI Tutorial: Create Stunning Photorealistic Videos' },
-      { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
-      { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
-    ],
     'bolt-new': [
       { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
       { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
@@ -81,21 +102,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
       { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
     ],
-    'bolt': [
-      { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
-      { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
-      { id: '4DnAHDk9Iyc', title: '3. Develop a Full-Stack App with Auth & Database on Bolt.new' },
-      { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
-      { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
-    ],
     'agentgpt': [
-      { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
-      { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
-      { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
-      { id: 'PxCtmmB64t8', title: '4. Run Autonomous AI Directly in Browser with AgentGPT' },
-      { id: 'LzVce5FfJfk', title: '5. How to Use Auto-GPT in Browser for Beginners' },
-    ],
-    'agent-gpt': [
       { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
       { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
       { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
@@ -190,7 +197,13 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('perplexity')) {
+    if (currentSlug.includes('huggingface') || currentSlug.includes('hugging-face')) {
+      videos = VIDEO_LIBRARY['huggingface'];
+    } else if (currentSlug.includes('v0')) {
+      videos = VIDEO_LIBRARY['v0'];
+    } else if (currentSlug.includes('midjourney')) {
+      videos = VIDEO_LIBRARY['midjourney'];
+    } else if (currentSlug.includes('perplexity')) {
       videos = VIDEO_LIBRARY['perplexity'];
     } else if (currentSlug.includes('audiopen')) {
       videos = VIDEO_LIBRARY['audiopen'];
