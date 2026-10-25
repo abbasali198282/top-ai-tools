@@ -33,7 +33,10 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('sora')) {
+  if (slug.includes('bito')) {
+    pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Bito AI (bito.ai). Explore automated pull request reviews, unit test generation, IDE integrations, and zero code retention security.';
+  } else if (slug.includes('sora')) {
     pageTitle = 'OpenAI Sora (sora.com) Review, Video Generation & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of OpenAI Sora (sora.com). Explore 60-second video diffusion transformer architecture, spacetime latent patches, and C2PA credentials.';
   } else if (slug.includes('bolt')) {
@@ -118,6 +121,25 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'bito': {
+    domain: 'bito.ai',
+    url: 'https://bito.ai',
+    cleanName: 'Bito AI (bito.ai)',
+    tagline: 'AI code review agent, automated unit test generation, and in-IDE developer assistant.',
+    tags: ['AI Code Review Agent', 'Unit Test Generation', 'VS Code & JetBrains', 'Git PR Automation', 'Zero Code Storage'],
+    paragraphs: [
+      'Bito AI (bito.ai) is an enterprise developer assistant engineered to automate code reviews and test generation. It integrates directly into Visual Studio Code, JetBrains IDEs, and Git CI/CD pipelines.',
+      'The platform uses an autonomous AI Code Review Agent that inspects GitHub and GitLab pull requests automatically. It identifies syntax flaws, OWASP security vulnerabilities, code smells, and performance bottlenecks before human review begins.',
+      'Developers leverage Bito to generate comprehensive unit tests, document legacy codebases, and write complex functions in seconds. Enterprise security policies guarantee zero code retention and strict SOC2 Type II compliance.'
+    ],
+    features: [
+      'Autonomous Git pull request code review agent detecting security flaws and regressions',
+      'Automated unit test generation synthesizing test suites with realistic mock dependencies',
+      'Context-aware in-IDE code completions across Visual Studio Code, PyCharm, and IntelliJ',
+      'Static security vulnerability scanning matching OWASP Top 10 code security standards',
+      'Strict enterprise data privacy guarantees ensuring customer code is never stored or trained on'
+    ],
+  },
   'sora': {
     domain: 'sora.com',
     url: 'https://sora.com',
@@ -351,6 +373,11 @@ const BRAND_METADATA: Record<string, {
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Precise Check for Bito AI
+  if (slug.includes('bito') || name.includes('bito')) {
+    return BRAND_METADATA['bito'];
+  }
 
   // Precise Check for Sora
   if (slug.includes('sora') || name.includes('sora')) {

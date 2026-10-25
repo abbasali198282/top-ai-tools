@@ -11,6 +11,20 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'bito': [
+      { id: 'RXMIkgozmwc', title: '1. How to Enable AI That Understands Your Code (Bito AI)' },
+      { id: 'qxpho1Q1Rlw', title: '2. Auto-Generate Unit Test Cases Using Bito AI' },
+      { id: 'tyGsPOva4Zg', title: '3. AI Code Completions in VS Code & JetBrains IDEs' },
+      { id: 'Nu7osQRNNL4', title: "4. Bito's Automated AI Code Reviews in Git & IDEs" },
+      { id: 'lfKKX3WzBlk', title: "5. Setting Up Bito's AI Code Review Agent on Git" },
+    ],
+    'bito-ai': [
+      { id: 'RXMIkgozmwc', title: '1. How to Enable AI That Understands Your Code (Bito AI)' },
+      { id: 'qxpho1Q1Rlw', title: '2. Auto-Generate Unit Test Cases Using Bito AI' },
+      { id: 'tyGsPOva4Zg', title: '3. AI Code Completions in VS Code & JetBrains IDEs' },
+      { id: 'Nu7osQRNNL4', title: "4. Bito's Automated AI Code Reviews in Git & IDEs" },
+      { id: 'lfKKX3WzBlk', title: "5. Setting Up Bito's AI Code Review Agent on Git" },
+    ],
     'sora': [
       { id: '7DwdKcAyvH0', title: '1. OpenAI Sora 2 Tutorial: How to Generate Videos Easily' },
       { id: 'tPx6bCDa5GE', title: '2. How to Use Sora by OpenAI: Step-by-Step Guide' },
@@ -181,7 +195,9 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   // Find exact key or alias
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('sora')) {
+    if (currentSlug.includes('bito')) {
+      videos = VIDEO_LIBRARY['bito'];
+    } else if (currentSlug.includes('sora')) {
       videos = VIDEO_LIBRARY['sora'];
     } else if (currentSlug.includes('bolt')) {
       videos = VIDEO_LIBRARY['bolt-new'];

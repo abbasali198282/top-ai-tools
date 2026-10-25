@@ -25,6 +25,41 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'bito': {
+    badge: 'AI Code Review Agent & Automated Testing Audit',
+    metric1: { label: 'Code Review Speed', val: 'Sub-60s PR Review', desc: 'Automated pull request analysis highlighting security bugs and regressions.' },
+    metric2: { label: 'Test Generation', val: 'Automated Unit Tests', desc: 'Generates comprehensive test fixtures for JUnit, PyTest, Jest, and Go.' },
+    metric3: { label: 'IDE Ecosystem', val: 'VS Code & JetBrains', desc: 'Native plugins embedding context-aware code generation directly in IDEs.' },
+    metric4: { label: 'Data Governance', val: 'Zero Code Storage', desc: 'Enterprise security policy ensuring proprietary code is never retained or trained on.' },
+    architecture: [
+      'Bito AI (bito.ai) is an enterprise developer assistant engineered to automate code reviews and test generation. Unlike basic prompt wrappers, Bito operates directly within VS Code, JetBrains IDEs, and Git CI/CD pipelines.',
+      'The platform uses an AI Code Review Agent that inspects GitHub and GitLab pull requests automatically. It identifies syntax flaws, OWASP security vulnerabilities, code smells, and performance bottlenecks before human engineers spend time reviewing code diffs.',
+      'For test engineering, Bito includes automated unit test generation. Developers highlight functions and generate mock dependencies, assertions, and boundary checks in seconds. This significantly improves branch test coverage across complex legacy repositories.',
+      'Security is central to Bitos design. Bito guarantees zero code storage and strict SOC2 Type II compliance. Enterprise source code is processed in volatile memory and never retained or used to train foundational AI models.',
+      'The system uses abstract syntax tree (AST) code indexing to understand full repository relationships. When reviewing diffs or answering architectural questions, Bito references exact functions, classes, and types across the entire project repository.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Engineering Tasks',
+    workflows: [
+      'Automated Pull Request Code Reviews: Connect Bito to GitHub or GitLab to review code diffs, flag security bugs, and suggest optimizations automatically.',
+      'Automated Unit Test & Mock Generation: Highlight existing classes to generate unit test suites covering edge cases, null checks, and error exceptions.',
+      'Context-Aware In-IDE Code Completion: Receive fast multi-line code suggestions in VS Code and IntelliJ IDEA matching project patterns.',
+      'Legacy Code Refactoring & Documentation: Generate comprehensive docstrings, explain complex algorithms, and refactor legacy code directly inside your editor.',
+      'Static Security Vulnerability Scanning: Automatically identify OWASP Top 10 vulnerabilities, unescaped queries, and memory leaks before pushing code to production.',
+      'Automated Release Note & PR Summary Generation: Synthesize pull request commits into structured release notes for technical leads and QA engineers.'
+    ],
+    strengths: [
+      'Automated Git pull request code reviews catch bugs before human code reviews begin.',
+      'Fast unit test generator creates production test cases with mock dependencies.',
+      'Native plugin support across both Visual Studio Code and all JetBrains IDEs.',
+      'Enterprise data privacy with zero code retention guarantees code security.',
+      'Understands multi-file AST relationships across complex software architectures.'
+    ],
+    limitations: [
+      'Free tier has monthly request limits on advanced AI model generations.',
+      'Custom company code review guidelines require the paid Enterprise plan.',
+      'Complex monorepos require configuring specific branch filters for PR reviews.'
+    ]
+  },
   'sora': {
     badge: 'Generative Video Diffusion & Spacetime Physics Audit',
     metric1: { label: 'Model Topology', val: 'Diffusion Transformer (DiT)', desc: 'Processes 3D spacetime video patches across latent representations.' },
@@ -770,7 +805,9 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('sora')) {
+    if (slug.includes('bito')) {
+      audit = FLAGSHIP_REVIEWS['bito'];
+    } else if (slug.includes('sora')) {
       audit = FLAGSHIP_REVIEWS['sora'];
     } else if (slug.includes('bolt')) {
       audit = FLAGSHIP_REVIEWS['bolt-new'];
@@ -790,7 +827,9 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('sora')) {
+  if (slug.includes('bito')) {
+    headingName = 'Bito AI (bito.ai)';
+  } else if (slug.includes('sora')) {
     headingName = 'OpenAI Sora (sora.com)';
   } else if (slug.includes('bolt')) {
     headingName = 'Bolt.new by StackBlitz (bolt.new)';
