@@ -11,6 +11,34 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'audiopen': [
+      { id: 'TaPk6tSIl5I', title: '1. Make Writing a Breeze with AudioPen AI (Full Review)' },
+      { id: 'JdtbGBLkuaM', title: '2. AudioPen AI: Transform Messy Voice Notes into Organized Text' },
+      { id: 'EqzTwRHyHuM', title: '3. AudioPen.ai: Voice to Text Summary Walkthrough' },
+      { id: 'jkS1hPZLjxg', title: '4. The AudioPen: AI Voice-to-Text for Effortless Note Taking' },
+      { id: 'KNKLrZV-_jo', title: '5. Effortless Thought Organization with AudioPen AI' },
+    ],
+    'beatoven-ai': [
+      { id: 'ksbBaGqrowE', title: '1. Beatoven AI Review: The Future of Music Generation?' },
+      { id: 'nJ-7dsfVYV0', title: '2. Beatoven AI Music Creation: Step-by-Step Guide' },
+      { id: 'Y2lJv72uIDY', title: '3. Compose Original Royalty-Free Music with Beatoven.AI' },
+      { id: 'YtNX3s2Aefg', title: '4. Hands-on Beatoven Review: Features, Pricing & Licensing' },
+      { id: 'lCAyEX1kBAA', title: '5. How to Make Music with AI: Beatoven & Audio Workflow' },
+    ],
+    'beatoven': [
+      { id: 'ksbBaGqrowE', title: '1. Beatoven AI Review: The Future of Music Generation?' },
+      { id: 'nJ-7dsfVYV0', title: '2. Beatoven AI Music Creation: Step-by-Step Guide' },
+      { id: 'Y2lJv72uIDY', title: '3. Compose Original Royalty-Free Music with Beatoven.AI' },
+      { id: 'YtNX3s2Aefg', title: '4. Hands-on Beatoven Review: Features, Pricing & Licensing' },
+      { id: 'lCAyEX1kBAA', title: '5. How to Make Music with AI: Beatoven & Audio Workflow' },
+    ],
+    'audioshake': [
+      { id: 'qYK_8xkIIOw', title: '1. I Tested AI Stem Splitters: AudioShake Studio Test' },
+      { id: 'CHJS2uCm5cc', title: '2. How to Make Stems from Your Own Songs | AudioShake Indie' },
+      { id: 'wp7zH71BOBw', title: '3. How to Get Studio-Quality Stems with AudioShake' },
+      { id: 'PzO5UGERPrg', title: '4. AI Stem Separation for Record Labels & Music Groups' },
+      { id: 'ODys66U0L8k', title: '5. AudioShake Stem Separation Workflow & DAW Export' },
+    ],
     'bito': [
       { id: 'RXMIkgozmwc', title: '1. How to Enable AI That Understands Your Code (Bito AI)' },
       { id: 'qxpho1Q1Rlw', title: '2. Auto-Generate Unit Test Cases Using Bito AI' },
@@ -32,13 +60,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
       { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
     ],
-    'openai-sora': [
-      { id: '7DwdKcAyvH0', title: '1. OpenAI Sora 2 Tutorial: How to Generate Videos Easily' },
-      { id: 'tPx6bCDa5GE', title: '2. How to Use Sora by OpenAI: Step-by-Step Guide' },
-      { id: 'i8_Pz7sBp_M', title: '3. Sora AI Tutorial: Create Stunning Photorealistic Videos' },
-      { id: 'DXjfV3zBhXw', title: '4. Ultimate Sora Guide: How to Prompt Sora for Beginners' },
-      { id: 'FiYQGguSwN4', title: '5. OpenAI Sora Real-World Benchmark & Quality Test' },
-    ],
     'bolt-new': [
       { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
       { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
@@ -46,21 +67,7 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
       { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
     ],
-    'bolt': [
-      { id: 'WLoDHfvdIWc', title: '1. What Is Bolt.new? Build Full-Stack Apps From a Simple Prompt' },
-      { id: 'knLe8zzwNRA', title: '2. WebContainers & AI: Introducing Bolt.new by StackBlitz' },
-      { id: '4DnAHDk9Iyc', title: '3. Develop a Full-Stack App with Auth & Database on Bolt.new' },
-      { id: 'ZG0mIX6aAWQ', title: '4. How To Build a Production SaaS Using Bolt.new' },
-      { id: 'JrHAIYwzo9o', title: '5. Full-Stack In-Browser AI Development Guide' },
-    ],
     'agentgpt': [
-      { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
-      { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
-      { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
-      { id: 'PxCtmmB64t8', title: '4. Run Autonomous AI Directly in Browser with AgentGPT' },
-      { id: 'LzVce5FfJfk', title: '5. How to Use Auto-GPT in Browser for Beginners' },
-    ],
-    'agent-gpt': [
       { id: 'oTY8egmo7us', title: '1. How to Use AgentGPT: AutoGPT in Your Browser' },
       { id: 'Tu7nlinOsII', title: '2. AutoGPT in 4 Minutes: Zero Install Step-by-Step' },
       { id: 'slv5wLk4lbo', title: '3. Next-Level Auto AGI Agents in Browser' },
@@ -151,51 +158,17 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'GU0PuCsxoYk', title: '4. Run DeepSeek Locally in Minutes' },
       { id: 'UV1WDNe4J5w', title: '5. DeepSeek Architecture & Honest Review' },
     ],
-    'perplexity': [
-      { id: 'YoWdogtZRw8', title: '1. Learn 80% of Perplexity in Under 10 Minutes' },
-      { id: 'hHfbBEuE6Rs', title: '2. Master 95% of Perplexity (Complete Guide)' },
-      { id: 'edbKMwddwBU', title: '3. Perplexity AI: Beginner to Pro Masterclass' },
-      { id: 'tzsvWErdK50', title: '4. In-Depth Perplexity Research Tutorial' },
-      { id: 'VUo3PfoCLU8', title: '5. Fast Setup & Pro Search Features' },
-    ],
-    'deepl': [
-      { id: 'JVlSxtcMqPs', title: '1. Official DeepL Translator Walkthrough' },
-      { id: 'N5lY9bPU_iA', title: '2. DeepL Beginner Tutorial (Step-By-Step)' },
-      { id: 'bL_EjyBaUoc', title: '3. DeepL API Integration & Multilingual Workflows' },
-      { id: '6g0N9G_F-sw', title: '4. Python & Automated Translation with DeepL' },
-      { id: 'LPymoWlW4dc', title: '5. DeepL Translator Comprehensive Review' },
-    ],
-    'chatgpt': [
-      { id: 'poM2n8fBcag', title: '1. ChatGPT 2026 Full Beginner Guide' },
-      { id: 'Zv6ez_v0Gk8', title: '2. Advanced Voice Mode Demo & Setup' },
-      { id: 'uB4mdwa7KXM', title: '3. Complete GPT-4o Deep Dive Tutorial' },
-      { id: 'RiRGzV47cbM', title: '4. GPT-4o Multimodal Walkthrough' },
-      { id: 'h159eK6Ho-c', title: '5. Advanced Productivity & Canvas Tricks' },
-    ],
-    'claude-3-5-sonnet': [
-      { id: 'WSPChlfxJyA', title: '1. Full Claude Tutorial (Beginner to Advanced)' },
-      { id: '9YGg4JaVN4w', title: '2. Claude Artifacts Masterclass' },
-      { id: 'r2vYObllqJU', title: '3. Step-by-Step Claude AI Guide' },
-      { id: '1PRcdCu8n6M', title: '4. How to Use Artifacts for Code & UI' },
-      { id: 'kyB68hS-vco', title: '5. Complete Anthropic Claude Walkthrough' },
-    ],
-    'midjourney': [
-      { id: 'xoZG5WQbgMw', title: '1. Midjourney 2026 Beginner Guide' },
-      { id: 'hZv1KGDHW7c', title: '2. Master Midjourney Full Course' },
-      { id: 'aodE4be2t-g', title: '3. Complete Web Editor Walkthrough' },
-      { id: 'E2XJgyWARW8', title: '4. ChatGPT + Midjourney Prompting' },
-      { id: '3IofQap_86k', title: '5. Book Illustration & Consistent Characters' },
-    ],
-    'v0': [{ id: 'cyFVtaLy-bA', title: 'Build Fullstack Apps with v0' }],
-    'huggingface': [{ id: 'qP9mbY3wuWk', title: 'What is Hugging Face?' }],
-    'superhuman-ai': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
-    'superhuman': [{ id: 'zUCweoMODiU', title: 'How to use Superhuman AI' }],
   };
 
-  // Find exact key or alias
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('bito')) {
+    if (currentSlug.includes('audiopen')) {
+      videos = VIDEO_LIBRARY['audiopen'];
+    } else if (currentSlug.includes('beatoven')) {
+      videos = VIDEO_LIBRARY['beatoven-ai'];
+    } else if (currentSlug.includes('audioshake')) {
+      videos = VIDEO_LIBRARY['audioshake'];
+    } else if (currentSlug.includes('bito')) {
       videos = VIDEO_LIBRARY['bito'];
     } else if (currentSlug.includes('sora')) {
       videos = VIDEO_LIBRARY['sora'];
@@ -223,8 +196,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       videos = VIDEO_LIBRARY['elevenlabs'];
     } else if (currentSlug.includes('aider')) {
       videos = VIDEO_LIBRARY['aider'];
-    } else if (currentSlug.includes('deepseek')) {
-      videos = VIDEO_LIBRARY['deepseek-v3'];
     }
   }
 

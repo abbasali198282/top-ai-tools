@@ -33,7 +33,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('bito')) {
+  if (slug.includes('audiopen')) {
+    pageTitle = 'AudioPen (audiopen.ai) Review, Voice Notes & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of AudioPen (audiopen.ai). Explore voice note transcription, filler word removal, custom rewrite styles, and Whisper AI integration.';
+  } else if (slug.includes('beatoven')) {
+    pageTitle = 'Beatoven.ai (beatoven.ai) Review, Royalty-Free AI Music & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Beatoven.ai (beatoven.ai). Explore adaptive background music generation, mood-based chapter editing, and commercial monetization.';
+  } else if (slug.includes('audioshake')) {
+    pageTitle = 'AudioShake (audioshake.ai) Review, AI Stem Separation & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of AudioShake (audioshake.ai). Explore studio-quality stem separation, clean acapellas, Dolby Atmos mixing, and sync licensing.';
+  } else if (slug.includes('bito')) {
     pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bito AI (bito.ai). Explore automated pull request reviews, unit test generation, IDE integrations, and zero code retention security.';
   } else if (slug.includes('sora')) {
@@ -81,21 +90,6 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug.includes('deepseek')) {
     pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
-  } else if (slug.includes('perplexity')) {
-    pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
-  } else if (slug.includes('deepl')) {
-    pageTitle = 'DeepL Translator (deepl.com) Review, Accuracy & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of DeepL Translator (deepl.com). Explore neural machine translation accuracy, document translation formatting, custom glossaries, and API speed.';
-  } else if (slug.includes('chatgpt')) {
-    pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
-  } else if (slug.includes('claude')) {
-    pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
-  } else if (slug.includes('midjourney')) {
-    pageTitle = 'Midjourney (midjourney.com) Review, Prompts & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Midjourney (midjourney.com). Explore photorealistic rendering, style reference flags, character consistency, and web canvas editing.';
   }
 
   return {
@@ -121,6 +115,63 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'audiopen': {
+    domain: 'audiopen.ai',
+    url: 'https://audiopen.ai',
+    cleanName: 'AudioPen (audiopen.ai)',
+    tagline: 'AI-powered voice note assistant turning rambling thoughts into clear, organized text.',
+    tags: ['Voice Note Summarizer', 'Filler Word Removal', 'Custom Style Presets', 'Speech-to-Text', 'Writing Workflow'],
+    paragraphs: [
+      'AudioPen (audiopen.ai) is an AI-powered voice note platform that converts spoken thoughts into structured, well-written prose. It strips out verbal filler, pauses, and rambling sentences automatically.',
+      'Powered by OpenAI Whisper and advanced language models, AudioPen analyzes your raw voice recordings. It organizes ideas into logical paragraphs, key takeaways, or polished emails based on your custom style presets.',
+      'Creators, founders, and students use AudioPen to draft essays, summarize meetings, and clear mental clutter without typing. It supports more than 50 languages with multi-device cloud synchronization.'
+    ],
+    features: [
+      'Converts unstructured, rambling voice memos into clear, publication-ready text drafts',
+      'Automatic removal of filler words, repeated phrases, and conversational verbal tics',
+      'Custom style presets allowing you to choose tone, structure, and output length',
+      'Multi-language transcription and translation across over 50 global languages',
+      'Works seamlessly on mobile browsers, tablets, and desktop workstations with zero install'
+    ],
+  },
+  'beatoven': {
+    domain: 'beatoven.ai',
+    url: 'https://www.beatoven.ai',
+    cleanName: 'Beatoven.ai (beatoven.ai)',
+    tagline: 'AI music generator creating custom royalty-free background tracks tailored to your video mood.',
+    tags: ['Royalty-Free Music', 'Mood-Based Composition', 'Stem Track Control', 'Video Soundtrack Sync', 'Commercial Licensing'],
+    paragraphs: [
+      'Beatoven.ai (beatoven.ai) is an AI-driven music composition platform that creates original, royalty-free background soundtracks for content creators, game developers, and video producers.',
+      'The platform uses advanced music theory models to generate tracks tailored to the mood of each scene. Creators can add chapter cuts across their video timeline to shift musical tempo, energy, and instrumentation dynamically.',
+      'With full multi-instrument stem control, creators can mute drums or basslines during dialogue scenes. Every generated track includes commercial monetization rights, protecting videos from copyright strikes.'
+    ],
+    features: [
+      'Composes original royalty-free background music that adapts to video scene changes',
+      'Cut-based mood editing allowing variable tempo, genre, and emotional transitions',
+      'Multi-instrument stem controls to mute percussion or synths under vocal dialogue',
+      'Perpetual commercial monetization license with 100% protection from copyright claims',
+      'Web-based timeline editor designed specifically for video editors and podcasters'
+    ],
+  },
+  'audioshake': {
+    domain: 'audioshake.ai',
+    url: 'https://www.audioshake.ai',
+    cleanName: 'AudioShake (audioshake.ai)',
+    tagline: 'Industry-standard AI stem separation isolating vocals and instruments with broadcast purity.',
+    tags: ['AI Stem Separation', 'Vocal Acapella Isolation', 'Instrumental Extraction', 'Sync Licensing', 'Dolby Atmos Stems'],
+    paragraphs: [
+      'AudioShake (audioshake.ai) is an AI audio separation platform trusted by major record labels, publishers, and producers. It splits mixed stereo audio files into clean, independent stems.',
+      'Using deep acoustic neural networks, AudioShake extracts vocals, drums, bass, and instruments with virtually zero bleed. It enables music supervisors to create instrumental versions of classic songs for film and TV placements.',
+      'Audio engineers and producers use AudioShake to isolate acapellas for official remixes and prepare tracks for Dolby Atmos spatial audio mixing. Its high-throughput REST API allows enterprise labels to process thousands of tracks automatically.'
+    ],
+    features: [
+      'Broadcast-grade AI stem separation isolating vocals, drums, bass, and guitar tracks',
+      'Pristine instrumental extraction from legacy stereo masters for sync and commercial licensing',
+      'Deconstructs stereo audio mixes into separate stems ready for Dolby Atmos spatial mixing',
+      'Supports high-resolution uncompressed 24-bit WAV and FLAC file processing without loss',
+      'Enterprise REST API integration for automated batch stem separation across large catalogs'
+    ],
+  },
   'bito': {
     domain: 'bito.ai',
     url: 'https://bito.ai',
@@ -216,185 +267,48 @@ const BRAND_METADATA: Record<string, {
       'Full offline capability running on local GPUs and Apple Silicon with zero external API fees'
     ],
   },
-  'bing': {
-    domain: 'bing.com',
-    url: 'https://www.bing.com/create',
-    cleanName: 'Bing Image Creator (bing.com)',
-    tagline: 'Free AI image generator powered by OpenAI DALL-E 3 and Microsoft Designer.',
-    tags: ['DALL-E 3 Engine', 'Microsoft Designer', 'Free AI Image Generator', 'Daily Boosts', 'C2PA Content Credentials'],
-    paragraphs: [
-      'Bing Image Creator (bing.com/create), powered by OpenAI DALL-E 3 and Microsoft Designer, is a free text-to-image generator. It transforms descriptive prompts into vivid, high-resolution visual artwork in seconds.',
-      'The platform excels at complex spatial prompt adherence, cinematic lighting, and legible on-canvas text rendering. Users receive daily boost credits that render four distinct image variations quickly without requiring paid subscriptions.',
-      'Generations integrate directly into Microsoft Copilot and Microsoft Designer for instant graphic styling. Every asset embeds C2PA Content Credentials metadata to guarantee transparent digital provenance.'
-    ],
-    features: [
-      'State-of-the-art OpenAI DALL-E 3 generative engine providing industry-leading prompt adherence',
-      'Daily free Boost credits that render four high-resolution variations in under 15 seconds',
-      'Accurate text rendering and typography capability inside generated graphics and banners',
-      'Direct one-click export into Microsoft Designer for social media formatting and layouts',
-      'Embedded C2PA Content Credentials metadata cryptographically verifying AI generation'
-    ],
-  },
-  'babyagi': {
-    domain: 'babyagi.org',
-    url: 'https://babyagi.org',
-    cleanName: 'BabyAGI (babyagi.org)',
-    tagline: 'Autonomous AI task planning and execution system powered by vector memory.',
-    tags: ['Autonomous AI Agent', 'Task Prioritization Agent', 'Vector Memory Search', 'LangChain Integration', 'Recursive Execution Loop'],
-    paragraphs: [
-      'BabyAGI (babyagi.org) is an open-source autonomous task execution framework created by Yohei Nakajima. It breaks high-level goals into sequential tasks and executes them recursively without human intervention.',
-      'The architecture pairs three dedicated agents: an Execution Agent, a Task Creation Agent, and a Prioritization Agent. By storing results in vector databases like ChromaDB or Pinecone, it remembers completed work and eliminates redundant queries.',
-      'Developers integrate BabyAGI via Python scripts or LangChain orchestrators. It automates multi-step market analysis, recursive software testing, and autonomous research workflows with complete execution transparency.'
-    ],
-    features: [
-      'Autonomous tri-agent loop continuously creating, executing, and reprioritizing tasks',
-      'Vector memory indexing with Chroma and Pinecone preventing repetitive task loops',
-      'Lightweight Python architecture with full compatibility for LangChain and LlamaIndex',
-      'Plugs into external tools, web search scrapers, and terminal sandboxes seamlessly',
-      'Open-source MIT license enabling customized private deployments on local workstations'
-    ],
-  },
-  'askcodi': {
-    domain: 'askcodi.com',
-    url: 'https://www.askcodi.com',
-    cleanName: 'AskCodi (askcodi.com)',
-    tagline: 'AI coding assistant and interactive workbook platform designed to accelerate development.',
-    tags: ['AI Coding Assistant', 'Codi Workbooks', 'Multi-Language Code Generator', 'Unit Test Generation', 'SQL Query Builder'],
-    paragraphs: [
-      'AskCodi (askcodi.com) is an AI-powered developer companion built to streamline code generation, testing, and documentation. It supports over 50 programming languages, frameworks, and database query syntaxes.',
-      'The platform features Codi Workbooks, an interactive notebook-style scratchpad for drafting and running functions before adding them to projects. It integrates with code editors like VS Code, JetBrains IDEs, and Sublime Text.',
-      'Developers leverage specialized tools for generating unit tests, writing regex patterns, crafting complex SQL queries, and producing clean docstrings. Enterprise features ensure private team code is protected and never retained for public model training.'
-    ],
-    features: [
-      'Multi-language code generation supporting over 50 programming languages, runtimes, and frameworks',
-      'Interactive Codi Workbooks providing a shareable scratchpad environment for prototyping code',
-      'Automated unit test synthesizer creating comprehensive test fixtures and edge-case mocks',
-      'Specialized SQL query generator translating natural language requirements into database queries',
-      'Native editor extensions for Visual Studio Code, IntelliJ, PyCharm, and Sublime Text'
-    ],
-  },
-  'suno': {
-    domain: 'suno.com',
-    url: 'https://suno.com',
-    cleanName: 'Suno (suno.com)',
-    tagline: 'Leading generative AI music studio creating radio-ready songs from text prompts.',
-    tags: ['Generative AI Music', 'Text to Song Synthesis', 'Stem Separation', 'Vocal Harmonization', 'Custom Lyrics & Metatags'],
-    paragraphs: [
-      'Suno (suno.com) is the premier generative audio intelligence platform for musical artists, content creators, and hobbyists. It turns simple text descriptions or original written lyrics into complete, broadcast-quality songs.',
-      'The engine uses a dual-stream diffusion transformer to model singing vocals and instrumental tracks simultaneously. By using structural metatags like [Verse], [Chorus], and [Bridge], creators control the exact pacing, tempo shifts, and musical transitions.',
-      'With built-in stem separation, audio producers isolate acapellas and instrumentals for external DAW mixing. Paid plans grant commercial monetization rights for releasing original AI-generated music across Spotify, YouTube, and commercial soundtracks.'
-    ],
-    features: [
-      'Dual-stream diffusion transformer generating vocals and full multi-instrument arrangements simultaneously',
-      'Flexible Custom Mode with metatag syntax ([Verse], [Chorus], [Bridge]) for exact song structure control',
-      'Built-in audio stem separation to isolate clean vocals and instrumental tracks for DAW production',
-      'Full commercial monetization rights included on paid Pro and Premier subscription tiers',
-      'Rapid song generation synthesizing two full-length musical arrangements in under 30 seconds'
-    ],
-  },
-  'firefly': {
-    domain: 'adobe.com',
-    url: 'https://firefly.adobe.com',
-    cleanName: 'Adobe Firefly (firefly.adobe.com)',
-    tagline: 'Commercially safe generative AI visual engine integrated across Creative Cloud apps.',
-    tags: ['Commercially Safe Generative AI', 'Generative Fill', 'Generative Expand', 'Text to Vector', 'Content Credentials'],
-    paragraphs: [
-      'Adobe Firefly (firefly.adobe.com) is Adobes generative AI visual model family engineered for commercial safety. Unlike web-scraped generators, Firefly is trained exclusively on licensed Adobe Stock images and public domain assets.',
-      'The platform powers Generative Fill and Generative Expand directly within Adobe Photoshop and Illustrator. Designers generate, edit, and expand graphics on non-destructive layers that match original perspective, lighting, and texture.',
-      'Creative teams produce editable SVG vector artwork, text effects, and brand backdrops with full IP indemnification. Every generation cryptographically attaches Content Credentials metadata to guarantee transparent attribution.'
-    ],
-    features: [
-      'Commercially safe generative AI backed by full Adobe enterprise intellectual property indemnification',
-      'Seamless Generative Fill and Expand directly inside Adobe Photoshop on non-destructive layers',
-      'Text to Vector graphic synthesis outputting clean, fully editable SVG anchor paths in Illustrator',
-      'Cryptographic Content Credentials (C2PA) metadata embedded into every generated digital asset',
-      'AI product photography and backdrop staging tools built into the browser and Adobe Express'
-    ],
-  },
-  'windsurf': {
-    domain: 'codeium.com',
-    url: 'https://codeium.com/windsurf',
-    cleanName: 'Windsurf by Codeium (codeium.com)',
-    tagline: 'The first agentic AI IDE keeping developers in flow state with Cascade.',
-    tags: ['AI Flow State IDE', 'Cascade Collaborative Agent', 'Supercomplete Autocomplete', 'Multi-File Code Synthesis', 'VS Code Extension Parity'],
-    paragraphs: [
-      'Windsurf by Codeium (codeium.com) is the premier agentic integrated development environment designed to keep software engineers in flow state. It integrates machine learning directly into editor workflows.',
-      'The platform is powered by Cascade, an autonomous pair programming agent that edits multiple files, runs terminal commands, and tracks workspace changes. With Supercomplete, it predicts full multi-line edits and code refactors before you type.',
-      'Developers enjoy complete parity with Visual Studio Code extensions, themes, and configurations. Enterprise plans feature SOC2 compliance and guarantee private proprietary source code is never stored on disk.'
-    ],
-    features: [
-      'Cascade collaborative AI agent executing terminal commands and multi-file code diffs autonomously',
-      'Supercomplete next-step autocomplete anticipating multi-line code changes with sub-70ms latency',
-      'Real-time semantic codebase indexing that tracks functions, classes, and call graphs with zero lag',
-      'Seamless Visual Studio Code extension compatibility allowing immediate one-click setup migration',
-      'Strict enterprise data privacy guarantees ensuring proprietary codebase code is never trained on'
-    ],
-  },
-  'cursor': {
-    domain: 'cursor.com',
-    url: 'https://cursor.com',
-    cleanName: 'Cursor (cursor.com)',
-    tagline: 'AI-first code editor built for pair programming and multi-file software engineering.',
-    tags: ['AI Code Editor', 'Multi-File Composer', 'Codebase Indexing', 'Copilot++ Autocomplete', 'VS Code Native Fork'],
-    paragraphs: [
-      'Cursor (cursor.com) is an AI-first integrated development environment built as a native fork of VS Code. It pairs software developers with frontier language models directly inside their local workspace.',
-      'The editor builds a local semantic index using abstract syntax trees to understand your complete repository. With Composer (Cmd+I), developers generate, edit, and refactor multi-file diffs simultaneously using plain natural language.',
-      'Features like Copilot++ autocomplete predict multi-line edits as you type with sub-90ms latency. Strict Privacy Mode guarantees that proprietary company source code is never stored on external servers or used for model training.'
-    ],
-    features: [
-      'Native VS Code fork providing seamless compatibility with all extensions, themes, and keybindings',
-      'Cursor Composer (Cmd+I) for generating and refactoring multi-file code diffs simultaneously',
-      'Local codebase indexing using abstract syntax trees and vector embeddings for instant symbol search',
-      'Copilot++ speculative autocomplete that predicts multi-line edits with sub-90ms response times',
-      'Strict Privacy Mode ensuring your proprietary code is never stored on disk or trained upon'
-    ],
-  },
-  'elevenlabs': {
-    domain: 'elevenlabs.io',
-    url: 'https://elevenlabs.io',
-    cleanName: 'ElevenLabs (elevenlabs.io)',
-    tagline: 'World-leading generative voice AI for realistic speech synthesis and voice cloning.',
-    tags: ['AI Voice Cloning', 'Text to Speech Synthesis', 'Conversational Voice Agents', 'Multilingual Dubbing', 'Voice Design Library'],
-    paragraphs: [
-      'ElevenLabs (elevenlabs.io) is the premier generative voice artificial intelligence platform for audio creators, video editors, and game studios. It converts written text into lifelike speech with natural human pacing and emotion.',
-      'The platform analyzes paragraph context to apply authentic breath pauses, vocal inflection, and nuanced cadence. With Instant Voice Cloning and 32-language dubbing, creators localize podcasts and videos while preserving the original speakers distinctive vocal timbre.',
-      'Developers integrate the ElevenLabs WebSocket API to power conversational customer service bots and interactive game characters. Sub-150ms streaming response times ensure voice conversations feel smooth and natural.'
-    ],
-    features: [
-      'Lifelike text-to-speech synthesis capturing subtle human emotional inflection and cadence',
-      'Instant and professional AI voice cloning from short audio reference files',
-      'Multilingual video dubbing across 32 languages preserving original speaker timbre',
-      'Sub-150ms real-time WebSocket API endpoints for conversational voice agents',
-      'Extensive community voice library featuring thousands of customizable character voices'
-    ],
-  },
 };
 
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
 
-  // Precise Check for Bito AI
+  // AudioPen
+  if (slug.includes('audiopen') || name.includes('audiopen')) {
+    return BRAND_METADATA['audiopen'];
+  }
+
+  // Beatoven.ai
+  if (slug.includes('beatoven') || name.includes('beatoven')) {
+    return BRAND_METADATA['beatoven'];
+  }
+
+  // AudioShake
+  if (slug.includes('audioshake') || name.includes('audioshake')) {
+    return BRAND_METADATA['audioshake'];
+  }
+
+  // Bito AI
   if (slug.includes('bito') || name.includes('bito')) {
     return BRAND_METADATA['bito'];
   }
 
-  // Precise Check for Sora
+  // Sora
   if (slug.includes('sora') || name.includes('sora')) {
     return BRAND_METADATA['sora'];
   }
 
-  // Precise Check for Bolt.new
+  // Bolt.new
   if (slug.includes('bolt') || name.includes('bolt')) {
     return BRAND_METADATA['bolt'];
   }
 
-  // Precise Check for OpenAI Whisper & Amazon CodeWhisperer URL mapping
+  // OpenAI Whisper & Amazon CodeWhisperer URL mapping
   if (slug.includes('whisper') || slug.includes('amazon-codewhisperer') || name.includes('whisper')) {
     return BRAND_METADATA['whisper'];
   }
 
-  // Precise Check for AgentGPT
+  // AgentGPT
   if (slug.includes('agentgpt') || slug.includes('agent-gpt') || name.includes('agentgpt')) {
     return BRAND_METADATA['agentgpt'];
   }

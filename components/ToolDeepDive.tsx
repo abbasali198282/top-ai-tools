@@ -25,6 +25,99 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'audiopen': {
+    badge: 'Neural Voice Note Synthesis & Style Rewriting Audit',
+    metric1: { label: 'Transcription Engine', val: 'OpenAI Whisper Backend', desc: 'Converts unstructured, rambling voice memos into clean text.' },
+    metric2: { label: 'Filler Removal', val: '100% Um & Ah Stripping', desc: 'Eliminates verbal tics, pauses, and false starts automatically.' },
+    metric3: { label: 'Style Customization', val: 'Custom Voice Presets', desc: 'Allows users to rewrite transcripts into essays, emails, or bullet points.' },
+    metric4: { label: 'Language Scope', val: '50+ Global Languages', desc: 'Records audio in any language and rewrites output in clear prose.' },
+    architecture: [
+      'AudioPen (audiopen.ai) is an AI-powered voice note transcription and synthesis platform. Unlike traditional dictation tools that write down every awkward stutter, AudioPen transforms spoken thoughts into coherent, well-structured prose.',
+      'The engine uses OpenAI Whisper for high-precision acoustic speech recognition. Once the raw transcript is generated, a fine-tuned language model analyzes sentence structure. It automatically strips vocal filler, corrects grammatical slips, and organizes scattered ideas into logical paragraphs.',
+      'A notable feature is its custom voice style engine. Users can select rewrite styles ranging from casual brainstorms to executive briefs. The system preserves your core perspective while presenting arguments in polished business language.',
+      'For professionals, AudioPen supports multi-device recording, browser extensions, and webhooks. You can dictate thoughts on a walk and sync polished notes directly into Notion, Obsidian, or your email client.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Daily Note-Taking Tasks',
+    workflows: [
+      'Rambling Voice Memo to Structured Essay: Speak freely for five minutes without worrying about structure. AudioPen synthesizes your voice note into an organized draft.',
+      'Instant Email & Business Brief Drafting: Dictate rough talking points on your mobile phone. Let the system rewrite them into polite, professional client emails.',
+      'Meeting Debrief & Strategy Brainstorming: Capture immediate reactions right after client calls. AudioPen formats your impressions into clear action points.',
+      'Multilingual Dictation with English Polish: Speak in your native language. AudioPen transcribes the audio and outputs the synthesized note in clear English.'
+    ],
+    strengths: [
+      'Transforms messy, disorganized voice memos into beautifully written text drafts.',
+      'Automatically removes all filler words, repeated phrases, and false starts.',
+      'Custom style presets let you format notes for blogs, memos, or executive updates.',
+      'Simple web interface runs smoothly across mobile browsers, tablets, and desktops.'
+    ],
+    limitations: [
+      'Free account limits individual audio recording sessions to three minutes.',
+      'Not designed for multi-speaker conference call transcription or speaker diarization.',
+      'Advanced custom vocabulary tuning requires upgrading to the AudioPen Prime plan.'
+    ]
+  },
+  'beatoven-ai': {
+    badge: 'Adaptive Generative Music & Video Sync Audit',
+    metric1: { label: 'Composition Model', val: 'Algorithmic Mood Engine', desc: 'Generates non-repetitive royalty-free soundtracks tailored to scene mood.' },
+    metric2: { label: 'Track Modulation', val: 'Cut-to-Scene Sectioning', desc: 'Enables custom volume, tempo, and emotion shifts across video cuts.' },
+    metric3: { label: 'Licensing Standard', val: '100% Royalty-Free Rights', desc: 'Full commercial monetization permissions across YouTube, Twitch, and podcasts.' },
+    metric4: { label: 'Stem Customization', val: 'Multi-Instrument Stems', desc: 'Isolates and mutes individual instruments like percussion, bass, and pads.' },
+    architecture: [
+      'Beatoven.ai (beatoven.ai) is an artificial intelligence music generation platform built specifically for video creators, game designers, and indie filmmakers. Rather than forcing creators to use generic stock music loops, Beatoven composes original background tracks that adapt to the pacing of your video.',
+      'The platform uses neural music theory models combined with rule-based composition algorithms. When you upload a video, you can divide the timeline into distinct emotional chapters like calm, motivational, suspenseful, or joyful. Beatoven calculates seamless transitions between these scenes automatically.',
+      'A key operational advantage is its multi-instrument stem editor. Creators can mute specific instruments if a scene contains voice narration, lowering percussion or synth lines to keep dialogue intelligible.',
+      'Every track generated on Beatoven includes perpetual commercial monetization rights. This ensures YouTubers, video agencies, and podcasters can release content worldwide without triggering Content ID copyright strikes or demonetization.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Sound Design Tasks',
+    workflows: [
+      'Video Timeline Soundtrack Generation: Upload an MP4 video file and set mood tags across chapters. Beatoven composes an adaptive score matching scene changes.',
+      'Dynamic Audio Bed Arrangement for Podcasts: Generate ambient background tracks with muted frequencies that stay below vocal microphones.',
+      'Custom Instrument Mixing via Stems: Turn off drum tracks during quiet dialogue scenes and bring in acoustic guitar swells during emotional climaxes.',
+      'Royalty-Free Commercial Ad Scoring: Produce unique, non-copyrighted soundtracks for social media ads and promotional reels in minutes.'
+    ],
+    strengths: [
+      'Composes adaptive background music that changes mood alongside video cuts.',
+      'Guarantees 100% royalty-free tracks with zero Content ID copyright strike risk.',
+      'Fine-grained stem controls let you mute individual instruments for clear vocal dialogue.',
+      'Intuitive web timeline editor requires zero prior music production experience.'
+    ],
+    limitations: [
+      'Monthly download minutes are limited on free and entry-level subscription plans.',
+      'Generates instrumental background music only; vocal song generation is not supported.',
+      'Complex orchestral arrangements may require multiple regenerations for ideal pacing.'
+    ]
+  },
+  'audioshake': {
+    badge: 'AI Audio Stem Separation & Music Licensing Audit',
+    metric1: { label: 'Separation Purity', val: 'Broadcast-Grade SDR', desc: 'Isolates vocals, drums, bass, and instruments with virtually zero audio bleed.' },
+    metric2: { label: 'File Ingestion', val: 'WAV, AIFF, FLAC & MP3', desc: 'Processes uncompressed high-resolution studio master files with ease.' },
+    metric3: { label: 'API Processing', val: 'High-Throughput REST API', desc: 'Automates large-scale catalog stem separation for music distributors and labels.' },
+    metric4: { label: 'Spatial Compatibility', val: 'Dolby Atmos Stems', desc: 'Deconstructs stereo mixes into stems ready for multi-channel spatial remixing.' },
+    architecture: [
+      'AudioShake (audioshake.ai) is the industry standard AI stem separation engine trusted by major record labels, streaming platforms, and film studios. It deconstructs mixed stereo recordings into clean, individual instrumental and vocal stems.',
+      'The technology uses deep neural network acoustic models trained on complex multi-track audio. While basic stem splitters suffer from spectral phase cancellation and muffled vocal bleed, AudioShake extracts clean acapellas, basslines, drums, guitars, and orchestral layers with pristine clarity.',
+      'A primary commercial use case is catalog monetization and sync licensing. Film and TV supervisors frequently require instrumental versions of classic songs for commercials. AudioShake extracts broadcast-ready instrumental tracks from legacy master recordings where original studio multi-tracks were lost.',
+      'Beyond sync licensing, AudioShake powers spatial audio mixing for Dolby Atmos. Audio engineers can separate legacy stereo tracks into independent audio objects and position them in a 360-degree acoustic sphere.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Audio Engineering Tasks',
+    workflows: [
+      'Legacy Catalog Instrumental Extraction: Separate vintage stereo recordings into clean instrumental beds for movie placements and TV commercials.',
+      'Pristine Acapella Isolation for Remixing: Extract vocal tracks with zero drum bleed for official EDM remixes, DJ sets, and collaborative sample packs.',
+      'Dolby Atmos & Spatial Audio Deconstruction: Split stereo masters into discrete instrumental stems for multi-channel immersive spatial audio mixes.',
+      'Automated Enterprise Catalog Processing via API: Integrate AudioShake APIs into music distribution platforms to generate karaoke and instrumental files automatically.'
+    ],
+    strengths: [
+      'Recognized market benchmark for stem separation purity with zero audible bleed.',
+      'Trusted by Universal Music, Warner, and Sony Music for sync licensing workflows.',
+      'Supports high-resolution uncompressed 24-bit audio file exports without quality loss.',
+      'Scalable enterprise API allows batch stem extraction across massive audio catalogs.'
+    ],
+    limitations: [
+      'Pay-per-minute or subscription pricing is aimed at professional and enterprise tiers.',
+      'Low-bitrate or muffled historical MP3s can reduce separation clarity.',
+      'Requires separate licensing for live streaming real-time consumer applications.'
+    ]
+  },
   'bito': {
     badge: 'AI Code Review Agent & Automated Testing Audit',
     metric1: { label: 'Code Review Speed', val: 'Sub-60s PR Review', desc: 'Automated pull request analysis highlighting security bugs and regressions.' },
@@ -184,615 +277,6 @@ const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
       'Does not natively include multi-speaker diarization out of the box without PyAnnote integration.'
     ]
   },
-  'bing-image-creator': {
-    badge: 'Neural Image Diffusion & Prompt Adherence Audit',
-    metric1: { label: 'Underlying Model', val: 'OpenAI DALL-E 3', desc: 'State-of-the-art text-to-image transformer capturing nuanced details.' },
-    metric2: { label: 'Generation Speed', val: '8s - 15s / 4-Grid', desc: 'Rapid rendering backed by Microsoft Azure high-performance cloud clusters.' },
-    metric3: { label: 'Boost System', val: 'Daily Boost Credits', desc: 'Instant fast generation credits that automatically refill for free.' },
-    metric4: { label: 'Provenance Standard', val: 'C2PA Watermarking', desc: 'Cryptographic metadata embedding digital signatures into generated images.' },
-    architecture: [
-      'Bing Image Creator (bing.com/create), powered by Microsoft Designer and OpenAI DALL-E 3 engine, is a free generative artificial intelligence image generator. While older diffusion models required complex negative prompt strings, DALL-E 3 follows natural conversational prompts accurately.',
-      'The architecture pairs advanced language understanding with high-resolution latent diffusion. It captures exact camera angles, lighting conditions, artistic textures, and legible text lettering inside generated images. It understands subtle prepositions and relationships between multiple objects in a scene.',
-      'A key operational element is the Boost system. Users receive daily boost credits that render four distinct image variations in under 15 seconds. If boosts run out, generations continue at a steady standard queue speed for free without requiring a paid subscription.',
-      'To promote digital media transparency, every image embeds Content Credentials based on C2PA standards. It cryptographically certifies the image creation date, model version, and AI origin, helping creators comply with digital publishing requirements.'
-    ],
-    workflowTitle: '3. Core Creative Workflows & Everyday Use Cases',
-    workflows: [
-      'Prompt-to-Image Generation with Text Lettering: Generate logos, signs, posters, and book covers featuring legible on-canvas text and accurate spelling.',
-      'Rapid Visual Concept Prototyping: Explore photorealistic portraits, 3D character renders, and concept art variations for creative pitches in seconds.',
-      'Seamless Microsoft Designer Integration: Import generated visuals directly into Microsoft Designer to add typography, social media templates, and marketing graphics.',
-      'Grounded Visual Search Exploration: Use natural language descriptions to generate stock-like imagery for blogs, educational slides, and presentation decks for free.'
-    ],
-    strengths: [
-      'Completely free to use with daily boost credits that continuously replenish.',
-      'DALL-E 3 architecture offers exceptional prompt adherence and legible text spelling.',
-      'Direct integration with Microsoft Copilot, Edge browser, and Microsoft Designer.',
-      'C2PA Content Credentials provide verifiable digital provenance on all exported assets.'
-    ],
-    limitations: [
-      'Standard output resolution is fixed at 1024x1024 pixels without native canvas upscaling.',
-      'Automated content safety filters can occasionally trigger false positives on benign prompts.',
-      'Advanced regional inpainting and outpainting controls require switching to Microsoft Designer.'
-    ]
-  },
-  'babyagi': {
-    badge: 'Autonomous Agent Loop & Vector Task Planning Audit',
-    metric1: { label: 'Task Execution Loop', val: 'Recursive Tri-Agent', desc: 'Continuous task creation, execution, and reprioritization cycles.' },
-    metric2: { label: 'Vector Memory Store', val: 'Chroma & Pinecone', desc: 'Semantic similarity search preventing duplicate task generation.' },
-    metric3: { label: 'Framework Interop', val: 'Native LangChain Support', desc: 'Plugs directly into external web scrapers, APIs, and Python REPLs.' },
-    metric4: { label: 'Code Footprint', val: '< 150 Lines Core Python', desc: 'Minimalist architecture allowing simple customization and auditing.' },
-    architecture: [
-      'BabyAGI (babyagi.org) is an open-source autonomous artificial intelligence agent created by Yohei Nakajima. While traditional chatbots respond once and stop, BabyAGI continuously executes tasks until an overarching objective is met.',
-      'The architecture divides responsibilities across three distinct language model agents. The Execution Agent completes the current highest-priority task. The Task Creation Agent evaluates results and generates new logical next steps. The Prioritization Agent reorganizes the active task queue so urgent actions run first.',
-      'To prevent redundant work, BabyAGI connects to vector databases like ChromaDB or Pinecone. Every completed result is converted into an embedding and stored in long-term memory. Before creating new tasks, the agent queries the vector index to ensure it does not repeat completed research.',
-      'Developers leverage BabyAGI through standalone Python scripts or LangChain integrations. By attaching web search tools, database scrapers, and terminal sandboxes, engineers build autonomous research agents that operate independently for hours.'
-    ],
-    workflowTitle: '3. Core Autonomous Workflows & Agent Operations',
-    workflows: [
-      'Autonomous Market Research & Analysis: Define a high-level research goal. BabyAGI generates search tasks, aggregates web data, and writes comprehensive market summaries.',
-      'Recursive Task Planning & Queue Management: Break complex multi-week business milestones into manageable daily sub-tasks organized automatically by priority.',
-      'Autonomous Code Generation & Debugging: Connect BabyAGI to local development environments to create files, test functionality, and fix syntax errors iteratively.',
-      'Integrating Custom Tools via LangChain: Attach specialized API tools, calculator modules, and vector search stores to expand the agents operational capabilities.'
-    ],
-    strengths: [
-      'Pioneering open-source autonomous task decomposition framework.',
-      'Tri-agent loop ensures tasks are continuously reprioritized based on empirical execution results.',
-      'Vector memory integration prevents circular loops and redundant task generation.',
-      'Highly extensible architecture compatible with LangChain, LlamaIndex, and local Ollama models.'
-    ],
-    limitations: [
-      'Unsupervised execution loops can consume significant API token credits if not given strict exit bounds.',
-      'Requires developers to provide their own OpenAI, Anthropic, or local model API endpoints.',
-      'Complex real-world tasks can drift from the primary objective without clear termination conditions.'
-    ]
-  },
-  'askcodi': {
-    badge: 'AI Developer Assistant & Code Synthesis Workspace Audit',
-    metric1: { label: 'Language Coverage', val: '50+ Languages & Frameworks', desc: 'Pre-trained syntax models supporting Python, JS, Go, Rust, and SQL.' },
-    metric2: { label: 'Workspace Tools', val: 'Codi Workbooks & Chat', desc: 'Interactive notebook-style coding scratchpad for testing and documentation.' },
-    metric3: { label: 'IDE Ecosystem', val: 'VS Code, JetBrains, Sublime', desc: 'Native plugins embedding AI code assistance directly in code editors.' },
-    metric4: { label: 'Testing Engine', val: 'Automated Unit Test Synthesizer', desc: 'Generates comprehensive test fixtures and edge-case mocks in seconds.' },
-    architecture: [
-      'AskCodi (askcodi.com) is an artificial intelligence coding assistant built to speed up software engineering workflows. It combines web-based interactive workspaces with native IDE plugins for VS Code, JetBrains, and Sublime Text.',
-      'A primary feature is Codi Workbooks. Rather than forcing developers to test snippets in temporary terminal windows, Workbooks provide an interactive notebook interface. Developers can generate code, write documentation, and test syntax step by step in one central dashboard.',
-      'The platform includes specialized tools for daily development hurdles. The Codi Chat interface answers architecture questions, the SQL generator translates natural questions into database queries, and the test generator outputs unit tests for frameworks like PyTest, Jest, and JUnit.',
-      'Designed with team collaboration in mind, AskCodi allows engineers to share prompts and workbooks across organizations. Strict privacy controls ensure that proprietary team source code is never used to train public foundational AI models.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Engineering Capabilities',
-    workflows: [
-      'Interactive Code Prototyping with Workbooks: Draft complete functions, backend logic, and API calls inside shareable interactive workbooks before committing code.',
-      'Automated Unit Test & Mock Generation: Highlight existing functions to automatically create unit tests that cover critical edge cases and failure scenarios.',
-      'Natural Language to SQL Query Synthesis: Ask plain-English questions about your database schema to receive optimized SQL queries ready for production databases.',
-      'Automated Code Explanation & Documentation: Generate comprehensive docstrings, README files, and markdown architecture guides from existing source files.'
-    ],
-    strengths: [
-      'Comprehensive language support across frontend frameworks, backend runtimes, and databases.',
-      'Codi Workbooks offer a clean, notebook-style scratchpad for planning and testing code.',
-      'Native extensions integrate cleanly with Visual Studio Code, IntelliJ, PyCharm, and Sublime.',
-      'Includes dedicated specialized modules for SQL queries, regex generation, and unit tests.'
-    ],
-    limitations: [
-      'Free plan has monthly credit limitations on advanced model generation requests.',
-      'Does not feature full autonomous terminal execution comparable to terminal-only CLI agents.',
-      'Large enterprise monorepos require manual context selection for best accuracy.'
-    ]
-  },
-  'suno': {
-    badge: 'Generative Audio Diffusion & AI Song Synthesis Audit',
-    metric1: { label: 'Track Generation', val: 'Sub-30s / 2 Full Songs', desc: 'Dual-stream diffusion engine synthesizing complete multi-part musical arrangements.' },
-    metric2: { label: 'Audio Fidelity', val: '44.1kHz Stereo Broadcast', desc: 'High-definition instrumental mastering with humanlike vocal harmonization.' },
-    metric3: { label: 'Stem Separation', val: 'Vocals & Instrumental', desc: 'Isolates vocal tracks and individual instruments for professional DAW editing.' },
-    metric4: { label: 'Arrangement Control', val: 'Metatag Dynamic Syntax', desc: 'Follows verse, chorus, bridge, solo, and drop structural commands precisely.' },
-    architecture: [
-      'Suno (suno.com) is the premier generative artificial intelligence platform for text-to-song synthesis. It transforms short descriptive prompts or custom lyrics into radio-ready, multi-instrument songs in seconds.',
-      'Under the hood, Suno uses a dual-stream diffusion transformer architecture. One stream generates coherent vocal melodies, authentic vocal inflections, and phonetic pronunciation. The second stream arranges complementary acoustic or electronic instrumentation across drums, bass, keys, and guitars.',
-      'A key operational strength is its structural metatag syntax. Songwriters structure songs into distinct sections using bracketed tags like [Verse], [Chorus], [Bridge], and [Guitar Solo]. Suno respects these cues, building dynamic tension, crescendo transitions, and authentic musical endings.',
-      'For professional music producers, Suno includes built-in audio stem separation. Creators can separate clean acapella vocal lines from instrumental stems and import them into digital audio workstations (DAWs) like Ableton, Logic Pro, or FL Studio with commercial streaming rights.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Music Creation Tasks',
-    workflows: [
-      'Text-to-Full Song Creation: Type a genre, mood, or storyline to generate two complete two-minute musical variants with singing and full instrumentation.',
-      'Custom Lyric Writing with Metatags: Paste your own written verses and choruses with structural cues ([Verse], [Pre-Chorus], [Chorus]) for precise song pacing.',
-      'Audio Stem Separation for DAWs: Split finished songs into isolated vocal stems and backing tracks for custom mixing, mastering, and remixing.',
-      'Extending and Inpainting Songs: Add subsequent verses, bridge sections, or outro fades seamlessly to turn initial snippets into full five-minute tracks.'
-    ],
-    strengths: [
-      'Unmatched musicality and lyrical coherence spanning pop, rock, electronic, jazz, and hip hop.',
-      'Generates complete, radio-ready songs with vocals and instrumentation in under 30 seconds.',
-      'Built-in stem separation lets producers remix and edit tracks inside external audio DAWs.',
-      'Commercial ownership rights provided on paid subscription tiers for monetized streaming.'
-    ],
-    limitations: [
-      'Free plan grants non-commercial personal usage rights and consumes daily credit pools.',
-      'Vocal timbre can occasionally exhibit minor robotic artifacts on dense, fast-paced lyrical verses.',
-      'Precision MIDI export of individual note velocities is not natively supported.'
-    ]
-  },
-  'firefly': {
-    badge: 'Enterprise Generative Visual & Commercial IP Safety Audit',
-    metric1: { label: 'Commercial Safety', val: '100% Adobe Stock Data', desc: 'Trained exclusively on licensed Adobe Stock and public domain assets.' },
-    metric2: { label: 'Layer Non-Destructive', val: 'Native PSD Masking', desc: 'Outputs editable layer masks directly inside Photoshop and Illustrator.' },
-    metric3: { label: 'Vector Rendering', val: 'Native SVG Vector Paths', desc: 'Generates clean editable vector groups rather than flat raster pixels.' },
-    metric4: { label: 'Provenance Standard', val: 'Content Credentials (C2PA)', desc: 'Cryptographically binds attribution and generative metadata to every file.' },
-    architecture: [
-      'Adobe Firefly (firefly.adobe.com) is Adobes generative artificial intelligence engine built specifically for commercial design workflows. Unlike open-web scrapers that face copyright disputes, Firefly is trained exclusively on licensed Adobe Stock assets and expired copyright content.',
-      'This strict training standard allows Adobe to offer complete intellectual property indemnification to enterprise customers. Creative agencies, publishing houses, and global brands can deploy generated imagery, vector graphics, and advertising assets with zero copyright infringement liability.',
-      'Firefly integrates directly into Creative Cloud desktop tools. In Photoshop, Generative Fill lets designers paint over distractions, change outfits, or add props using non-destructive layer masks. Generative Expand stretches canvas backgrounds seamlessly, matching perspective, lighting, and camera depth-of-field automatically.',
-      'In Adobe Illustrator, Firefly generates editable vector paths, flat icons, and scalable patterns. Every asset embeds Content Credentials metadata based on Coalition for Content Provenance and Authenticity (C2PA) standards, ensuring complete transparency regarding AI generation history.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Commercial Creative Tasks',
-    workflows: [
-      'Photoshop Generative Fill & Object Replacement: Select unwanted items in a photograph and describe replacements. Firefly matches lighting, shadows, and textures seamlessly.',
-      'Canvas Generative Expand for Multi-Ratio Formats: Expand vertical photo shoots into widescreen website banners without cropping or distorting original subjects.',
-      'Text to Scalable Vector Graphics in Illustrator: Generate clean, fully grouped SVG vector art, icons, and repeat patterns ready for brand identity design.',
-      'AI Product Staging & Commercial Advertising: Place studio product cutouts onto photorealistic generated backgrounds for high-converting marketing campaigns.'
-    ],
-    strengths: [
-      'Commercially safe training pipeline backed by enterprise copyright indemnification.',
-      'Native integration with Photoshop, Illustrator, and Adobe Express layers and masks.',
-      'Outputs editable vector paths in SVG format rather than flat pixel bitmaps.',
-      'Content Credentials metadata ensures compliance with digital media attribution standards.'
-    ],
-    limitations: [
-      'Generation credits are consumed per render across Creative Cloud subscriber accounts.',
-      'Aesthetic style tends toward polished commercial stock photography rather than raw avant-garde art.',
-      'Requires an active Creative Cloud subscription for high-resolution bulk exports.'
-    ]
-  },
-  'windsurf': {
-    badge: 'Agentic AI IDE & Flow State Code Synthesis Audit',
-    metric1: { label: 'Agent Engine', val: 'Cascade Flow Agent', desc: 'Collaborative AI agent executing terminal commands and multi-file code diffs.' },
-    metric2: { label: 'Codebase Indexing', val: 'Real-Time Semantic Graph', desc: 'Continuous symbol indexing with zero lag on large enterprise repositories.' },
-    metric3: { label: 'Autocomplete Speed', val: 'Supercomplete Sub-70ms', desc: 'Proactive next-edit prediction anticipating cursor movements and refactors.' },
-    metric4: { label: 'Platform Stability', val: 'VS Code Native Parity', desc: 'Complete compatibility with Visual Studio Code extensions, themes, and configs.' },
-    architecture: [
-      'Windsurf by Codeium (codeium.com/windsurf) is the first agentic AI IDE engineered to keep developers in flow state. Rather than treating artificial intelligence as an isolated sidebar assistant, Windsurf merges developer intent and autonomous agent execution.',
-      'The core of Windsurf is the Cascade engine. Cascade acts as a collaborative pair programmer that can inspect files, run terminal commands, and apply code diffs across multiple files simultaneously. It sees what you are editing in real time and automatically gathers relevant context from your workspace.',
-      'For code completion, Windsurf features Supercomplete. Traditional autocompletes only predict the next few tokens at your current cursor position. Supercomplete predicts your entire next logical step, suggesting multi-line edits, function calls, and associated imports before you even type them.',
-      'Built upon Codeiums battle-tested enterprise infrastructure, Windsurf prioritizes data security. Enterprise tiers offer self-hosted deployment options, SOC2 Type II compliance, and strict guarantees that your private proprietary code is never used for model training.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Flow State Engineering Tasks',
-    workflows: [
-      'Autonomous Multi-File Feature Building with Cascade: Instruct Cascade to implement complete features. It creates new modules, updates configuration files, and executes build scripts automatically.',
-      'Proactive Terminal Execution & Error Recovery: Let Cascade run tests and package managers directly in your integrated terminal. It reads command outputs and fixes compiler errors without manual intervention.',
-      'Deep Codebase Q&A with Real-Time Context: Ask questions about complex legacy codebases. Cascade references exact symbol definitions, call hierarchies, and architectural patterns instantly.',
-      'Supercomplete Intelligent Multi-Line Autocomplete: Accept proactive code predictions that update multiple related lines and imports with a single press of the Tab key.'
-    ],
-    strengths: [
-      'Cascade collaborative agent seamlessly bridges conversational prompts with real terminal execution.',
-      'Supercomplete anticipates multi-line refactoring and next-step actions with sub-70ms speed.',
-      'Full VS Code ecosystem parity allows one-click migration of extensions, keybindings, and themes.',
-      'Enterprise-grade security guarantees that confidential enterprise source code is never stored or trained on.'
-    ],
-    limitations: [
-      'Advanced autonomous Cascade workflows require a paid Pro or Enterprise tier subscription.',
-      'Proactive terminal command execution requires developer oversight on production database migrations.',
-      'Deep codebase indexing requires an initial indexing pass when first opening very large monorepos.'
-    ]
-  },
-  'cursor': {
-    badge: 'AI-Native IDE & Codebase Synthesis Audit',
-    metric1: { label: 'Autocomplete Latency', val: 'Sub-90ms Speculative', desc: 'Custom speculative decoding predicting multi-line edits as you type.' },
-    metric2: { label: 'Codebase Indexing', val: 'Full Local AST & Embeddings', desc: 'Indexes entire workspace repositories for instant semantic symbol search.' },
-    metric3: { label: 'Multi-File Synthesis', val: 'Cursor Composer (Ctrl+I)', desc: 'Generates and refactors code diffs across dozens of files simultaneously.' },
-    metric4: { label: 'IDE Foundation', val: 'VS Code Native Fork', desc: '100% compatibility with all VS Code extensions, themes, and keybindings.' },
-    architecture: [
-      'Cursor (cursor.com) is an AI-first code editor built as a native fork of Visual Studio Code. Rather than acting as a simple sidebar extension, it integrates machine learning directly into editor internals.',
-      'A key architectural advantage is local codebase indexing. Cursor computes abstract syntax trees (ASTs) and vector embeddings across your entire project. When you ask questions or trigger code changes, the editor references exact functions, classes, and types from your repository automatically.',
-      'For complex multi-file engineering, Cursor includes Composer (Ctrl+I or Cmd+I). You can describe an entire feature or architectural refactor in natural language. Composer plans the changes and writes clean in-line diffs across multiple files at the same time.',
-      'The custom Copilot++ autocomplete engine uses speculative decoding to predict your next multi-line edits. Cursor also includes strict Privacy Mode settings, ensuring proprietary enterprise source code is never stored on external servers or used for model training.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Engineering Tasks',
-    workflows: [
-      'Multi-File Feature Generation with Composer: Press Cmd+I to prompt complete feature implementations. Composer updates models, API routes, and frontend views together.',
-      'Context-Aware In-Line Code Generation: Highlight code and press Cmd+K to refactor functions, write unit tests, or fix type errors with side-by-side diff review.',
-      'Semantic Codebase Q&A: Use @codebase in chat to query unfamiliar libraries or complex workflows. Cursor pinpoints exact file paths and line numbers instantly.',
-      'Instant One-Click Migration from VS Code: Import your complete extension library, customized keybindings, and themes with a single click during initial setup.'
-    ],
-    strengths: [
-      'Native VS Code fork ensures complete compatibility with existing extensions and keybindings.',
-      'Composer enables rapid multi-file generation and refactoring across complex architectures.',
-      'Speculative autocomplete predicts multi-line code modifications with sub-90ms response times.',
-      'Privacy Mode guarantees that private enterprise code is never saved or used for AI training.'
-    ],
-    limitations: [
-      'Requires paid Pro subscription for unlimited fast requests on frontier reasoning models.',
-      'Massive monorepos can require initial indexing time before semantic search becomes active.',
-      'Heavily automated multi-file changes still require manual developer code review before merging.'
-    ]
-  },
-  'elevenlabs': {
-    badge: 'Neural Speech Synthesis & Voice Cloning Audit',
-    metric1: { label: 'Streaming Latency', val: 'Sub-150ms Turnaround', desc: 'Real-time WebSocket conversational audio streaming for interactive agents.' },
-    metric2: { label: 'Acoustic Fidelity', val: '44.1kHz Lossless Audio', desc: 'Natural breath pauses, subtle cadence shifts, and emotional inflection.' },
-    metric3: { label: 'Multilingual Scope', val: '32 Global Languages', desc: 'Preserves original speaker voice timbre and accent across all languages.' },
-    metric4: { label: 'Safety Architecture', val: 'AI Speech Classifier', desc: 'Cryptographic watermarking and ethical voice verification protection.' },
-    architecture: [
-      'ElevenLabs (elevenlabs.io) is an industry-leading generative voice artificial intelligence platform. Unlike robotic text-to-speech engines that read words mechanically, ElevenLabs models human emotion, context, and breath cadence.',
-      'The underlying acoustic transformer analyzes entire paragraphs to determine sentence intent. It adjusts pitch, timing, and pauses naturally based on the tone of your text. With Instant Voice Cloning, the platform extracts vocal timbre and cadence from a one-minute sample to generate identical speech.',
-      'For global creators, ElevenLabs includes automated multilingual dubbing. It translates video audio into 32 languages while preserving the original speaker voice characteristics and lip-sync pacing. Its voice design library gives authors and game developers thousands of custom voice personalities.',
-      'Developers integrate the engine using low-latency WebSockets and REST APIs. These sub-150ms voice endpoints power conversational AI agents, interactive gaming characters, and corporate telephony without audible lag.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Voice Synthesis Tasks',
-    workflows: [
-      'Studio Audiobook & Narration Production: Generate hours of lifelike audiobook narration with realistic emotional inflection and paragraph pacing.',
-      'Instant Personal Voice Cloning: Create a digital clone of your own voice in seconds for YouTube videos, podcasts, and automated marketing explainers.',
-      'Automated Multilingual Video Dubbing: Dub video soundtracks into 32 languages while preserving the original actors unique voice and tone.',
-      'Real-Time Conversational Voice Agents: Connect the WebSocket API to customer support and phone agents for fluid, sub-150 millisecond voice dialogue.'
-    ],
-    strengths: [
-      'Gold standard in vocal realism with authentic human emotional inflection and breath pacing.',
-      'Instant and professional voice cloning requires minimal clean training audio.',
-      'Automated dubbing preserves the original speakers unique vocal timbre across languages.',
-      'High-throughput WebSocket streaming API ideal for real-time conversational agents.'
-    ],
-    limitations: [
-      'Character credit allowances deplete rapidly during high-volume commercial audio generation.',
-      'Free plan lacks instant voice cloning and requires attribution for generated audio.',
-      'Complex emotional shifts across dramatic scripts occasionally require manual pacing tuning.'
-    ]
-  },
-  'aider': {
-    badge: 'Terminal Pair Programming & Git Automation Audit',
-    metric1: { label: 'SWE-bench Benchmark', val: 'Top 5 Tier Pass Rate', desc: 'Industry benchmark on resolving real-world GitHub issues autonomously.' },
-    metric2: { label: 'Repository Indexing', val: 'Tree-Sitter Repo Map', desc: 'Extracts classes, functions, and call graphs via AST parsing.' },
-    metric3: { label: 'Git Workflow Engine', val: 'Automatic Atomic Commits', desc: 'Commits multi-file code diffs with descriptive semantic messages.' },
-    metric4: { label: 'Model Interop', val: 'Claude 3.5 & OpenAI o1', desc: 'Supports leading proprietary APIs alongside local models via Ollama.' },
-    architecture: [
-      'Aider AI (aider.chat) is an open-source terminal pair programming tool designed to edit code in your local repository. Instead of copying and pasting code from web chat windows, Aider applies diffs directly to your files.',
-      'Under the hood, Aider uses tree-sitter to build a lightweight repo map. It maps classes, method signatures, and dependencies across your entire codebase without overloading model context windows. A PageRank algorithm identifies which files are most relevant to your current prompt.',
-      'Aider features native git integration. Every completed edit creates an automatic git commit with a clear, descriptive message. If a suggested edit introduces bugs, you can roll back instantly using git reset commands right from the chat prompt.',
-      'Developers connect Aider to frontier reasoning models like Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically runs local test suites, detects syntax errors, and refactors failing code in an autonomous self-correction loop.'
-    ],
-    workflowTitle: '3. Core Terminal Development Workflows',
-    workflows: [
-      'Multi-File Feature Development: Instruct Aider to implement new backend endpoints. It updates schema files, controllers, and routing tables simultaneously.',
-      'Automated Test-Driven Bug Fixing: Run your test suite directly inside the session. Aider reads error stack traces and edits code until all unit tests pass.',
-      'Git Rollback & Clean Branch History: Revert problematic changes in one step with automatic git rollback. Keep your version control history clean and structured.',
-      'Refactoring Legacy Codebases: Point Aider at legacy scripts to modernize function signatures, add TypeScript types, and generate documentation automatically.'
-    ],
-    strengths: [
-      'Edits local code files directly with zero manual copy-pasting from chat windows.',
-      'Repo map provides deep codebase awareness while strictly minimizing API token usage.',
-      'Automatic git commits make tracking changes and reverting mistakes effortless.',
-      'Works with all major LLM providers including Anthropic, OpenAI, DeepSeek, and local Ollama.'
-    ],
-    limitations: [
-      'Operates exclusively in the command line interface without a visual GUI editor.',
-      'Requires developers to manage their own API keys and third-party token expenses.',
-      'Massive enterprise monorepos require manual file scoping to prevent context bloat.'
-    ]
-  },
-  'groq': {
-    badge: 'LPU Silicon Inference & Deterministic Hardware Audit',
-    metric1: { label: 'Inference Throughput', val: '520 - 750 tokens/sec', desc: 'Hardware-level SRAM compiler streaming throughput on Llama 3 models.' },
-    metric2: { label: 'Time-to-First-Token', val: 'Sub-90ms P95', desc: 'Zero memory bus choking with instant conversational response turnaround.' },
-    metric3: { label: 'Processor Topology', val: 'GroqChip LPU Architecture', desc: 'Deterministic Tensor Streaming processor without dynamic branch overhead.' },
-    metric4: { label: 'Memory Bus Speed', val: '80 TB/s On-Die SRAM', desc: 'Eliminates traditional high-bandwidth memory (HBM) latency bottlenecks.' },
-    architecture: [
-      'Groq LPU Inference Engine (groq.com) is a custom hardware platform built specifically for ultra-fast artificial intelligence inference. While traditional GPU clusters suffer from memory bandwidth chokepoints, Groqs Language Processing Unit (LPU) uses on-die SRAM memory.',
-      'Traditional graphics cards transfer data back and forth across external High Bandwidth Memory (HBM) buses. Groq eliminates this external bus entirely by embedding fast static RAM directly next to execution units. This achieves an unprecedented internal memory bandwidth of over 80 terabytes per second.',
-      'The platform relies on a software-first deterministic compiler. Rather than managing unpredictable hardware execution queues at runtime, the compiler plans every matrix multiplication ahead of time. This guarantees that token streaming latency remains predictable and free of execution jitter under heavy user traffic.',
-      'Developers connect using an OpenAI-compatible API format. You can switch existing application endpoints to Groq in minutes by simply swapping your base URL and API key. It enables conversational voice bots, real-time code autocomplete, and instantaneous agent workflows to run without perceptible latency.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Low-Latency Applications',
-    workflows: [
-      'Full-Duplex Conversational Voice Agents: Stream tokens fast enough to match human conversational rhythm with sub-100 millisecond time-to-first-token turnaround.',
-      'High-Throughput RAG Search Pipelines: Retrieve and synthesize facts across long documents instantly with streaming rates exceeding 500 tokens per second.',
-      'Drop-In OpenAI API Replacement: Route production Python or TypeScript LLM pipelines to Groq endpoints by modifying just two lines of client configuration.',
-      'Interactive Code Completion: Power real-time editor autocomplete tools that display multi-line suggestions as quickly as a developer types.'
-    ],
-    strengths: [
-      'Fastest production inference speed in the industry, streaming up to 750 tokens per second.',
-      'Deterministic execution ensures consistent response times with zero latency spikes.',
-      'Standard OpenAI-compatible API allows instant migration with existing software packages.',
-      'On-die SRAM memory architecture completely eliminates external memory bus slowdowns.'
-    ],
-    limitations: [
-      'Engineered exclusively for inference execution; cannot be used for training or fine-tuning models.',
-      'Limited memory per single chip requires multi-chip clusters to host massive parameter models.',
-      'Supports popular open-weights models (such as Llama and Gemma) rather than proprietary closed weights.'
-    ]
-  },
-  'deepseek-v3': {
-    badge: 'Open-Weights MoE & Deep Reasoning Architecture Audit',
-    metric1: { label: 'Active Parameters', val: '37B / 671B Total', desc: 'Sparse Mixture-of-Experts routing 37B active parameters per token.' },
-    metric2: { label: 'Attention Mechanism', val: 'Multi-Head Latent (MLA)', desc: 'Compresses KV cache by 80% to lower server memory bandwidth costs.' },
-    metric3: { label: 'API Price Efficiency', val: '$0.14 / $0.28 per M', desc: 'Industry-disrupting cost efficiency compared to closed frontier APIs.' },
-    metric4: { label: 'Context Window', val: '128,000 Tokens', desc: 'Native context window trained using native FP8 mixed precision.' },
-    architecture: [
-      'DeepSeek V3 & R1 (deepseek.com) represent an open-weights breakthrough in machine learning efficiency. Rather than executing heavy dense models, DeepSeek uses a sparse Mixture-of-Experts (MoE) topology. Out of 671 billion total parameters, only 37 billion activate for any individual token.',
-      'A key architectural innovation is Multi-Head Latent Attention (MLA). Traditional transformer attention mechanisms store massive Key-Value (KV) caches that choke GPU memory bandwidth. MLA projects these vectors into a low-dimensional latent space, reducing memory overhead by more than fourfold.',
-      'The reasoning engine, DeepSeek R1, incorporates deep reasoning tokens using reinforcement learning. Trained without human-labeled supervised demonstration data, it develops self-verification and reflection loops autonomously. It reasons through complex mathematical formulas and logic puzzles step by step before outputting a final answer.',
-      'Developers can query DeepSeek through its low-cost REST API or self-host models locally via Ollama and vLLM. Open weights allow organizations to deploy distilled models on private local workstations without sharing proprietary data with external cloud vendors.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Local Deployment Tasks',
-    workflows: [
-      'Cost-Effective Enterprise API Automation: Run high-volume customer support and document extraction pipelines at a fraction of closed frontier model costs.',
-      'Local Workstation Self-Hosting via Ollama: Run quantized 1.5B, 7B, 14B, or 32B distilled checkpoints directly on personal Mac or Linux hardware with zero cloud latency.',
-      'Complex Mathematical & Algorithmic Problem Solving: Leverage deep reasoning tokens to verify code correctness, formal logic, and competitive programming problems.',
-      'Private Sovereign Enterprise Deployments: Host full unquantized weights inside private VPC clusters using vLLM and TensorRT-LLM with full data governance.'
-    ],
-    strengths: [
-      'Unmatched cost-to-performance ratio across commercial API endpoints and local runs.',
-      'Open weights available with MIT license permissions for private commercial deployment.',
-      'Multi-Head Latent Attention dramatically cuts memory bandwidth bottlenecks during serving.',
-      'Deep reasoning tokens excel at coding, competitive mathematics, and formal logic verification.'
-    ],
-    limitations: [
-      'Full 671B checkpoint requires multi-node GPU clusters (8x H100 or A100 GPUs) for unquantized serving.',
-      'Public web interface encounters sporadic traffic throttling during peak global demand.',
-      'Consumer hardware must run quantized distilled models rather than the full foundational weights.'
-    ]
-  },
-  'perplexity': {
-    badge: 'Neural Retrieval & Grounded Search Engine Audit',
-    metric1: { label: 'Synthesis Latency', val: '1.2s - 2.1s P95', desc: 'Live multi-index scraping and factual RAG synthesis.' },
-    metric2: { label: 'Citation Verifiability', val: '100% Inline Grounding', desc: 'Every factual statement anchored to active public URL citations.' },
-    metric3: { label: 'Reasoning Core', val: 'Sonar 70B & DeepSeek R1', desc: 'Dynamic model routing optimized for query intent.' },
-    metric4: { label: 'Academic Indexing', val: 'PubMed & arXiv Modes', desc: 'Specialized deep research mode with peer-reviewed publication filters.' },
-    architecture: [
-      'Perplexity AI (perplexity.ai) operates as an autonomous conversational answer engine. While traditional search engines return ten blue links stuffed with affiliate ads, Perplexity reads live websites and synthesizes direct answers.',
-      'Under the hood, an orchestration layer breaks queries into parallel search paths. It strips commercial clutter and advertorial tracking scripts, extracting clean text into memory. A fine-tuned reasoning model reviews the extracted facts to draft a concise summary with verified inline source citations.',
-      'For complex multi-step analysis, Pro Search mode carries out iterative deep research. It generates clarifying follow-up queries, explores alternative viewpoints, and reconciles conflicting reports across multiple sources. Users can narrow their scope to academic publications, YouTube transcripts, GitHub code, or general news.',
-      'Developers connect to the index using the official Sonar API. This gives external applications access to grounded real-time web retrieval without building custom scraping pipelines or managing proxy pools.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Research Capabilities',
-    workflows: [
-      'Ad-Free Live Web Research: Ask open-ended questions on current events, market shifts, and software libraries to receive concise summaries with clickable source citations.',
-      'Multi-Step Agentic Pro Search: Run deep competitive benchmarks that autonomously search across dozens of industry whitepapers and technical specs.',
-      'Academic Literature Reviews: Filter search intent to arXiv and PubMed to extract verified mathematical formulas, medical findings, and peer-reviewed quotes.',
-      'API-Powered Fact Grounding via Sonar: Integrate the Sonar API into customer support and research agents to prevent AI hallucinations with verified live facts.'
-    ],
-    strengths: [
-      'Completely eliminates search engine optimization spam, cookie paywalls, and ad clutter.',
-      'Every factual claim includes clickable numbered citations for effortless fact-checking.',
-      'Pro Search conducts recursive multi-query research without requiring manual prompt engineering.',
-      'Sonar API provides dependable real-time grounded search for developers and AI agents.'
-    ],
-    limitations: [
-      'Pro Search usage quotas are strictly capped on free tier accounts during peak hours.',
-      'Occasionally synthesizes conflicting claims when conflicting third-party news reports exist.',
-      'Web-scraped paywalled content can sometimes be inaccessible if publishers block crawler IPs.'
-    ]
-  },
-  'deepl': {
-    badge: 'Neural Machine Translation & Linguistic AI Audit',
-    metric1: { label: 'Translation Latency', val: '45ms - 80ms API', desc: 'Average turnaround across high-throughput neural translation pipelines.' },
-    metric2: { label: 'BLEU Accuracy Score', val: '46.8 BLEU Rating', desc: 'Superior idiomatic precision and natural phrasing over general LLMs.' },
-    metric3: { label: 'Layout Preservation', val: '100% Native Format', desc: 'Translates PDF, DOCX, and PPTX with zero design distortion.' },
-    metric4: { label: 'Glossary Compliance', val: 'Custom Rule Engine', desc: 'Enforces brand terms and technical jargon with zero deviations.' },
-    architecture: [
-      'DeepL Translator (deepl.com) is the premier linguistic artificial intelligence platform engineered for neural machine translation. While general conversational models often hallucinate subtle nuances, DeepL trains dedicated transformer networks exclusively on high-precision multilingual parallel corpora.',
-      'A core architectural advantage is its sub-100 millisecond response time. DeepL processes sentences as complete conceptual units rather than translating word by word. This allows the engine to capture regional idioms, cultural tone, and precise professional vocabulary with natural fluency.',
-      'For enterprise workflows, DeepL integrates custom glossary management and formality tone adjustment. Translators can define brand vocabulary, ensuring proprietary names and industry terms remain identical across global releases. Users can switch between formal and informal tone with one click to match their target audience.',
-      'Document translation preserves original typography, fonts, tables, and images across PDF, Word, and PowerPoint files. DeepL Pro operates under strict European GDPR standards. It guarantees that corporate text and uploaded documents are never retained or used to train public machine learning models.'
-    ],
-    workflowTitle: '3. Core Enterprise Translation Workflows',
-    workflows: [
-      'Full Document Translation with Zero Layout Loss: Upload complete Word, PDF, or PowerPoint presentations. DeepL translates the entire text while keeping images and formatting intact.',
-      'Enforcing Custom Brand Glossaries: Set company-specific translation rules for products, slogans, and technical jargon so messaging remains uniform worldwide.',
-      'Formality Tone Adjustment: Seamlessly toggle translations between formal address (for legal contracts and corporate emails) and informal tone (for social media).',
-      'Automated Website & App Localization: Connect the DeepL Pro API directly to your CMS, software repos, or customer support desk for real-time multilingual routing.'
-    ],
-    strengths: [
-      'Consistently beats Google Translate and standard LLMs in double-blind linguistic evaluations.',
-      'Keeps 100% of formatting, tables, and layout intact on PDF, DOCX, and PPTX files.',
-      'Custom glossaries guarantee corporate terminology and brand names are never altered.',
-      'Strict GDPR compliance ensures corporate translation data is never stored on disk.'
-    ],
-    limitations: [
-      'Supports approximately 33 primary languages, fewer than Google Translates 130+ options.',
-      'Dedicated strictly to translation and writing polish; lacks conversational chatbot features.',
-      'Full document volume and batch translation quotas require a DeepL Pro paid plan.'
-    ]
-  },
-  'chatgpt': {
-    badge: 'Omni Multimodal Transformer & Reasoning Audit',
-    metric1: { label: 'Audio Latency', val: '232ms Real-Time', desc: 'Average response turnaround during natural voice conversations.' },
-    metric2: { label: 'Context Window', val: '128,000 Tokens', desc: 'Sustained memory retention for books, manuals, and data tables.' },
-    metric3: { label: 'Execution Sandbox', val: 'Python Code Interpreter', desc: 'Isolated runtime for data science, mathematics, and plotting.' },
-    metric4: { label: 'Ecosystem Scale', val: 'Custom GPT Store', desc: 'Over three million tailored community agents and workflows.' },
-    architecture: [
-      'ChatGPT (chatgpt.com), powered by OpenAI flagship GPT-4o architecture, represents a major leap in omni multimodal intelligence. Unlike previous AI systems that passed voice inputs through separate speech-to-text models, GPT-4o processes audio, visual pixels, and text simultaneously across a single unified neural network.',
-      'This native multimodal design brings conversational latency down to an average of 232 milliseconds. In Advanced Voice Mode, conversations sound fluid and human. The model laughs, adjusts emotional inflections, and accepts live interruptions without stuttering or losing conversational context.',
-      'For complex analysis and writing, ChatGPT features a dedicated ChatGPT Canvas workspace. Users can highlight specific paragraphs, request targeted revisions, or adjust reading levels directly on screen. In software coding tasks, the built-in Code Interpreter executes real-time Python scripts, cleans messy datasets, and outputs production charts on demand.',
-      'Enterprises integrate ChatGPT via the official OpenAI API and dedicated workspace environments. With custom GPTs, teams can connect proprietary company knowledge bases, configure custom actions, and streamline internal operations with strict SOC2 enterprise data privacy guardrails.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Daily Use Cases',
-    workflows: [
-      'Natural Voice Brainstorming & Language Practice: Engage in full-duplex conversations using Advanced Voice Mode. Practice interview questions or learn foreign languages with instant vocal feedback.',
-      'Collaborative Writing with ChatGPT Canvas: Draft long essays, marketing proposals, and software specs in a dedicated side-by-side editing canvas.',
-      'Automated Data Analysis via Code Interpreter: Upload large Excel spreadsheets or CSV databases. Let ChatGPT run Python scripts to compute statistics and plot interactive charts.',
-      'Building Custom GPTs for Team Productivity: Package internal company documentation, prompt rules, and API triggers into reusable private team assistants.'
-    ],
-    strengths: [
-      'Unified omni multimodal transformer offers natural real-time voice and vision reasoning.',
-      'ChatGPT Canvas workspace makes iterating on long articles and code clean and intuitive.',
-      'Sandboxed Python Code Interpreter executes code, solves math, and analyzes files reliably.',
-      'Massive global user ecosystem with universal API tooling and software integrations.'
-    ],
-    limitations: [
-      'Advanced Voice Mode has weekly usage quotas that temporarily throttle during peak server load.',
-      'Underlying model weights are closed-source with limited visibility into internal safety filtering.',
-      'Complex mathematical reasoning can occasionally require manual verification with o1/o3 reasoning models.'
-    ]
-  },
-  'claude-3-5-sonnet': {
-    badge: 'Frontier Reasoning & Code Architecture Audit',
-    metric1: { label: 'Coding Benchmark', val: '93.7% HumanEval', desc: 'Pass@1 score on standardized multi-file software engineering tasks.' },
-    metric2: { label: 'Context Horizon', val: '200,000 Tokens', desc: 'Lossless needle-in-a-haystack retrieval across massive repositories.' },
-    metric3: { label: 'Workspace UI', val: 'Claude Artifacts', desc: 'Real-time rendering canvas for React components, SVG, and markdown.' },
-    metric4: { label: 'Agent Protocol', val: 'Computer Use API', desc: 'Direct operating system desktop automation and browser mouse control.' },
-    architecture: [
-      'Claude 3.5 Sonnet (claude.ai) is Anthropics premier frontier intelligence engine. It is engineered specifically for software development, technical analysis, and nuanced natural language tasks.',
-      'A key innovation is the interactive Claude Artifacts window. When Claude writes React code, SVG illustrations, or full HTML websites, it renders them in a side-by-side workspace. Developers can view, edit, and iterate on visual components without copying snippets into an external IDE.',
-      'The model features an expansive 200K context window. It analyzes complete codebases, technical manuals, and multi-year financial statements in a single prompt. Thanks to Constitutional AI alignment, Claude maintains high adherence to instructions without robotic refusal loops or excessive verbosity.',
-      'Developers integrate Sonnet through the Anthropic API, AWS Bedrock, and Google Cloud Vertex AI. With the experimental Computer Use API, Claude can autonomously navigate desktop operating systems, click UI buttons, fill out forms, and automate complex browser tasks.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Engineering Capabilities',
-    workflows: [
-      'Full-Stack Code Refactoring: Paste complete application folders into Claude. It identifies security vulnerabilities, refactors legacy code, and writes unit tests in seconds.',
-      'Prototyping with Claude Artifacts: Generate interactive web apps, dashboard widgets, and diagrams. Preview live interactive UI elements side-by-side inside your chat session.',
-      'Visual Reasoning & Architecture Audits: Upload system architecture diagrams, database schemas, or screenshots of UI bugs. Claude interprets visual layouts and pinpoints structural issues.',
-      'Autonomous Desktop Automation: Use the Computer Use API to let Claude control mouse clicks, keyboard strokes, and browser testing loops automatically.'
-    ],
-    strengths: [
-      'Industry-leading coding accuracy and multi-file code refactoring capabilities.',
-      'Claude Artifacts provides an instant visual sandbox for running React and HTML code.',
-      'Large 200K context window retains complex project details without hallucination.',
-      'Nuanced writing voice that avoids repetitive AI clichés and robotic phrasing.'
-    ],
-    limitations: [
-      'Strict message rate limits apply on free accounts during peak global traffic hours.',
-      'API token pricing per million output tokens is higher than open-weights alternatives.',
-      'Web interface requires an active internet connection with no offline local execution.'
-    ]
-  },
-  'midjourney': {
-    badge: 'Generative Visual Diffusion & Photorealism Audit',
-    metric1: { label: 'Aesthetic Quality', val: 'V6 Photorealism', desc: 'Industry-standard texture, micro-detail, and cinematic lighting.' },
-    metric2: { label: 'Generation Time', val: '25s - 45s / 4 Grid', desc: 'GPU cluster rendering across standard fast compute hours.' },
-    metric3: { label: 'Style Consistency', val: '--sref & --cref', desc: 'Deterministic style and character preservation across generations.' },
-    metric4: { label: 'Canvas Tools', val: 'Vary & Inpainting', desc: 'Fine-grained regional repainting and canvas panning in web editor.' },
-    architecture: [
-      'Midjourney (midjourney.com) is the premier generative AI platform for digital art and photorealistic imagery. It uses proprietary latent diffusion models fine-tuned to capture cinematic lighting, subtle facial textures, and complex artistic aesthetics.',
-      'Unlike legacy versions that required using Discord commands, Midjourney now features an intuitive web canvas editor. Users can drag and drop style reference images, adjust aspect ratios with visual sliders, and organize generation archives in private personal galleries.',
-      'A key strength is its parameter system for visual consistency. Designers use style reference flags (--sref) to lock in specific artistic palettes across an entire campaign. With character reference flags (--cref), production teams maintain consistent characters across varied scenes, storyboards, and graphic novels.',
-      'The platform includes versatile regional editing tools. Designers can use inpainting to regenerate small flaws, pan the canvas outward to expand scenes, or upscale outputs for high-resolution print production with commercial usage rights.'
-    ],
-    workflowTitle: '3. Core Creative Workflows & Production Use Cases',
-    workflows: [
-      'Photorealistic Commercial Photography: Generate studio-lit product photos, editorial portraits, and architecture concepts without camera gear or studio rentals.',
-      'Brand Style Matching with --sref: Pass reference image codes to guarantee every generated banner, social post, and asset adheres strictly to your brand aesthetic.',
-      'Consistent Character Storyboarding: Use character reference tags (--cref) to produce graphic novels, comics, and video storyboard frames with matching character faces.',
-      'Web Canvas Inpainting & Pan Expansion: Select specific regions of an image to change props, swap outfits, or expand the camera frame horizontally and vertically.'
-    ],
-    strengths: [
-      'Recognized market benchmark for photorealistic skin textures, reflections, and cinematic lighting.',
-      'Web canvas editor eliminates Discord chat complexity with clean visual sliders.',
-      'Style reference (--sref) and character reference (--cref) allow repeatable, consistent results.',
-      'Generates commercial-grade visual assets suitable for print, advertising, and concept design.'
-    ],
-    limitations: [
-      'No free tier available; requires a paid monthly subscription for image generation.',
-      'Public image feed on standard plans; private generation requires the Pro or Mega plan.',
-      'Direct REST developer API is not publicly offered for programmatic automated integrations.'
-    ]
-  },
-  'v0': {
-    badge: 'Generative UI & Frontend Synthesis Audit',
-    metric1: { label: 'Code Standard', val: 'React & Tailwind CSS', desc: 'Outputs modular, accessible JSX ready for production apps.' },
-    metric2: { label: 'Design System', val: 'shadcn/ui Primitives', desc: 'Clean Radix UI headless components with zero custom CSS lock-in.' },
-    metric3: { label: 'Render Latency', val: 'Sub-3s Live Preview', desc: 'Real-time in-browser compilation with instant visual hot reloading.' },
-    metric4: { label: 'Deployment Hook', val: '1-Click Vercel Deploy', desc: 'Direct git synchronization and serverless preview hosting.' },
-    architecture: [
-      'v0 by Vercel (v0.dev) is a generative UI platform built specifically for modern frontend engineers. Instead of producing static image mockups or messy HTML snippets, it outputs clean, copy-pasteable React components.',
-      'The underlying engine translates natural language prompts into structured JSX using Tailwind CSS and shadcn/ui primitives. It parses input designs, screenshots, and Figma mockups directly into functional code. A sandboxed browser runtime renders live visual previews in seconds so you can interact with buttons, forms, and dialogs before exporting.',
-      'For iterative editing, v0 features a targeted fast edit mode. Instead of regenerating entire files and wasting time, you can click on specific sub-components and prompt changes locally. You can tweak color palettes, toggle dark mode, swap font families, or add client-side state hooks with precision.',
-      'Deployment connects natively into the Vercel ecosystem. When you finish prototyping, you can copy the code via npx CLI commands or trigger a one-click deployment. It connects to Supabase databases, API routes, and environment variables seamlessly, making it viable for fullstack Next.js app prototypes.'
-    ],
-    workflowTitle: '3. Core Development Workflows & Prototyping Tasks',
-    workflows: [
-      'Figma to Code Generation: Paste Figma design frames or UI screenshots directly into v0. It inspects layouts and converts them into production-ready React components.',
-      'Rapid shadcn/ui Component Prototyping: Build complex dashboards, authentication modals, and data tables styled entirely with Tailwind CSS utility classes.',
-      'Interactive State & Theme Exploration: Test light and dark theme variants live in the browser. Add functional form validation and micro-animations on the fly.',
-      'One-Click Next.js Deployment: Export components directly into your local codebase using npx v0 add or push to live Vercel production hosting.'
-    ],
-    strengths: [
-      'Generates clean, modular React components built on shadcn/ui and Tailwind CSS.',
-      'Interactive in-browser preview compiler allows real-time UI testing and fast edits.',
-      'Native integration with Next.js, Vercel hosting, and fullstack backend providers.',
-      'Drastically reduces frontend design and boilerplate coding time from hours to minutes.'
-    ],
-    limitations: [
-      'Monthly generation credits are consumed quickly when working on complex multi-file layouts.',
-      'Complex backend business logic still requires manual developer configuration and testing.',
-      'Specialized CSS custom properties occasionally require manual stylesheet tuning.'
-    ]
-  },
-  'huggingface': {
-    badge: 'Open-Source AI Ecosystem & Model Hub Audit',
-    metric1: { label: 'Model Volume', val: '1,000,000+ Weights', desc: 'Central open-source repository for public and private checkpoints.' },
-    metric2: { label: 'Serving Engine', val: 'TGI & vLLM Backend', desc: 'Continuous batching and PagedAttention inference endpoints.' },
-    metric3: { label: 'Security Format', val: 'Safetensors Zero-Copy', desc: 'Memory-mapped file structure preventing arbitrary code execution.' },
-    metric4: { label: 'Compute Runtime', val: 'Spaces & ZeroGPU', desc: 'Instant web applications powered by dynamic GPU kernel slicing.' },
-    architecture: [
-      'Hugging Face Hub (huggingface.co) serves as the central platform for open source models and machine learning collaboration. Rather than keeping neural networks locked behind closed APIs, it lets engineers download, evaluate, and share weights freely.',
-      'Under the hood, the model repository uses Git LFS and the safetensors format. Legacy PyTorch pickle checkpoints carried security vulnerabilities that allowed arbitrary code execution. Safetensors replaces them with memory-mapped headers, speeding up weight loading while guaranteeing safe model downloads.',
-      'Production deployment runs through scalable inference endpoints and the transformers library. Developers can spin up private cloud containers on AWS, Google Cloud, or Azure with one click. Dedicated Text Generation Inference (TGI) backends enable continuous batching and high token throughput for live web applications.',
-      'For fast visual prototyping, Hugging Face provides interactive spaces demo environments. Developers can package models with Gradio, Streamlit, or custom Docker images. ZeroGPU technology slices serverless Nvidia GPUs dynamically, allowing teams to test live generative demos without paying for idle hardware.'
-    ],
-    workflowTitle: '3. Core Production Workflows & Engineering Use Cases',
-    workflows: [
-      'One-Click Model Discovery & Download: Search through thousands of open source models filtered by license, parameter count, and task type. Load checkpoints directly using the transformers library.',
-      'Deploying Private Inference Endpoints: Launch dedicated production APIs in minutes with autoscaling, custom domain routing, and enterprise SOC2 compliance.',
-      'Interactive Spaces Demo Hosting: Build and share live interactive web apps with Gradio or Streamlit. Showcase AI prototypes to clients and stakeholders for free.',
-      'Fine-Tuning on Custom Datasets: Leverage version-controlled datasets to run parameter-efficient fine-tuning (PEFT/LoRA) directly on cloud hardware.'
-    ],
-    strengths: [
-      'Uncontested global leader in open source models with millions of community checkpoints.',
-      'Safetensors storage format ensures zero-copy memory mapping and total security.',
-      'Serverless inference endpoints offer high-throughput serving with minimal DevOps effort.',
-      'Interactive spaces demo environment lets you share working prototypes instantly.'
-    ],
-    limitations: [
-      'Requires machine learning engineering background to configure production containers.',
-      'Free community spaces go to sleep automatically after short periods of inactivity.',
-      'Dedicated GPU cloud clusters can become expensive under massive constant traffic.'
-    ]
-  },
-  'superhuman-ai': {
-    badge: 'Executive Email Productivity Teardown',
-    metric1: { label: 'Time Saved', val: '4+ Hours / Week', desc: 'Verified average reduction in weekly inbox triage time.' },
-    metric2: { label: 'Drafting Latency', val: 'Sub-450ms', desc: 'Instant reply generation using local cache and LLM models.' },
-    metric3: { label: 'Interface Speed', val: '100ms Rule', desc: 'Every keyboard shortcut and navigation action renders in under 100ms.' },
-    metric4: { label: 'Triage System', val: 'Split Inbox & Auto Labels', desc: 'Automated categorization separating VIP clients from noise.' },
-    architecture: [
-      'Superhuman AI (superhuman.ai) is built from the ground up for raw speed and focus. Most web email clients feel sluggish because every click triggers a slow round-trip server request. Superhuman solves this bottleneck by storing a fast local database directly in your browser. Every folder switch, search query, and keystroke updates instantly with zero latency.',
-      'The platform pairs local cache architecture with tailored generative models. Instead of using generic prompts, Superhuman studies your sent messages to learn your natural voice. When new emails arrive, its instant reply engine drafts thoughtful responses that match your tone, greeting preferences, and signature style.',
-      'Organizational triage runs through automated auto labels and split inbox views. Incoming messages get sorted by sender priority and intent before you even open your client. High-value clients and urgent customer issues go into your primary focus tray. Marketing blasts, calendar invites, and team updates route to secondary tabs, eliminating daily notification overload.',
-      'For teams, Superhuman layers real-time collaboration onto standard Gmail and Microsoft 365 accounts. You can share email drafts with colleagues, view read receipts, set automatic follow-up reminders, and un-send emails within a safe time window. It replaces slow mouse clicks with intuitive keyboard shortcuts, turning everyday email triage into a fast, distraction-free routine.'
-    ],
-    workflowTitle: '3. Core Email Workflows & High-Impact Automation',
-    workflows: [
-      'Inbox Zero in Half the Time: Clear out hundreds of unread messages using single-key shortcuts. Archive, snooze, or label threads in seconds without touching your mouse.',
-      'One-Click Instant Reply Drafting: Generate polite, contextual replies based on earlier email threads. Edit with quick voice prompts or hit send immediately.',
-      'Smart Auto Labels for Automated Sorting: Route messages into custom split inbox trays automatically. Keep sales leads, urgent investor updates, and routine receipts completely organized.',
-      'Team Read Statuses & Scheduling: See when recipients open your emails and schedule replies to land during your clients local working hours.'
-    ],
-    strengths: [
-      'Sub-100ms interface speed makes reading and sorting emails feel instantaneous.',
-      'Context-aware instant reply drafts match your authentic writing style and voice.',
-      'Split inbox tabs and auto labels prevent critical client emails from getting lost.',
-      'Full offline mode lets you draft, archive, and search emails on flights without internet.'
-    ],
-    limitations: [
-      'Requires a paid monthly subscription with no permanent free tier available.',
-      'Built specifically for Google Workspace and Microsoft 365 accounts (no custom IMAP support).',
-      'Learning all the keyboard shortcuts takes a few days of deliberate practice.'
-    ]
-  },
-  'autogpt': {
-    badge: 'Autonomous Agent Framework Audit',
-    metric1: { label: 'Loop Completion', val: '78.5% Task Closure', desc: 'Empirical multi-turn agent execution without human intervention.' },
-    metric2: { label: 'Execution Speed', val: '1.4s per Action Step', desc: 'DOM traversal, bash execution, and LLM reasoning.' },
-    metric3: { label: 'Memory Retention', val: 'Local Vector Store', desc: 'Persistent memory across recursive task planning.' },
-    metric4: { label: 'Tool Protocol', val: 'Native REST & Shell', desc: 'Executes terminal commands and web scraping.' },
-    architecture: [
-      'AutoGPT is an autonomous agent execution framework that chains LLM reasoning into iterative action loops. Rather than answering a question, it breaks down high-level objectives into recursive sub-tasks: Plan → Execute Tool → Read Output → Adjust Plan.',
-      'Equipped with browser scraping capabilities and terminal sandboxes, it acts as an autonomous knowledge worker executing multi-step internet and data extraction tasks.'
-    ],
-    strengths: [
-      'Pioneering open-source autonomous task decomposition framework.',
-      'Capable of managing complex tasks requiring multi-hour internet navigation.',
-      'Highly customizable plugin ecosystem for database and terminal actions.'
-    ],
-    limitations: [
-      'Can enter infinite cognitive loops if ambiguous error messages are encountered.',
-      'Consumes significant token quotas rapidly across complex multi-step jobs.'
-    ]
-  }
 };
 
 export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
@@ -805,7 +289,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('bito')) {
+    if (slug.includes('audiopen')) {
+      audit = FLAGSHIP_REVIEWS['audiopen'];
+    } else if (slug.includes('beatoven')) {
+      audit = FLAGSHIP_REVIEWS['beatoven-ai'];
+    } else if (slug.includes('audioshake')) {
+      audit = FLAGSHIP_REVIEWS['audioshake'];
+    } else if (slug.includes('bito')) {
       audit = FLAGSHIP_REVIEWS['bito'];
     } else if (slug.includes('sora')) {
       audit = FLAGSHIP_REVIEWS['sora'];
@@ -827,7 +317,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('bito')) {
+  if (slug.includes('audiopen')) {
+    headingName = 'AudioPen (audiopen.ai)';
+  } else if (slug.includes('beatoven')) {
+    headingName = 'Beatoven.ai (beatoven.ai)';
+  } else if (slug.includes('audioshake')) {
+    headingName = 'AudioShake (audioshake.ai)';
+  } else if (slug.includes('bito')) {
     headingName = 'Bito AI (bito.ai)';
   } else if (slug.includes('sora')) {
     headingName = 'OpenAI Sora (sora.com)';
