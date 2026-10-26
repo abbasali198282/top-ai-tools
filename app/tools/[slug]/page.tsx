@@ -289,7 +289,8 @@ const BRAND_METADATA: Record<string, {
     paragraphs: [
       'Bertha AI (bertha.ai) is an artificial intelligence writing assistant built specifically for WordPress website owners, agencies, and web designers. It operates directly inside your page builders without copying and pasting between tabs.',
       'The plugin works natively with Gutenberg, Elementor, Divi, Beaver Builder, and WooCommerce. Designers can draft page headers, value propositions, product descriptions, and blog posts directly on the visual design canvas.',
-      'Equipped with more than 30 specialized website copywriting models, Bertha AI helps creators write high-converting web copy. It also includes in-dashboard AI image generation, saving custom illustrations straight to the WordPress Media Library.'
+      'Bertha AI includes more than 30 specialized copywriting templates. These models are fine-tuned for high-converting website copy, helping creators write compelling value propositions, meta descriptions, and call-to-action buttons in seconds.',
+      'In addition to text writing, Bertha includes built-in AI image generation. Users can create custom blog post featured images, vector-style icons, and marketing graphics directly inside their WordPress Media Library.'
     ],
     features: [
       'Works natively inside WordPress with full support for Gutenberg, Elementor, and Divi page builders',
