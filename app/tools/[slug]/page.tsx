@@ -33,7 +33,19 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('boomy')) {
+  if (slug.includes('adobe-firefly') || slug === 'firefly') {
+    pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
+  } else if (slug.includes('adcreative')) {
+    pageTitle = 'AdCreative.ai (adcreative.ai) Review, Conversion Scores & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of AdCreative.ai (adcreative.ai). Explore automated performance ad banner generation, predictive conversion scoring, and Meta Ads sync.';
+  } else if (slug.includes('articleforge') || slug.includes('article-forge')) {
+    pageTitle = 'Article Forge (articleforge.com) Review, Long-Form AI Content & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Article Forge (articleforge.com). Explore 1,500+ word automated research articles, WordPress auto-publishing, and SEO content tools.';
+  } else if (slug.includes('bertha')) {
+    pageTitle = 'Bertha AI (bertha.ai) Review, WordPress AI Assistant & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Bertha AI (bertha.ai). Explore native WordPress plugin copywriting, Elementor and Gutenberg integrations, and in-dashboard AI art.';
+  } else if (slug.includes('boomy')) {
     pageTitle = 'Boomy (boomy.com) Review, AI Music Generation & Streaming (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Boomy (boomy.com). Explore instant song generation, vocal recording, direct Spotify distribution, and automated streaming royalties.';
   } else if (slug.includes('beyondwords')) {
@@ -87,6 +99,39 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
     pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
+  } else if (slug.includes('bing') || slug.includes('designer')) {
+    pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
+  } else if (slug.includes('baby')) {
+    pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of BabyAGI (babyagi.org). Explore autonomous AI agent loops, vector task planning, LangChain integrations, and recursive execution.';
+  } else if (slug.includes('codi')) {
+    pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
+  } else if (slug.includes('suno')) {
+    pageTitle = 'Suno (suno.com) Review, AI Music Generation & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Suno (suno.com). Explore generative AI music, text-to-song synthesis, vocal harmonization, stem separation, and commercial music licensing.';
+  } else if (slug.includes('windsurf') || slug.includes('codeium')) {
+    pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
+  } else if (slug.includes('cursor')) {
+    pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Cursor (cursor.com). Explore AI code editing, multi-file Composer, codebase indexing, speculative autocomplete, and VS Code migration.';
+  } else if (slug.includes('eleven')) {
+    pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of ElevenLabs (elevenlabs.io). Explore AI voice cloning, text-to-speech synthesis, multilingual dubbing, and real-time voice agent streaming.';
+  } else if (slug.includes('aider')) {
+    pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
+  } else if (slug.includes('groq')) {
+    pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
+  } else if (slug.includes('deepseek')) {
+    pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
+  } else if (slug.includes('superhuman')) {
+    pageTitle = 'Superhuman AI (superhuman.ai) Review, Features & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Superhuman AI (superhuman.ai). Discover split inbox workflows, instant reply drafting, auto labels, and speed benchmarks.';
   }
 
   return {
@@ -112,6 +157,82 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'firefly': {
+    domain: 'adobe.com',
+    url: 'https://firefly.adobe.com',
+    cleanName: 'Adobe Firefly (firefly.adobe.com)',
+    tagline: 'Commercially safe generative AI visual engine integrated across Creative Cloud apps.',
+    tags: ['Commercially Safe Generative AI', 'Generative Fill', 'Generative Expand', 'Text to Vector', 'Content Credentials'],
+    paragraphs: [
+      'Adobe Firefly (firefly.adobe.com) is Adobes generative AI visual model family engineered for commercial safety. Unlike web-scraped generators, Firefly is trained exclusively on licensed Adobe Stock images and public domain assets.',
+      'The platform powers Generative Fill and Generative Expand directly within Adobe Photoshop and Illustrator. Designers generate, edit, and expand graphics on non-destructive layers that match original perspective, lighting, and texture.',
+      'Creative teams produce editable SVG vector artwork, text effects, and brand backdrops with full IP indemnification. Every generation cryptographically attaches Content Credentials metadata to guarantee transparent attribution.'
+    ],
+    features: [
+      'Commercially safe generative AI backed by full Adobe enterprise intellectual property indemnification',
+      'Seamless Generative Fill and Expand directly inside Adobe Photoshop on non-destructive layers',
+      'Text to Vector graphic synthesis outputting clean, fully editable SVG anchor paths in Illustrator',
+      'Cryptographic Content Credentials (C2PA) metadata embedded into every generated digital asset',
+      'AI product photography and backdrop staging tools built into the browser and Adobe Express'
+    ],
+  },
+  'adcreative': {
+    domain: 'adcreative.ai',
+    url: 'https://adcreative.ai',
+    cleanName: 'AdCreative.ai (adcreative.ai)',
+    tagline: 'AI performance creative platform generating conversion-optimized ad banners and scores in seconds.',
+    tags: ['Performance Ad Creatives', 'Conversion Scoring', 'Ad Banner Generator', 'Meta & Google Ads Sync', 'E-Commerce Marketing'],
+    paragraphs: [
+      'AdCreative.ai (adcreative.ai) is an artificial intelligence platform designed to generate high-converting ad visuals and banners in seconds. It allows performance marketers and e-commerce brands to produce hundreds of ad variations effortlessly.',
+      'The platform pairs machine learning layout engines with a database of top-performing ad creatives. Marketers upload product photos and copy to receive dozens of multi-ratio banners optimized for Instagram, Facebook, Google Display, and TikTok.',
+      'Using its Creative Conversion Score, the tool grades each layout based on historical conversion probabilities. It connects directly to Meta Ads and Google Ads to push top-ranked creative assets directly into active campaigns.'
+    ],
+    features: [
+      'Generates hundreds of conversion-optimized ad creatives across all social and display formats',
+      'Creative Conversion Score predicts top-performing designs before spending marketing budget',
+      'Automated background removal and photorealistic lifestyle staging for e-commerce products',
+      'Seamless one-click integration to publish ad assets directly to Meta Ads, Google Ads, and TikTok',
+      'Custom brand kit enforcement applying corporate color palettes, fonts, and logo rules automatically'
+    ],
+  },
+  'articleforge': {
+    domain: 'articleforge.com',
+    url: 'https://www.articleforge.com',
+    cleanName: 'Article Forge (articleforge.com)',
+    tagline: 'Deep research long-form AI content generator writing 1,500+ word SEO articles in one click.',
+    tags: ['Long-Form AI Writer', 'SEO Article Generator', 'Automated Research', 'WordPress Publishing', 'Content Automation'],
+    paragraphs: [
+      'Article Forge (articleforge.com) is an AI content generation platform engineered to write comprehensive, SEO-optimized long-form blog posts. It researches, structures, and writes complete 1,500+ word articles with zero manual drafting.',
+      'The platform uses real-time search engine research pipelines to understand topical intent. It gathers current factual context across web sources, plans logical headings, and writes cohesive articles that satisfy search algorithms naturally.',
+      'Publishers automate blog workflows by connecting Article Forge directly to WordPress. The system embeds relevant royalty-free images, YouTube videos, and contextual links to increase dwell time and reduce bounce rates.'
+    ],
+    features: [
+      'Generates fully researched, structured 1,500+ word long-form articles in a single automated click',
+      'Real-time web research pipeline ensuring factual accuracy, relevant headings, and current context',
+      'Native WordPress integration supporting completely automated scheduling and publishing calendars',
+      'Automatically sources and embeds royalty-free stock imagery, YouTube videos, and relevant links',
+      'Bulk article generation tool designed to scale content publishing across niche affiliate websites'
+    ],
+  },
+  'bertha': {
+    domain: 'bertha.ai',
+    url: 'https://bertha.ai',
+    cleanName: 'Bertha AI (bertha.ai)',
+    tagline: 'Native WordPress AI writing assistant and image generator built for Elementor and Gutenberg.',
+    tags: ['WordPress AI Plugin', 'Elementor AI Copywriting', 'WooCommerce Product Copy', 'In-Dashboard AI Art', 'SEO Metadata'],
+    paragraphs: [
+      'Bertha AI (bertha.ai) is an artificial intelligence writing assistant built specifically for WordPress website owners, agencies, and web designers. It operates directly inside your page builders without copying and pasting between tabs.',
+      'The plugin works natively with Gutenberg, Elementor, Divi, Beaver Builder, and WooCommerce. Designers can draft page headers, value propositions, product descriptions, and blog posts directly on the visual design canvas.',
+      'Equipped with more than 30 specialized website copywriting models, Bertha AI helps creators write high-converting web copy. It also includes in-dashboard AI image generation, saving custom illustrations straight to the WordPress Media Library.'
+    ],
+    features: [
+      'Works natively inside WordPress with full support for Gutenberg, Elementor, and Divi page builders',
+      'Over 30 specialized copywriting models fine-tuned for high-converting website copy and value props',
+      'Dedicated WooCommerce integration for bulk-generating compelling e-commerce product descriptions',
+      'Built-in AI image generation creating featured images and graphics directly in the WordPress Media Library',
+      'Chrome browser extension providing AI writing assistance across external web forms and email apps'
+    ],
+  },
   'boomy': {
     domain: 'boomy.com',
     url: 'https://boomy.com',
@@ -454,11 +575,387 @@ const BRAND_METADATA: Record<string, {
       'Full offline capability running on local GPUs and Apple Silicon with zero external API fees'
     ],
   },
+  'bing': {
+    domain: 'bing.com',
+    url: 'https://www.bing.com/create',
+    cleanName: 'Bing Image Creator (bing.com)',
+    tagline: 'Free AI image generator powered by OpenAI DALL-E 3 and Microsoft Designer.',
+    tags: ['DALL-E 3 Engine', 'Microsoft Designer', 'Free AI Image Generator', 'Daily Boosts', 'C2PA Content Credentials'],
+    paragraphs: [
+      'Bing Image Creator (bing.com/create), powered by OpenAI DALL-E 3 and Microsoft Designer, is a free text-to-image generator. It transforms descriptive prompts into vivid, high-resolution visual artwork in seconds.',
+      'The platform excels at complex spatial prompt adherence, cinematic lighting, and legible on-canvas text rendering. Users receive daily boost credits that render four distinct image variations quickly without requiring paid subscriptions.',
+      'Generations integrate directly into Microsoft Copilot and Microsoft Designer for instant graphic styling. Every asset embeds C2PA Content Credentials metadata to guarantee transparent digital provenance.'
+    ],
+    features: [
+      'State-of-the-art OpenAI DALL-E 3 generative engine providing industry-leading prompt adherence',
+      'Daily free Boost credits that render four high-resolution variations in under 15 seconds',
+      'Accurate text rendering and typography capability inside generated graphics and banners',
+      'Direct one-click export into Microsoft Designer for social media formatting and layouts',
+      'Embedded C2PA Content Credentials metadata cryptographically verifying AI generation'
+    ],
+  },
+  'babyagi': {
+    domain: 'babyagi.org',
+    url: 'https://babyagi.org',
+    cleanName: 'BabyAGI (babyagi.org)',
+    tagline: 'Autonomous AI task planning and execution system powered by vector memory.',
+    tags: ['Autonomous AI Agent', 'Task Prioritization Agent', 'Vector Memory Search', 'LangChain Integration', 'Recursive Execution Loop'],
+    paragraphs: [
+      'BabyAGI (babyagi.org) is an open-source autonomous task execution framework created by Yohei Nakajima. It breaks high-level goals into sequential tasks and executes them recursively without human intervention.',
+      'The architecture pairs three dedicated agents: an Execution Agent, a Task Creation Agent, and a Prioritization Agent. By storing results in vector databases like ChromaDB or Pinecone, it remembers completed work and eliminates redundant queries.',
+      'Developers integrate BabyAGI via Python scripts or LangChain orchestrators. It automates multi-step market analysis, recursive software testing, and autonomous research workflows with complete execution transparency.'
+    ],
+    features: [
+      'Autonomous tri-agent loop continuously creating, executing, and reprioritizing tasks',
+      'Vector memory indexing with Chroma and Pinecone preventing repetitive task loops',
+      'Lightweight Python architecture with full compatibility for LangChain and LlamaIndex',
+      'Plugs into external tools, web search scrapers, and terminal sandboxes seamlessly',
+      'Open-source MIT license enabling customized private deployments on local workstations'
+    ],
+  },
+  'askcodi': {
+    domain: 'askcodi.com',
+    url: 'https://www.askcodi.com',
+    cleanName: 'AskCodi (askcodi.com)',
+    tagline: 'AI coding assistant and interactive workbook platform designed to accelerate development.',
+    tags: ['AI Coding Assistant', 'Codi Workbooks', 'Multi-Language Code Generator', 'Unit Test Generation', 'SQL Query Builder'],
+    paragraphs: [
+      'AskCodi (askcodi.com) is an AI-powered developer companion built to streamline code generation, testing, and documentation. It supports over 50 programming languages, frameworks, and database query syntaxes.',
+      'The platform features Codi Workbooks, an interactive notebook-style scratchpad for drafting and running functions before adding them to projects. It integrates with code editors like VS Code, JetBrains IDEs, and Sublime Text.',
+      'Developers leverage specialized tools for generating unit tests, writing regex patterns, crafting complex SQL queries, and producing clean docstrings. Enterprise features ensure private team code is protected and never retained for public model training.'
+    ],
+    features: [
+      'Multi-language code generation supporting over 50 programming languages, runtimes, and frameworks',
+      'Interactive Codi Workbooks providing a shareable scratchpad environment for prototyping code',
+      'Automated unit test synthesizer creating comprehensive test fixtures and edge-case mocks',
+      'Specialized SQL query generator translating natural language requirements into database queries',
+      'Native editor extensions for Visual Studio Code, IntelliJ, PyCharm, and Sublime Text'
+    ],
+  },
+  'suno': {
+    domain: 'suno.com',
+    url: 'https://suno.com',
+    cleanName: 'Suno (suno.com)',
+    tagline: 'Leading generative AI music studio creating radio-ready songs from text prompts.',
+    tags: ['Generative AI Music', 'Text to Song Synthesis', 'Stem Separation', 'Vocal Harmonization', 'Custom Lyrics & Metatags'],
+    paragraphs: [
+      'Suno (suno.com) is the premier generative audio intelligence platform for musical artists, content creators, and hobbyists. It turns simple text descriptions or original written lyrics into complete, broadcast-quality songs.',
+      'The engine uses a dual-stream diffusion transformer to model singing vocals and instrumental tracks simultaneously. By using structural metatags like [Verse], [Chorus], and [Bridge], creators control the exact pacing, tempo shifts, and musical transitions.',
+      'With built-in stem separation, audio producers isolate acapellas and instrumentals for external DAW mixing. Paid plans grant commercial monetization rights for releasing original AI-generated music across Spotify, YouTube, and commercial soundtracks.'
+    ],
+    features: [
+      'Dual-stream diffusion transformer generating vocals and full multi-instrument arrangements simultaneously',
+      'Flexible Custom Mode with metatag syntax ([Verse], [Chorus], [Bridge]) for exact song structure control',
+      'Built-in audio stem separation to isolate clean vocals and instrumental tracks for DAW production',
+      'Full commercial monetization rights included on paid Pro and Premier subscription tiers',
+      'Rapid song generation synthesizing two full-length musical arrangements in under 30 seconds'
+    ],
+  },
+  'windsurf': {
+    domain: 'codeium.com',
+    url: 'https://codeium.com/windsurf',
+    cleanName: 'Windsurf by Codeium (codeium.com)',
+    tagline: 'The first agentic AI IDE keeping developers in flow state with Cascade.',
+    tags: ['AI Flow State IDE', 'Cascade Collaborative Agent', 'Supercomplete Autocomplete', 'Multi-File Code Synthesis', 'VS Code Extension Parity'],
+    paragraphs: [
+      'Windsurf by Codeium (codeium.com) is the premier agentic integrated development environment designed to keep software engineers in flow state. It integrates machine learning directly into editor workflows.',
+      'The platform is powered by Cascade, an autonomous pair programming agent that edits multiple files, runs terminal commands, and tracks workspace changes. With Supercomplete, it predicts full multi-line edits and code refactors before you type.',
+      'Developers enjoy complete parity with Visual Studio Code extensions, themes, and configurations. Enterprise plans feature SOC2 compliance and guarantee private proprietary source code is never stored on disk.'
+    ],
+    features: [
+      'Cascade collaborative AI agent executing terminal commands and multi-file code diffs autonomously',
+      'Supercomplete next-step autocomplete anticipating multi-line code changes with sub-70ms latency',
+      'Real-time semantic codebase indexing that tracks functions, classes, and call graphs with zero lag',
+      'Seamless Visual Studio Code extension compatibility allowing immediate one-click setup migration',
+      'Strict enterprise data privacy guarantees ensuring proprietary codebase code is never trained on'
+    ],
+  },
+  'cursor': {
+    domain: 'cursor.com',
+    url: 'https://cursor.com',
+    cleanName: 'Cursor (cursor.com)',
+    tagline: 'AI-first code editor built for pair programming and multi-file software engineering.',
+    tags: ['AI Code Editor', 'Multi-File Composer', 'Codebase Indexing', 'Copilot++ Autocomplete', 'VS Code Native Fork'],
+    paragraphs: [
+      'Cursor (cursor.com) is an AI-first integrated development environment built as a native fork of VS Code. It pairs software developers with frontier language models directly inside their local workspace.',
+      'The editor builds a local semantic index using abstract syntax trees to understand your complete repository. With Composer (Cmd+I), developers generate, edit, and refactor multi-file diffs simultaneously using plain natural language.',
+      'Features like Copilot++ autocomplete predict multi-line edits as you type with sub-90ms latency. Strict Privacy Mode guarantees that proprietary company source code is never stored on external servers or used for model training.'
+    ],
+    features: [
+      'Native VS Code fork providing seamless compatibility with all extensions, themes, and keybindings',
+      'Cursor Composer (Cmd+I) for generating and refactoring multi-file code diffs simultaneously',
+      'Local codebase indexing using abstract syntax trees and vector embeddings for instant symbol search',
+      'Copilot++ speculative autocomplete that predicts multi-line edits with sub-90ms response times',
+      'Strict Privacy Mode ensuring your proprietary code is never stored on disk or trained upon'
+    ],
+  },
+  'elevenlabs': {
+    domain: 'elevenlabs.io',
+    url: 'https://elevenlabs.io',
+    cleanName: 'ElevenLabs (elevenlabs.io)',
+    tagline: 'World-leading generative voice AI for realistic speech synthesis and voice cloning.',
+    tags: ['AI Voice Cloning', 'Text to Speech Synthesis', 'Conversational Voice Agents', 'Multilingual Dubbing', 'Voice Design Library'],
+    paragraphs: [
+      'ElevenLabs (elevenlabs.io) is the premier generative voice artificial intelligence platform for audio creators, video editors, and game studios. It converts written text into lifelike speech with natural human pacing and emotion.',
+      'The platform analyzes paragraph context to apply authentic breath pauses, vocal inflection, and nuanced cadence. With Instant Voice Cloning and 32-language dubbing, creators localize podcasts and videos while preserving the original speakers distinctive vocal timbre.',
+      'Developers integrate the ElevenLabs WebSocket API to power conversational customer service bots and interactive game characters. Sub-150ms streaming response times ensure voice conversations feel smooth and natural.'
+    ],
+    features: [
+      'Lifelike text-to-speech synthesis capturing subtle human emotional inflection and cadence',
+      'Instant and professional AI voice cloning from short audio reference files',
+      'Multilingual video dubbing across 32 languages preserving original speaker timbre',
+      'Sub-150ms real-time WebSocket API endpoints for conversational voice agents',
+      'Extensive community voice library featuring thousands of customizable character voices'
+    ],
+  },
+  'aider': {
+    domain: 'aider.chat',
+    url: 'https://aider.chat',
+    cleanName: 'Aider AI (aider.chat)',
+    tagline: 'Terminal pair programming agent editing code directly in your local git repository.',
+    tags: ['Terminal Pair Programming', 'Git Integration', 'Repo Map', 'Multi-File Editing', 'AST Code Search'],
+    paragraphs: [
+      'Aider AI (aider.chat) is an open-source command line tool that pairs with you to write code in your local repository. It edits files directly on your disk rather than requiring you to copy code snippets manually.',
+      'The engine builds a specialized tree-sitter repo map to understand classes, method signatures, and project dependencies. It automatically creates git commits with clear semantic messages after each edit, allowing you to review or revert changes effortlessly.',
+      'Developers connect Aider to Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically tests your code, fixes compiler errors, and refactors complex multi-file features directly inside your terminal.'
+    ],
+    features: [
+      'Terminal pair programming that applies multi-file code diffs directly to your local workspace',
+      'Tree-sitter repo map providing deep codebase context while strictly conserving token usage',
+      'Automatic atomic git commits with descriptive messages created for every completed task',
+      'Automated test runner loops that inspect error logs and fix failing unit tests autonomously',
+      'Compatible with leading AI models including Claude 3.5 Sonnet, OpenAI o1, DeepSeek, and Ollama'
+    ],
+  },
+  'groq': {
+    domain: 'groq.com',
+    url: 'https://groq.com',
+    cleanName: 'Groq LPU Inference Engine (groq.com)',
+    tagline: 'Ultra-fast language processing unit delivering deterministic real-time LLM inference.',
+    tags: ['LPU Silicon', 'SRAM Architecture', '750 Tokens/Sec', 'Sub-100ms Latency', 'OpenAI-Compatible API'],
+    paragraphs: [
+      'Groq LPU Inference Engine (groq.com) is the fastest artificial intelligence inference platform available today. It runs open-weights models like Llama 3 and Gemma at speeds exceeding 500 to 750 tokens per second.',
+      'Unlike standard GPUs that choke on external High Bandwidth Memory buses, Groqs Language Processing Unit (LPU) places fast SRAM memory directly on the chip. This architecture delivers an internal bandwidth of over 80 terabytes per second with virtually zero execution latency.',
+      'Developers migrate existing applications to Groq in minutes using standard OpenAI-compatible API endpoints. It delivers the sub-100 millisecond response times required for full-duplex conversational voice agents, live code autocomplete, and high-throughput enterprise pipelines.'
+    ],
+    features: [
+      'Record-breaking inference throughput streaming 520 to 750 tokens per second on Llama models',
+      'Ultra-fast on-die SRAM memory architecture delivering 80 TB/s internal memory bandwidth',
+      'Sub-90 millisecond time-to-first-token turnaround for instant conversational interactions',
+      'Deterministic compiler that schedules matrix computations ahead of runtime without latency jitter',
+      'Standard OpenAI-compatible REST API for drop-in integration into existing application codebases'
+    ],
+  },
+  'deepseek': {
+    domain: 'deepseek.com',
+    url: 'https://deepseek.com',
+    cleanName: 'DeepSeek V3 & R1 (deepseek.com)',
+    tagline: 'Frontier open-weights reasoning model with high-efficiency Mixture-of-Experts architecture.',
+    tags: ['Mixture-of-Experts (MoE)', 'Multi-Head Latent Attention', 'Deep Reasoning Tokens', 'Open Weights', 'Local Ollama Hosting'],
+    paragraphs: [
+      'DeepSeek V3 & R1 (deepseek.com) is an open-weights frontier artificial intelligence model built for developers, mathematicians, and researchers. It delivers closed-frontier performance at a small fraction of traditional inference compute costs.',
+      'The architecture utilizes a sparse Mixture-of-Experts (MoE) system where only 37 billion parameters activate per token out of 671 billion total. By incorporating Multi-Head Latent Attention (MLA), the model compresses memory-hungry Key-Value caches to sustain high token throughput.',
+      'With deep reasoning tokens trained through large-scale reinforcement learning, DeepSeek R1 excels at software coding, complex mathematics, and multi-step logic. Teams query the model via affordable cloud APIs or run distilled checkpoints locally on private workstations using Ollama.'
+    ],
+    features: [
+      'Sparse Mixture-of-Experts (MoE) routing 37B active parameters out of 671B total per token',
+      'Multi-Head Latent Attention (MLA) compressing Key-Value memory bandwidth by over 80%',
+      'Deep reasoning tokens trained via pure reinforcement learning without supervised training bias',
+      'Affordable REST API endpoints with full OpenAI-compatible software SDK integration',
+      'Permissive open weights for private sovereign hosting via Ollama, vLLM, and TensorRT-LLM'
+    ],
+  },
+  'superhuman': {
+    domain: 'superhuman.com',
+    url: 'https://superhuman.com',
+    cleanName: 'Superhuman AI (superhuman.ai)',
+    tagline: 'Blazing fast AI email client engineered to save 4+ hours each week.',
+    tags: ['Email Automation', 'Instant Reply', 'Split Inbox', 'Auto Labels', 'Productivity'],
+    paragraphs: [
+      'Superhuman AI (superhuman.ai) is an ultra-fast email client built for founders, executives, and high-volume teams. It helps professionals process their inboxes twice as fast.',
+      'The platform learns your personal writing cadence to generate context-aware instant reply drafts. With built-in split inbox organization and automated auto labels, high-priority threads stand out immediately.',
+      'Keyboard shortcuts, automated thread summarization, and team read statuses remove friction from daily communication across Gmail and Outlook.'
+    ],
+    features: [
+      'Context-aware instant reply generation matching your natural tone',
+      'Automated auto labels and split inbox triage for VIP threads',
+      'One-click instant thread summarization for long message chains',
+      'Voice dictation with automated grammar and punctuation formatting',
+      'Sub-100ms keyboard navigation with full offline capability'
+    ],
+  },
+  'ideogram': {
+    domain: 'ideogram.ai',
+    url: 'https://ideogram.ai',
+    cleanName: 'Ideogram',
+    tagline: 'Typography & Graphic Design AI...',
+    tags: ['Typography AI', 'Image Generation', 'Graphic Design', 'Poster Creator', 'Photorealism'],
+    paragraphs: [
+      'Ideogram is an industry-leading generative visual platform celebrated for rendering crisp, accurate on-canvas typography and graphic design assets.',
+      'Unlike legacy diffusion models that struggle with text coherence and spelling, Ideogram produces clean lettering, merchandise mockups, posters, and stylized social graphics on command.',
+      'Equipped with Magic Prompt, fine-grained palette controls, and multi-aspect ratio rendering, it provides creators and marketing teams with dependable asset generation.'
+    ],
+    features: [
+      'Accurate on-canvas text rendering and typography styling',
+      'Magic Prompt intelligent prompt expansion system',
+      'Versatile aesthetic controls from photorealism to stylized 3D',
+      'High-resolution downloads and commercial usage rights',
+      'Community inspiration gallery and collaborative feed'
+    ],
+  },
+  'deepgram': {
+    domain: 'deepgram.com',
+    url: 'https://deepgram.com',
+    cleanName: 'DeepGram',
+    tagline: 'Lightning fast speech-to-text API...',
+    tags: ['Speech-to-Text', 'Nova-2 Model', 'Voice AI Agent', 'Real-Time Audio', 'Audio API'],
+    paragraphs: [
+      'Deepgram is a frontier voice artificial intelligence platform engineered for real-time speech recognition, audio transcription, and voice agents.',
+      'Powered by the Nova-2 model, Deepgram processes conversational audio with sub-300ms latency, delivering higher accuracy at lower compute cost.',
+      'Developers leverage Deepgram APIs to power voice assistants, live call captioning, and enterprise conversational telemetry.'
+    ],
+    features: [
+      'Nova-2 speech-to-text model with industry-leading word error rate',
+      'Sub-300ms real-time audio streaming via WebSockets',
+      'Automated punctuation, speaker diarization, and smart formatting',
+      'Comprehensive language support and domain keyword boosting',
+      'SOC2 Type II certified cloud and on-premise deployment options'
+    ],
+  },
+  'respeecher': {
+    domain: 'respeecher.com',
+    url: 'https://www.respeecher.com',
+    cleanName: 'Respeecher',
+    tagline: 'Emmy-winning voice transformation...',
+    tags: ['Voice Cloning', 'Audio Synthesis', 'Speech-to-Speech', 'Film & Gaming', 'Audio AI'],
+    paragraphs: [
+      'Respeecher is an Emmy-winning voice cloning and audio synthesis engine designed to match subtle human vocal nuances, emotional inflection, and natural acoustic timbre.',
+      'The platform enables filmmakers, game studios, and audio creators to revive historical voices or localize content into multiple languages while preserving emotional range.',
+      'Built with strict voice ethics guardrails, Respeecher provides studio-grade fidelity that gives production teams complete control over pacing, pitch, and tone.'
+    ],
+    features: [
+      'High-fidelity speech-to-speech voice transformation',
+      'Proprietary deep neural acoustic modeling with emotional inflection',
+      'Non-destructive studio audio stems and multi-track rendering',
+      'Real-time voice transformation API with sub-200ms latency',
+      'Ethical voice verification and synthetic media watermarking'
+    ],
+  },
+  'exa': {
+    domain: 'exa.ai',
+    url: 'https://exa.ai',
+    cleanName: 'Exa AI',
+    tagline: 'The search engine built for AI agents...',
+    tags: ['Neural Search', 'Web Embeddings', 'AI Agents', 'Data Extraction', 'API Gateway'],
+    paragraphs: [
+      'Exa AI is a search engine architected from the foundation up for autonomous LLM agents and data-intensive AI pipelines.',
+      'Exa uses vector embeddings to understand the semantic intent of queries, returning clean, parsed markdown directly to your agent.',
+      'Developers leverage Exa to perform targeted company research, live fact checking, and real-time knowledge retrieval without noisy web ads.'
+    ],
+    features: [
+      'Semantic embedding search trained on high-quality internet data',
+      'Direct markdown and clean text extraction ready for LLM context',
+      'Domain filtering, date ranges, and live web crawl endpoints',
+      'Sub-second API response times optimized for multi-agent loops'
+    ],
+  },
+  'cohere': {
+    domain: 'cohere.com',
+    url: 'https://cohere.com',
+    cleanName: 'Cohere',
+    tagline: 'Scalable frontier enterprise LLMs...',
+    tags: ['Enterprise LLMs', 'Command R+', 'Multilingual RAG', 'Fine-Tuning', 'Embeddings'],
+    paragraphs: [
+      'Cohere builds frontier language models and neural search infrastructure specifically tailored for enterprise production workloads.',
+      'Its flagship model, Command R+, excels at complex multi-step reasoning, Retrieval-Augmented Generation (RAG), and multi-turn tool calling.',
+      'Cohere offers flexible deployment topologies, enabling organizations to deploy models inside AWS Bedrock, Google Cloud, or private VPCs.'
+    ],
+    features: [
+      'Command R+ frontier reasoning model with 128k context length',
+      'Embed 3 multimodal and multilingual embeddings',
+      'Rerank 3 endpoint for dramatic accuracy gains in search pipelines',
+      'Strict enterprise data privacy guarantees'
+    ],
+  },
+  'synthesia': {
+    domain: 'synthesia.io',
+    url: 'https://synthesia.io',
+    cleanName: 'Synthesia',
+    tagline: 'AI video & avatar platform for business...',
+    tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
+    paragraphs: [
+      'Synthesia transforms text scripts and corporate documentation into photorealistic avatar videos in over 140 languages.',
+      'Organizations eliminate cameras and studios by generating training modules, marketing explainers, and customer onboarding videos directly in the browser.',
+      'The platform includes custom studio avatar cloning, natural conversational micro-gestures, and brand collaboration workspaces.'
+    ],
+    features: [
+      '230+ hyper-realistic stock AI avatars with emotional inflection',
+      'Text-to-speech synthesis with 140+ languages and accents',
+      'Custom personal avatar creation from studio or webcam video',
+      'Collaborative script editor with automated AI translations'
+    ],
+  },
+  'tavily': {
+    domain: 'tavily.com',
+    url: 'https://tavily.com',
+    cleanName: 'Tavily Search',
+    tagline: 'Real-time search built for AI agents...',
+    tags: ['Agent Search', 'Real-Time Web', 'RAG Pipelines', 'Fact Verification', 'Developer API'],
+    paragraphs: [
+      'Tavily is a search engine built specifically for AI agents, providing clean, factual, and real-time web intelligence directly formatted for LLM context windows.',
+      'It optimizes for low-latency retrieval, verifiable source citations, and high signal-to-noise ratio.',
+      'Widely integrated across LangChain, AutoGPT, and enterprise agent workflows to keep decisions anchored in verified facts.'
+    ],
+    features: [
+      'Agent-optimized search returning structured markdown and JSON',
+      'Live factual verification and direct quote extraction',
+      'Sub-second query response speeds for interactive agents',
+      'Pre-filtered noise and cookie-wall free content scraping'
+    ],
+  },
+  'recraft': {
+    domain: 'recraft.ai',
+    url: 'https://recraft.ai',
+    cleanName: 'Recraft',
+    tagline: 'Vector design & 3D brand assets...',
+    tags: ['Vector Graphics', 'Icon Sets', '3D Illustrations', 'Brand Design', 'Brand Consistency'],
+    paragraphs: [
+      'Recraft is an AI design platform that generates fully editable vector art, brand illustrations, 3D icons, and complete graphics packages.',
+      'It allows teams to define specific color palettes and visual styles, ensuring every asset matches their design system.',
+      'Assets export in clean SVG vectors or high-res raster formats for production web, mobile, and print pipelines.'
+    ],
+    features: [
+      'Clean editable SVG vector export with customizable anchor paths',
+      'Cohesive icon set and brand illustration generation',
+      'Custom brand color palette locking and style presets',
+      'Figma and Adobe design workflow integration'
+    ],
+  },
 };
 
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Adobe Firefly
+  if (slug.includes('adobe-firefly') || slug.includes('firefly') || name.includes('firefly')) {
+    return BRAND_METADATA['firefly'];
+  }
+
+  // AdCreative.ai
+  if (slug.includes('adcreative') || name.includes('adcreative')) {
+    return BRAND_METADATA['adcreative'];
+  }
+
+  // Article Forge
+  if (slug.includes('articleforge') || slug.includes('article-forge') || name.includes('article forge')) {
+    return BRAND_METADATA['articleforge'];
+  }
+
+  // Bertha AI
+  if (slug.includes('bertha') || name.includes('bertha')) {
+    return BRAND_METADATA['bertha'];
+  }
 
   // Boomy
   if (slug.includes('boomy') || name.includes('boomy')) {
@@ -548,6 +1045,61 @@ function resolveToolData(tool: any) {
   // AgentGPT
   if (slug.includes('agentgpt') || slug.includes('agent-gpt') || name.includes('agentgpt')) {
     return BRAND_METADATA['agentgpt'];
+  }
+
+  // Superhuman
+  if (slug.includes('superhuman') || name.includes('superhuman')) {
+    return BRAND_METADATA['superhuman'];
+  }
+
+  // Bing Image Creator
+  if (slug.includes('bing') || slug.includes('designer') || name.includes('bing')) {
+    return BRAND_METADATA['bing'];
+  }
+
+  // BabyAGI
+  if (slug.includes('baby') || name.includes('baby')) {
+    return BRAND_METADATA['babyagi'];
+  }
+
+  // AskCodi
+  if (slug.includes('codi') || name.includes('codi')) {
+    return BRAND_METADATA['askcodi'];
+  }
+
+  // Suno
+  if (slug.includes('suno') || name.includes('suno')) {
+    return BRAND_METADATA['suno'];
+  }
+
+  // Windsurf
+  if (slug.includes('windsurf') || slug.includes('codeium') || name.includes('windsurf')) {
+    return BRAND_METADATA['windsurf'];
+  }
+
+  // Cursor
+  if (slug.includes('cursor') || name.includes('cursor')) {
+    return BRAND_METADATA['cursor'];
+  }
+
+  // ElevenLabs
+  if (slug.includes('eleven') || name.includes('eleven')) {
+    return BRAND_METADATA['elevenlabs'];
+  }
+
+  // Aider
+  if (slug.includes('aider') || name.includes('aider')) {
+    return BRAND_METADATA['aider'];
+  }
+
+  // Groq
+  if (slug.includes('groq') || name.includes('groq')) {
+    return BRAND_METADATA['groq'];
+  }
+
+  // DeepSeek
+  if (slug.includes('deepseek') || name.includes('deepseek')) {
+    return BRAND_METADATA['deepseek'];
   }
 
   for (const [brand, meta] of Object.entries(BRAND_METADATA)) {

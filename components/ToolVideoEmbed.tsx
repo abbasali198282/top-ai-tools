@@ -11,6 +11,62 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'adobe-firefly': [
+      { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
+      { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly: Commercial Safety Deep Dive' },
+      { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging Tutorial' },
+      { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly Beginner Guide: Text to Image & Vectors' },
+      { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
+    ],
+    'firefly': [
+      { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
+      { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly: Commercial Safety Deep Dive' },
+      { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging Tutorial' },
+      { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly Beginner Guide: Text to Image & Vectors' },
+      { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
+    ],
+    'adcreative-ai': [
+      { id: 'eIZhVEIOqgI', title: '1. AdCreative AI Tutorial: How to Create High-Converting Ad Creatives' },
+      { id: 'PLnK_mScPRU', title: '2. AdCreative AI Review: Create AI Ads & Product Photos Step by Step' },
+      { id: 'bK9s87WiRVY', title: '3. AdCreative AI Complete Tutorial and Review (Full Beginners Guide)' },
+      { id: 'MdiBXbyjRgU', title: '4. AdCreative AI Workflow: Make Static and Video Ads for E-Commerce' },
+      { id: 'e0ogeT6bd2I', title: '5. Build 20 Ad Variations in One Session with AdCreative AI' },
+    ],
+    'adcreative': [
+      { id: 'eIZhVEIOqgI', title: '1. AdCreative AI Tutorial: How to Create High-Converting Ad Creatives' },
+      { id: 'PLnK_mScPRU', title: '2. AdCreative AI Review: Create AI Ads & Product Photos Step by Step' },
+      { id: 'bK9s87WiRVY', title: '3. AdCreative AI Complete Tutorial and Review (Full Beginners Guide)' },
+      { id: 'MdiBXbyjRgU', title: '4. AdCreative AI Workflow: Make Static and Video Ads for E-Commerce' },
+      { id: 'e0ogeT6bd2I', title: '5. Build 20 Ad Variations in One Session with AdCreative AI' },
+    ],
+    'articleforge': [
+      { id: '-xmrrXbXeQY', title: '1. Write a 1,500-Word Article with One Click in Article Forge' },
+      { id: 'GOcSAaDy2hA', title: '2. Article Forge Review and Tutorial: Complete Example Articles' },
+      { id: '67K7al5Bh78', title: '3. Article Forge Review: Best Long-Form AI Content Tool for SEO' },
+      { id: 'YEq8rqvcYzs', title: '4. Article Forge Full Walkthrough: Automated Research & Writing' },
+      { id: 'KbALryntua4', title: '5. Article Forge Demo: High-Ranking Content for Niche Sites' },
+    ],
+    'article-forge': [
+      { id: '-xmrrXbXeQY', title: '1. Write a 1,500-Word Article with One Click in Article Forge' },
+      { id: 'GOcSAaDy2hA', title: '2. Article Forge Review and Tutorial: Complete Example Articles' },
+      { id: '67K7al5Bh78', title: '3. Article Forge Review: Best Long-Form AI Content Tool for SEO' },
+      { id: 'YEq8rqvcYzs', title: '4. Article Forge Full Walkthrough: Automated Research & Writing' },
+      { id: 'KbALryntua4', title: '5. Article Forge Demo: High-Ranking Content for Niche Sites' },
+    ],
+    'bertha-ai': [
+      { id: 'Vu6-hK2jVPE', title: '1. Bertha AI Tutorial: Write Blog Posts Directly in WordPress' },
+      { id: 'NJxsMNaPsH4', title: '2. Bertha AI Review: Best AI Writing Assistant for WordPress?' },
+      { id: 'zzZP2wkX3SU', title: '3. How to Write Anything with Bertha AI in Chrome & WordPress' },
+      { id: '1JyiR0PZ8kc', title: '4. Bertha AI Review: AI Plugin That Writes Your Website Copy' },
+      { id: 'Grs8lsG76_Y', title: '5. Bertha AI WordPress Repository Installation & Quick Tour' },
+    ],
+    'bertha': [
+      { id: 'Vu6-hK2jVPE', title: '1. Bertha AI Tutorial: Write Blog Posts Directly in WordPress' },
+      { id: 'NJxsMNaPsH4', title: '2. Bertha AI Review: Best AI Writing Assistant for WordPress?' },
+      { id: 'zzZP2wkX3SU', title: '3. How to Write Anything with Bertha AI in Chrome & WordPress' },
+      { id: '1JyiR0PZ8kc', title: '4. Bertha AI Review: AI Plugin That Writes Your Website Copy' },
+      { id: 'Grs8lsG76_Y', title: '5. Bertha AI WordPress Repository Installation & Quick Tour' },
+    ],
     'boomy': [
       { id: 'T6Xsh0I8LvI', title: '1. How to Make Viral Music Tracks in Minutes Using Boomy AI' },
       { id: '1Rnohmwwwkg', title: '2. Generate Original Songs & Stream on Spotify with Boomy' },
@@ -193,13 +249,6 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
       { id: 'BVR4rb5aDGE', title: '4. Free AI Music Generator Setup & Song Creation' },
       { id: 'u-ZuCHAufqs', title: '5. Advanced Suno Prompting: Memorable & Emotional Songs' },
     ],
-    'firefly': [
-      { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
-      { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly (Commercial Safety Deep Dive)' },
-      { id: '35C8JuN1jKY', title: '3. AI Product Photography & Backdrop Staging' },
-      { id: 'Gni6gzKrXzY', title: '4. Adobe Firefly 2026 Beginner Guide & Tools' },
-      { id: 'AY0cw70HyLo', title: '5. Photoshop Generative Fill & Illustrator Integration' },
-    ],
     'windsurf': [
       { id: '8TcWGk1DJVs', title: '1. Windsurf Tutorial for Beginners (Tech With Tim)' },
       { id: 'Bk6WL8E5Hr8', title: '2. 7 Game-Changing Windsurf Features to 10x Coding' },
@@ -246,7 +295,15 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('boomy')) {
+    if (currentSlug.includes('adobe-firefly') || currentSlug.includes('firefly')) {
+      videos = VIDEO_LIBRARY['adobe-firefly'];
+    } else if (currentSlug.includes('adcreative')) {
+      videos = VIDEO_LIBRARY['adcreative-ai'];
+    } else if (currentSlug.includes('articleforge') || currentSlug.includes('article-forge')) {
+      videos = VIDEO_LIBRARY['articleforge'];
+    } else if (currentSlug.includes('bertha')) {
+      videos = VIDEO_LIBRARY['bertha-ai'];
+    } else if (currentSlug.includes('boomy')) {
       videos = VIDEO_LIBRARY['boomy'];
     } else if (currentSlug.includes('beyondwords')) {
       videos = VIDEO_LIBRARY['beyondwords'];
