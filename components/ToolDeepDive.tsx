@@ -25,6 +25,102 @@ interface ToolAuditData {
 }
 
 const FLAGSHIP_REVIEWS: Record<string, ToolAuditData> = {
+  'beautiful-ai': {
+    badge: 'Smart Slide Design & Generative Presentation Deck Audit',
+    metric1: { label: 'Slide Formatting', val: 'Automated Smart Layouts', desc: 'Recalculates typography, grids, and padding dynamically as you type.' },
+    metric2: { label: 'DesignerBot AI', val: 'Prompt-to-Presentation', desc: 'Generates editable multi-slide decks with charts and icons from text.' },
+    metric3: { label: 'Brand Consistency', val: 'Workspace Brand Kit', desc: 'Enforces corporate color palettes, approved fonts, and logo positioning.' },
+    metric4: { label: 'Data Visualization', val: 'Interactive Dynamic Charts', desc: 'Imports CSV and spreadsheet data into beautifully rendered charts.' },
+    architecture: [
+      'Beautiful.ai (beautiful.ai) is an artificial intelligence presentation maker built to eliminate manual slide formatting. Rather than forcing users to align text boxes, resize shapes, and fix margins, Beautiful.ai uses rule-based design heuristics called Smart Slides.',
+      'As you type or add content items, the layout engine calculates spacing, proportions, and visual hierarchy dynamically. Every slide conforms to professional graphic design principles, preventing messy layouts, awkward line wraps, or cluttered slides.',
+      'The platform includes DesignerBot, a generative AI presentation creator. You can enter a topic or upload an outline document. DesignerBot writes slide headings, generates executive summaries, sources relevant stock photography, and structures a coherent presentation in seconds.',
+      'For business organizations, Beautiful.ai provides comprehensive Brand Kit management. Team administrators lock brand colors, corporate typography, and header styles. Any slide created by team members adheres strictly to company guidelines, ensuring consistent branding across all client decks.',
+      'The presentation player tracks viewer engagement with built-in analytics. Creators view slide-by-slide completion rates and total dwell time on shared web links.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Presentation Operations',
+    workflows: [
+      'Document & Outline to Full Slide Deck: Paste an executive proposal or report outline into DesignerBot to generate a complete 10-slide deck instantly.',
+      'Dynamic Data Visualization & Charting: Paste spreadsheet data into chart templates. Beautiful.ai renders clean bar charts, waterfalls, and graphs with auto-alignment.',
+      'Enforcing Enterprise Brand Guidelines: Configure Brand Control settings so all employee decks use verified brand colors, logo watermarks, and typography.',
+      'Collaborative Team Decks & Viewer Analytics: Share password-protected presentation links and review viewer retention metrics across slides.'
+    ],
+    strengths: [
+      'Smart Slides adjust typography and margins automatically as you add content.',
+      'DesignerBot creates complete, editable presentation decks from plain text prompts.',
+      'Brand Kit rules prevent team members from using unapproved fonts or colors.',
+      'Interactive viewer analytics report slide-by-slide engagement on shared decks.'
+    ],
+    limitations: [
+      'Strict automated design rules limit completely custom freehand canvas positioning.',
+      'Advanced team collaboration and brand controls require paid Pro or Team tiers.',
+      'Exporting to PowerPoint format converts some dynamic smart elements into static shapes.'
+    ]
+  },
+  'bardeen-ai': {
+    badge: 'Browser Workflow Automation & Data Extraction Audit',
+    metric1: { label: 'Execution Engine', val: 'Client-Side In-Browser', desc: 'Automates actions within Chrome without routing sensitive data to servers.' },
+    metric2: { label: 'Web Scraping', val: 'Point-and-Click Scraper', desc: 'Extracts tables, product lists, and social profiles with zero code.' },
+    metric3: { label: 'App Integrations', val: '100+ Cloud Platforms', desc: 'Pushes extracted data directly to Google Sheets, Notion, Airtable, and Slack.' },
+    metric4: { label: 'Magic Box Prompting', val: 'Natural Language Playbooks', desc: 'Builds custom multi-step automation workflows from plain-English prompts.' },
+    architecture: [
+      'Bardeen (bardeen.ai) is a browser-native workflow automation and web scraping platform. It replaces repetitive manual tasks with one-click automation playbooks running directly inside Google Chrome.',
+      'Unlike cloud-based automation tools like Zapier that require remote server webhooks, Bardeen executes actions locally in your browser. It interacts with your open browser tabs, reading page data and clicking buttons without sending sensitive session tokens to external cloud servers.',
+      'A primary capability is its visual point-and-click web scraper. Users can highlight tables, product listings, or LinkedIn profiles. Bardeen maps the page structure, follows pagination links, and extracts clean rows into Google Sheets or Notion automatically.',
+      'Bardeen features Magic Box, a generative AI workflow builder. Users type plain-English requests like "Scrape attendees from this event and email them via Gmail". The AI generates a customized playbook with triggers, variables, and action nodes in seconds.',
+      'Security is maintained through local execution. Sensitive session cookies and authenticated dashboard data stay in the users local browser environment.'
+    ],
+    workflowTitle: '3. Core Production Workflows & No-Code Automation',
+    workflows: [
+      'Lead Prospecting & Contact Scraping: Highlight prospect lists on directories or social platforms to extract names, emails, and titles into Google Sheets in one click.',
+      'Meeting Intelligence & Action Item Sync: Automatically extract calendar meeting notes and attendees, logging them into Notion databases with summary points.',
+      'Competitive Price & Listing Monitoring: Extract competitor e-commerce prices across multiple pages and push structured tables to Airtable.',
+      'Multi-App Workflow Orchestration: Build automations that read browser data, summarize text using generative AI, and notify team channels in Slack.'
+    ],
+    strengths: [
+      'Runs locally inside the browser, protecting user privacy and login sessions.',
+      'Point-and-click scraper extracts complex website data and pagination easily.',
+      'Direct synchronization with Google Sheets, Notion, Airtable, HubSpot, and Slack.',
+      'Magic Box translates plain-English instructions into multi-step automation playbooks.'
+    ],
+    limitations: [
+      'Requires Google Chrome browser; does not run as a standalone headless server agent.',
+      'Active web scraping requires browser tabs to remain open during extraction loops.',
+      'Cloud-scheduled automations without an open browser require paid credit tiers.'
+    ]
+  },
+  'browse-ai': {
+    badge: 'No-Code Web Scraping & Automated Website Monitoring Audit',
+    metric1: { label: 'Robot Training', val: 'Point-and-Click 2-Min Setup', desc: 'Records user clicks and text selections to train extraction robots in minutes.' },
+    metric2: { label: 'Site Monitoring', val: 'Scheduled Change Alerts', desc: 'Monitors websites for price changes, inventory updates, and new listings.' },
+    metric3: { label: 'Pagination & Scroll', val: 'Auto-Scroll & Pagination', desc: 'Extracts data across multi-page catalogs, infinite scrolls, and dropdowns.' },
+    metric4: { label: 'API Architecture', val: 'REST Endpoints & Webhooks', desc: 'Converts any live website into structured JSON APIs and webhook feeds.' },
+    architecture: [
+      'Browse AI (browse.ai) is a no-code web scraping and cloud monitoring platform designed to extract structured data from any website. It allows businesses to turn messy web pages into live, clean spreadsheet feeds and developer APIs.',
+      'The platform uses a point-and-click training workflow. Users open a target website through the Browse AI browser recorder. By simply clicking on headlines, prices, images, or buttons, the user trains a software robot to recognize repeating data patterns.',
+      'Under the hood, Browse AI runs trained robots on cloud browser clusters. The robots handle infinite scroll pages, pagination clicks, geographic location switching, and CAPTCHA solving without crashing.',
+      'A core feature is scheduled change monitoring. Users can set robots to check websites every hour or day. When prices change, inventory updates, or new job postings appear, Browse AI sends webhook alerts and updates Google Sheets automatically.',
+      'Developers leverage Browse AI as a live web API generator. Any website without a public API can be converted into a structured REST endpoint returning clean JSON.'
+    ],
+    workflowTitle: '3. Core Production Workflows & Data Extraction Tasks',
+    workflows: [
+      'Competitor Price & Product Monitoring: Train a robot to scrape e-commerce catalogs on a daily schedule, syncing price shifts into Google Sheets.',
+      'Job Board & Talent Sourcing Aggregation: Extract job postings, salaries, and company names across career boards into centralized recruiting databases.',
+      'Real Estate Listing & Market Intelligence: Scrape property listings, square footage, and neighborhood prices across multi-page directories.',
+      'Turning Websites into Live REST APIs: Query website data programmatically via Browse AI REST endpoints with clean JSON responses.'
+    ],
+    strengths: [
+      'Trains extraction robots in two minutes using an intuitive point-and-click recorder.',
+      'Runs reliably on cloud clusters with automatic handling of pagination and scrolling.',
+      'Built-in scheduling and change monitoring alerts teams when web data shifts.',
+      'Converts web pages into live REST APIs with instant Zapier and webhook exports.'
+    ],
+    limitations: [
+      'Monthly extraction credits are consumed per scraped row and monitoring check.',
+      'Websites with aggressive anti-bot protections may require proxy configuration.',
+      'Extensive visual redesigns on target sites can require retraining extraction robots.'
+    ]
+  },
   'adobe-firefly': {
     badge: 'Enterprise Generative Visual & Commercial IP Safety Audit',
     metric1: { label: 'Commercial Safety', val: '100% Adobe Stock Data', desc: 'Trained exclusively on licensed Adobe Stock and public domain assets.' },
@@ -1099,7 +1195,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   let audit = FLAGSHIP_REVIEWS[slug];
   if (!audit) {
-    if (slug.includes('adobe-firefly') || slug.includes('firefly')) {
+    if (slug.includes('beautiful')) {
+      audit = FLAGSHIP_REVIEWS['beautiful-ai'];
+    } else if (slug.includes('bardeen')) {
+      audit = FLAGSHIP_REVIEWS['bardeen-ai'];
+    } else if (slug.includes('browse')) {
+      audit = FLAGSHIP_REVIEWS['browse-ai'];
+    } else if (slug.includes('adobe-firefly') || slug.includes('firefly')) {
       audit = FLAGSHIP_REVIEWS['adobe-firefly'];
     } else if (slug.includes('adcreative')) {
       audit = FLAGSHIP_REVIEWS['adcreative-ai'];
@@ -1179,7 +1281,13 @@ export default function ToolDeepDive({ tool }: { tool: ToolSpecs }) {
 
   // Set accurate display name for the deep dive section
   let headingName = name;
-  if (slug.includes('adobe-firefly') || slug.includes('firefly')) {
+  if (slug.includes('beautiful')) {
+    headingName = 'Beautiful.ai (beautiful.ai)';
+  } else if (slug.includes('bardeen')) {
+    headingName = 'Bardeen (bardeen.ai)';
+  } else if (slug.includes('browse')) {
+    headingName = 'Browse AI (browse.ai)';
+  } else if (slug.includes('adobe-firefly') || slug.includes('firefly')) {
     headingName = 'Adobe Firefly (firefly.adobe.com)';
   } else if (slug.includes('adcreative')) {
     headingName = 'AdCreative.ai (adcreative.ai)';

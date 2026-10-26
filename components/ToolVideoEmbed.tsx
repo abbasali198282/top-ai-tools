@@ -11,6 +11,48 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
   const currentSlug = (slug || '').toLowerCase();
 
   const VIDEO_LIBRARY: Record<string, VideoItem[]> = {
+    'beautiful-ai': [
+      { id: 'YiWrqmembVo', title: '1. Document to AI Presentation: Beautiful.ai 3.0 Tutorial' },
+      { id: 'Q1DXOpBhepE', title: '2. How to Create an AI Presentation in Beautiful.ai (Official)' },
+      { id: 'DNdB_pUqrKQ', title: '3. Beautiful.ai Review: Fastest Way to Build Presentations?' },
+      { id: 'UddBelm1zO0', title: '4. Why Beautiful.ai Smart Slides Beat PowerPoint for Business' },
+      { id: 'J0-f1nN9TMY', title: '5. Beautiful.ai Tutorial: How to Create Presentations with AI' },
+    ],
+    'beautiful': [
+      { id: 'YiWrqmembVo', title: '1. Document to AI Presentation: Beautiful.ai 3.0 Tutorial' },
+      { id: 'Q1DXOpBhepE', title: '2. How to Create an AI Presentation in Beautiful.ai (Official)' },
+      { id: 'DNdB_pUqrKQ', title: '3. Beautiful.ai Review: Fastest Way to Build Presentations?' },
+      { id: 'UddBelm1zO0', title: '4. Why Beautiful.ai Smart Slides Beat PowerPoint for Business' },
+      { id: 'J0-f1nN9TMY', title: '5. Beautiful.ai Tutorial: How to Create Presentations with AI' },
+    ],
+    'bardeen-ai': [
+      { id: '26Gt_9kFVok', title: '1. The Ultimate Scraper Tutorial: Extract Data Without Code' },
+      { id: 'xCwLmKMIn3c', title: '2. How to Scrape Websites Without Code (Bardeen Playbooks)' },
+      { id: 'MnwQA5AtIPo', title: '3. Automate Workflows the Easy Way: Bardeen Deep Dive' },
+      { id: 'hrmkC_8dq_w', title: '4. How To Scrape Websites with AI (Beginner to Pro)' },
+      { id: 'LyrkdEqug60', title: '5. Scrape and Send Data Automatically with Bardeen' },
+    ],
+    'bardeen': [
+      { id: '26Gt_9kFVok', title: '1. The Ultimate Scraper Tutorial: Extract Data Without Code' },
+      { id: 'xCwLmKMIn3c', title: '2. How to Scrape Websites Without Code (Bardeen Playbooks)' },
+      { id: 'MnwQA5AtIPo', title: '3. Automate Workflows the Easy Way: Bardeen Deep Dive' },
+      { id: 'hrmkC_8dq_w', title: '4. How To Scrape Websites with AI (Beginner to Pro)' },
+      { id: 'LyrkdEqug60', title: '5. Scrape and Send Data Automatically with Bardeen' },
+    ],
+    'browse-ai': [
+      { id: '9OJwM67qWIc', title: "1. Browse AI 101: Complete Beginner's Guide to Web Scraping" },
+      { id: 'oQwYKB0Kxdk', title: '2. Browse AI Tutorial: Automate Web Scraping Without Code' },
+      { id: '1D-mqGAaLg0', title: '3. How to Use Browse AI: Robots, Monitoring & Extraction' },
+      { id: 'cFlcrsjsvNE', title: '4. Browse AI Official Overview & Point-and-Click Training' },
+      { id: '5L7QKvPwtGU', title: '5. How to Scrape Any Website Without Coding with Browse AI' },
+    ],
+    'browse': [
+      { id: '9OJwM67qWIc', title: "1. Browse AI 101: Complete Beginner's Guide to Web Scraping" },
+      { id: 'oQwYKB0Kxdk', title: '2. Browse AI Tutorial: Automate Web Scraping Without Code' },
+      { id: '1D-mqGAaLg0', title: '3. How to Use Browse AI: Robots, Monitoring & Extraction' },
+      { id: 'cFlcrsjsvNE', title: '4. Browse AI Official Overview & Point-and-Click Training' },
+      { id: '5L7QKvPwtGU', title: '5. How to Scrape Any Website Without Coding with Browse AI' },
+    ],
     'adobe-firefly': [
       { id: '3VYpWxokxps', title: '1. What Is Adobe Firefly? Design Fundamentals with AI' },
       { id: 'VNs1lW8t4hw', title: '2. How to Use Adobe Firefly: Commercial Safety Deep Dive' },
@@ -295,7 +337,13 @@ export default function ToolVideoEmbed({ toolName, slug }: { toolName: string; s
 
   let videos = VIDEO_LIBRARY[currentSlug];
   if (!videos) {
-    if (currentSlug.includes('adobe-firefly') || currentSlug.includes('firefly')) {
+    if (currentSlug.includes('beautiful')) {
+      videos = VIDEO_LIBRARY['beautiful-ai'];
+    } else if (currentSlug.includes('bardeen')) {
+      videos = VIDEO_LIBRARY['bardeen-ai'];
+    } else if (currentSlug.includes('browse')) {
+      videos = VIDEO_LIBRARY['browse-ai'];
+    } else if (currentSlug.includes('adobe-firefly') || currentSlug.includes('firefly')) {
       videos = VIDEO_LIBRARY['adobe-firefly'];
     } else if (currentSlug.includes('adcreative')) {
       videos = VIDEO_LIBRARY['adcreative-ai'];

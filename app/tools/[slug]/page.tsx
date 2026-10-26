@@ -33,7 +33,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('adobe-firefly') || slug === 'firefly') {
+  if (slug.includes('beautiful')) {
+    pageTitle = 'Beautiful.ai (beautiful.ai) Review, Smart Slides & Specs (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Beautiful.ai (beautiful.ai). Explore Smart Slide automatic formatting, DesignerBot presentation creation, Brand Kit controls, and presentation analytics.';
+  } else if (slug.includes('bardeen')) {
+    pageTitle = 'Bardeen (bardeen.ai) Review, Browser Automation & Scraping (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Bardeen (bardeen.ai). Explore in-browser no-code automation playbooks, point-and-click web scraping, Magic Box AI, and Google Sheets sync.';
+  } else if (slug.includes('browse')) {
+    pageTitle = 'Browse AI (browse.ai) Review, Web Scraping & Monitoring (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Browse AI (browse.ai). Explore 2-minute point-and-click robot training, scheduled website monitoring, pagination scraping, and live REST APIs.';
+  } else if (slug.includes('adobe-firefly') || slug === 'firefly') {
     pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
   } else if (slug.includes('adcreative')) {
@@ -157,6 +166,63 @@ const BRAND_METADATA: Record<string, {
   paragraphs: string[];
   features: string[];
 }> = {
+  'beautiful': {
+    domain: 'beautiful.ai',
+    url: 'https://www.beautiful.ai',
+    cleanName: 'Beautiful.ai (beautiful.ai)',
+    tagline: 'Generative presentation software with Smart Slides that design and format layouts automatically.',
+    tags: ['Smart Slides Engine', 'DesignerBot AI', 'Brand Kit Control', 'Dynamic Charts', 'Presentation Analytics'],
+    paragraphs: [
+      'Beautiful.ai (beautiful.ai) is an artificial intelligence presentation platform that eliminates manual formatting and alignment. Its Smart Slide engine applies graphic design principles in real time as you add text and images.',
+      'With DesignerBot, users generate full presentation drafts from simple text prompts or uploaded documents. The tool selects appropriate layouts, creates custom charts, and structures content without manual adjustments.',
+      'Enterprise teams enforce visual branding using centralized Brand Kit controls. All slides automatically adopt corporate color schemes, fonts, and logos, while interactive presentation analytics measure slide-by-slide viewer engagement.'
+    ],
+    features: [
+      'Smart Slides engine that dynamically recalculates margins, font sizes, and layout spacing as you type',
+      'DesignerBot AI that turns text prompts and document outlines into editable multi-slide presentations',
+      'Centralized Brand Kit control locking approved brand colors, corporate typography, and logo watermarks',
+      'Interactive data charts that render clean bar graphs, timelines, and funnels from spreadsheet data',
+      'Viewer analytics dashboard reporting completion rates and total time spent on shared presentation links'
+    ],
+  },
+  'bardeen': {
+    domain: 'bardeen.ai',
+    url: 'https://www.bardeen.ai',
+    cleanName: 'Bardeen (bardeen.ai)',
+    tagline: 'Browser-native workflow automation and web scraper running directly inside Google Chrome.',
+    tags: ['No-Code Automation', 'Browser Web Scraper', 'Magic Box AI', 'Google Sheets Sync', 'Lead Generation'],
+    paragraphs: [
+      'Bardeen (bardeen.ai) is a workflow automation platform that executes repetitive browser tasks with one-click playbooks. It runs locally inside Google Chrome, keeping credentials and sensitive session tokens secure.',
+      'The platform features a visual point-and-click web scraper that extracts tables, product catalogs, and social profiles. Data synchronizes directly to Google Sheets, Notion, Airtable, and CRM platforms without writing code.',
+      'Using Magic Box AI, users create complex multi-step automations by entering plain-English prompts. Bardeen connects with more than 100 web apps to automate meeting follow-ups, lead prospecting, and competitor research.'
+    ],
+    features: [
+      'Local in-browser automation executing tasks inside Google Chrome without sending session cookies to cloud servers',
+      'Point-and-click web scraper that handles pagination, dynamic tables, and profile extraction into Google Sheets',
+      'Magic Box AI workflow generator translating plain-English instructions into multi-step automation playbooks',
+      'Seamless direct integrations with Google Workspace, Notion, Airtable, HubSpot, and Slack',
+      'Pre-built template library containing hundreds of community playbooks for sales, recruiting, and research'
+    ],
+  },
+  'browse': {
+    domain: 'browse.ai',
+    url: 'https://www.browse.ai',
+    cleanName: 'Browse AI (browse.ai)',
+    tagline: 'Point-and-click web scraper and cloud monitoring platform turning any website into structured APIs.',
+    tags: ['No-Code Web Scraping', 'Website Monitoring', 'Cloud Extraction Robots', 'Live REST APIs', 'Pagination Handling'],
+    paragraphs: [
+      'Browse AI (browse.ai) is a cloud data extraction platform that converts any website into a live spreadsheet or REST API. Users train extraction robots in two minutes by clicking on items in their browser.',
+      'The cloud robots handle complex web technologies including multi-page pagination, infinite scrolls, location switching, and CAPTCHA solving. Extracted data updates automatically on custom schedules.',
+      'Businesses use Browse AI for competitor price tracking, real estate listing aggregation, and lead sourcing. Robots send instant webhook alerts when web content changes and sync data directly to Google Sheets and Zapier.'
+    ],
+    features: [
+      'Two-minute point-and-click robot training with zero programming or XPath configuration required',
+      'Automated pagination and infinite scroll extraction running reliably on headless cloud browser clusters',
+      'Scheduled website change monitoring alerting teams when prices, inventory, or listings change',
+      'Instant conversion of any website into a structured REST API endpoint returning clean JSON data',
+      'Direct synchronization with Google Sheets, Airtable, Zapier, and custom webhook destinations'
+    ],
+  },
   'firefly': {
     domain: 'adobe.com',
     url: 'https://firefly.adobe.com',
@@ -717,7 +783,7 @@ const BRAND_METADATA: Record<string, {
     paragraphs: [
       'Aider AI (aider.chat) is an open-source command line tool that pairs with you to write code in your local repository. It edits files directly on your disk rather than requiring you to copy code snippets manually.',
       'The engine builds a specialized tree-sitter repo map to understand classes, method signatures, and project dependencies. It automatically creates git commits with clear semantic messages after each edit, allowing you to review or revert changes effortlessly.',
-      'Developers connect Aider to Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically tests your code, fixes compiler errors, and refactors complex multi-file features directly inside your terminal.'
+      'Developers connect Aider to frontier reasoning models like Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically tests your code, fixes compiler errors, and refactors complex multi-file features directly inside your terminal.'
     ],
     features: [
       'Terminal pair programming that applies multi-file code diffs directly to your local workspace',
@@ -936,6 +1002,21 @@ const BRAND_METADATA: Record<string, {
 function resolveToolData(tool: any) {
   const slug = (tool?.slug || '').toLowerCase();
   const name = (tool?.name || '').toLowerCase();
+
+  // Beautiful.ai
+  if (slug.includes('beautiful') || name.includes('beautiful')) {
+    return BRAND_METADATA['beautiful'];
+  }
+
+  // Bardeen
+  if (slug.includes('bardeen') || name.includes('bardeen')) {
+    return BRAND_METADATA['bardeen'];
+  }
+
+  // Browse AI
+  if (slug.includes('browse') || name.includes('browse')) {
+    return BRAND_METADATA['browse'];
+  }
 
   // Adobe Firefly
   if (slug.includes('adobe-firefly') || slug.includes('firefly') || name.includes('firefly')) {
