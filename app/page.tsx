@@ -45,13 +45,20 @@ export default async function HomePage(props: HomePageProps) {
   const totalIndexed = count || 1048;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
   
-  // Safeguard: Deduplicate tools by normalized name so duplicates never render
+  // Advanced Safeguard: Deduplicate by normalized slug, base name, or website domain
   const rawToolList = tools || [];
-  const seenToolNames = new Set<string>();
+  const seenSignatures = new Set<string>();
   const toolList = rawToolList.filter((tool: any) => {
-    const normName = (tool.name || '').toLowerCase().trim();
-    if (!normName || seenToolNames.has(normName)) return false;
-    seenToolNames.add(normName);
+    // Clean up name and slug to catch variant naming conventions
+    const baseSlug = (tool.slug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const baseName = (tool.name || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 10);
+    const domainMatch = (tool.website_url || '').toLowerCase().match(/https?:\/\/(?:www\.)?([^\/]+)/);
+    const domain = domainMatch ? domainMatch[1] : '';
+
+    const signature = domain || baseSlug || baseName;
+    if (!signature || seenSignatures.has(signature)) return false;
+    
+    seenSignatures.add(signature);
     return true;
   });
 
