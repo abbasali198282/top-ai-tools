@@ -49,7 +49,6 @@ export default async function HomePage(props: HomePageProps) {
   const rawToolList = tools || [];
   const seenSignatures = new Set<string>();
   const toolList = rawToolList.filter((tool: any) => {
-    // Clean up name and slug to catch variant naming conventions
     const baseSlug = (tool.slug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
     const baseName = (tool.name || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 10);
     const domainMatch = (tool.website_url || '').toLowerCase().match(/https?:\/\/(?:www\.)?([^\/]+)/);
@@ -62,7 +61,16 @@ export default async function HomePage(props: HomePageProps) {
     return true;
   });
 
-  const selectableTools = (allTools && allTools.length > 0 ? allTools : toolList).map((t: any) => ({
+  // FINAL FRONTEND SHIELD: Force distinct rendering items by clean lower-case name
+  const seenDisplayNames = new Set<string>();
+  const uniqueRenderList = toolList.filter((tool: any) => {
+    const cleanName = (tool.name || '').toLowerCase().trim();
+    if (!cleanName || seenDisplayNames.has(cleanName)) return false;
+    seenDisplayNames.add(cleanName);
+    return true;
+  });
+
+  const selectableTools = (allTools && allTools.length > 0 ? allTools : uniqueRenderList).map((t: any) => ({
     name: t.name,
     slug: t.slug,
   }));
@@ -221,7 +229,7 @@ export default async function HomePage(props: HomePageProps) {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
-            {toolList.map((tool: any, index: number) => (
+            {uniqueRenderList.map((tool: any, index: number) => (
               <DirectoryToolCard
                 key={tool.id || index}
                 index={offset + index}
