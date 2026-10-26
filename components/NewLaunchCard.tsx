@@ -14,7 +14,7 @@ interface NewLaunchCardProps {
   websiteUrl?: string;
 }
 
-// Master brand directory for accurate screenshots, clean names, and 4-5 quality badges
+// Master brand directory for accurate screenshots, clean names, and quality badges
 const TOOL_METADATA: Record<string, { domain?: string; customImage?: string; cleanName: string; badges: string[]; summary: string }> = {
   'superhuman': {
     customImage: '/banners/superhuman.svg',
@@ -240,14 +240,16 @@ export default function NewLaunchCard({
   websiteUrl,
 }: NewLaunchCardProps) {
   const [imgError, setImgError] = useState(false);
+  const currentSlug = (slug || '').toLowerCase().trim();
 
-  // Match against tool metadata
-  const searchKey = (name + ' ' + slug).toLowerCase();
-  let matchedMeta: { domain?: string; customImage?: string; cleanName: string; badges: string[]; summary: string } | null = null;
-  for (const [key, val] of Object.entries(TOOL_METADATA)) {
-    if (searchKey.includes(key)) {
-      matchedMeta = val;
-      break;
+  // STRICT EXACT LOOKUP TO PREVENT CROSS-CONTAMINATION
+  let matchedMeta = TOOL_METADATA[currentSlug];
+  if (!matchedMeta) {
+    for (const [key, val] of Object.entries(TOOL_METADATA)) {
+      if (currentSlug === key || currentSlug.includes(key)) {
+        matchedMeta = val;
+        break;
+      }
     }
   }
 
