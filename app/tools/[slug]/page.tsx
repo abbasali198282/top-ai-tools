@@ -1007,7 +1007,7 @@ export default async function ToolDetailPage(props: any) {
             </div>
 
             {/* Video Demos Stacked in Vertical Column */}
-            <ToolVideoEmbed toolName={displayName} slug={tool.slug} />
+            <ToolVideoEmbed toolName={displayName} slug={tool.slug || ''} />
           </div>
 
           {/* MIDDLE COLUMN: Information + Editorial Deep Dive + Embed Badge */}
