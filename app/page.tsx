@@ -29,14 +29,14 @@ export default async function HomePage(props: HomePageProps) {
   const PAGE_SIZE = 24;
   const offset = (currentPage - 1) * PAGE_SIZE;
 
-  // 1. Fetch paged tools for the 6-column grid
+  // 1. Fetch paged tools for the grid
   const { data: tools, count } = await supabase
     .from('tools')
     .select('*', { count: 'exact' })
     .order('rating', { ascending: false })
     .range(offset, offset + PAGE_SIZE - 1);
 
-  // 2. Fetch full directory list so the compare dropdown has all 1,000+ AI tools
+  // 2. Fetch full directory list for compare dropdown
   const { data: allTools } = await supabase
     .from('tools')
     .select('name, slug')
@@ -44,7 +44,16 @@ export default async function HomePage(props: HomePageProps) {
 
   const totalIndexed = count || 1048;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
-  const toolList = tools || [];
+  
+  // Safeguard: Deduplicate tools by normalized name so duplicates never render
+  const rawToolList = tools || [];
+  const seenToolNames = new Set<string>();
+  const toolList = rawToolList.filter((tool: any) => {
+    const normName = (tool.name || '').toLowerCase().trim();
+    if (!normName || seenToolNames.has(normName)) return false;
+    seenToolNames.add(normName);
+    return true;
+  });
 
   const selectableTools = (allTools && allTools.length > 0 ? allTools : toolList).map((t: any) => ({
     name: t.name,
@@ -113,7 +122,7 @@ export default async function HomePage(props: HomePageProps) {
             <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
               Empirical AI Guides 2026
             </Link>
-                      </nav>
+          </nav>
 
           <div className="flex items-center gap-3">
             <Link
@@ -189,10 +198,6 @@ export default async function HomePage(props: HomePageProps) {
           <Link href="/tools?no_cc=true" className="px-3.5 py-1.5 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 hover:bg-amber-500/20 transition">
             💳 No CC Required
           </Link>
-        </section>
-
-        <section className="max-w-4xl mx-auto">
-          
         </section>
 
         <section className="space-y-6 pt-4">
@@ -297,7 +302,3 @@ export default async function HomePage(props: HomePageProps) {
     </div>
   );
 }
-
-
-
-

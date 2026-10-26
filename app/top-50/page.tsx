@@ -26,12 +26,16 @@ export default async function Top50Page() {
     .limit(100);
 
   const seenIds = new Set<string>();
+  const seenNames = new Set<string>();
   const uniqueTopTools: any[] = [];
 
   for (const tool of (ratedTools || [])) {
     const key = tool.slug || tool.id;
-    if (key && !seenIds.has(key)) {
+    const normName = (tool.name || '').toLowerCase().trim();
+    
+    if (key && !seenIds.has(key) && normName && !seenNames.has(normName)) {
       seenIds.add(key);
+      seenNames.add(normName);
       uniqueTopTools.push(tool);
     }
     if (uniqueTopTools.length >= 50) break;
@@ -55,8 +59,11 @@ export default async function Top50Page() {
     const { data: extras } = await fallbackQuery;
     for (const tool of (extras || [])) {
       const key = tool.slug || tool.id;
-      if (key && !seenIds.has(key)) {
+      const normName = (tool.name || '').toLowerCase().trim();
+      
+      if (key && !seenIds.has(key) && normName && !seenNames.has(normName)) {
         seenIds.add(key);
+        seenNames.add(normName);
         uniqueTopTools.push(tool);
       }
       if (uniqueTopTools.length >= 50) break;
@@ -80,7 +87,6 @@ export default async function Top50Page() {
           </p>
         </header>
 
-        {/* Clean, readable responsive grid consistent with Homepage */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {uniqueTopTools.map((tool: any, index: number) => (
             <Top50Card
