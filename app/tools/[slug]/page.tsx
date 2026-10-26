@@ -33,112 +33,112 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
-  if (slug.includes('beautiful')) {
+  if (slug === 'beautiful-ai' || slug === 'beautiful') {
     pageTitle = 'Beautiful.ai (beautiful.ai) Review, Smart Slides & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Beautiful.ai (beautiful.ai). Explore Smart Slide automatic formatting, DesignerBot presentation creation, Brand Kit controls, and presentation analytics.';
-  } else if (slug.includes('bardeen')) {
+  } else if (slug === 'bardeen') {
     pageTitle = 'Bardeen (bardeen.ai) Review, Browser Automation & Scraping (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bardeen (bardeen.ai). Explore in-browser no-code automation playbooks, point-and-click web scraping, Magic Box AI, and Google Sheets sync.';
-  } else if (slug.includes('browse')) {
+  } else if (slug === 'browse-ai' || slug === 'browse') {
     pageTitle = 'Browse AI (browse.ai) Review, Web Scraping & Monitoring (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Browse AI (browse.ai). Explore 2-minute point-and-click robot training, scheduled website monitoring, pagination scraping, and live REST APIs.';
-  } else if (slug.includes('adobe-firefly') || slug === 'firefly') {
+  } else if (slug === 'adobe-firefly' || slug === 'firefly') {
     pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
-  } else if (slug.includes('adcreative')) {
+  } else if (slug === 'adcreative-ai' || slug === 'adcreative') {
     pageTitle = 'AdCreative.ai (adcreative.ai) Review, Conversion Scores & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AdCreative.ai (adcreative.ai). Explore automated performance ad banner generation, predictive conversion scoring, and Meta Ads sync.';
-  } else if (slug.includes('articleforge') || slug.includes('article-forge')) {
+  } else if (slug === 'article-forge' || slug === 'articleforge') {
     pageTitle = 'Article Forge (articleforge.com) Review, Long-Form AI Content & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Article Forge (articleforge.com). Explore 1,500+ word automated research articles, WordPress auto-publishing, and SEO content tools.';
-  } else if (slug.includes('bertha')) {
+  } else if (slug === 'bertha-ai' || slug === 'bertha') {
     pageTitle = 'Bertha AI (bertha.ai) Review, WordPress AI Assistant & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bertha AI (bertha.ai). Explore native WordPress plugin copywriting, Elementor and Gutenberg integrations, and in-dashboard AI art.';
-  } else if (slug.includes('boomy')) {
+  } else if (slug === 'boomy') {
     pageTitle = 'Boomy (boomy.com) Review, AI Music Generation & Streaming (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Boomy (boomy.com). Explore instant song generation, vocal recording, direct Spotify distribution, and automated streaming royalties.';
-  } else if (slug.includes('beyondwords')) {
+  } else if (slug === 'beyondwords') {
     pageTitle = 'BeyondWords (beyondwords.io) Review, Audio Publishing & CMS (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of BeyondWords (beyondwords.io). Explore automated text-to-speech article conversion, WordPress plugins, custom voice cloning, and audio ads.';
-  } else if (slug.includes('anyword')) {
+  } else if (slug === 'anyword') {
     pageTitle = 'Anyword (anyword.com) Review, Performance Copywriting & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Anyword (anyword.com). Explore Predictive Performance Scores, demographic audience modeling, and enterprise Brand Voice enforcement.';
-  } else if (slug.includes('claude')) {
+  } else if (slug === 'claude-3-5-sonnet' || slug === 'claude') {
     pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
-  } else if (slug.includes('chatgpt') || slug.includes('gpt')) {
+  } else if (slug === 'chatgpt' || slug === 'gpt-4o') {
     pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
-  } else if (slug.includes('deepl')) {
+  } else if (slug === 'deepl' || slug === 'deepl-translator') {
     pageTitle = 'DeepL Translator (deepl.com) Review, Accuracy & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of DeepL Translator (deepl.com). Explore neural machine translation accuracy, document translation formatting, custom glossaries, and API speed.';
-  } else if (slug.includes('huggingface') || slug.includes('hugging-face')) {
+  } else if (slug === 'hugging-face' || slug === 'huggingface') {
     pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open-source models, safetensors storage, inference endpoints, and spaces demo hosting.';
-  } else if (slug.includes('v0')) {
+  } else if (slug === 'v0' || slug === 'v0-by-vercel') {
     pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Generate production React components with shadcn/ui, Tailwind CSS, live previews, and 1-click deployments.';
-  } else if (slug.includes('midjourney')) {
+  } else if (slug === 'midjourney' || slug === 'midjourney-v6') {
     pageTitle = 'Midjourney v6.1 (midjourney.com) Review, Prompts & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Midjourney v6.1 (midjourney.com). Explore photorealistic rendering, style reference flags (--sref), character consistency (--cref), and web canvas editing.';
-  } else if (slug.includes('perplexity')) {
+  } else if (slug === 'perplexity' || slug === 'perplexity-ai') {
     pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
-  } else if (slug.includes('audiopen')) {
+  } else if (slug === 'audiopen') {
     pageTitle = 'AudioPen (audiopen.ai) Review, Voice Notes & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AudioPen (audiopen.ai). Explore voice note transcription, filler word removal, custom rewrite styles, and Whisper AI integration.';
-  } else if (slug.includes('beatoven')) {
+  } else if (slug === 'beatoven' || slug === 'beatoven-ai') {
     pageTitle = 'Beatoven.ai (beatoven.ai) Review, Royalty-Free AI Music & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Beatoven.ai (beatoven.ai). Explore adaptive background music generation, mood-based chapter editing, and commercial monetization.';
-  } else if (slug.includes('audioshake')) {
+  } else if (slug === 'audioshake') {
     pageTitle = 'AudioShake (audioshake.ai) Review, AI Stem Separation & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AudioShake (audioshake.ai). Explore studio-quality stem separation, clean acapellas, Dolby Atmos mixing, and sync licensing.';
-  } else if (slug.includes('bito')) {
+  } else if (slug === 'bito' || slug === 'bito-ai') {
     pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bito AI (bito.ai). Explore automated pull request reviews, unit test generation, IDE integrations, and zero code retention security.';
-  } else if (slug.includes('sora')) {
+  } else if (slug === 'sora' || slug === 'openai-sora') {
     pageTitle = 'OpenAI Sora (sora.com) Review, Video Generation & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of OpenAI Sora (sora.com). Explore 60-second video diffusion transformer architecture, spacetime latent patches, and C2PA credentials.';
-  } else if (slug.includes('bolt')) {
+  } else if (slug === 'bolt' || slug === 'bolt-new') {
     pageTitle = 'Bolt.new by StackBlitz (bolt.new) Review, WebContainers & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bolt.new by StackBlitz (bolt.new). Explore in-browser WebContainer development, fullstack prompt execution, and Netlify deployment.';
-  } else if (slug.includes('agentgpt') || slug.includes('agent-gpt')) {
+  } else if (slug === 'agentgpt' || slug === 'agent-gpt') {
     pageTitle = 'AgentGPT (agentgpt.reworkd.ai) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AgentGPT (agentgpt.reworkd.ai). Explore browser-based AutoGPT execution, recursive goal decomposition, and BYOK model orchestration.';
-  } else if (slug.includes('whisper') || slug.includes('amazon-codewhisperer')) {
+  } else if (slug === 'whisper' || slug === 'openai-whisper') {
     pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
-  } else if (slug.includes('bing') || slug.includes('designer')) {
+  } else if (slug === 'bing' || slug === 'bing-image-creator') {
     pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
-  } else if (slug.includes('baby')) {
+  } else if (slug === 'babyagi') {
     pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of BabyAGI (babyagi.org). Explore autonomous AI agent loops, vector task planning, LangChain integrations, and recursive execution.';
-  } else if (slug.includes('codi')) {
+  } else if (slug === 'askcodi') {
     pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
-  } else if (slug.includes('suno')) {
+  } else if (slug === 'suno' || slug === 'suno-ai') {
     pageTitle = 'Suno (suno.com) Review, AI Music Generation & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Suno (suno.com). Explore generative AI music, text-to-song synthesis, vocal harmonization, stem separation, and commercial music licensing.';
-  } else if (slug.includes('windsurf') || slug.includes('codeium')) {
+  } else if (slug === 'windsurf' || slug === 'windsurf-codeium') {
     pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
-  } else if (slug.includes('cursor')) {
+  } else if (slug === 'cursor') {
     pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Cursor (cursor.com). Explore AI code editing, multi-file Composer, codebase indexing, speculative autocomplete, and VS Code migration.';
-  } else if (slug.includes('eleven')) {
+  } else if (slug === 'elevenlabs') {
     pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ElevenLabs (elevenlabs.io). Explore AI voice cloning, text-to-speech synthesis, multilingual dubbing, and real-time voice agent streaming.';
-  } else if (slug.includes('aider')) {
+  } else if (slug === 'aider' || slug === 'aider-ai') {
     pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
-  } else if (slug.includes('groq')) {
+  } else if (slug === 'groq') {
     pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
-  } else if (slug.includes('deepseek')) {
+  } else if (slug === 'deepseek' || slug === 'deepseek-r1') {
     pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
-  } else if (slug.includes('superhuman')) {
+  } else if (slug === 'superhuman') {
     pageTitle = 'Superhuman AI (superhuman.ai) Review, Features & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Superhuman AI (superhuman.ai). Discover split inbox workflows, instant reply drafting, auto labels, and speed benchmarks.';
   }
@@ -244,7 +244,7 @@ const BRAND_METADATA: Record<string, {
   },
   'adcreative': {
     domain: 'adcreative.ai',
-    url: 'https://adcreative.ai',
+    url: 'https://www.adcreative.ai',
     cleanName: 'AdCreative.ai (adcreative.ai)',
     tagline: 'AI performance creative platform generating conversion-optimized ad banners and scores in seconds.',
     tags: ['Performance Ad Creatives', 'Conversion Scoring', 'Ad Banner Generator', 'Meta & Google Ads Sync', 'E-Commerce Marketing'],
@@ -397,7 +397,7 @@ const BRAND_METADATA: Record<string, {
   },
   'deepl': {
     domain: 'deepl.com',
-    url: 'https://deepl.com',
+    url: 'https://www.deepl.com',
     cleanName: 'DeepL Translator (deepl.com)',
     tagline: 'World-leading neural machine translation with unmatched linguistic accuracy.',
     tags: ['Neural Machine Translation', 'Document Translation', 'Custom Glossaries', 'Formality Adjustment', 'DeepL API'],
@@ -454,7 +454,7 @@ const BRAND_METADATA: Record<string, {
   },
   'midjourney': {
     domain: 'midjourney.com',
-    url: 'https://midjourney.com',
+    url: 'https://www.midjourney.com',
     cleanName: 'Midjourney v6.1 (midjourney.com)',
     tagline: 'Leading generative AI art engine producing photorealistic visuals and digital media.',
     tags: ['Photorealistic Rendering', 'Style Reference', 'Web Canvas Editor', 'Character Consistency', 'Generative Art'],
@@ -473,7 +473,7 @@ const BRAND_METADATA: Record<string, {
   },
   'perplexity': {
     domain: 'perplexity.ai',
-    url: 'https://perplexity.ai',
+    url: 'https://www.perplexity.ai',
     cleanName: 'Perplexity AI (perplexity.ai)',
     tagline: 'Conversational answer engine delivering real-time answers with verified citations.',
     tags: ['Conversational Answer Engine', 'Pro Search Mode', 'Inline Citations', 'Sonar API', 'Academic Research'],
@@ -530,7 +530,7 @@ const BRAND_METADATA: Record<string, {
   },
   'audioshake': {
     domain: 'audioshake.ai',
-    url: 'https://www.audioshake.ai',
+    url: 'https://audioshake.ai',
     cleanName: 'AudioShake (audioshake.ai)',
     tagline: 'Industry-standard AI stem separation isolating vocals and instruments with broadcast purity.',
     tags: ['AI Stem Separation', 'Vocal Acapella Isolation', 'Instrumental Extraction', 'Sync Licensing', 'Dolby Atmos Stems'],
@@ -568,7 +568,7 @@ const BRAND_METADATA: Record<string, {
   },
   'sora': {
     domain: 'sora.com',
-    url: 'https://sora.com',
+    url: 'https://openai.com/sora',
     cleanName: 'OpenAI Sora (sora.com)',
     tagline: 'Breakthrough generative video diffusion model simulating the physical world in motion.',
     tags: ['Video Diffusion Transformer', 'Spacetime Latent Patches', '60-Second Video', 'Temporal Consistency', 'C2PA Content Credentials'],
@@ -739,7 +739,7 @@ const BRAND_METADATA: Record<string, {
   },
   'cursor': {
     domain: 'cursor.com',
-    url: 'https://cursor.com',
+    url: 'https://www.cursor.com',
     cleanName: 'Cursor (cursor.com)',
     tagline: 'AI-first code editor built for pair programming and multi-file software engineering.',
     tags: ['AI Code Editor', 'Multi-File Composer', 'Codebase Indexing', 'Copilot++ Autocomplete', 'VS Code Native Fork'],
@@ -815,7 +815,7 @@ const BRAND_METADATA: Record<string, {
   },
   'deepseek': {
     domain: 'deepseek.com',
-    url: 'https://deepseek.com',
+    url: 'https://www.deepseek.com',
     cleanName: 'DeepSeek V3 & R1 (deepseek.com)',
     tagline: 'Frontier open-weights reasoning model with high-efficiency Mixture-of-Experts architecture.',
     tags: ['Mixture-of-Experts (MoE)', 'Multi-Head Latent Attention', 'Deep Reasoning Tokens', 'Open Weights', 'Local Ollama Hosting'],
@@ -851,343 +851,52 @@ const BRAND_METADATA: Record<string, {
       'Sub-100ms keyboard navigation with full offline capability'
     ],
   },
-  'ideogram': {
-    domain: 'ideogram.ai',
-    url: 'https://ideogram.ai',
-    cleanName: 'Ideogram',
-    tagline: 'Typography & Graphic Design AI...',
-    tags: ['Typography AI', 'Image Generation', 'Graphic Design', 'Poster Creator', 'Photorealism'],
-    paragraphs: [
-      'Ideogram is an industry-leading generative visual platform celebrated for rendering crisp, accurate on-canvas typography and graphic design assets.',
-      'Unlike legacy diffusion models that struggle with text coherence and spelling, Ideogram produces clean lettering, merchandise mockups, posters, and stylized social graphics on command.',
-      'Equipped with Magic Prompt, fine-grained palette controls, and multi-aspect ratio rendering, it provides creators and marketing teams with dependable asset generation.'
-    ],
-    features: [
-      'Accurate on-canvas text rendering and typography styling',
-      'Magic Prompt intelligent prompt expansion system',
-      'Versatile aesthetic controls from photorealism to stylized 3D',
-      'High-resolution downloads and commercial usage rights',
-      'Community inspiration gallery and collaborative feed'
-    ],
-  },
-  'deepgram': {
-    domain: 'deepgram.com',
-    url: 'https://deepgram.com',
-    cleanName: 'DeepGram',
-    tagline: 'Lightning fast speech-to-text API...',
-    tags: ['Speech-to-Text', 'Nova-2 Model', 'Voice AI Agent', 'Real-Time Audio', 'Audio API'],
-    paragraphs: [
-      'Deepgram is a frontier voice artificial intelligence platform engineered for real-time speech recognition, audio transcription, and voice agents.',
-      'Powered by the Nova-2 model, Deepgram processes conversational audio with sub-300ms latency, delivering higher accuracy at lower compute cost.',
-      'Developers leverage Deepgram APIs to power voice assistants, live call captioning, and enterprise conversational telemetry.'
-    ],
-    features: [
-      'Nova-2 speech-to-text model with industry-leading word error rate',
-      'Sub-300ms real-time audio streaming via WebSockets',
-      'Automated punctuation, speaker diarization, and smart formatting',
-      'Comprehensive language support and domain keyword boosting',
-      'SOC2 Type II certified cloud and on-premise deployment options'
-    ],
-  },
-  'respeecher': {
-    domain: 'respeecher.com',
-    url: 'https://www.respeecher.com',
-    cleanName: 'Respeecher',
-    tagline: 'Emmy-winning voice transformation...',
-    tags: ['Voice Cloning', 'Audio Synthesis', 'Speech-to-Speech', 'Film & Gaming', 'Audio AI'],
-    paragraphs: [
-      'Respeecher is an Emmy-winning voice cloning and audio synthesis engine designed to match subtle human vocal nuances, emotional inflection, and natural acoustic timbre.',
-      'The platform enables filmmakers, game studios, and audio creators to revive historical voices or localize content into multiple languages while preserving emotional range.',
-      'Built with strict voice ethics guardrails, Respeecher provides studio-grade fidelity that gives production teams complete control over pacing, pitch, and tone.'
-    ],
-    features: [
-      'High-fidelity speech-to-speech voice transformation',
-      'Proprietary deep neural acoustic modeling with emotional inflection',
-      'Non-destructive studio audio stems and multi-track rendering',
-      'Real-time voice transformation API with sub-200ms latency',
-      'Ethical voice verification and synthetic media watermarking'
-    ],
-  },
-  'exa': {
-    domain: 'exa.ai',
-    url: 'https://exa.ai',
-    cleanName: 'Exa AI',
-    tagline: 'The search engine built for AI agents...',
-    tags: ['Neural Search', 'Web Embeddings', 'AI Agents', 'Data Extraction', 'API Gateway'],
-    paragraphs: [
-      'Exa AI is a search engine architected from the foundation up for autonomous LLM agents and data-intensive AI pipelines.',
-      'Exa uses vector embeddings to understand the semantic intent of queries, returning clean, parsed markdown directly to your agent.',
-      'Developers leverage Exa to perform targeted company research, live fact checking, and real-time knowledge retrieval without noisy web ads.'
-    ],
-    features: [
-      'Semantic embedding search trained on high-quality internet data',
-      'Direct markdown and clean text extraction ready for LLM context',
-      'Domain filtering, date ranges, and live web crawl endpoints',
-      'Sub-second API response times optimized for multi-agent loops'
-    ],
-  },
-  'cohere': {
-    domain: 'cohere.com',
-    url: 'https://cohere.com',
-    cleanName: 'Cohere',
-    tagline: 'Scalable frontier enterprise LLMs...',
-    tags: ['Enterprise LLMs', 'Command R+', 'Multilingual RAG', 'Fine-Tuning', 'Embeddings'],
-    paragraphs: [
-      'Cohere builds frontier language models and neural search infrastructure specifically tailored for enterprise production workloads.',
-      'Its flagship model, Command R+, excels at complex multi-step reasoning, Retrieval-Augmented Generation (RAG), and multi-turn tool calling.',
-      'Cohere offers flexible deployment topologies, enabling organizations to deploy models inside AWS Bedrock, Google Cloud, or private VPCs.'
-    ],
-    features: [
-      'Command R+ frontier reasoning model with 128k context length',
-      'Embed 3 multimodal and multilingual embeddings',
-      'Rerank 3 endpoint for dramatic accuracy gains in search pipelines',
-      'Strict enterprise data privacy guarantees'
-    ],
-  },
-  'synthesia': {
-    domain: 'synthesia.io',
-    url: 'https://synthesia.io',
-    cleanName: 'Synthesia',
-    tagline: 'AI video & avatar platform for business...',
-    tags: ['AI Avatars', 'Text to Video', 'Voice Cloning', 'Localization', 'Video Editing'],
-    paragraphs: [
-      'Synthesia transforms text scripts and corporate documentation into photorealistic avatar videos in over 140 languages.',
-      'Organizations eliminate cameras and studios by generating training modules, marketing explainers, and customer onboarding videos directly in the browser.',
-      'The platform includes custom studio avatar cloning, natural conversational micro-gestures, and brand collaboration workspaces.'
-    ],
-    features: [
-      '230+ hyper-realistic stock AI avatars with emotional inflection',
-      'Text-to-speech synthesis with 140+ languages and accents',
-      'Custom personal avatar creation from studio or webcam video',
-      'Collaborative script editor with automated AI translations'
-    ],
-  },
-  'tavily': {
-    domain: 'tavily.com',
-    url: 'https://tavily.com',
-    cleanName: 'Tavily Search',
-    tagline: 'Real-time search built for AI agents...',
-    tags: ['Agent Search', 'Real-Time Web', 'RAG Pipelines', 'Fact Verification', 'Developer API'],
-    paragraphs: [
-      'Tavily is a search engine built specifically for AI agents, providing clean, factual, and real-time web intelligence directly formatted for LLM context windows.',
-      'It optimizes for low-latency retrieval, verifiable source citations, and high signal-to-noise ratio.',
-      'Widely integrated across LangChain, AutoGPT, and enterprise agent workflows to keep decisions anchored in verified facts.'
-    ],
-    features: [
-      'Agent-optimized search returning structured markdown and JSON',
-      'Live factual verification and direct quote extraction',
-      'Sub-second query response speeds for interactive agents',
-      'Pre-filtered noise and cookie-wall free content scraping'
-    ],
-  },
-  'recraft': {
-    domain: 'recraft.ai',
-    url: 'https://recraft.ai',
-    cleanName: 'Recraft',
-    tagline: 'Vector design & 3D brand assets...',
-    tags: ['Vector Graphics', 'Icon Sets', '3D Illustrations', 'Brand Design', 'Brand Consistency'],
-    paragraphs: [
-      'Recraft is an AI design platform that generates fully editable vector art, brand illustrations, 3D icons, and complete graphics packages.',
-      'It allows teams to define specific color palettes and visual styles, ensuring every asset matches their design system.',
-      'Assets export in clean SVG vectors or high-res raster formats for production web, mobile, and print pipelines.'
-    ],
-    features: [
-      'Clean editable SVG vector export with customizable anchor paths',
-      'Cohesive icon set and brand illustration generation',
-      'Custom brand color palette locking and style presets',
-      'Figma and Adobe design workflow integration'
-    ],
-  },
 };
 
 function resolveToolData(tool: any) {
-  const slug = (tool?.slug || '').toLowerCase();
-  const name = (tool?.name || '').toLowerCase();
+  const slug = (tool?.slug || '').toLowerCase().trim();
+  const name = (tool?.name || '').toLowerCase().trim();
 
-  // Beautiful.ai
-  if (slug.includes('beautiful') || name.includes('beautiful')) {
-    return BRAND_METADATA['beautiful'];
-  }
+  // STRICT EXACT SLUG MATCHING TO PREVENT CROSS-CONTAMINATION
+  if (slug === 'beautiful-ai' || slug === 'beautiful') return BRAND_METADATA['beautiful'];
+  if (slug === 'bardeen') return BRAND_METADATA['bardeen'];
+  if (slug === 'browse-ai' || slug === 'browse') return BRAND_METADATA['browse'];
+  if (slug === 'adobe-firefly' || slug === 'firefly') return BRAND_METADATA['firefly'];
+  if (slug === 'adcreative-ai' || slug === 'adcreative') return BRAND_METADATA['adcreative'];
+  if (slug === 'article-forge' || slug === 'articleforge') return BRAND_METADATA['articleforge'];
+  if (slug === 'bertha-ai' || slug === 'bertha') return BRAND_METADATA['bertha'];
+  if (slug === 'boomy') return BRAND_METADATA['boomy'];
+  if (slug === 'beyondwords') return BRAND_METADATA['beyondwords'];
+  if (slug === 'anyword') return BRAND_METADATA['anyword'];
+  if (slug === 'claude-3-5-sonnet' || slug === 'claude') return BRAND_METADATA['claude'];
+  if (slug === 'chatgpt' || slug === 'gpt-4o' || slug === 'gpt') return BRAND_METADATA['chatgpt'];
+  if (slug === 'deepl' || slug === 'deepl-translator') return BRAND_METADATA['deepl'];
+  if (slug === 'hugging-face' || slug === 'huggingface') return BRAND_METADATA['huggingface'];
+  if (slug === 'v0' || slug === 'v0-by-vercel') return BRAND_METADATA['v0'];
+  if (slug === 'midjourney' || slug === 'midjourney-v6') return BRAND_METADATA['midjourney'];
+  if (slug === 'perplexity' || slug === 'perplexity-ai') return BRAND_METADATA['perplexity'];
+  if (slug === 'audiopen') return BRAND_METADATA['audiopen'];
+  if (slug === 'beatoven' || slug === 'beatoven-ai') return BRAND_METADATA['beatoven'];
+  if (slug === 'audioshake') return BRAND_METADATA['audioshake'];
+  if (slug === 'bito' || slug === 'bito-ai') return BRAND_METADATA['bito'];
+  if (slug === 'sora' || slug === 'openai-sora') return BRAND_METADATA['sora'];
+  if (slug === 'bolt' || slug === 'bolt-new') return BRAND_METADATA['bolt'];
+  if (slug === 'whisper' || slug === 'openai-whisper') return BRAND_METADATA['whisper'];
+  if (slug === 'agentgpt' || slug === 'agent-gpt') return BRAND_METADATA['agentgpt'];
+  if (slug === 'superhuman') return BRAND_METADATA['superhuman'];
+  if (slug === 'bing' || slug === 'bing-image-creator') return BRAND_METADATA['bing'];
+  if (slug === 'babyagi') return BRAND_METADATA['babyagi'];
+  if (slug === 'askcodi') return BRAND_METADATA['askcodi'];
+  if (slug === 'suno' || slug === 'suno-ai') return BRAND_METADATA['suno'];
+  if (slug === 'windsurf' || slug === 'windsurf-codeium') return BRAND_METADATA['windsurf'];
+  if (slug === 'cursor') return BRAND_METADATA['cursor'];
+  if (slug === 'elevenlabs') return BRAND_METADATA['elevenlabs'];
+  if (slug === 'aider' || slug === 'aider-ai') return BRAND_METADATA['aider'];
+  if (slug === 'groq') return BRAND_METADATA['groq'];
+  if (slug === 'deepseek' || slug === 'deepseek-r1') return BRAND_METADATA['deepseek'];
 
-  // Bardeen
-  if (slug.includes('bardeen') || name.includes('bardeen')) {
-    return BRAND_METADATA['bardeen'];
-  }
-
-  // Browse AI
-  if (slug.includes('browse') || name.includes('browse')) {
-    return BRAND_METADATA['browse'];
-  }
-
-  // Adobe Firefly
-  if (slug.includes('adobe-firefly') || slug.includes('firefly') || name.includes('firefly')) {
-    return BRAND_METADATA['firefly'];
-  }
-
-  // AdCreative.ai
-  if (slug.includes('adcreative') || name.includes('adcreative')) {
-    return BRAND_METADATA['adcreative'];
-  }
-
-  // Article Forge
-  if (slug.includes('articleforge') || slug.includes('article-forge') || name.includes('article forge')) {
-    return BRAND_METADATA['articleforge'];
-  }
-
-  // Bertha AI
-  if (slug.includes('bertha') || name.includes('bertha')) {
-    return BRAND_METADATA['bertha'];
-  }
-
-  // Boomy
-  if (slug.includes('boomy') || name.includes('boomy')) {
-    return BRAND_METADATA['boomy'];
-  }
-
-  // BeyondWords
-  if (slug.includes('beyondwords') || name.includes('beyondwords')) {
-    return BRAND_METADATA['beyondwords'];
-  }
-
-  // Anyword
-  if (slug.includes('anyword') || name.includes('anyword')) {
-    return BRAND_METADATA['anyword'];
-  }
-
-  // Claude 3.5 Sonnet
-  if (slug.includes('claude') || name.includes('claude')) {
-    return BRAND_METADATA['claude'];
-  }
-
-  // ChatGPT
-  if (slug.includes('chatgpt') || slug.includes('gpt') || name.includes('chatgpt') || name.includes('gpt')) {
-    return BRAND_METADATA['chatgpt'];
-  }
-
-  // DeepL
-  if (slug.includes('deepl') || name.includes('deepl')) {
-    return BRAND_METADATA['deepl'];
-  }
-
-  // Hugging Face Hub
-  if (slug.includes('huggingface') || slug.includes('hugging-face') || name.includes('hugging face')) {
-    return BRAND_METADATA['huggingface'];
-  }
-
-  // v0 by Vercel
-  if (slug.includes('v0') || name.includes('v0')) {
-    return BRAND_METADATA['v0'];
-  }
-
-  // Midjourney
-  if (slug.includes('midjourney') || name.includes('midjourney')) {
-    return BRAND_METADATA['midjourney'];
-  }
-
-  // Perplexity AI
-  if (slug.includes('perplexity') || name.includes('perplexity')) {
-    return BRAND_METADATA['perplexity'];
-  }
-
-  // AudioPen
-  if (slug.includes('audiopen') || name.includes('audiopen')) {
-    return BRAND_METADATA['audiopen'];
-  }
-
-  // Beatoven.ai
-  if (slug.includes('beatoven') || name.includes('beatoven')) {
-    return BRAND_METADATA['beatoven'];
-  }
-
-  // AudioShake
-  if (slug.includes('audioshake') || name.includes('audioshake')) {
-    return BRAND_METADATA['audioshake'];
-  }
-
-  // Bito AI
-  if (slug.includes('bito') || name.includes('bito')) {
-    return BRAND_METADATA['bito'];
-  }
-
-  // Sora
-  if (slug.includes('sora') || name.includes('sora')) {
-    return BRAND_METADATA['sora'];
-  }
-
-  // Bolt.new
-  if (slug.includes('bolt') || name.includes('bolt')) {
-    return BRAND_METADATA['bolt'];
-  }
-
-  // OpenAI Whisper & Amazon CodeWhisperer URL mapping
-  if (slug.includes('whisper') || slug.includes('amazon-codewhisperer') || name.includes('whisper')) {
-    return BRAND_METADATA['whisper'];
-  }
-
-  // AgentGPT
-  if (slug.includes('agentgpt') || slug.includes('agent-gpt') || name.includes('agentgpt')) {
-    return BRAND_METADATA['agentgpt'];
-  }
-
-  // Superhuman
-  if (slug.includes('superhuman') || name.includes('superhuman')) {
-    return BRAND_METADATA['superhuman'];
-  }
-
-  // Bing Image Creator
-  if (slug.includes('bing') || slug.includes('designer') || name.includes('bing')) {
-    return BRAND_METADATA['bing'];
-  }
-
-  // BabyAGI
-  if (slug.includes('baby') || name.includes('baby')) {
-    return BRAND_METADATA['babyagi'];
-  }
-
-  // AskCodi
-  if (slug.includes('codi') || name.includes('codi')) {
-    return BRAND_METADATA['askcodi'];
-  }
-
-  // Suno
-  if (slug.includes('suno') || name.includes('suno')) {
-    return BRAND_METADATA['suno'];
-  }
-
-  // Windsurf
-  if (slug.includes('windsurf') || slug.includes('codeium') || name.includes('windsurf')) {
-    return BRAND_METADATA['windsurf'];
-  }
-
-  // Cursor
-  if (slug.includes('cursor') || name.includes('cursor')) {
-    return BRAND_METADATA['cursor'];
-  }
-
-  // ElevenLabs
-  if (slug.includes('eleven') || name.includes('eleven')) {
-    return BRAND_METADATA['elevenlabs'];
-  }
-
-  // Aider
-  if (slug.includes('aider') || name.includes('aider')) {
-    return BRAND_METADATA['aider'];
-  }
-
-  // Groq
-  if (slug.includes('groq') || name.includes('groq')) {
-    return BRAND_METADATA['groq'];
-  }
-
-  // DeepSeek
-  if (slug.includes('deepseek') || name.includes('deepseek')) {
-    return BRAND_METADATA['deepseek'];
-  }
-
-  for (const [brand, meta] of Object.entries(BRAND_METADATA)) {
-    if (slug.includes(brand) || name.includes(brand)) {
-      return meta;
-    }
+  if (BRAND_METADATA[slug]) {
+    return BRAND_METADATA[slug];
   }
 
   const categoryTag = tool?.category || 'AI Innovation';
