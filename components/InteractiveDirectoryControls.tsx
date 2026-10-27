@@ -39,26 +39,46 @@ export default function InteractiveDirectoryControls({
   const [modalSearch, setModalSearch] = useState('');
   const [limitWarning, setLimitWarning] = useState(false);
 
+  // ULTIMATE COMPONENT SHIELD: Deduplicate incoming tools array completely
+  const uniqueTools = useMemo(() => {
+    const seenSlugs = new Set<string>();
+    const seenNames = new Set<string>();
+    const list: ToolItem[] = [];
+
+    for (const tool of (tools || [])) {
+      const rawSlug = (tool.slug || '').toLowerCase().trim();
+      const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
+      const cleanName = (tool.name || '').toLowerCase().trim();
+
+      if (cleanSlug && !seenSlugs.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
+        seenSlugs.add(cleanSlug);
+        seenNames.add(cleanName);
+        list.push(tool);
+      }
+    }
+    return list;
+  }, [tools]);
+
   // Staged tool slugs for comparison (2 to 4 tools) - strictly empty on initial load
   const [stagedSlugs, setStagedSlugs] = useState<string[]>([]);
 
-  // Lookup full tool details for the matrix
+  // Lookup full tool details for the matrix using deduplicated list
   const selectedTools = useMemo(() => {
     return stagedSlugs
-      .map((slug) => tools.find((t) => t.slug === slug))
+      .map((slug) => uniqueTools.find((t) => t.slug === slug))
       .filter((t): t is ToolItem => Boolean(t));
-  }, [stagedSlugs, tools]);
+  }, [stagedSlugs, uniqueTools]);
 
-  // Search filter inside the selection modal
+  // Search filter inside the selection modal using deduplicated list
   const filteredModalTools = useMemo(() => {
-    if (!modalSearch.trim()) return tools;
+    if (!modalSearch.trim()) return uniqueTools;
     const query = modalSearch.toLowerCase();
-    return tools.filter(
+    return uniqueTools.filter(
       (t) =>
         t.name.toLowerCase().includes(query) ||
         t.category.toLowerCase().includes(query)
     );
-  }, [tools, modalSearch]);
+  }, [uniqueTools, modalSearch]);
 
   function toggleStage(slug: string) {
     if (stagedSlugs.includes(slug)) {
@@ -241,7 +261,7 @@ export default function InteractiveDirectoryControls({
         </div>
       )}
 
-      {/* 3. Bottom Comparison Bar - WHITE BACKGROUND WITH PURPLE LAUNCH BUTTON */}
+      {/* 3. Bottom Comparison Bar */}
       <div className="fixed bottom-4 left-1/2 -translate-x-1/2 w-[95%] max-w-4xl bg-white border border-slate-200 p-3.5 rounded-2xl shadow-2xl flex flex-wrap items-center justify-between gap-3 z-40">
         <div className="flex items-center gap-3">
           <div className="w-8 h-8 rounded-xl bg-slate-100 border border-slate-200 flex items-center justify-center text-slate-700 font-bold">
@@ -278,7 +298,7 @@ export default function InteractiveDirectoryControls({
         </div>
       </div>
 
-      {/* 4. Selection Modal (Pick 2 to 4 Tools) */}
+      {/* 4. Selection Modal */}
       {selectorModalOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm p-4 animate-fadeIn">
           <div className="bg-[#0c101b] border border-slate-800 rounded-2xl max-w-2xl w-full p-6 max-h-[85vh] flex flex-col justify-between shadow-2xl">
