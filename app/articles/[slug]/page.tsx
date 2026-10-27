@@ -9,7 +9,8 @@ interface PageProps {
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const resolvedParams = await params;
-  const article = MASTER_ARTICLES_DATABASE.find(a => a.slug === resolvedParams.slug) || MASTER_ARTICLES_DATABASE[0];
+  const article = MASTER_ARTICLES_DATABASE.find((a) => a.slug === resolvedParams.slug) || MASTER_ARTICLES_DATABASE[0];
+  
   return {
     title: `${article.title} | Top AI Tools 2026`,
     description: article.summary,
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 export default async function ArticleDetailPage({ params }: PageProps) {
   const resolvedParams = await params;
-  const article = MASTER_ARTICLES_DATABASE.find(a => a.slug === resolvedParams.slug) || MASTER_ARTICLES_DATABASE[0];
+  const article = MASTER_ARTICLES_DATABASE.find((a) => a.slug === resolvedParams.slug) || MASTER_ARTICLES_DATABASE[0];
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
@@ -49,7 +50,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           </p>
         </div>
 
-        {/* Bulletproof Featured Image Container */}
+        {/* Guaranteed Featured Image Container */}
         <div className="relative w-full aspect-video rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl">
           <img 
             src={article.image} 
@@ -61,14 +62,14 @@ export default async function ArticleDetailPage({ params }: PageProps) {
         {/* SEO Context Badges */}
         <div className="flex flex-wrap items-center gap-2 pt-2">
           <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mr-2">SEO Context:</span>
-          {article.seoKeywords.map((kw, idx) => (
+          {article.seoKeywords?.map((kw, idx) => (
             <span key={idx} className="px-2.5 py-1 rounded-lg bg-slate-900 border border-slate-800 text-cyan-400 text-xs font-semibold">
               {kw}
             </span>
           ))}
         </div>
 
-        {/* 1,200+ Word Deep Story Content Body */}
+        {/* Full 1,200+ Word Content Body */}
         <div className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-10 space-y-8 text-slate-300 text-sm sm:text-base leading-relaxed shadow-2xl">
           {article.content.map((paragraph, idx) => (
             <div key={idx} className="space-y-3">
