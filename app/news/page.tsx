@@ -5,9 +5,6 @@ import NavbarHeader from '@/components/NavbarHeader';
 export const metadata: Metadata = {
   title: 'Breaking AI News & Technology Archives 2026 | Top AI Tools',
   description: 'Real-time artificial intelligence breakthroughs, model releases, and architectural industry updates.',
-  alternates: {
-    canonical: 'https://www.topai-tools.org/news',
-  },
 };
 
 const NEWS_STORIES = [
@@ -18,7 +15,6 @@ const NEWS_STORIES = [
     category: 'LLMs',
     date: 'Oct 27, 2026',
     summary: 'The latest flagship model introduces autonomous multi-step agent reasoning and zero-latency audio streaming.',
-    content: 'OpenAI has officially rolled out its next-generation architecture featuring advanced self-correction loops and direct hardware acceleration support. Industry benchmarks confirm unprecedented accuracy on complex coding and multi-step reasoning evaluations.',
     image: 'https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80'
   },
   {
@@ -28,7 +24,6 @@ const NEWS_STORIES = [
     category: 'Coding Agents',
     date: 'Oct 26, 2026',
     summary: 'New enterprise coding features allow real-time repository syncing and automatic unit test generation.',
-    content: 'Developers can now deploy Claude 3.5 directly inside complex monorepos with zero context loss and automated dependency mapping, reducing bug fix cycles by over 40%.',
     image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80'
   },
   {
@@ -38,28 +33,7 @@ const NEWS_STORIES = [
     category: 'Open Source',
     date: 'Oct 25, 2026',
     summary: 'Cost-effective open-weights model matches top proprietary competitors at 1/10th the inference cost.',
-    content: 'The open-architecture reasoning model utilizes Mixture-of-Experts routing to achieve unprecedented throughput on consumer GPUs, empowering sovereign local AI deployments.',
     image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=800&q=80'
-  },
-  {
-    id: 4,
-    title: 'Midjourney v6.1 Introduces Photorealistic Character & Style Referencing',
-    slug: 'midjourney-v6-1-character-referencing',
-    category: 'Image Generation',
-    date: 'Oct 24, 2026',
-    summary: 'New parameter flags allow precise visual continuity across multi-scene commercial art projects.',
-    content: 'Creative professionals can now lock character features and aesthetic lighting across sequential generations using advanced reference flags.',
-    image: 'https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&w=800&q=80'
-  },
-  {
-    id: 5,
-    title: 'Groq LPU Hardware Architecture Achieves 750 Tokens Per Second Inference',
-    slug: 'groq-lpu-inference-speed-750-tps',
-    category: 'Hardware & Infrastructure',
-    date: 'Oct 23, 2026',
-    summary: 'On-die SRAM architecture eliminates memory bottlenecking for real-time voice and agent applications.',
-    content: 'Groq continues to redefine real-time responsiveness, enabling sub-100ms conversational AI voice assistants without latency jitter.',
-    image: 'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80'
   }
 ];
 
@@ -109,9 +83,9 @@ export default function StandaloneNewsPage() {
               </div>
 
               <div className="p-6 pt-0">
-                <div className="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400">
+                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-cyan-400">
                   Read Complete Analysis →
-                </div>
+                </span>
               </div>
             </article>
           ))}
