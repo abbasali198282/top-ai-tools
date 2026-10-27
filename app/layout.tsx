@@ -65,7 +65,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body className="min-h-full flex flex-col bg-[#07090e] text-slate-100">
-        <div className="flex-1">{children}</div>
+        <div className="flex-1 w-full">{children}</div>
 
         <footer className="border-t border-slate-800 bg-[#05070a] text-slate-400 py-12 px-4 sm:px-6">
           <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-sm">
