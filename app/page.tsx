@@ -45,28 +45,25 @@ export default async function HomePage(props: HomePageProps) {
   const totalIndexed = count || 1048;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
   
-  // Advanced Safeguard: Deduplicate by normalized slug, base name, or website domain
+  // STRICT HOMEPAGE DEDUPLICATION SHIELD (by ID, Slug, and Normalized Name)
   const rawToolList = tools || [];
-  const seenSignatures = new Set<string>();
-  const toolList = rawToolList.filter((tool: any) => {
-    const baseSlug = (tool.slug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
-    const baseName = (tool.name || '').toLowerCase().replace(/[^a-z0-9]/g, '').slice(0, 10);
-    const domainMatch = (tool.website_url || '').toLowerCase().match(/https?:\/\/(?:www\.)?([^\/]+)/);
-    const domain = domainMatch ? domainMatch[1] : '';
-
-    const signature = domain || baseSlug || baseName;
-    if (!signature || seenSignatures.has(signature)) return false;
-    
-    seenSignatures.add(signature);
-    return true;
-  });
-
-  // FINAL FRONTEND SHIELD: Force distinct rendering items by clean lower-case name
-  const seenDisplayNames = new Set<string>();
-  const uniqueRenderList = toolList.filter((tool: any) => {
+  const seenIds = new Set<string>();
+  const seenSlugs = new Set<string>();
+  const seenNames = new Set<string>();
+  
+  const uniqueRenderList = rawToolList.filter((tool: any) => {
+    const id = tool.id;
+    const cleanSlug = (tool.slug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
     const cleanName = (tool.name || '').toLowerCase().trim();
-    if (!cleanName || seenDisplayNames.has(cleanName)) return false;
-    seenDisplayNames.add(cleanName);
+
+    if (!cleanSlug || !cleanName) return false;
+    if (id && seenIds.has(id)) return false;
+    if (seenSlugs.has(cleanSlug)) return false;
+    if (seenNames.has(cleanName)) return false;
+
+    if (id) seenIds.add(id);
+    seenSlugs.add(cleanSlug);
+    seenNames.add(cleanName);
     return true;
   });
 
