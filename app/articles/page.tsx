@@ -34,18 +34,18 @@ export default function ArticlesIndexPage() {
             <Link 
               key={article.slug} 
               href={`/articles/${article.slug}`}
-              className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group cursor-pointer"
+              className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group cursor-pointer block"
             >
-              <div>
-                {/* Guaranteed Clean Image Container with strict isolation */}
-                <div className="relative w-full aspect-video overflow-hidden bg-slate-900 border-b border-slate-800">
+              <div className="w-full">
+                {/* Fully Isolated Image Box with Strict Wrapper Boundaries */}
+                <div className="relative w-full aspect-video bg-slate-900 overflow-hidden border-b border-slate-800">
                   <img 
                     src={article.image} 
                     alt={article.title} 
-                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block" 
+                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" 
                   />
-                  <div className="absolute top-3 left-3 z-10">
-                    <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-lg uppercase tracking-wider">
+                  <div className="absolute top-3 left-3 z-20">
+                    <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-xl uppercase tracking-wider">
                       {article.category}
                     </span>
                   </div>
