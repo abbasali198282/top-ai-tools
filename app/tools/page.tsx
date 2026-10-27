@@ -43,7 +43,23 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
 
   const totalIndexed = count || 1032;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
-  const toolList = tools || [];
+
+  // ULTIMATE FRONTEND DEDUPLICATION SHIELD FOR DIRECTORY LISTING
+  const seenSlugs = new Set<string>();
+  const seenNames = new Set<string>();
+  const uniqueToolList: any[] = [];
+
+  for (const tool of (tools || [])) {
+    const rawSlug = (tool.slug || '').toLowerCase().trim();
+    const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
+    const cleanName = (tool.name || '').toLowerCase().trim();
+
+    if (cleanSlug && !seenSlugs.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
+      seenSlugs.add(cleanSlug);
+      seenNames.add(cleanName);
+      uniqueToolList.push(tool);
+    }
+  }
 
   const visiblePages: number[] = [];
   const startPage = Math.max(1, currentPage - 2);
@@ -66,7 +82,7 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
               AI Tools Directory
             </h1>
             <p className="text-sm text-slate-400 mt-2">
-              Showing {toolList.length} tools on page {currentPage} of {totalPages} (24 per page)
+              Showing {uniqueToolList.length} tools on page {currentPage} of {totalPages} (24 per page)
             </p>
           </div>
 
@@ -78,7 +94,7 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
 
         {/* Clean, readable 4-column responsive grid matching Homepage */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {toolList.map((tool: any, index: number) => (
+          {uniqueToolList.map((tool: any, index: number) => (
             <DirectoryToolCard
               key={tool.id || index}
               index={offset + index}

@@ -25,17 +25,19 @@ export default async function Top50Page() {
     .order('rating', { ascending: false, nullsFirst: false })
     .limit(100);
 
+  // ULTIMATE FRONTEND DEDUPLICATION SHIELD FOR LEADERBOARD
   const seenIds = new Set<string>();
   const seenNames = new Set<string>();
   const uniqueTopTools: any[] = [];
 
   for (const tool of (ratedTools || [])) {
-    const key = tool.slug || tool.id;
-    const normName = (tool.name || '').toLowerCase().trim();
+    const rawSlug = (tool.slug || '').toLowerCase().trim();
+    const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
+    const cleanName = (tool.name || '').toLowerCase().trim();
     
-    if (key && !seenIds.has(key) && normName && !seenNames.has(normName)) {
-      seenIds.add(key);
-      seenNames.add(normName);
+    if (cleanSlug && !seenIds.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
+      seenIds.add(cleanSlug);
+      seenNames.add(cleanName);
       uniqueTopTools.push(tool);
     }
     if (uniqueTopTools.length >= 50) break;
@@ -58,12 +60,13 @@ export default async function Top50Page() {
 
     const { data: extras } = await fallbackQuery;
     for (const tool of (extras || [])) {
-      const key = tool.slug || tool.id;
-      const normName = (tool.name || '').toLowerCase().trim();
+      const rawSlug = (tool.slug || '').toLowerCase().trim();
+      const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
+      const cleanName = (tool.name || '').toLowerCase().trim();
       
-      if (key && !seenIds.has(key) && normName && !seenNames.has(normName)) {
-        seenIds.add(key);
-        seenNames.add(normName);
+      if (cleanSlug && !seenIds.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
+        seenIds.add(cleanSlug);
+        seenNames.add(cleanName);
         uniqueTopTools.push(tool);
       }
       if (uniqueTopTools.length >= 50) break;
