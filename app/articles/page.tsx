@@ -16,7 +16,7 @@ export const MASTER_ARTICLES = [
     title: 'GPT-5 vs Claude 3.5 Sonnet: Empirical Latency & Reasoning Benchmarks',
     category: 'Benchmarks',
     date: 'Oct 28, 2026',
-    readTime: '6 min read',
+    readTime: '12 min read',
     summary: 'Comparative analysis examining token generation speed, memory overhead, and complex code synthesis accuracy.',
     image: 'https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=800&q=80'
   },
@@ -25,7 +25,7 @@ export const MASTER_ARTICLES = [
     title: 'Deconstructing Mixture-of-Experts (MoE) Routing in Open-Weight Models',
     category: 'Architecture',
     date: 'Oct 27, 2026',
-    readTime: '9 min read',
+    readTime: '14 min read',
     summary: 'Exploring how sparse active parameter selection reduces enterprise compute overhead without sacrificing reasoning depth.',
     image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=80'
   },
@@ -34,7 +34,7 @@ export const MASTER_ARTICLES = [
     title: 'Autonomous Browser Agents: Security Implications & DOM Manipulation',
     category: 'Security',
     date: 'Oct 26, 2026',
-    readTime: '7 min read',
+    readTime: '11 min read',
     summary: 'Evaluating client-side execution sandboxes, authentication cookie isolation, and prompt injection defense vectors.',
     image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80'
   },
@@ -43,7 +43,7 @@ export const MASTER_ARTICLES = [
     title: 'Optimizing Vector Database Retrieval for Enterprise RAG Pipelines',
     category: 'Infrastructure',
     date: 'Oct 25, 2026',
-    readTime: '8 min read',
+    readTime: '13 min read',
     summary: 'Benchmarking hybrid search algorithms, metadata filtering speeds, and semantic chunking strategies.',
     image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=800&q=80'
   },
@@ -52,7 +52,7 @@ export const MASTER_ARTICLES = [
     title: 'The Rise of Local AI: Running Quantized Models on Consumer Workstations',
     category: 'Hardware',
     date: 'Oct 24, 2026',
-    readTime: '5 min read',
+    readTime: '10 min read',
     summary: 'An architectural review of 4-bit quantization, VRAM memory mapping, and offline productivity applications.',
     image: 'https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=800&q=80'
   },
@@ -61,7 +61,7 @@ export const MASTER_ARTICLES = [
     title: 'Multimodal Generative UI: Transforming Text Prompts into Production Code',
     category: 'Development',
     date: 'Oct 23, 2026',
-    readTime: '7 min read',
+    readTime: '11 min read',
     summary: 'Teardown of browser WebContainers and automated compilers generating accessible React components.',
     image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=800&q=80'
   },
@@ -70,7 +70,7 @@ export const MASTER_ARTICLES = [
     title: 'Enterprise LLM Fine-Tuning Strategies: LoRA vs QLoRA Parameter Efficiency',
     category: 'Benchmarks',
     date: 'Oct 22, 2026',
-    readTime: '8 min read',
+    readTime: '12 min read',
     summary: 'Analyzing rank adaptation matrices, gradient checkpointing, and domain adaptation speed across cluster setups.',
     image: 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=800&q=80'
   },
@@ -79,7 +79,7 @@ export const MASTER_ARTICLES = [
     title: 'Real-Time Voice Synthesis: WebSocket Latency in Conversational Agents',
     category: 'Architecture',
     date: 'Oct 21, 2026',
-    readTime: '6 min read',
+    readTime: '10 min read',
     summary: 'Measuring audio streaming packet loss, buffer jitter, and neural vocoder turnaround times under 150ms.',
     image: 'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=800&q=80'
   },
@@ -88,7 +88,7 @@ export const MASTER_ARTICLES = [
     title: 'Autonomous Git Code Review Agents in Enterprise CI/CD Pipelines',
     category: 'Development',
     date: 'Oct 20, 2026',
-    readTime: '7 min read',
+    readTime: '11 min read',
     summary: 'Teardown of automated pull request linters, AST parsing security checks, and unit test generation loops.',
     image: 'https://images.unsplash.com/photo-1618401471353-b98aedd04e11?auto=format&fit=crop&w=800&q=80'
   }
