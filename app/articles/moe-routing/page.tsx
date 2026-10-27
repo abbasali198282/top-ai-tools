@@ -36,7 +36,7 @@ export default function ArticlePage() {
           <div className="pt-6 border-t border-slate-800 space-y-3">
             <h3 className="text-sm font-extrabold text-white">▶ Visual Walkthrough &amp; Demonstration</h3>
             <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-900">
-              <iframe src="https://www.youtube-nocookie.com/embed/WO2Mj_DjEd0" title="MoE Demo" className="w-full h-full border-0" allowFullScreen />
+              <iframe src="https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ" title="MoE Demo" className="w-full h-full border-0" allowFullScreen />
             </div>
           </div>
         </div>
