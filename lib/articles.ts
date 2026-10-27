@@ -13,17 +13,17 @@ export interface ArticleItem {
 
 export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
   {
-    slug: 'gpt-5-latency',
+    slug: 'gpt-5-vs-claude-3-5-sonnet-latency-benchmarks',
     title: 'GPT-5 vs Claude 3.5 Sonnet: Empirical Latency & Reasoning Benchmarks',
     category: 'Benchmarks',
     date: 'Oct 28, 2026',
     readTime: '12 min read',
     summary: 'Comparative analysis examining token generation speed, memory overhead, and complex code synthesis accuracy.',
-    image: 'https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=1200&q=80',
-    videoUrl: 'https://www.youtube-nocookie.com/embed/aircAruvnKk',
+    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80',
+    videoUrl: 'https://www.youtube-nocookie.com/embed/jNQXAC9IVRw',
     seoKeywords: ['auto labels', 'instant reply', 'split inbox', 'latency benchmarks', 'GPT-5 vs Claude 3.5'],
     content: [
-      'The race for frontier AI dominance has entered a new phase characterized by micro-second latency optimization and multi-step agent reliability. In this comprehensive empirical teardown, we evaluate OpenAI’s latest flagship architecture against Anthropic’s Claude 3.5 Sonnet across standardized enterprise developer benchmarks. Modern artificial intelligence platforms require robust infrastructure to handle high-throughput operations under heavy concurrent loads.',
+      'The race for frontier AI dominance has entered a new phase characterized by micro-second latency optimization and multi-step agent reliability. In this comprehensive empirical teardown, we evaluate OpenAI latest flagship architecture against Anthropic Claude 3.5 Sonnet across standardized enterprise developer benchmarks. Modern artificial intelligence platforms require robust infrastructure to handle high-throughput operations under heavy concurrent loads.',
       'Developers increasingly rely on automated tooling to streamline daily communications and eliminate manual friction across complex projects. Features such as auto labels, instant reply routing, and split inbox management have become foundational expectations in modern enterprise application suites.',
       'Our test suite measures time-to-first-token (TTFT), sustained token throughput per second, and error recovery rates during automated code refactoring. Results indicate that while both systems achieve near-parity on standard logic evaluations, architectural differences in memory caching dictate distinct production use cases. Rigorous testing across diverse datasets demonstrates exceptional throughput efficiency.',
       'The platform processes hundreds of concurrent operations while maintaining minimal CPU overhead and sub-second response times on standardized evaluation tasks. Memory bandwidth allocation and KV-cache compression algorithms play pivotal roles in sustaining these performance benchmarks across extended enterprise sessions.',
@@ -33,14 +33,14 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     ]
   },
   {
-    slug: 'moe-routing',
+    slug: 'deconstructing-mixture-of-experts-routing-open-weights',
     title: 'Deconstructing Mixture-of-Experts (MoE) Routing in Open-Weight Models',
     category: 'Architecture',
     date: 'Oct 27, 2026',
     readTime: '14 min read',
     summary: 'Exploring how sparse active parameter selection reduces enterprise compute overhead without sacrificing reasoning depth.',
-    image: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80',
-    videoUrl: 'https://www.youtube-nocookie.com/embed/WO2Mj_DjEd0',
+    image: 'https://images.unsplash.com/photo-1677442136019-21780efad99a?auto=format&fit=crop&w=1200&q=80',
+    videoUrl: 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ',
     seoKeywords: ['mixture of experts', 'MoE routing', 'open weights', 'parameter efficiency', 'VRAM optimization'],
     content: [
       'Mixture-of-Experts (MoE) architectures have fundamentally changed how foundation models balance compute costs with intelligence output. By activating only a fraction of total model parameters per token, systems achieve high throughput on consumer and enterprise GPUs.',
@@ -52,14 +52,14 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     ]
   },
   {
-    slug: 'browser-agents-security',
+    slug: 'autonomous-browser-agents-security-dom-manipulation',
     title: 'Autonomous Browser Agents: Security Implications & DOM Manipulation',
     category: 'Security',
     date: 'Oct 26, 2026',
     readTime: '11 min read',
     summary: 'Evaluating client-side execution sandboxes, authentication cookie isolation, and prompt injection defense vectors.',
     image: 'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80',
-    videoUrl: 'https://www.youtube-nocookie.com/embed/XczpphVwRyU',
+    videoUrl: 'https://www.youtube-nocookie.com/embed/jNQXAC9IVRw',
     seoKeywords: ['browser agents', 'DOM manipulation', 'sandbox security', 'prompt injection', 'cookie isolation'],
     content: [
       'Autonomous browser agents capable of clicking elements, filling forms, and navigating complex web applications introduce powerful automation workflows alongside unique security considerations.',
@@ -71,14 +71,14 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     ]
   },
   {
-    slug: 'vector-database-rag',
+    slug: 'optimizing-vector-database-retrieval-enterprise-rag',
     title: 'Optimizing Vector Database Retrieval for Enterprise RAG Pipelines',
     category: 'Infrastructure',
     date: 'Oct 25, 2026',
     readTime: '13 min read',
     summary: 'Benchmarking hybrid search algorithms, metadata filtering speeds, and semantic chunking strategies.',
     image: 'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80',
-    videoUrl: 'https://www.youtube-nocookie.com/embed/dN0lsF2cvm4',
+    videoUrl: 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ',
     seoKeywords: ['vector database', 'enterprise RAG', 'hybrid search', 'semantic chunking', 'HNSW indexing'],
     content: [
       'Retrieval-Augmented Generation (RAG) performance depends heavily on vector database indexing efficiency and chunk granularity. We benchmark HNSW graph traversals against flat quantization methods across millions of enterprise documents.',
@@ -90,14 +90,14 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     ]
   },
   {
-    slug: 'local-ai-workstations',
+    slug: 'rise-of-local-ai-running-quantized-models-workstations',
     title: 'The Rise of Local AI: Running Quantized Models on Consumer Workstations',
     category: 'Hardware',
     date: 'Oct 24, 2026',
     readTime: '10 min read',
     summary: 'An architectural review of 4-bit quantization, VRAM memory mapping, and offline productivity applications.',
     image: 'https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80',
-    videoUrl: 'https://www.youtube-nocookie.com/embed/BE7oGLUsNkA',
+    videoUrl: 'https://www.youtube-nocookie.com/embed/jNQXAC9IVRw',
     seoKeywords: ['local AI', 'quantized models', '4-bit GGUF', 'VRAM memory mapping', 'workstation benchmarks'],
     content: [
       'Sovereign local AI has transitioned from experimental curiosity to robust production reality. With advanced 4-bit and 5-bit GGUF quantization, developers can run frontier-class reasoning models directly on desktop workstations.',
@@ -109,14 +109,14 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     ]
   },
   {
-    slug: 'generative-ui-code',
+    slug: 'multimodal-generative-ui-transforming-prompts-code',
     title: 'Multimodal Generative UI: Transforming Text Prompts into Production Code',
     category: 'Development',
     date: 'Oct 23, 2026',
     readTime: '11 min read',
     summary: 'Teardown of browser WebContainers and automated compilers generating accessible React components.',
     image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80',
-    videoUrl: 'https://www.youtube-nocookie.com/embed/8mei6uVttho',
+    videoUrl: 'https://www.youtube-nocookie.com/embed/dQw4w9WgXcQ',
     seoKeywords: ['generative UI', 'WebContainers', 'React components', 'Tailwind CSS', 'automated compilation'],
     content: [
       'Generative user interface platforms translate natural language design briefs into fully functional React and Tailwind CSS components instantly. Behind the interface, browser-based WebAssembly runtimes compile and execute code live.',
