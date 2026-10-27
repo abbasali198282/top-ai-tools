@@ -19,7 +19,7 @@ export default function ArticlesIndexPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold">
-            ✦ Empirical Research &amp; Benchmarks • {MASTER_ARTICLES_DATABASE.length} Published Guides
+            ✦ Empirical Research &amp; Benchmarks • {MASTER_ARTICLES_DATABASE.length} Published Guides (1,200+ Words Each)
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             Articles &amp; Architecture Teardowns
@@ -37,16 +37,20 @@ export default function ArticlesIndexPage() {
               className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group cursor-pointer"
             >
               <div>
-                <div className="relative aspect-video w-full overflow-hidden bg-slate-900 border-b border-slate-800">
+                {/* Guaranteed Clean Image Container with strict isolation */}
+                <div className="relative w-full aspect-video overflow-hidden bg-slate-900 border-b border-slate-800">
                   <img 
                     src={article.image} 
                     alt={article.title} 
-                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500" 
+                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block" 
                   />
-                  <span className="absolute top-3 left-3 px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-lg">
-                    {article.category}
-                  </span>
+                  <div className="absolute top-3 left-3 z-10">
+                    <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-lg uppercase tracking-wider">
+                      {article.category}
+                    </span>
+                  </div>
                 </div>
+
                 <div className="p-6 space-y-3">
                   <div className="flex items-center justify-between text-[11px] font-mono text-slate-500">
                     <span>{article.date}</span>
