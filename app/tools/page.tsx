@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
   title: 'Top AI Tools 2026 Directory | Complete Indexed Catalog',
-  description: 'Explore all 1,032 verified artificial intelligence platforms, applications, and models in 2026.',
+  description: 'Explore all verified artificial intelligence platforms, applications, and models in 2026.',
   alternates: {
     canonical: 'https://www.topai-tools.org/tools',
   },
@@ -37,28 +37,42 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
     query = query.ilike('pricing_type', `%${resolvedParams.pricing}%`);
   }
 
-  const { data: tools, count } = await query
+  // Fetch a slightly larger batch to absorb internal deduplication drops safely
+  const { data: rawTools, count } = await query
     .order('rating', { ascending: false, nullsFirst: false })
-    .range(offset, offset + PAGE_SIZE - 1);
+    .range(offset, offset + PAGE_SIZE + 10);
 
   const totalIndexed = count || 1032;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
 
-  // ULTIMATE FRONTEND DEDUPLICATION SHIELD FOR DIRECTORY LISTING
+  // 🛡️ ABSOLUTE MASTER DEDUPLICATION SHIELD (ID, Slug, & Name Cleanse)
+  const seenIds = new Set<string>();
   const seenSlugs = new Set<string>();
   const seenNames = new Set<string>();
   const uniqueToolList: any[] = [];
 
-  for (const tool of (tools || [])) {
+  for (const tool of (rawTools || [])) {
+    const id = tool.id;
     const rawSlug = (tool.slug || '').toLowerCase().trim();
     const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
     const cleanName = (tool.name || '').toLowerCase().trim();
 
-    if (cleanSlug && !seenSlugs.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
-      seenSlugs.add(cleanSlug);
-      seenNames.add(cleanName);
-      uniqueToolList.push(tool);
+    if (!cleanSlug || !cleanName) continue;
+
+    if (
+      (id && seenIds.has(id)) ||
+      seenSlugs.has(cleanSlug) ||
+      seenNames.has(cleanName)
+    ) {
+      continue; // Skip duplicate record completely
     }
+
+    if (id) seenIds.add(id);
+    seenSlugs.add(cleanSlug);
+    seenNames.add(cleanName);
+    uniqueToolList.push(tool);
+
+    if (uniqueToolList.length >= PAGE_SIZE) break; // Strict page limit enforcement
   }
 
   const visiblePages: number[] = [];
@@ -92,11 +106,11 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
           </div>
         </header>
 
-        {/* Clean, readable 4-column responsive grid matching Homepage */}
+        {/* Clean 4-column responsive grid */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {uniqueToolList.map((tool: any, index: number) => (
             <DirectoryToolCard
-              key={tool.id || index}
+              key={tool.id || tool.slug || index}
               index={offset + index}
               name={tool.name}
               slug={tool.slug}
@@ -125,18 +139,6 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
             </span>
           )}
 
-          {startPage > 1 && (
-            <>
-              <Link
-                href="/tools?page=1"
-                className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
-              >
-                1
-              </Link>
-              {startPage > 2 && <span className="text-slate-600 px-1">...</span>}
-            </>
-          )}
-
           {visiblePages.map((pageNum: number) => {
             const activeClass = pageNum === currentPage
               ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
@@ -152,18 +154,6 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
               </Link>
             );
           })}
-
-          {endPage < totalPages && (
-            <>
-              {endPage < totalPages - 1 && <span className="text-slate-600 px-1">...</span>}
-              <Link
-                href={`/tools?page=${totalPages}`}
-                className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
-              >
-                {totalPages}
-              </Link>
-            </>
-          )}
 
           {currentPage < totalPages ? (
             <Link
