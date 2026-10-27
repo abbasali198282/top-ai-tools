@@ -20,27 +20,36 @@ const supabase = createClient(
 );
 
 interface HomePageProps {
-  searchParams?: Promise<{ page?: string }> | { page?: string };
+  searchParams?: Promise<{ page?: string; q?: string; category?: string }> | { page?: string; q?: string; category?: string };
 }
 
 export default async function HomePage(props: HomePageProps) {
   const resolvedParams = await Promise.resolve(props.searchParams);
   const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
+  const searchQuery = resolvedParams?.q || '';
+  const activeCategory = resolvedParams?.category || 'All Tools';
   const PAGE_SIZE = 24;
-  
-  // Fetch a larger pool from Supabase to ensure clean pagination after filtering duplicates
-  const FETCH_LIMIT = 200; 
-  const { data: rawTools, count } = await supabase
+
+  let query = supabase
     .from('tools')
-    .select('*', { count: 'exact' })
+    .select('*', { count: 'exact' });
+
+  if (searchQuery) {
+    query = query.ilike('name', `%${searchQuery}%`);
+  } else if (activeCategory && activeCategory !== 'All Tools' && activeCategory !== 'Top 50') {
+    query = query.ilike('category', `%${activeCategory}%`);
+  }
+
+  const FETCH_LIMIT = 250; 
+  const { data: rawTools, count } = await query
     .order('rating', { ascending: false, nullsFirst: false })
-    .order('id', { ascending: true }) // Deterministic secondary sort prevents row shifting!
+    .order('id', { ascending: true })
     .limit(FETCH_LIMIT);
 
   const totalIndexed = count || 1048;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
 
-  // 🛡️ GLOBAL DEDUPLICATION SHIELD ACROSS ENTIRE DATASET
+  // 🛡️ GLOBAL DEDUPLICATION SHIELD
   const seenIds = new Set<string>();
   const seenSlugs = new Set<string>();
   const seenNames = new Set<string>();
@@ -59,7 +68,7 @@ export default async function HomePage(props: HomePageProps) {
       seenSlugs.has(cleanSlug) ||
       seenNames.has(cleanName)
     ) {
-      continue; // Drop duplicate record
+      continue;
     }
 
     if (id) seenIds.add(id);
@@ -68,7 +77,6 @@ export default async function HomePage(props: HomePageProps) {
     uniqueMasterList.push(tool);
   }
 
-  // Slice precisely for the current page from our clean, deduplicated master list
   const startIndex = (currentPage - 1) * PAGE_SIZE;
   const uniqueRenderList = uniqueMasterList.slice(startIndex, startIndex + PAGE_SIZE);
 
@@ -78,6 +86,8 @@ export default async function HomePage(props: HomePageProps) {
   for (let i = startPage; i <= endPage; i++) {
     visiblePages.push(i);
   }
+
+  const categories = ['All Tools', 'Top 50', 'Coding Agents', 'LLMs & Reasoning', 'Image Generation', 'Audio & Voice'];
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
@@ -164,52 +174,44 @@ export default async function HomePage(props: HomePageProps) {
             </span>
           </h1>
 
-          <div className="p-5 rounded-2xl bg-[#0a0f1d] border border-cyan-500/20 text-center space-y-2 max-w-3xl mx-auto shadow-xl">
-            <p className="text-xs sm:text-[13px] text-cyan-400 font-semibold leading-relaxed">
-              (Seo Experts Says : Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
-            </p>
-            <p className="text-xs text-slate-400 leading-relaxed font-normal">
-              Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, multimodal generators, and productivity copilots.
-            </p>
-          </div>
-        </section>
+          {/* RESTORED SEARCH BAR & FILTER PILLS (Screenshot 27) */}
+          <div className="max-w-2xl mx-auto space-y-4 pt-2">
+            <form method="GET" action="/" className="flex items-center gap-2">
+              <input
+                type="text"
+                name="q"
+                defaultValue={searchQuery}
+                placeholder="Search AI tools (e.g. Cursor, ChatGPT)..."
+                className="flex-1 bg-[#0b0f19] border border-slate-700 rounded-2xl px-5 py-3.5 text-sm text-white placeholder-slate-400 focus:outline-none focus:border-indigo-500 shadow-xl"
+              />
+              <button
+                type="submit"
+                className="px-6 py-3.5 bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold rounded-2xl shadow-lg shadow-indigo-600/30 transition cursor-pointer"
+              >
+                Search
+              </button>
+            </form>
 
-        <section className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
-            <span className="text-2xl sm:text-3xl font-black text-white block">{totalIndexed.toLocaleString()}</span>
-            <span className="text-xs text-slate-400 font-medium">Indexed Tools</span>
+            <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
+              {categories.map((cat) => {
+                const isActive = activeCategory === cat;
+                const href = cat === 'Top 50' ? '/top-50' : cat === 'All Tools' ? '/' : `/?category=${encodeURIComponent(cat)}`;
+                return (
+                  <Link
+                    key={cat}
+                    href={href}
+                    className={`px-4 py-2 rounded-2xl text-xs font-bold transition shadow-md ${
+                      isActive
+                        ? 'bg-indigo-600 text-white shadow-indigo-600/30'
+                        : 'bg-[#0b0f19] border border-slate-800 text-slate-300 hover:bg-slate-800'
+                    }`}
+                  >
+                    {cat}
+                  </Link>
+                );
+              })}
+            </div>
           </div>
-          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
-            <span className="text-2xl sm:text-3xl font-black text-amber-400 block">24 / Page</span>
-            <span className="text-xs text-slate-400 font-medium">Paged Directory</span>
-          </div>
-          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
-            <span className="text-2xl sm:text-3xl font-black text-emerald-400 block">24/7 Live</span>
-            <span className="text-xs text-slate-400 font-medium">Model Tracking</span>
-          </div>
-          <div className="p-4 rounded-2xl bg-[#090d18] border border-slate-800 text-center shadow-md">
-            <span className="text-2xl sm:text-3xl font-black text-cyan-400 block">99.4%</span>
-            <span className="text-xs text-slate-400 font-medium">Benchmark Precision</span>
-          </div>
-        </section>
-
-        <section className="flex flex-wrap items-center justify-center gap-2 max-w-4xl mx-auto text-xs font-semibold">
-          <span className="text-slate-400 uppercase tracking-wider text-[11px] mr-1">QUICK INTENT:</span>
-          <Link href="/tools" className="px-3.5 py-1.5 rounded-lg bg-slate-800 text-white hover:bg-slate-700 transition">
-            All Tools
-          </Link>
-          <Link href="/tools?pricing=Free" className="px-3.5 py-1.5 rounded-lg bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/20 transition">
-            🎁 100% Free Tools
-          </Link>
-          <Link href="/tools?license=open_source" className="px-3.5 py-1.5 rounded-lg bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 hover:bg-cyan-500/20 transition">
-            💡 Open Source Only
-          </Link>
-          <Link href="/tools?has_api=true" className="px-3.5 py-1.5 rounded-lg bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 hover:bg-indigo-500/20 transition">
-            🧩 API Available
-          </Link>
-          <Link href="/tools?no_cc=true" className="px-3.5 py-1.5 rounded-lg bg-amber-500/10 border border-amber-500/30 text-amber-400 hover:bg-amber-500/20 transition">
-            💳 No CC Required
-          </Link>
         </section>
 
         <section className="space-y-6 pt-4">
@@ -225,7 +227,8 @@ export default async function HomePage(props: HomePageProps) {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+          {/* EXACT 6-COLUMN GRID LAYOUT (Screenshot 14) */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
             {uniqueRenderList.map((tool: any, index: number) => (
               <DirectoryToolCard
                 key={tool.id || tool.slug || index}
@@ -245,7 +248,7 @@ export default async function HomePage(props: HomePageProps) {
           <div className="flex flex-wrap items-center justify-center gap-2 pt-8 border-t border-slate-800/80">
             {currentPage > 1 ? (
               <Link
-                href={'/?page=' + (currentPage - 1)}
+                href={`/?page=${currentPage - 1}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}${activeCategory && activeCategory !== 'All Tools' ? `&category=${encodeURIComponent(activeCategory)}` : ''}`}
                 className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
               >
                 ← Prev
@@ -256,18 +259,6 @@ export default async function HomePage(props: HomePageProps) {
               </span>
             )}
 
-            {startPage > 1 && (
-              <>
-                <Link
-                  href="/?page=1"
-                  className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
-                >
-                  1
-                </Link>
-                {startPage > 2 && <span className="text-slate-600 px-1">...</span>}
-              </>
-            )}
-
             {visiblePages.map((pageNum: number) => {
               const activeClass = pageNum === currentPage
                 ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
@@ -276,7 +267,7 @@ export default async function HomePage(props: HomePageProps) {
               return (
                 <Link
                   key={pageNum}
-                  href={'/?page=' + pageNum}
+                  href={`/?page=${pageNum}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}${activeCategory && activeCategory !== 'All Tools' ? `&category=${encodeURIComponent(activeCategory)}` : ''}`}
                   className={'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition ' + activeClass}
                 >
                   {pageNum}
@@ -284,21 +275,9 @@ export default async function HomePage(props: HomePageProps) {
               );
             })}
 
-            {endPage < totalPages && (
-              <>
-                {endPage < totalPages - 1 && <span className="text-slate-600 px-1">...</span>}
-                <Link
-                  href={'/?page=' + totalPages}
-                  className="w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
-                >
-                  {totalPages}
-                </Link>
-              </>
-            )}
-
             {currentPage < totalPages ? (
               <Link
-                href={'/?page=' + (currentPage + 1)}
+                href={`/?page=${currentPage + 1}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}${activeCategory && activeCategory !== 'All Tools' ? `&category=${encodeURIComponent(activeCategory)}` : ''}`}
                 className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
               >
                 Next →
