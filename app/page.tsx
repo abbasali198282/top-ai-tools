@@ -27,50 +27,50 @@ export default async function HomePage(props: HomePageProps) {
   const resolvedParams = await Promise.resolve(props.searchParams);
   const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
   const PAGE_SIZE = 24;
-  const offset = (currentPage - 1) * PAGE_SIZE;
-
-  // 1. Fetch paged tools for the grid
-  const { data: tools, count } = await supabase
+  
+  // Fetch a larger pool from Supabase to ensure clean pagination after filtering duplicates
+  const FETCH_LIMIT = 200; 
+  const { data: rawTools, count } = await supabase
     .from('tools')
     .select('*', { count: 'exact' })
-    .order('rating', { ascending: false })
-    .range(offset, offset + PAGE_SIZE - 1);
-
-  // 2. Fetch full directory list for compare dropdown
-  const { data: allTools } = await supabase
-    .from('tools')
-    .select('name, slug')
-    .order('name', { ascending: true });
+    .order('rating', { ascending: false, nullsFirst: false })
+    .order('id', { ascending: true }) // Deterministic secondary sort prevents row shifting!
+    .limit(FETCH_LIMIT);
 
   const totalIndexed = count || 1048;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
-  
-  // STRICT HOMEPAGE DEDUPLICATION SHIELD (by ID, Slug, and Normalized Name)
-  const rawToolList = tools || [];
+
+  // 🛡️ GLOBAL DEDUPLICATION SHIELD ACROSS ENTIRE DATASET
   const seenIds = new Set<string>();
   const seenSlugs = new Set<string>();
   const seenNames = new Set<string>();
-  
-  const uniqueRenderList = rawToolList.filter((tool: any) => {
+  const uniqueMasterList: any[] = [];
+
+  for (const tool of (rawTools || [])) {
     const id = tool.id;
-    const cleanSlug = (tool.slug || '').toLowerCase().replace(/[^a-z0-9]/g, '');
+    const rawSlug = (tool.slug || '').toLowerCase().trim();
+    const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
     const cleanName = (tool.name || '').toLowerCase().trim();
 
-    if (!cleanSlug || !cleanName) return false;
-    if (id && seenIds.has(id)) return false;
-    if (seenSlugs.has(cleanSlug)) return false;
-    if (seenNames.has(cleanName)) return false;
+    if (!cleanSlug || !cleanName) continue;
+
+    if (
+      (id && seenIds.has(id)) ||
+      seenSlugs.has(cleanSlug) ||
+      seenNames.has(cleanName)
+    ) {
+      continue; // Drop duplicate record
+    }
 
     if (id) seenIds.add(id);
     seenSlugs.add(cleanSlug);
     seenNames.add(cleanName);
-    return true;
-  });
+    uniqueMasterList.push(tool);
+  }
 
-  const selectableTools = (allTools && allTools.length > 0 ? allTools : uniqueRenderList).map((t: any) => ({
-    name: t.name,
-    slug: t.slug,
-  }));
+  // Slice precisely for the current page from our clean, deduplicated master list
+  const startIndex = (currentPage - 1) * PAGE_SIZE;
+  const uniqueRenderList = uniqueMasterList.slice(startIndex, startIndex + PAGE_SIZE);
 
   const visiblePages: number[] = [];
   const startPage = Math.max(1, currentPage - 2);
@@ -225,11 +225,11 @@ export default async function HomePage(props: HomePageProps) {
             </span>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
             {uniqueRenderList.map((tool: any, index: number) => (
               <DirectoryToolCard
-                key={tool.id || index}
-                index={offset + index}
+                key={tool.id || tool.slug || index}
+                index={startIndex + index}
                 name={tool.name}
                 slug={tool.slug}
                 tagline={tool.tagline}
