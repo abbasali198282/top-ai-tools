@@ -10,6 +10,7 @@ interface DirectoryToolCardProps {
   category?: string;
   tags?: string[];
   websiteUrl?: string;
+  logoUrl?: string;
 }
 
 export default function DirectoryToolCard({
@@ -22,22 +23,48 @@ export default function DirectoryToolCard({
   category = 'AI Tool',
   tags = [],
   websiteUrl,
+  logoUrl,
 }: DirectoryToolCardProps) {
   const safeSlug = slug || '';
   const displayTags = tags.length > 0 ? tags : [category].filter(Boolean);
 
+  // Extract clean domain for high-resolution favicon fetching
+  let domain = '';
+  if (websiteUrl) {
+    try {
+      const parsed = new URL(websiteUrl.startsWith('http') ? websiteUrl : `https://${websiteUrl}`);
+      domain = parsed.hostname.replace('www.', '');
+    } catch {
+      domain = '';
+    }
+  }
+
+  // Reliable icon resolver: Database logo -> Google Favicon API -> Letter Fallback
+  const primaryIcon = logoUrl || (domain ? `https://www.google.com/s2/favicons?domain=${domain}&sz=128` : '');
+
   return (
-    <div className="bg-white rounded-3xl p-4 text-slate-900 shadow-2xl flex flex-col justify-between border border-slate-200 transition-all">
+    <div className="bg-white rounded-3xl p-4 text-slate-900 shadow-2xl flex flex-col justify-between border border-slate-200 transition-all hover:shadow-cyan-500/10">
       <div>
-        {/* Dark Top Banner Box matching Screenshot 14 */}
+        {/* Dark Top Banner Box with Unique Brand Icon (Screenshot 13 Style) */}
         <div className="bg-[#0b0f19] rounded-2xl p-3 mb-4 text-white border border-slate-800">
           <div className="flex items-center justify-between text-[10px] text-slate-400 mb-2 font-mono">
             <span>#{index + 1}</span>
             <span>2026</span>
           </div>
           <div className="flex items-center gap-2.5 mb-2">
-            <div className="w-8 h-8 rounded-xl bg-gradient-to-tr from-indigo-500 to-purple-600 flex items-center justify-center text-white font-black text-xs shadow-md">
-              {name ? name.charAt(0).toUpperCase() : 'AI'}
+            <div className="w-8 h-8 rounded-xl bg-slate-800 border border-slate-700 flex items-center justify-center overflow-hidden shadow-md flex-shrink-0">
+              {primaryIcon ? (
+                <img
+                  src={primaryIcon}
+                  alt={`${name} icon`}
+                  className="w-5 h-5 object-contain"
+                  loading="lazy"
+                />
+              ) : (
+                <span className="text-white font-black text-xs">
+                  {name ? name.charAt(0).toUpperCase() : 'AI'}
+                </span>
+              )}
             </div>
             <h3 className="text-sm font-black text-white truncate">{name}</h3>
           </div>
