@@ -5,7 +5,7 @@ import { MASTER_ARTICLES_DATABASE } from '@/lib/articles';
 
 export const metadata: Metadata = {
   title: 'Empirical AI Articles, Benchmarks & Architectural Teardowns 2026',
-  description: 'In-depth engineering analyses, latency benchmarks, and semantic software reviews.',
+  description: 'In-depth 1,200+ word engineering analyses, LLM latency benchmarks, RAG optimizations, and AI software architecture teardowns.',
   alternates: {
     canonical: 'https://www.topai-tools.org/articles',
   },
@@ -19,13 +19,13 @@ export default function ArticlesIndexPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold">
-            ✦ Empirical Research &amp; Benchmarks • {MASTER_ARTICLES_DATABASE.length} Published Guides (1,200+ Words Each)
+            ✦ Empirical Research &amp; Benchmarks • {MASTER_ARTICLES_DATABASE.length} Deep-Dive Engineering Guides
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             Articles &amp; Architecture Teardowns
           </h1>
           <p className="text-sm text-slate-400 max-w-2xl leading-relaxed">
-            Rigorous technical reviews optimized for high readability, semantic keyword integration, and deep workflow analysis.
+            Rigorous 1,200+ word technical reviews optimized with empirical benchmark telemetry, semantic schema markup, and deep workflow analysis.
           </p>
         </header>
 
@@ -34,18 +34,18 @@ export default function ArticlesIndexPage() {
             <Link 
               key={article.slug} 
               href={`/articles/${article.slug}`}
-              className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group cursor-pointer block"
+              className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group cursor-pointer"
             >
-              <div className="w-full">
-                {/* Fully Isolated Image Box with Strict Wrapper Boundaries */}
-                <div className="relative w-full aspect-video bg-slate-900 overflow-hidden border-b border-slate-800">
+              <div>
+                <div className="relative w-full h-52 bg-slate-900 overflow-hidden border-b border-slate-800">
                   <img 
                     src={article.image} 
-                    alt={article.title} 
-                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition duration-500" 
+                    alt={article.title}
+                    loading="eager"
+                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block" 
                   />
-                  <div className="absolute top-3 left-3 z-20">
-                    <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-xl uppercase tracking-wider">
+                  <div className="absolute top-3 left-3 z-10">
+                    <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-lg uppercase tracking-wider">
                       {article.category}
                     </span>
                   </div>
