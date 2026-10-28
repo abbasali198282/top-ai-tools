@@ -41,29 +41,10 @@ export default function LiveNewsTicker() {
   if (items.length === 0) return null;
 
   return (
-    <div className="w-full bg-[#090d16] border-y border-indigo-500/30 text-slate-200 overflow-hidden shadow-lg">
-      <style jsx>{`
-        @keyframes scrollTicker {
-          0% {
-            transform: translateX(0);
-          }
-          100% {
-            transform: translateX(-50%);
-          }
-        }
-        .ticker-track {
-          display: flex;
-          width: max-content;
-          animation: scrollTicker 35s linear infinite;
-        }
-        .ticker-track:hover {
-          animation-play-state: paused;
-        }
-      `}</style>
-
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-3">
+    <div className="w-full bg-[#090d16] border-y border-indigo-500/30 text-slate-200 shadow-lg">
+      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
         {/* Left Live Pulse Badge */}
-        <div className="flex items-center gap-2.5 shrink-0 z-10 bg-[#090d16] pr-4">
+        <div className="flex items-center gap-2.5 shrink-0 z-20 bg-[#090d16] pr-4">
           <span className="relative flex h-2.5 w-2.5">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
@@ -76,21 +57,21 @@ export default function LiveNewsTicker() {
           </span>
         </div>
 
-        {/* Pure CSS Animated Marquee Track */}
-        <div className="flex-1 overflow-hidden relative">
-          <div className="ticker-track flex items-center gap-12 whitespace-nowrap">
-            {/* Render items 3 times for a perfectly seamless infinite loop */}
+        {/* Moving Ticker Container */}
+        <div className="flex-1 min-w-0 overflow-hidden relative">
+          <div className="animate-smooth-ticker flex items-center gap-12 whitespace-nowrap">
+            {/* Tripled items for a seamless 33.3% loop */}
             {[...items, ...items, ...items].map((item, idx) => (
               <Link
                 key={`${item.id}-${idx}`}
                 href={`/news/${item.id}`}
-                className="inline-flex items-center gap-2 text-xs font-bold text-white hover:text-cyan-400 transition group shrink-0"
+                className="inline-flex items-center gap-2.5 text-xs font-bold text-white hover:text-cyan-400 transition group shrink-0"
               >
-                <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/60 border border-cyan-500/30 px-2 py-0.5 rounded">
+                <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/80 border border-cyan-500/40 px-2 py-0.5 rounded shadow-sm">
                   {item.sourceName}
                 </span>
                 <span className="group-hover:underline">{item.title}</span>
-                <span className="text-indigo-400 text-xs">→</span>
+                <span className="text-indigo-400 font-bold">→</span>
               </Link>
             ))}
           </div>
