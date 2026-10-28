@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@keyframes smoothTicker {
+@keyframes tickerScroll {
   0% {
     transform: translateX(0);
   }
@@ -9,13 +9,13 @@
   }
 }
 
-.animate-smooth-ticker {
+.animate-ticker-scroll {
   display: flex;
   width: max-content;
-  animation: smoothTicker 40s linear infinite;
+  animation: tickerScroll 30s linear infinite;
 }
 
-.animate-smooth-ticker:hover {
+.animate-ticker-scroll:hover {
   animation-play-state: paused;
 }
 

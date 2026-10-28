@@ -41,37 +41,37 @@ export default function LiveNewsTicker() {
   if (items.length === 0) return null;
 
   return (
-    <div className="w-full bg-[#090d16] border-y border-indigo-500/30 text-slate-200 shadow-lg">
-      <div className="max-w-[1400px] mx-auto px-4 sm:px-6 py-2.5 flex items-center justify-between gap-4">
+    <div className="w-full bg-[#090d16] border-b border-indigo-500/30 text-slate-200 shadow-md overflow-hidden">
+      <div className="max-w-[1600px] mx-auto px-4 py-2 flex items-center gap-4">
         {/* Left Live Pulse Badge */}
-        <div className="flex items-center gap-2.5 shrink-0 z-20 bg-[#090d16] pr-4">
-          <span className="relative flex h-2.5 w-2.5">
+        <div className="flex items-center gap-2 shrink-0 z-20 bg-[#090d16] pr-4">
+          <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+            <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
           </span>
-          <span className="text-[11px] font-black uppercase tracking-wider bg-indigo-600 text-white px-2.5 py-0.5 rounded-full shadow">
-            LIVE AI WIRE
+          <span className="text-[10px] font-black uppercase tracking-wider bg-indigo-600 text-white px-2 py-0.5 rounded shadow">
+            LIVE TICKER
           </span>
-          <span className="text-[11px] font-mono text-slate-400 hidden md:inline">
-            Synced {lastSync} (5m Auto)
+          <span className="text-[10px] font-mono text-slate-400 hidden sm:inline">
+            {lastSync}
           </span>
         </div>
 
-        {/* Moving Ticker Container */}
+        {/* Moving Ticker Track */}
         <div className="flex-1 min-w-0 overflow-hidden relative">
-          <div className="animate-smooth-ticker flex items-center gap-12 whitespace-nowrap">
+          <div className="animate-ticker-scroll flex items-center gap-10 whitespace-nowrap">
             {/* Tripled items for a seamless 33.3% loop */}
             {[...items, ...items, ...items].map((item, idx) => (
               <Link
                 key={`${item.id}-${idx}`}
                 href={`/news/${item.id}`}
-                className="inline-flex items-center gap-2.5 text-xs font-bold text-white hover:text-cyan-400 transition group shrink-0"
+                className="inline-flex items-center gap-2 text-xs font-semibold text-slate-200 hover:text-cyan-400 transition group shrink-0"
               >
-                <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/80 border border-cyan-500/40 px-2 py-0.5 rounded shadow-sm">
+                <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/80 border border-cyan-500/30 px-1.5 py-0.5 rounded">
                   {item.sourceName}
                 </span>
                 <span className="group-hover:underline">{item.title}</span>
-                <span className="text-indigo-400 font-bold">→</span>
+                <span className="text-indigo-400">→</span>
               </Link>
             ))}
           </div>
