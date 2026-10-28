@@ -1,7 +1,6 @@
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
-import LiveNewsTicker from '@/components/LiveNewsTicker';
 import { fetchLiveNewsFeed } from '@/lib/news-engine';
 
 export const revalidate = 300; // Auto-refresh every 5 minutes
@@ -20,7 +19,6 @@ export default async function NewsIndexPage() {
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
       <NavbarHeader />
-      <LiveNewsTicker />
 
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
