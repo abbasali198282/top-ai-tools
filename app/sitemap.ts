@@ -1,6 +1,7 @@
 ﻿import { MetadataRoute } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import { fetchLiveNewsFeed } from '@/lib/news-engine';
+import { getAllArticles } from '@/lib/article-store';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
@@ -77,5 +78,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...toolRoutes, ...newsRoutes];
+  // 4. Original research dispatches published from the article desk.
+  const articleRoutes: MetadataRoute.Sitemap = getAllArticles().map((article) => ({
+    url: `${BASE_URL}/articles/${article.slug}`,
+    lastModified: new Date(article.updatedAt || article.publishedAt),
+    changeFrequency: 'weekly',
+    priority: 0.75,
+  }));
+
+  return [...staticRoutes, ...toolRoutes, ...articleRoutes, ...newsRoutes];
 }

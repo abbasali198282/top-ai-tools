@@ -1,21 +1,22 @@
-﻿import type { Metadata } from 'next';
+import type { Metadata } from 'next';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
-import { getPublishedArticles } from '@/lib/articles';
+import { getAllArticles } from '@/lib/article-store';
 
-// Automatically re-check and publish newly unlocked 4-hour articles without needing a rebuild
-export const revalidate = 3600;
+export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Empirical AI Articles, Benchmarks & Architectural Teardowns 2026',
-  description: 'In-depth 1,200+ word engineering analyses, LLM latency benchmarks, RAG optimizations, and AI software architecture teardowns.',
+  title: 'AI, Tech & World Research Articles 2026 | Top AI Tools',
+  description:
+    'Original, sourced analysis of AI, new technology, laptops, coding and the wider world. Every dispatch cites its reporting, images and books, and links to the primary sources.',
   alternates: {
     canonical: 'https://www.topai-tools.org/articles',
   },
 };
 
 export default function ArticlesIndexPage() {
-  const articles = getPublishedArticles();
+  const articles = getAllArticles();
+  const latest = articles[0];
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
@@ -24,60 +25,101 @@ export default function ArticlesIndexPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold">
-            ✦ Empirical Research &amp; Benchmarks • {articles.length} Deep-Dive Engineering Guides • Auto-Updated Every 4 Hours
+            Research Desk • {articles.length} {articles.length === 1 ? 'dispatch' : 'dispatches'} • Sources cited on every page
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Articles &amp; Architecture Teardowns
+            AI, Tech &amp; World Research Articles
           </h1>
-          <p className="text-sm text-slate-400 max-w-2xl leading-relaxed">
-            Rigorous 1,200+ word technical reviews optimized with empirical benchmark telemetry, semantic schema markup, and deep workflow analysis.
+          <p className="text-sm text-slate-400 max-w-3xl leading-relaxed">
+            Long-form analysis written for people who want the details, not the press release. Each
+            dispatch starts from named reporting, links to the original sources, credits the images
+            it uses, and lists the books behind its context. Nothing is published without a working
+            source link.
           </p>
+          {latest && (
+            <p className="text-[11px] font-mono text-slate-500">
+              Latest dispatch: {new Date(latest.publishedAt).toUTCString()}
+            </p>
+          )}
         </header>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {articles.map((article) => (
-            <Link 
-              key={article.slug} 
-              href={`/articles/${article.slug}`}
-              className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group cursor-pointer"
-            >
-              <div>
-                <div className="relative w-full h-52 bg-slate-900 overflow-hidden border-b border-slate-800">
-                  <img 
-                    src={article.image} 
-                    alt={article.title}
-                    loading="eager"
-                    className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block" 
-                  />
-                  <div className="absolute top-3 left-3 z-10">
-                    <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-lg uppercase tracking-wider">
-                      {article.category}
-                    </span>
-                  </div>
-                </div>
-
-                <div className="p-6 space-y-3">
-                  <div className="flex items-center justify-between text-[11px] font-mono text-slate-500">
-                    <span>{article.date}</span>
-                    <span className="text-cyan-400">{article.readTime}</span>
-                  </div>
-                  <h2 className="text-base font-bold text-white group-hover:text-indigo-400 transition leading-snug">
-                    {article.title}
-                  </h2>
-                  <p className="text-xs text-slate-400 leading-relaxed line-clamp-3">
-                    {article.summary}
-                  </p>
-                </div>
-              </div>
-
-              <div className="p-6 pt-0">
-                <span className="inline-flex items-center gap-1.5 text-xs font-bold text-indigo-400 group-hover:text-indigo-300 transition">
-                  Read Full Teardown →
-                </span>
-              </div>
+        {articles.length === 0 ? (
+          <div className="bg-[#0b101b] border border-slate-800 rounded-3xl p-10 text-center space-y-3">
+            <h2 className="text-lg font-black text-white">The first research dispatch is in preparation</h2>
+            <p className="text-sm text-slate-400 max-w-xl mx-auto">
+              A story is only published here once its reporting, images and book references have
+              been checked. Until then the desk stays empty rather than filling the page with
+              unsourced copy.
+            </p>
+            <Link href="/news" className="inline-block text-xs font-bold text-cyan-400 hover:text-cyan-300">
+              Read the live wire in the meantime →
             </Link>
-          ))}
-        </div>
+          </div>
+        ) : (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {articles.map((article) => (
+              <article
+                key={article.slug}
+                className="bg-[#0b101b] border border-slate-800 hover:border-indigo-500/40 rounded-3xl overflow-hidden shadow-xl flex flex-col justify-between transition group"
+              >
+                <div>
+                  <Link
+                    href={`/articles/${article.slug}`}
+                    className="block relative w-full h-52 bg-slate-900 overflow-hidden border-b border-slate-800"
+                  >
+                    <img
+                      src={article.heroImage}
+                      alt={article.title}
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block"
+                    />
+                    <div className="absolute top-3 left-3 z-10 flex items-center gap-2">
+                      <span className="px-3 py-1 rounded-full text-[10px] font-bold bg-indigo-600 text-white shadow-lg uppercase tracking-wider">
+                        {article.category}
+                      </span>
+                      <span className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-slate-950/90 text-cyan-400 border border-cyan-500/30">
+                        {article.wordCount.toLocaleString()} words
+                      </span>
+                    </div>
+                  </Link>
+
+                  <div className="p-6 space-y-3">
+                    <div className="flex items-center justify-between text-[11px] font-mono text-slate-400">
+                      <span className="text-emerald-400 font-bold">Research Desk</span>
+                      <span>
+                        {new Date(article.publishedAt).toLocaleDateString('en-GB', {
+                          day: 'numeric',
+                          month: 'short',
+                          year: 'numeric',
+                        })}
+                      </span>
+                    </div>
+
+                    <Link href={`/articles/${article.slug}`}>
+                      <h2 className="text-base font-bold text-white group-hover:text-cyan-400 transition leading-snug">
+                        {article.title}
+                      </h2>
+                    </Link>
+
+                    <p className="text-xs text-slate-400 leading-relaxed line-clamp-3">
+                      {article.summary}
+                    </p>
+                  </div>
+                </div>
+
+                <div className="px-6 pb-5 pt-3 flex items-center justify-between border-t border-slate-800/60">
+                  <Link
+                    href={`/articles/${article.slug}`}
+                    className="text-xs font-bold text-cyan-400 hover:text-cyan-300 transition"
+                  >
+                    Read the analysis →
+                  </Link>
+                  <span className="text-[11px] font-mono text-slate-500">{article.readingTime}</span>
+                </div>
+              </article>
+            ))}
+          </div>
+        )}
       </main>
     </div>
   );
