@@ -1,0 +1,94 @@
+{
+  "slug": "midjourney",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Midjourney (midjourney.com) is an image and video generation service known for painterly, high-contrast visuals. You write a prompt in its web editor or in Discord, and it returns four variations you can upscale or edit. The current release is V8.2, which Midjourney says focuses on aesthetics, image quality and personalization.",
+    "The service is subscription-only, with four tiers and a 20% discount for paying yearly. Every plan includes commercial usage rights, but companies earning more than $1 million a year must buy Pro or Mega. That rule is written into the plan comparison page."
+  ],
+  "highlights": [
+    {
+      "feature": "V8.2 image model",
+      "detail": "V8.2 is live on midjourney.com and Discord. Midjourney says the update improves aesthetics, image quality and personalization, especially for profiles with many rating points. Older versions remain available for comparison."
+    },
+    {
+      "feature": "Style and character references",
+      "detail": "Style references (--sref) copy the look of a source image, while character references (--cref) keep a face consistent across scenes. Both are documented, and both help when you need a repeatable brand aesthetic."
+    },
+    {
+      "feature": "Video generation",
+      "detail": "Paid plans generate short video clips. Basic caps output at SD, while Standard and above add HD. Relax mode gives unlimited SD video on Pro and Mega, which matters for long storyboard tests."
+    },
+    {
+      "feature": "Moodboards and personalization",
+      "detail": "Moodboards collect images you like, and personalization tunes results toward that taste. Midjourney's docs list a larger image pool for building V8.2 profiles, so the effect arrives faster on new accounts."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Midjourney cost in 2026?",
+      "paragraphs": [
+        "Basic costs $10 per month, or $96 per year. Standard costs $30 per month, or $288 per year. Pro costs $60 per month, or $576 per year. Mega costs $120 per month, or $1,152 per year. Annual billing takes 20% off the monthly rate.",
+        "Fast GPU time is the main limit. Basic includes 3.3 hours (200 minutes) each month, Standard 15 hours, Pro 30 hours and Mega 60 hours. Extra GPU time costs $4 per hour on every tier. Relax mode, which runs at a slower queue, is unlimited for images from Standard up."
+      ]
+    },
+    {
+      "heading": "What can you make with Midjourney?",
+      "paragraphs": [
+        "Most work starts as an image: concept art, product shots, editorial illustration or textures. You can then pan, zoom or repaint a region with inpainting. The web editor adds aspect ratio controls, folders and a gallery, so you no longer need Discord to organize a project.",
+        "Video extends the same prompts into short clips. Standard unlocks SD and HD clips, and Pro adds six concurrent video jobs. The docs also cover style references, character references, moodboards and chaos parameters, which are the tools most teams use to keep output consistent.",
+        "Prompt parameters do a lot of the work. Aspect ratio sets the frame, stylize controls how strongly the model follows artistic training, and chaos widens variation between the four results. Midjourney's video guides walk through each one, and the settings are recorded beside every image in the gallery."
+      ]
+    },
+    {
+      "heading": "Do you need Discord to use Midjourney?",
+      "paragraphs": [
+        "No. The website is now the primary interface, with a prompt bar, editor and gallery. Discord still works and remains popular with communities that share prompts in channels. Midjourney's docs publish separate guides for the website and the Discord bot.",
+        "A subscription covers both surfaces. Your fast hours are shared across them, so a busy Discord session uses the same allowance as a web session. That shared pool is worth remembering when a team splits work across both."
+      ]
+    },
+    {
+      "heading": "Who owns Midjourney images, and who needs Pro?",
+      "paragraphs": [
+        "Subscribers receive general commercial terms for their images and videos. Midjourney's plan page says you may use output in almost any way once you have subscribed. Companies with more than $1 million in yearly gross revenue must hold a Pro or Mega plan.",
+        "Stealth mode, which hides generations from the public gallery, is limited to Pro and Mega. If privacy matters for unreleased campaigns, budget for one of those tiers. Otherwise Standard covers unlimited relaxed images, which is the usual choice for steady production work."
+      ]
+    }
+  ],
+  "limitations": [
+    "Basic includes only 3.3 fast GPU hours and SD video. Heavy iterations burn through that allowance quickly.",
+    "Relax mode is slower and unlimited only from Standard for images. Video relax requires Pro or Mega.",
+    "Firms earning more than $1 million a year must subscribe to Pro or Mega to keep commercial usage rights."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free Midjourney plan?",
+      "answer": "No. The four tiers start at $10 per month for Basic. Midjourney occasionally runs trial promotions, but there is no permanent free tier listed on its plans page."
+    },
+    {
+      "question": "How many images does fast GPU time buy?",
+      "answer": "It depends on the job. Midjourney bills fast time by the second of GPU use, so a simple upscale costs less than a heavy remix. The plan page quotes hours, not image counts."
+    },
+    {
+      "question": "Can Midjourney make video?",
+      "answer": "Yes. Basic produces SD clips, Standard and above add HD, and Pro or Mega unlock relaxed video generation. Video jobs have their own concurrency limits."
+    },
+    {
+      "question": "Does Midjourney work without Discord?",
+      "answer": "Yes. The web app supports prompting, editing, folders and galleries. Discord remains an option for community prompt sharing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Midjourney: Comparing plans",
+      "url": "https://docs.midjourney.com/hc/en-us/articles/27870484040333-Comparing-Midjourney-Plans"
+    },
+    {
+      "name": "Midjourney documentation",
+      "url": "https://docs.midjourney.com/"
+    },
+    {
+      "name": "Midjourney website",
+      "url": "https://www.midjourney.com/"
+    }
+  ]
+}

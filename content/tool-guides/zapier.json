@@ -1,0 +1,95 @@
+{
+  "slug": "zapier",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Zapier (zapier.com) connects apps so that an event in one triggers actions in another. A Zap watches for a trigger, runs steps in order and logs each run. In 2026 the company positions the product as an AI orchestration layer, with agents and chatbots alongside classic workflows.",
+    "Pricing is based on tasks. Every step in a Zap and every external connector call spends tasks from one shared pool, and AI steps draw from the same balance. That makes usage easy to reason about, but expensive models consume more."
+  ],
+  "highlights": [
+    {
+      "feature": "Shared task pool",
+      "detail": "Zaps, AI steps, code, MCP and the SDK all draw from one task allowance. There are no separate budgets per product, so a busy agent can consume the same pool a workflow uses."
+    },
+    {
+      "feature": "Multi-step Zaps",
+      "detail": "Free plans run two-step Zaps. Paid plans add multi-step workflows, filters, paths, formatting and webhooks. Those steps are what turn a simple notification into a real process."
+    },
+    {
+      "feature": "Zapier Agents and Chatbots",
+      "detail": "Agents and Chatbots are add-ons on top of a plan. An agent can call your Zaps as tools, which lets a support bot take an action instead of only answering questions."
+    },
+    {
+      "feature": "MCP and SDK",
+      "detail": "Zapier exposes an MCP server and an SDK so AI clients can reach thousands of app actions. The same task pricing applies, which keeps spend in one place."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Zapier cost?",
+      "paragraphs": [
+        "Free costs nothing and includes 100 tasks per month with two-step Zaps. Professional starts at $19.99 per month for 750 tasks on yearly billing. Team starts at $69 per month for 2,000 tasks and 25 users.",
+        "Prices rise with the task tier, and yearly billing saves up to 33%. Enterprise is quoted by sales and adds unlimited users, advanced permissions, annual task limits and observability. Check the task tier you need before comparing plans."
+      ]
+    },
+    {
+      "heading": "What counts as a task?",
+      "paragraphs": [
+        "A task is one action by a step. Reading a record, creating a row or posting a message each uses tasks. AI model tier, code runtime and connector type can change the rate, so a heavy model step may cost more than a simple app action.",
+        "Because every step spends from the same pool, a long Zap multiplies cost. Put a filter early so irrelevant events stop before they reach later steps. Zapier's help centre documents the exact rates for each step type."
+      ]
+    },
+    {
+      "heading": "Who should use Zapier in 2026?",
+      "paragraphs": [
+        "Teams that need many apps connected quickly, without hosting code, get the most value. The catalog covers mainstream CRMs, forms, inboxes and project tools, and the AI layer adds summarising and extraction without a separate pipeline.",
+        "Teams with very high volume may find per-task pricing expensive. In that case, move the busiest workflow to code or a queue and keep Zapier for the long tail. The free plan is a fair way to test whether a connection is reliable before paying.",
+        "Start on Free to confirm the apps behave as expected, then buy the task tier that matches real volume. Yearly billing saves up to 33%, and Team adds 25 users with shared Zaps and app connections. Enterprise is the only route to unlimited users."
+      ]
+    },
+    {
+      "heading": "Can Zapier run AI agents?",
+      "paragraphs": [
+        "Yes, through Agents and Chatbots add-ons. An agent is given instructions and a set of tools, which can include Zaps, Tables and app actions. It then decides which tool to call for a request.",
+        "The task model still applies, and agent runs can be chattier than a fixed Zap. Set a budget and test with small volumes first. Zapier's shared pool means an agent experiment and your production Zaps compete for the same allowance.",
+        "Beyond Zaps, the platform includes Tables for structured data, Forms for intake and Canvas for planning. A support workflow can take a form submission, store it in a table and trigger a Zap from the new row, all inside one account."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free is capped at 100 tasks per month and two-step Zaps, which rules out most real workflows.",
+    "Heavy AI steps and long code runs consume more than one task, so costs can climb faster than expected.",
+    "Agents and Chatbots are paid add-ons rather than part of the base plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Zapier free?",
+      "answer": "Yes, with 100 tasks per month, two-step Zaps and the core platform. Multi-step workflows and premium features need a paid plan."
+    },
+    {
+      "question": "How much is Zapier Professional?",
+      "answer": "It starts at $19.99 per month for 750 tasks when billed yearly. The price rises with the task tier you select."
+    },
+    {
+      "question": "Do AI steps cost extra?",
+      "answer": "They draw from the same task pool, but powerful models and longer prompts use more tasks per run than a simple app action."
+    },
+    {
+      "question": "What is Zapier MCP?",
+      "answer": "It is a server that exposes Zapier actions to AI clients, so an assistant can trigger workflows. Usage follows the same task pricing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Zapier pricing",
+      "url": "https://zapier.com/pricing"
+    },
+    {
+      "name": "Zapier help centre",
+      "url": "https://help.zapier.com/"
+    },
+    {
+      "name": "Zapier",
+      "url": "https://zapier.com/"
+    }
+  ]
+}

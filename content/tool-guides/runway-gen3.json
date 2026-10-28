@@ -1,0 +1,95 @@
+{
+  "slug": "runway-gen3",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Runway (runway.com) makes generative video tools for filmmakers, editors and marketers. The Gen-3 Alpha name in this listing has since been replaced: the current model is Gen-4.5, sold alongside Aleph 2.0, Kling 4.0, Seedance and Nano Banana Pro on one plan.",
+    "Runway bills in credits. Each model has its own rate, and the pricing page translates a monthly allowance into seconds of video or a number of images. Standard, Pro and Max add storage, parallel jobs and higher-resolution exports."
+  ],
+  "highlights": [
+    {
+      "feature": "Gen-4.5 video",
+      "detail": "Gen-4.5 is the flagship model and uses 12 credits per second of video. On Standard's 625 monthly credits that is about 52 seconds. Pro's 2,250 credits buy roughly 187 seconds."
+    },
+    {
+      "feature": "Multiple models per plan",
+      "detail": "Every paid plan reaches the full model set, including Aleph 2.0, Kling 4.0 at 1080p, Seedance 2.5 and Nano Banana Pro for images. Different models cost different credits per clip."
+    },
+    {
+      "feature": "App Studio and Runway MCP",
+      "detail": "App Studio builds small creative apps on top of Runway's models. Runway MCP connects those models to AI clients, so an assistant can generate a shot without opening the editor."
+    },
+    {
+      "feature": "Voice, music and sound",
+      "detail": "Audio generation is included from Standard, covering music, voice and sound effects. Pro adds one custom voice clone, and Max raises that to three."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Runway cost?",
+      "paragraphs": [
+        "Free gives 125 one-time credits that do not expire. Standard is $15 per month, or $12 when billed yearly, with 625 credits monthly. Pro is $35 monthly or $28 yearly with 2,250 credits, and Max is $95 monthly or $76 yearly with 9,500 credits.",
+        "Yearly billing saves two months. Team and Enterprise plans are quoted separately, as is API access. Extra credits can be bought in blocks starting at 1,000, and purchased credits never expire.",
+        "Upscaling splits the tiers. Standard includes 4K upscaling, while Pro and Max make it unlimited. Max also adds ProRes, HDR and image-sequence export. If delivery asks for those formats, the cheaper tiers will not cover it."
+      ]
+    },
+    {
+      "heading": "What do credits buy?",
+      "paragraphs": [
+        "Gen-4.5 costs 12 credits per second, so a five-second clip costs 60 credits. Standard's allowance covers about 52 seconds of Gen-4.5, 104 seconds of Gen-4 Turbo, or 78 Gen-4 images at 1080p. Max covers about 791 seconds.",
+        "Credits behave differently by plan. Standard and Pro reset each cycle without rollover. Max rolls unused credits forward for one month. Top-up credits sit outside the cycle and stay available while the subscription is active."
+      ]
+    },
+    {
+      "heading": "Can Runway replace a video editor?",
+      "paragraphs": [
+        "No, but it removes several production steps. It generates shots from text or images, extends a clip, changes a camera move and upscales to 4K. Those pieces still need cutting, sound design and colour in an editor.",
+        "The realistic workflow is shot-by-shot. Generate a plate, pick the best take, then upscale and assemble. Gen-4.5 holds characters and lighting better than early models, but long continuous scenes still drift. Storyboard first and treat each clip as a unit.",
+        "Costs differ sharply by model. Kling 4.0 1080p uses 118 credits per five seconds, while Seedance 2.0 Pro 1080p uses 160 per four seconds. A shot that needs many attempts is cheaper on a lower-cost model, then refined on Gen-4.5."
+      ]
+    },
+    {
+      "heading": "Who needs Pro or Max?",
+      "paragraphs": [
+        "Standard suits short social clips and tests. Pro adds 15 parallel generations, five projects, a brand kit, one voice clone, unlimited 4K upscaling and 100GB of storage. It is the usual pick for a working editor.",
+        "Max adds 20 parallel jobs, 9,500 credits, credit rollover, ten projects, three brand kits and 500GB. Studio-grade output with HDR, ProRes and image sequences also starts at Max. Teams producing daily footage should price Max against buying credits."
+      ]
+    }
+  ],
+  "limitations": [
+    "Monthly credits on Standard and Pro do not roll over, so unused capacity is lost each cycle.",
+    "The free plan's 125 credits are one-time, not monthly, and are quickly spent on video.",
+    "HDR, ProRes and image-sequence export, plus credit rollover, are limited to the Max plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Runway Gen-3 still available?",
+      "answer": "Gen-3 Alpha has been superseded by newer models. The current flagship is Gen-4.5, and the plan page lists Aleph 2.0, Kling 4.0 and Seedance alongside it."
+    },
+    {
+      "question": "How many seconds of video do I get?",
+      "answer": "It depends on the model. Gen-4.5 uses 12 credits per second, so Standard's 625 credits cover about 52 seconds. Cheaper models stretch the same allowance further."
+    },
+    {
+      "question": "Does Runway have a free plan?",
+      "answer": "Yes, with 125 one-time credits, 5GB of storage and access to a selection of models. There is no monthly free refill."
+    },
+    {
+      "question": "Can I use Runway output commercially?",
+      "answer": "Runway's terms govern commercial use of generated footage. Read them before a client project, since model-specific restrictions can apply."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Runway pricing",
+      "url": "https://runway.com/pricing"
+    },
+    {
+      "name": "Runway research",
+      "url": "https://runway.com/research"
+    },
+    {
+      "name": "Runway",
+      "url": "https://runway.com/"
+    }
+  ]
+}

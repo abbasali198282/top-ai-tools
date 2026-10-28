@@ -1,0 +1,95 @@
+{
+  "slug": "deepseek-v3",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "DeepSeek (deepseek.com) is a Chinese AI lab that publishes open models and sells API access at low prices. The model names people search for, V3 and R1, have since been superseded. The current API serves deepseek-flash and deepseek-v4-pro, both with a 1M-token context window.",
+    "Both models support a thinking mode that is on by default, plus JSON output, tool calls and an Anthropic-format endpoint. Pricing is split into peak and off-peak windows, with off-peak rates at half price."
+  ],
+  "highlights": [
+    {
+      "feature": "Two current models",
+      "detail": "deepseek-flash runs the DeepSeek-V4.1-Flash build and accepts images as well as text. deepseek-v4-pro runs the V4-Pro build for harder reasoning and does not take image input. Both allow up to 384K output tokens."
+    },
+    {
+      "feature": "Off-peak pricing",
+      "detail": "Off-peak rates are half the peak rates. Peak hours are 01:00-04:00 and 06:00-10:00 UTC on weekdays. Weekends and Chinese public holidays stay off-peak all day, which makes scheduled batch work cheap."
+    },
+    {
+      "feature": "OpenAI and Anthropic formats",
+      "detail": "The same key works with an OpenAI-style base URL or an Anthropic-style one. That lets teams point Claude Code or Codex at DeepSeek without rewriting a client, a pattern the docs describe for coding tools."
+    },
+    {
+      "feature": "Search and fetch APIs",
+      "detail": "DeepSeek now sells standalone search and fetch calls at $0.75 per 1,000 successful requests. Server-side tool calls made through its harness are free until 1 November 2026, after which per-request billing starts."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does the DeepSeek API cost?",
+      "paragraphs": [
+        "For deepseek-flash, a cached input token costs $0.003 per million off-peak and $0.006 at peak. A missed cache costs $0.15 off-peak and $0.30 at peak. Output costs $0.60 off-peak and $1.20 at peak.",
+        "For deepseek-v4-pro, cached input is $0.022 off-peak and $0.044 at peak. Missed input is $0.66 and $1.32, and output is $1.98 and $3.96. Concurrency limits are 2,500 requests for Flash and 500 for Pro."
+      ]
+    },
+    {
+      "heading": "What happened to V3 and R1?",
+      "paragraphs": [
+        "DeepSeek's pricing page now lists only Flash and V4-Pro. The older V3 and R1 models are no longer sold as separate products, and the legacy flash names route to the newer build. That matters if you copied a tutorial written in 2025.",
+        "The practical advice is simple: use deepseek-flash for high-volume work and deepseek-v4-pro when reasoning quality matters. Check the model ID in your client, because a retired name may still be accepted and silently billed at current rates.",
+        "Budgeting is easier once you separate thinking from output. Thinking mode is on by default, and those tokens are billed as output. For short classification jobs, switch thinking off; the answer is usually the same and the bill is smaller."
+      ]
+    },
+    {
+      "heading": "Is DeepSeek good for coding?",
+      "paragraphs": [
+        "Yes, with caveats. The 1M-token context fits large repositories, and the Anthropic-format endpoint lets tools built for Claude connect directly. DeepSeek's docs also document prefix completion and fill-in-the-middle, both aimed at code editors.",
+        "The thinking mode adds latency, so autocomplete should run in non-thinking mode. Reserve thinking for debugging sessions and design questions. The 384K output ceiling is generous, but long answers still cost more than short, targeted ones.",
+        "Cache hits matter for repository work. DeepSeek prices a cached input token far below a miss, so keeping the stable part of a prompt at the front pays off. Reordering the prompt on every request throws that saving away."
+      ]
+    },
+    {
+      "heading": "What are the privacy and access considerations?",
+      "paragraphs": [
+        "DeepSeek is operated from China, so data handling follows its own terms rather than EU or US defaults. Teams with regulated data should review the policy before sending customer records. Self-hosting the open weights is the alternative, at the cost of running your own hardware.",
+        "Payment is prepaid: you top up a balance and usage is deducted from it. Granted credit is used before topped-up credit. There is no seat-based plan, so cost scales directly with tokens and concurrency."
+      ]
+    }
+  ],
+  "limitations": [
+    "The V3 and R1 models named in older guides are no longer sold as separate API products.",
+    "Off-peak discounts depend on UTC windows, so European and US teams must schedule around them.",
+    "deepseek-v4-pro does not accept image input, and data handling follows Chinese regulation."
+  ],
+  "faq": [
+    {
+      "question": "Is DeepSeek free to use?",
+      "answer": "The chat app has a free tier, but API access is prepaid. You top up a balance and pay per token at the published rates."
+    },
+    {
+      "question": "What is the context window?",
+      "answer": "Both current models accept 1M tokens of context and can return up to 384K tokens. That is large enough for whole repositories or long reports."
+    },
+    {
+      "question": "Does DeepSeek work with Claude Code?",
+      "answer": "Yes. DeepSeek publishes an Anthropic-format base URL at api.deepseek.com/anthropic, which Claude Code and similar tools can use."
+    },
+    {
+      "question": "When is the cheapest time to call the API?",
+      "answer": "Outside 01:00-04:00 and 06:00-10:00 UTC on weekdays. Weekends and Chinese public holidays are off-peak all day at half the peak rate."
+    }
+  ],
+  "sources": [
+    {
+      "name": "DeepSeek API: models and pricing",
+      "url": "https://api-docs.deepseek.com/quick_start/pricing"
+    },
+    {
+      "name": "DeepSeek API documentation",
+      "url": "https://api-docs.deepseek.com/"
+    },
+    {
+      "name": "DeepSeek",
+      "url": "https://www.deepseek.com/"
+    }
+  ]
+}

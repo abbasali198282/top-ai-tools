@@ -1,0 +1,95 @@
+{
+  "slug": "make",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Make (make.com) is a visual automation platform, formerly known as Integromat. You build a scenario on a canvas by placing modules for apps, routers and filters, then connect them into a flow. It is the main alternative to Zapier for people who want to see the whole process.",
+    "Make now bills in credits, a change its pricing FAQ explains in detail. Most actions cost one credit, while advanced AI steps can cost more. Free includes 1,000 credits per month; paid plans start at 10,000 credits."
+  ],
+  "highlights": [
+    {
+      "feature": "Visual scenario builder",
+      "detail": "Modules sit on a canvas, and you can see where data flows before you run anything. Routers split a flow, filters stop items early, and error handlers catch failures without a separate script."
+    },
+    {
+      "feature": "Credits, not tasks",
+      "detail": "Make bills in credits rather than tasks. Error handler modules and routers are not charged, so complex logic does not inflate the bill the way extra steps would on a task-based platform."
+    },
+    {
+      "feature": "AI models inside a flow",
+      "detail": "Make's AI Provider lets a scenario call a model for drafting, extraction or classification. Advanced AI actions can consume more than one credit, so prompt length affects cost."
+    },
+    {
+      "feature": "Usage allowance",
+      "detail": "Each 10,000 licensed credits bring 5GB of data transfer, 10MB of data storage and 667 webhook queue slots. Scaling credits scales those limits, so high-volume automations need the matching tier."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Make cost?",
+      "paragraphs": [
+        "The Free plan includes 1,000 credits per month. Core starts at 10,000 credits for $16 per month, or $12 per month on annual billing. Pro starts at $28 monthly, or $21 annual, and adds more room to grow.",
+        "Teams starts at $51 monthly, or $38 annual. Enterprise is quoted by sales. Prices climb with the credit tier, and Make publishes a full table from 10,000 up to 8 million credits.",
+        "Two discounts are easy to miss. Annual billing lowers every tier, and organisations with fewer than 20 employees can apply for a start-up plan that takes 50% off Business. Non-profits also get support through sales."
+      ]
+    },
+    {
+      "heading": "How do credits work in practice?",
+      "paragraphs": [
+        "Every module that performs an action consumes credits. Reading a record, updating a row or sending a message is typically one credit. Error handlers and routers are free, so you can add resilience without paying per branch.",
+        "Credits expire at the end of the billing term. If a scenario runs dry, it pauses and incoming webhooks queue until credits are added. Make sells extra bundles of 1,000 or 10,000, and Core, Pro and Teams can auto-buy 10,000 before the balance hits zero.",
+        "Scheduling matters as much as steps. Polling triggers check for new data on a schedule, and each check is a module action. Webhooks only run when the other app sends an event, so they usually spend fewer credits."
+      ]
+    },
+    {
+      "heading": "Make or Zapier: which fits?",
+      "paragraphs": [
+        "Make gives more control over data flow. You can transform arrays, aggregate rows and branch without leaving the canvas, and the free router and error-handler modules reward careful design. That suits operations teams with multi-step processes.",
+        "Zapier has the larger integration catalog and a simpler first run. Make's canvas takes an hour to learn. At high volume, compare the credit price against Zapier's task price for your exact workflow before choosing."
+      ]
+    },
+    {
+      "heading": "Can Make run AI steps?",
+      "paragraphs": [
+        "Yes. Make's AI Provider modules call a model, parse the response and continue the flow. A common pattern classifies a support ticket, drafts a reply and routes it to a queue in one scenario.",
+        "AI steps may cost more than one credit, and long prompts cost more than short ones. Test with a small batch before scaling. Because everything shares one credit pool, a busy AI workflow can consume a month of allowance quickly."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free is capped at 1,000 credits, which is enough for testing but not daily operations.",
+    "Credits expire at the end of the term and scenarios pause when the balance reaches zero.",
+    "The canvas has a learning curve, and advanced AI steps consume more than one credit."
+  ],
+  "faq": [
+    {
+      "question": "Is Make free?",
+      "answer": "Yes. The Free plan includes 1,000 credits per month, one data store and 1MB of storage, which suits small tests and personal automations."
+    },
+    {
+      "question": "What is a credit in Make?",
+      "answer": "It is the billing unit for one module action. Most actions cost one credit, while modules using Make's AI provider can cost more. Routers and error handlers are free."
+    },
+    {
+      "question": "Can I buy extra credits?",
+      "answer": "Yes. Extra credits come in bundles of 1,000 or 10,000, and Core, Pro and Teams plans can enable automatic top-ups of 10,000 credits."
+    },
+    {
+      "question": "Does Make have error handling?",
+      "answer": "Yes. Rollback, break, resume, commit and ignore handlers are built in and do not consume credits, so failed runs can be recovered cleanly."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Make pricing",
+      "url": "https://www.make.com/en/pricing"
+    },
+    {
+      "name": "Make help centre",
+      "url": "https://help.make.com/"
+    },
+    {
+      "name": "Make",
+      "url": "https://www.make.com/"
+    }
+  ]
+}

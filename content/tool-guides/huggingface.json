@@ -1,0 +1,95 @@
+{
+  "slug": "huggingface",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Hugging Face (huggingface.co) hosts open models, datasets and demo apps in one place. It is also the company behind the transformers and safetensors libraries, which most open-model projects depend on. Browsing and downloading public repositories is free.",
+    "Paid plans add capacity rather than access. PRO costs $9 per month, Team costs $20 per user per month, and Enterprise costs $50 per user per month with higher limits and compliance features."
+  ],
+  "highlights": [
+    {
+      "feature": "ZeroGPU for Spaces",
+      "detail": "PRO raises the ZeroGPU quota eight times and puts your jobs at the front of the queue. Spaces can run Gradio or Docker apps, so a demo becomes a shareable URL instead of a local script."
+    },
+    {
+      "feature": "Inference credits",
+      "detail": "PRO includes $2 of inference credits each month, usable across Inference Providers. That lets you call hosted models from several vendors through one account while keeping billing in one place."
+    },
+    {
+      "feature": "Team controls",
+      "detail": "Team adds SAML and OIDC single sign-on, resource groups, audit logs and storage regions. Those controls are the reason organisations move off personal PRO accounts once more than a handful of people publish models."
+    },
+    {
+      "feature": "Storage pricing",
+      "detail": "Private storage scales by volume, starting around $8 to $12 per terabyte per month depending on the provider. PRO multiplies private capacity ten times and public capacity twice."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Hugging Face cost?",
+      "paragraphs": [
+        "Browsing, downloading public models and creating a free account cost nothing. PRO is $9 per month for individuals. Team is $20 per user per month and adds SSO, audit logs and granular access control.",
+        "Enterprise is $50 per user per month. It adds SCIM provisioning, the highest storage and API limits, managed billing on annual commitments and dedicated support. Hardware and inference are billed separately through Inference Providers or dedicated endpoints."
+      ]
+    },
+    {
+      "heading": "What can you do on the free plan?",
+      "paragraphs": [
+        "The free plan covers public repositories, dataset viewers, discussions and CPU Basic compute. You can host small Spaces and download any public checkpoint. Many tutorials and demos run entirely within these limits.",
+        "Limits appear when you need privacy or speed. Private storage is small, ZeroGPU quotas are shared, and there is no SSO. For a solo builder testing ideas, the free tier is usually enough to decide whether a model is worth deploying."
+      ]
+    },
+    {
+      "heading": "How do teams use the Hub?",
+      "paragraphs": [
+        "A typical pattern is one private repository per model or dataset, with access handled through resource groups. Team plans add audit logs, so you can see who downloaded or changed a file. Storage regions keep data in a chosen geography.",
+        "PRO and Team also unlock the dataset viewer for private datasets. That sounds minor until a team needs to inspect rows without downloading a multi-gigabyte file. The viewer renders a sample in the browser and respects repository permissions.",
+        "For deployment, teams either call Inference Providers or attach dedicated hardware. The Hub stores the weights and the model card, and the model card documents licence terms that downstream users must honour.",
+        "Model cards are the governance layer. They list training data, evaluation results and licence terms, and gated models add an access request. Reading the card before a download avoids the common mistake of shipping a research-only checkpoint in a paid product."
+      ]
+    },
+    {
+      "heading": "Is Hugging Face only for machine learning engineers?",
+      "paragraphs": [
+        "No. Spaces host browser demos that anyone can use, and datasets are readable without code. Product managers use the Hub to compare models, and writers use it to check licence terms before a model appears in a product.",
+        "Some fluency helps. Reading a model card, understanding parameter counts and checking a licence are the core skills. The platform documents each of these, and the transformers library handles the plumbing for Python projects."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free private storage and ZeroGPU quotas are small, which pushes active teams toward PRO or Team.",
+    "Enterprise features such as SSO, audit logs and SCIM sit on paid per-seat plans.",
+    "Model licences vary by repository, so commercial use must be checked per model, not per platform."
+  ],
+  "faq": [
+    {
+      "question": "Is Hugging Face free?",
+      "answer": "Yes for public models, datasets and basic Spaces. PRO at $9 per month adds storage, inference credits and a larger ZeroGPU quota."
+    },
+    {
+      "question": "Do I need PRO to download models?",
+      "answer": "No. Public repositories download without a paid plan. PRO matters for private storage, gated models and faster demo compute."
+    },
+    {
+      "question": "Can I use Hugging Face models commercially?",
+      "answer": "It depends on each model's licence, which is stated on its model card. Some are permissive, others restrict commercial use, so check before shipping."
+    },
+    {
+      "question": "What is ZeroGPU?",
+      "answer": "It is shared GPU capacity for Spaces. PRO raises the quota eight times and gives priority in the queue, which keeps public demos responsive."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hugging Face pricing",
+      "url": "https://huggingface.co/pricing"
+    },
+    {
+      "name": "Hugging Face models",
+      "url": "https://huggingface.co/models"
+    },
+    {
+      "name": "Hugging Face documentation",
+      "url": "https://huggingface.co/docs"
+    }
+  ]
+}

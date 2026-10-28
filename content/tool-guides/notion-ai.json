@@ -1,0 +1,95 @@
+{
+  "slug": "notion-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Notion AI (notion.com) is the assistant built into Notion's workspace. It answers questions about your pages, drafts text, summarises meetings and can run multi-step tasks through agents. It is sold with Notion plans rather than as a separate product.",
+    "That bundling changed the maths. In 2026 AI is no longer an add-on for every paid seat. Business includes Notion Agent, custom agents, AI Meeting Notes and Enterprise Search, with monthly credits for heavier use."
+  ],
+  "highlights": [
+    {
+      "feature": "Notion Agent",
+      "detail": "Business includes Notion Agent, which works across pages and databases instead of one document. You describe an outcome, and it plans steps, edits pages and reports back."
+    },
+    {
+      "feature": "Custom agents",
+      "detail": "Teams can build custom agents for repeated jobs such as triaging requests or drafting weekly updates. Each agent runs inside the workspace with the permissions of the person using it."
+    },
+    {
+      "feature": "AI Meeting Notes",
+      "detail": "Meeting Notes records calls, transcribes them and writes a summary with action items into a Notion page. The transcript stays searchable, which makes follow-up easier than a separate notes app."
+    },
+    {
+      "feature": "Enterprise Search",
+      "detail": "Enterprise Search, in beta, looks across connected tools as well as Notion. Business includes the standard connections needed to index those sources, with premium connections on Enterprise."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Notion AI cost?",
+      "paragraphs": [
+        "AI comes with the Business plan at $20 per seat per month when billed yearly, or $24 month to month. Business includes 1,500 Standard credits and 500 Select credits each month. Enterprise pricing is quoted by sales.",
+        "Plus costs $10 per seat monthly on annual billing or $12 month to month, but it includes only a trial of Notion AI. Free has no AI at all. Admins can buy extra Notion credits when a workspace runs through its monthly allowance."
+      ]
+    },
+    {
+      "heading": "What can Notion AI actually do?",
+      "paragraphs": [
+        "The core actions are drafting, summarising, translating and answering questions with citations to your own pages. Because it reads the workspace, answers point to the source page, which is easier to verify than a free-floating chatbot reply.",
+        "The agent layer goes further. Notion Agent can create database entries, update properties and assemble a document from several sources. Custom agents automate a fixed job. Both respect the permissions of the user who triggers them.",
+        "Permissions are the reason to test inside a real workspace. An agent asked to summarise a private page should fail for a member without access. Notion inherits its existing page permissions, so the rollout question is usually about who can see which database, not about the model."
+      ]
+    },
+    {
+      "heading": "Is Notion AI worth it for a small team?",
+      "paragraphs": [
+        "It depends on how much of your work already lives in Notion. If meeting notes, specs and tasks are there, the assistant has context that a standalone chatbot lacks. If your documents sit in Drive or Confluence, the value is thinner.",
+        "A five-person team on Business pays $100 per month yearly, against $50 on Plus without real AI. The gap buys agents, meeting notes and search. Teams that only need occasional drafting should start on Plus and test the trial first."
+      ]
+    },
+    {
+      "heading": "How do credits and limits work?",
+      "paragraphs": [
+        "Business includes a monthly pool of Standard and Select credits. Standard credits cover routine drafting and summaries. Select credits are for heavier models, so the pool lasts longer when routine work uses the cheaper option.",
+        "Unused credits do not accumulate indefinitely, and admins can purchase more. Check the current credit page before a large rollout, because model costs change. The plan page lists the monthly amounts, and the help centre explains what each product consumes.",
+        "Enterprise adds custom credit amounts and zero data retention with model providers. Those two clauses are why regulated teams pick it. They set a predictable monthly ceiling, and the retention term is listed only on the Enterprise tier."
+      ]
+    }
+  ],
+  "limitations": [
+    "Plus includes only a trial of Notion AI, so real AI use requires Business at $20 per seat or more.",
+    "Monthly credits are capped, and heavy agent use can exhaust them before the cycle ends.",
+    "Enterprise Search is still in beta, and premium connections require the Enterprise plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Notion AI included in the free plan?",
+      "answer": "No. Free has no AI features. Plus includes a trial, and Business includes the full assistant, agents, meeting notes and search."
+    },
+    {
+      "question": "Can Notion AI search other apps?",
+      "answer": "Enterprise Search, in beta, indexes connected tools alongside Notion pages. Basic connections come with Business, and premium connections need Enterprise."
+    },
+    {
+      "question": "What happens when credits run out?",
+      "answer": "AI features stop until credits reset or an admin buys more. Workspace admins can purchase additional Notion credits at any time."
+    },
+    {
+      "question": "Does Notion AI train on my data?",
+      "answer": "Notion publishes its AI data policy in its help centre. Enterprise adds zero data retention with model providers, which regulated teams usually require."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Notion pricing",
+      "url": "https://www.notion.com/pricing"
+    },
+    {
+      "name": "Notion AI",
+      "url": "https://www.notion.com/product/ai"
+    },
+    {
+      "name": "Notion help centre",
+      "url": "https://www.notion.com/help"
+    }
+  ]
+}

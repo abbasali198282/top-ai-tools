@@ -1,0 +1,95 @@
+{
+  "slug": "groq",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Groq (groq.com) runs open AI models on its own inference chips and sells the output through GroqCloud. The company calls its processor the LPU, and its newer LPX design works alongside Nvidia GPUs. The API follows the OpenAI format, so most SDKs switch with a base URL change.",
+    "Groq is not a model maker. It hosts open-weight models such as OpenAI's GPT-OSS family, Whisper for speech and Orpheus for text to speech, and competes on tokens per second and price per million tokens."
+  ],
+  "highlights": [
+    {
+      "feature": "GPT-OSS at 500 tokens per second",
+      "detail": "GPT-OSS 120B runs at roughly 500 tokens per second on GroqCloud. The 20B model reaches about 1,000. Both accept a 131,072-token context and list developer limits of 250K tokens and 1K requests per minute."
+    },
+    {
+      "feature": "Per-token pricing",
+      "detail": "GPT-OSS 120B costs $0.15 per million input tokens and $0.60 per million output tokens. GPT-OSS 20B costs $0.075 and $0.30. Qwen3.8-27B is listed at $0.80 input and $4.00 output."
+    },
+    {
+      "feature": "Speech in and out",
+      "detail": "Whisper Large v3 transcribes at $0.111 per audio hour, and the turbo build at $0.04 per hour. Orpheus text to speech is billed per character: $22 per million characters in English and $40 for the Arabic voice."
+    },
+    {
+      "feature": "OpenAI compatibility",
+      "detail": "Calls go to api.groq.com/openai/v1 with a Groq key. That means the official OpenAI SDKs, tool calling, JSON output and streaming work with minimal changes, and existing prompts usually port without edits."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Groq cost?",
+      "paragraphs": [
+        "GroqCloud bills per token, so there is no monthly seat fee on the developer plan. GPT-OSS 120B is $0.15 per million input tokens and $0.60 per million output tokens. The smaller 20B model is half that price and about twice as fast.",
+        "Whisper is billed by audio hour and Orpheus by character. Llama 3.1 8B and Llama 3.3 70B are now enterprise models with sales pricing. Groq also publishes performance, flex and batch service tiers, and accounts can set spend limits in the console."
+      ]
+    },
+    {
+      "heading": "Why is Groq so fast?",
+      "paragraphs": [
+        "The LPU is built for inference rather than training. It keeps model weights in on-chip memory and schedules work to avoid the memory bottleneck that slows GPUs during token generation. Groq reports hundreds of tokens per second on models of this size.",
+        "Speed changes what you can build. Voice agents need sub-second replies, and long chains of tool calls benefit when each step returns quickly. The trade-off is model choice: Groq hosts a curated catalog, not every open checkpoint."
+      ]
+    },
+    {
+      "heading": "Which models can you run on GroqCloud?",
+      "paragraphs": [
+        "The production catalog lists GPT-OSS 120B, GPT-OSS 20B, Whisper Large v3, Whisper Large v3 Turbo and Qwen3.8-27B. Llama 3.1 8B and Llama 3.3 70B appear as enterprise models with contact-sales pricing.",
+        "Preview models include Orpheus voices in English and Arabic, Prompt Guard safety classifiers, MiniMax M2.7 and Muse Spark. Groq warns that preview models can be withdrawn at short notice, so production code should pin a stable model ID.",
+        "Developer rate limits are published per model. GPT-OSS 120B allows 250K tokens and 1K requests per minute, and the 20B model carries the same limits at a lower price. Whisper is limited by audio seconds rather than tokens."
+      ]
+    },
+    {
+      "heading": "What is Groq best used for?",
+      "paragraphs": [
+        "Real-time chat, voice pipelines and batch classification are the natural fits. A speech-to-text call to Whisper, a reasoning pass on GPT-OSS and a spoken reply through Orpheus can all run on one key. Prompt caching and structured outputs reduce repeated work.",
+        "It is a weaker fit when you need a specific frontier model that Groq does not host. In that case, route only latency-sensitive steps to Groq and keep the rest elsewhere. The OpenAI-compatible endpoint makes that split practical.",
+        "Groq also publishes performance, flex and batch service tiers. They change how requests are scheduled, and the docs explain eligibility and billing for each. Prompt caching helps when a long system prompt repeats across calls."
+      ]
+    }
+  ],
+  "limitations": [
+    "The catalog is limited to open-weight models. Frontier closed models are not available.",
+    "Llama 3.1 8B and 3.3 70B now require enterprise pricing rather than self-serve per-token rates.",
+    "Preview models can be deprecated quickly, so production systems should pin stable model IDs."
+  ],
+  "faq": [
+    {
+      "question": "Is Groq the same as Grok?",
+      "answer": "No. Groq is a chip and inference company that hosts open models. Grok is a chatbot family from xAI, and the two names are often confused."
+    },
+    {
+      "question": "Does Groq offer a free tier?",
+      "answer": "GroqCloud has a developer plan with published rate limits and per-token billing above them. Check the console for current free allowances, which change over time."
+    },
+    {
+      "question": "Can I use the OpenAI SDK with Groq?",
+      "answer": "Yes. Point the client at https://api.groq.com/openai/v1 and use a Groq API key. Tool calling, streaming and JSON output are supported."
+    },
+    {
+      "question": "Does Groq host image models?",
+      "answer": "No. The catalog focuses on text, speech-to-text and text-to-speech models. There is no image generation endpoint listed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "GroqCloud supported models and pricing",
+      "url": "https://console.groq.com/docs/models"
+    },
+    {
+      "name": "GroqCloud rate limits",
+      "url": "https://console.groq.com/docs/rate-limits"
+    },
+    {
+      "name": "Groq",
+      "url": "https://groq.com/"
+    }
+  ]
+}

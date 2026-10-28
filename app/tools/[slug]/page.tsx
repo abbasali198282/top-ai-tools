@@ -80,8 +80,8 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Generate production React components with shadcn/ui, Tailwind CSS, live previews, and 1-click deployments.';
   } else if (slug === 'midjourney' || slug === 'midjourney-v6') {
-    pageTitle = 'Midjourney v6.1 (midjourney.com) Review, Prompts & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Midjourney v6.1 (midjourney.com). Explore photorealistic rendering, style reference flags (--sref), character consistency (--cref), and web canvas editing.';
+    pageTitle = 'Midjourney V8.2 (midjourney.com) Review, Pricing & Video Specs (2026) | Top AI Tools';
+    pageDesc = 'Midjourney V8.2 review with verified plans from $10 to $120, fast GPU hours, video limits, style and character references, and who needs Pro for commercial use.';
   } else if (slug === 'perplexity' || slug === 'perplexity-ai') {
     pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
@@ -119,8 +119,8 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
   } else if (slug === 'suno' || slug === 'suno-ai') {
-    pageTitle = 'Suno (suno.com) Review, AI Music Generation & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Suno (suno.com). Explore generative AI music, text-to-song synthesis, vocal harmonization, stem separation, and commercial music licensing.';
+    pageTitle = 'Suno v6 (suno.com) Review, Pricing & AI Music Specs (2026) | Top AI Tools';
+    pageDesc = 'Suno v6 review with verified plans, monthly credits and downloads, commercial rights, stem separation, Studio editing and the v6-mini, v6 and v6-wild models.';
   } else if (slug === 'windsurf' || slug === 'windsurf-codeium') {
     pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
@@ -136,9 +136,9 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug === 'groq') {
     pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
-  } else if (slug === 'deepseek' || slug === 'deepseek-r1') {
-    pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
+  } else if (slug === 'deepseek' || slug === 'deepseek-r1' || slug === 'deepseek-v3') {
+    pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, API Pricing & V4 Specs (2026) | Top AI Tools';
+    pageDesc = 'DeepSeek review with verified API prices for deepseek-flash and deepseek-v4-pro, 1M-token context, off-peak discounts, and what replaced the V3 and R1 models.';
   } else if (slug === 'superhuman' || slug === 'superhuman-ai') {
     pageTitle = 'Superhuman AI (superhuman.com) Review, AI Email Client & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Superhuman AI (superhuman.com). Explore the AI email client from the company formerly known as Grammarly, including split inbox, Instant Reply and Auto Labels.';
@@ -154,6 +154,18 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug === 'v0-dev') {
     pageTitle = 'v0 by Vercel (v0.dev) Review, AI UI Generation & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Explore prompt-to-React generation with shadcn/ui and Tailwind, live previews, and one-click deployment.';
+  } else if (slug === 'notion-ai') {
+    pageTitle = 'Notion AI (notion.com) Review, Pricing & Agents (2026) | Top AI Tools';
+    pageDesc = 'Notion AI review with verified seat prices, what Business includes, monthly credit limits, Notion Agent, AI Meeting Notes and Enterprise Search.';
+  } else if (slug === 'zapier') {
+    pageTitle = 'Zapier (zapier.com) Review, Pricing & AI Automation (2026) | Top AI Tools';
+    pageDesc = 'Zapier review with verified plan prices and task limits, how tasks are shared with AI steps, multi-step Zaps, Agents and Zapier MCP.';
+  } else if (slug === 'make') {
+    pageTitle = 'Make (make.com) Review, Pricing & Automation Specs (2026) | Top AI Tools';
+    pageDesc = 'Make review with verified credit-based pricing, the visual scenario builder, free routers and error handlers, and how credits compare with task pricing.';
+  } else if (slug === 'runway-gen3') {
+    pageTitle = 'Runway Gen-3 & Gen-4.5 (runway.com) Review, Pricing & Specs (2026) | Top AI Tools';
+    pageDesc = 'Runway review with verified plan prices and credits, Gen-4.5 video costs, Gen-3 Alpha status, App Studio, Runway MCP and export limits.';
   }
 
   return {
@@ -431,19 +443,19 @@ const BRAND_METADATA: Record<string, {
     domain: 'huggingface.co',
     url: 'https://huggingface.co',
     cleanName: 'Hugging Face Hub (huggingface.co)',
-    tagline: 'The open-source model repository and platform for modern AI builders.',
-    tags: ['Open Source Models', 'Model Repository', 'Safetensors', 'Inference Endpoints', 'Spaces Demo'],
+    tagline: 'Open model, dataset and demo hosting for AI builders.',
+    tags: ['Open Models', 'Model Cards', 'Spaces', 'Inference Providers', 'Safetensors'],
     paragraphs: [
-      'Hugging Face Hub (huggingface.co) is the primary model repository for open source models and machine learning teams. It hosts over one million checkpoints ready for production use.',
-      'Developers use Hugging Face to host, evaluate, and deploy models using the transformers library. With built-in safetensors format support, checkpoint downloads remain fast and completely safe from security vulnerabilities.',
-      'Teams launch scalable inference endpoints on dedicated cloud GPUs with one click. They also share interactive spaces demo applications to showcase models directly in the browser.'
+      'Hugging Face Hub (huggingface.co) hosts open models, datasets and browser demos in one place. It is also the company behind the transformers and safetensors libraries, which most open-model projects rely on.',
+      'Browsing and downloading public repositories is free. PRO costs $9 per month and adds private storage, $2 of inference credits and eight times the ZeroGPU quota, while Team adds SSO, audit logs and storage regions at $20 per user.',
+      'Model cards sit at the centre of the platform. They document training data, evaluation results and licence terms, and gated models add an access request. Teams use them to decide whether a checkpoint is safe to ship.'
     ],
     features: [
-      'Central model repository with over one million verified open source models',
-      'Secure safetensors format with zero-copy memory mapping and safe downloads',
-      'Scalable inference endpoints for production REST and WebSocket deployments',
-      'Interactive spaces demo hosting for Gradio, Streamlit, and Docker applications',
-      'Native integration with the popular Python transformers library and pipelines'
+      'Public model and dataset hosting with model cards and licence terms',
+      'Spaces for Gradio and Docker demos with shared ZeroGPU compute',
+      'Inference Providers for hosted model calls from one account',
+      'PRO storage, inference credits and priority ZeroGPU queue',
+      'Team SSO, audit logs, resource groups and storage regions'
     ],
   },
   'v0': {
@@ -468,20 +480,20 @@ const BRAND_METADATA: Record<string, {
   'midjourney': {
     domain: 'midjourney.com',
     url: 'https://www.midjourney.com',
-    cleanName: 'Midjourney v6.1 (midjourney.com)',
-    tagline: 'Leading generative AI art engine producing photorealistic visuals and digital media.',
-    tags: ['Photorealistic Rendering', 'Style Reference', 'Web Canvas Editor', 'Character Consistency', 'Generative Art'],
+    cleanName: 'Midjourney V8.2 (midjourney.com)',
+    tagline: 'Subscription image and video generator known for distinctive, art-directed output.',
+    tags: ['Image Generation', 'V8.2 Model', 'Video Generation', 'Style References', 'Moodboards'],
     paragraphs: [
-      'Midjourney v6.1 (midjourney.com) is the recognized industry standard for generative visual art and photorealistic image synthesis. It creates studio-quality visuals from short descriptive text prompts.',
-      'The platform features a modern web canvas editor alongside its classic Discord bot. Designers use style reference (--sref) and character reference (--cref) tags to maintain exact visual styles and consistent characters across varied scenes.',
-      'Creative teams leverage inpainting, outpainting, and custom aspect ratio controls to create marketing banners, book illustrations, concept art, and high-resolution commercial media.'
+      'Midjourney V8.2 (midjourney.com) generates images and short videos from text prompts. V8.2 is the current release, and Midjourney says it improves aesthetics, image quality and personalization, especially for profiles with many rating points.',
+      'The web editor handles prompting, upscaling, folders and galleries, while Discord remains available for community prompt sharing. Style references copy the look of an image, character references keep a face consistent, and moodboards steer a project.',
+      'Plans run from $10 to $120 per month with a 20% discount for yearly billing. Fast GPU time is the main allowance, Relax mode is unlimited for images from Standard, and stealth mode is limited to Pro and Mega.'
     ],
     features: [
-      'State-of-the-art photorealistic rendering with cinematic lighting and realistic textures',
-      'Intuitive web canvas editor featuring visual aspect ratio sliders and private image galleries',
-      'Advanced style reference (--sref) parameters for repeatable brand aesthetic matching',
-      'Character consistency (--cref) controls for multi-scene narrative storyboarding',
-      'Precise inpainting and pan expansion for selective regional image editing'
+      'V8.2 image model with improved aesthetics and personalization',
+      'Short video generation with SD output on Basic and HD on paid tiers',
+      'Style, character and moodboard controls for consistent art direction',
+      'Web editor with folders, galleries and inpainting tools',
+      'Commercial terms included, with Pro or Mega required above $1M revenue'
     ],
   },
   'perplexity': {
@@ -715,20 +727,20 @@ const BRAND_METADATA: Record<string, {
   'suno': {
     domain: 'suno.com',
     url: 'https://suno.com',
-    cleanName: 'Suno (suno.com)',
-    tagline: 'Leading generative AI music studio creating radio-ready songs from text prompts.',
-    tags: ['Generative AI Music', 'Text to Song Synthesis', 'Stem Separation', 'Vocal Harmonization', 'Custom Lyrics & Metatags'],
+    cleanName: 'Suno v6 (suno.com)',
+    tagline: 'Generative music studio turning prompts and lyrics into complete songs.',
+    tags: ['Generative AI Music', 'v6 Models', 'Stem Separation', 'Suno Studio', 'Commercial Rights'],
     paragraphs: [
-      'Suno (suno.com) is the premier generative audio intelligence platform for musical artists, content creators, and hobbyists. It turns simple text descriptions or original written lyrics into complete, broadcast-quality songs.',
-      'The engine uses a dual-stream diffusion transformer to model singing vocals and instrumental tracks simultaneously. By using structural metatags like [Verse], [Chorus], and [Bridge], creators control the exact pacing, tempo shifts, and musical transitions.',
-      'With built-in stem separation, audio producers isolate acapellas and instrumentals for external DAW mixing. Paid plans grant commercial monetization rights for releasing original AI-generated music across Spotify, YouTube, and commercial soundtracks.'
+      'Suno v6 (suno.com) turns a written prompt or your own lyrics into a finished song with vocals and instruments. The current models are v6, v6-wild and v6-mini, and paid plans can train custom models on your own catalog.',
+      'Free gives 50 credits per day with no downloads and no commercial rights. Pro adds 2,500 monthly credits, 20 downloads, commercial use and two stem modes. Premier adds Studio with MIDI, effects and automation, plus 10,000 credits and 60 downloads.',
+      'Paid plans accept audio uploads, so you can record a melody and build around it. Queue priority and up to ten simultaneous songs matter when a deadline is close, and stem separation lets producers finish a mix in a DAW.'
     ],
     features: [
-      'Dual-stream diffusion transformer generating vocals and full multi-instrument arrangements simultaneously',
-      'Flexible Custom Mode with metatag syntax ([Verse], [Chorus], [Bridge]) for exact song structure control',
-      'Built-in audio stem separation to isolate clean vocals and instrumental tracks for DAW production',
-      'Full commercial monetization rights included on paid Pro and Premier subscription tiers',
-      'Rapid song generation synthesizing two full-length musical arrangements in under 30 seconds'
+      'Three v6 models for balanced, experimental and free-tier generation',
+      'Commercial rights and downloads on Pro and Premier subscriptions',
+      'Two stem modes on Pro and an advanced split on Premier',
+      'Suno Studio with MIDI, effects, automation and custom plugin design',
+      'Voice recording and custom models on paid plans'
     ],
   },
   'windsurf': {
@@ -773,19 +785,19 @@ const BRAND_METADATA: Record<string, {
     domain: 'elevenlabs.io',
     url: 'https://elevenlabs.io',
     cleanName: 'ElevenLabs (elevenlabs.io)',
-    tagline: 'World-leading generative voice AI for realistic speech synthesis and voice cloning.',
-    tags: ['AI Voice Cloning', 'Text to Speech Synthesis', 'Conversational Voice Agents', 'Multilingual Dubbing', 'Voice Design Library'],
+    tagline: 'Voice AI platform for speech synthesis, cloning, dubbing and agents.',
+    tags: ['Text to Speech', 'Voice Cloning', 'Dubbing Studio', 'Voice Agents', 'Audio API'],
     paragraphs: [
-      'ElevenLabs (elevenlabs.io) is the premier generative voice artificial intelligence platform for audio creators, video editors, and game studios. It converts written text into lifelike speech with natural human pacing and emotion.',
-      'The platform analyzes paragraph context to apply authentic breath pauses, vocal inflection, and nuanced cadence. With Instant Voice Cloning and 32-language dubbing, creators localize podcasts and videos while preserving the original speakers distinctive vocal timbre.',
-      'Developers integrate the ElevenLabs WebSocket API to power conversational customer service bots and interactive game characters. Sub-150ms streaming response times ensure voice conversations feel smooth and natural.'
+      'ElevenLabs (elevenlabs.io) is a voice platform built around text to speech. It also covers speech to text, sound effects, music, voice cloning, dubbing and a studio for long-form projects, using the Eleven v4 and v3 models.',
+      'Free includes 10,000 credits each month. Starter at $6 adds a commercial licence, instant cloning and Dubbing Studio, while Creator at $22 adds professional cloning and extra credits. Pro at $99 raises audio quality and API output.',
+      'Scale at $299 adds three seats and three professional clones, and Business at $990 adds ten seats, ten clones and low-latency pricing. Enterprise is quoted by sales with HIPAA terms and custom concurrency.'
     ],
     features: [
-      'Lifelike text-to-speech synthesis capturing subtle human emotional inflection and cadence',
-      'Instant and professional AI voice cloning from short audio reference files',
-      'Multilingual video dubbing across 32 languages preserving original speaker timbre',
-      'Sub-150ms real-time WebSocket API endpoints for conversational voice agents',
-      'Extensive community voice library featuring thousands of customizable character voices'
+      'Text to speech with the Eleven v4 and v3 voice models',
+      'Instant cloning from Starter and professional cloning from Creator',
+      'Dubbing Studio with glossary rules for brand names',
+      'Studio project management for audiobooks and podcasts',
+      'API with 44.1kHz PCM output on Pro'
     ],
   },
   'aider': {
@@ -811,38 +823,114 @@ const BRAND_METADATA: Record<string, {
     domain: 'groq.com',
     url: 'https://groq.com',
     cleanName: 'Groq LPU Inference Engine (groq.com)',
-    tagline: 'Ultra-fast language processing unit delivering deterministic real-time LLM inference.',
-    tags: ['LPU Silicon', 'SRAM Architecture', '750 Tokens/Sec', 'Sub-100ms Latency', 'OpenAI-Compatible API'],
+    tagline: 'Fast inference cloud running open models on custom LPU hardware.',
+    tags: ['LPU Inference', 'GPT-OSS Models', 'OpenAI-Compatible API', 'Whisper STT', 'Low Latency'],
     paragraphs: [
-      'Groq LPU Inference Engine (groq.com) is the fastest artificial intelligence inference platform available today. It runs open-weights models like Llama 3 and Gemma at speeds exceeding 500 to 750 tokens per second.',
-      'Unlike standard GPUs that choke on external High Bandwidth Memory buses, Groqs Language Processing Unit (LPU) places fast SRAM memory directly on the chip. This architecture delivers an internal bandwidth of over 80 terabytes per second with virtually zero execution latency.',
-      'Developers migrate existing applications to Groq in minutes using standard OpenAI-compatible API endpoints. It delivers the sub-100 millisecond response times required for full-duplex conversational voice agents, live code autocomplete, and high-throughput enterprise pipelines.'
+      'Groq LPU Inference Engine (groq.com) runs open models on custom inference chips and sells the output through GroqCloud. The company calls the processor the LPU, and its newer LPX design works alongside Nvidia GPUs.',
+      'GPT-OSS 120B runs at roughly 500 tokens per second for $0.15 per million input tokens and $0.60 per million output tokens. The smaller GPT-OSS 20B reaches about 1,000 tokens per second at half that price.',
+      'The API follows the OpenAI format at api.groq.com/openai/v1, so most SDKs switch with a base URL change. Whisper handles transcription from $0.04 per audio hour, and Orpheus provides text to speech.'
     ],
     features: [
-      'Record-breaking inference throughput streaming 520 to 750 tokens per second on Llama models',
-      'Ultra-fast on-die SRAM memory architecture delivering 80 TB/s internal memory bandwidth',
-      'Sub-90 millisecond time-to-first-token turnaround for instant conversational interactions',
-      'Deterministic compiler that schedules matrix computations ahead of runtime without latency jitter',
-      'Standard OpenAI-compatible REST API for drop-in integration into existing application codebases'
+      'GPT-OSS 120B at about 500 tokens per second',
+      'GPT-OSS 20B at about 1,000 tokens per second',
+      'OpenAI-compatible endpoint for drop-in migration',
+      'Whisper large-v3 transcription at $0.111 per hour',
+      'Performance, flex and batch service tiers'
     ],
   },
   'deepseek': {
     domain: 'deepseek.com',
     url: 'https://www.deepseek.com',
     cleanName: 'DeepSeek V3 & R1 (deepseek.com)',
-    tagline: 'Frontier open-weights reasoning model with high-efficiency Mixture-of-Experts architecture.',
-    tags: ['Mixture-of-Experts (MoE)', 'Multi-Head Latent Attention', 'Deep Reasoning Tokens', 'Open Weights', 'Local Ollama Hosting'],
+    tagline: 'Low-cost API for DeepSeek models with a 1M-token context window.',
+    tags: ['DeepSeek V4', '1M Context', 'Thinking Mode', 'OpenAI-Compatible', 'Off-Peak Pricing'],
     paragraphs: [
-      'DeepSeek V3 & R1 (deepseek.com) is an open-weights frontier artificial intelligence model built for developers, mathematicians, and researchers. It delivers closed-frontier performance at a small fraction of traditional inference compute costs.',
-      'The architecture utilizes a sparse Mixture-of-Experts (MoE) system where only 37 billion parameters activate per token out of 671 billion total. By incorporating Multi-Head Latent Attention (MLA), the model compresses memory-hungry Key-Value caches to sustain high token throughput.',
-      'With deep reasoning tokens trained through large-scale reinforcement learning, DeepSeek R1 excels at software coding, complex mathematics, and multi-step logic. Teams query the model via affordable cloud APIs or run distilled checkpoints locally on private workstations using Ollama.'
+      'DeepSeek V3 & R1 (deepseek.com) is the listing name for DeepSeek, a lab that publishes open models and sells API access at low prices. The V3 and R1 models have since been superseded by the V4 family.',
+      'The current API serves deepseek-flash and deepseek-v4-pro, both with a 1M-token context window and up to 384K output tokens. Flash accepts images, while Pro focuses on harder reasoning and does not take image input.',
+      'Pricing splits into peak and off-peak windows, and off-peak rates are half price. Flash starts at $0.15 per million input tokens off-peak, and Pro at $0.66. Both work with OpenAI-style and Anthropic-style endpoints.'
     ],
     features: [
-      'Sparse Mixture-of-Experts (MoE) routing 37B active parameters out of 671B total per token',
-      'Multi-Head Latent Attention (MLA) compressing Key-Value memory bandwidth by over 80%',
-      'Deep reasoning tokens trained via pure reinforcement learning without supervised training bias',
-      'Affordable REST API endpoints with full OpenAI-compatible software SDK integration',
-      'Permissive open weights for private sovereign hosting via Ollama, vLLM, and TensorRT-LLM'
+      'deepseek-flash with vision and 1M-token context',
+      'deepseek-v4-pro for harder reasoning tasks',
+      'Off-peak rates at half the peak price',
+      'OpenAI and Anthropic API formats',
+      'Search and fetch APIs billed per request'
+    ],
+  },
+  'notion-ai': {
+    domain: 'notion.com',
+    url: 'https://www.notion.com',
+    cleanName: 'Notion AI (notion.com)',
+    tagline: 'Workspace assistant with agents, meeting notes and enterprise search.',
+    tags: ['Workspace AI', 'Notion Agent', 'AI Meeting Notes', 'Enterprise Search', 'Custom Agents'],
+    paragraphs: [
+      'Notion AI (notion.com) is the assistant built into Notion. It answers questions about your pages, drafts text, summarises meetings and runs multi-step tasks through agents. It is sold with Notion plans rather than as a separate product.',
+      'In 2026 AI is included with Business at $20 per seat on yearly billing, or $24 month to month. That tier adds Notion Agent, custom agents, AI Meeting Notes and Enterprise Search, plus 1,500 Standard and 500 Select credits each month.',
+      'Plus at $10 per seat yearly includes only a trial of Notion AI, and Free has no AI features. Because the assistant reads the workspace, its answers cite the pages it used, which makes checking a claim far easier.'
+    ],
+    features: [
+      'Answers grounded in your own pages and databases',
+      'Notion Agent for multi-step work across a workspace',
+      'Custom agents for repeated jobs',
+      'AI Meeting Notes with transcripts and action items',
+      'Enterprise Search across connected tools, in beta'
+    ],
+  },
+  'zapier': {
+    domain: 'zapier.com',
+    url: 'https://zapier.com',
+    cleanName: 'Zapier (zapier.com)',
+    tagline: 'No-code automation platform with AI orchestration and agents.',
+    tags: ['Workflow Automation', 'AI Orchestration', 'Multi-Step Zaps', 'Zapier MCP', 'Agents'],
+    paragraphs: [
+      'Zapier (zapier.com) connects apps so an event in one triggers actions in another. A Zap watches for a trigger, runs steps in order and logs each run, and in 2026 the company positions the platform as an AI orchestration layer.',
+      'Free includes 100 tasks per month and two-step Zaps. Professional starts at $19.99 per month for 750 tasks on yearly billing, and Team starts at $69 per month for 2,000 tasks and 25 users.',
+      'Tasks are shared across Zaps, AI steps, code, MCP and the SDK. Agents and Chatbots are paid add-ons, and yearly billing saves up to 33%. Enterprise adds unlimited users, advanced permissions and observability.'
+    ],
+    features: [
+      'Multi-step Zaps with filters, paths and webhooks',
+      'One shared task pool for workflows, AI steps and MCP',
+      'Zapier Agents and Chatbots as add-ons',
+      'Tables for data and Forms for intake',
+      'SSO and shared workspaces on Team'
+    ],
+  },
+  'make': {
+    domain: 'make.com',
+    url: 'https://www.make.com',
+    cleanName: 'Make (make.com)',
+    tagline: 'Visual automation canvas with credit-based pricing.',
+    tags: ['Visual Automation', 'Credit Pricing', 'Routers & Filters', 'Error Handlers', 'AI Provider'],
+    paragraphs: [
+      'Make (make.com), formerly Integromat, builds automations on a visual canvas. You place modules for apps, connect routers and filters, and watch data move before a scenario runs.',
+      'Free includes 1,000 credits per month. Core starts at 10,000 credits for $16 per month, or $12 on annual billing. Pro starts at $28 monthly and Teams at $51, with annual rates of $21 and $38.',
+      'Most actions cost one credit, while advanced AI steps can cost more. Routers and error handlers are free, credits expire at the end of the term, and scenarios pause when the balance reaches zero.'
+    ],
+    features: [
+      'Visual scenario builder with routers and filters',
+      'Free error handlers for rollback, resume and ignore',
+      'Credit-based billing with extra bundles',
+      'AI Provider modules for drafting and extraction',
+      'Automatic top-ups on Core, Pro and Teams'
+    ],
+  },
+  'runway': {
+    domain: 'runway.com',
+    url: 'https://runway.com',
+    cleanName: 'Runway Gen-3 Alpha (runway.com)',
+    tagline: 'Generative video platform now led by the Gen-4.5 model.',
+    tags: ['Gen-4.5 Video', 'AI Video Editing', 'App Studio', 'Runway MCP', '4K Upscale'],
+    paragraphs: [
+      'Runway Gen-3 Alpha (runway.com) is the listing name for Runway, a generative video platform for filmmakers and marketers. Gen-3 Alpha has been superseded, and the current flagship model is Gen-4.5.',
+      'Gen-4.5 uses 12 credits per second of video. Standard costs $15 per month or $12 yearly with 625 credits, Pro is $35 or $28 with 2,250 credits, and Max is $95 or $76 with 9,500 credits and rollover.',
+      'Paid plans reach the full model set, including Aleph 2.0, Kling 4.0, Seedance 2.5 and Nano Banana Pro. App Studio builds creative apps on those models, and Runway MCP connects them to AI clients.'
+    ],
+    features: [
+      'Gen-4.5 video generation at 12 credits per second',
+      'Access to Aleph 2.0, Kling 4.0 and Seedance models',
+      'App Studio for custom creative tools',
+      'Runway MCP for AI client integration',
+      '4K upscaling, with ProRes and HDR on Max'
     ],
   },
   'superhuman': {
@@ -985,7 +1073,11 @@ function resolveToolData(tool: any) {
   if (slug === 'elevenlabs') return BRAND_METADATA['elevenlabs'];
   if (slug === 'aider' || slug === 'aider-ai') return BRAND_METADATA['aider'];
   if (slug === 'groq') return BRAND_METADATA['groq'];
-  if (slug === 'deepseek' || slug === 'deepseek-r1') return BRAND_METADATA['deepseek'];
+  if (slug === 'deepseek' || slug === 'deepseek-r1' || slug === 'deepseek-v3') return BRAND_METADATA['deepseek'];
+  if (slug === 'notion-ai' || slug === 'notion') return BRAND_METADATA['notion-ai'];
+  if (slug === 'zapier') return BRAND_METADATA['zapier'];
+  if (slug === 'make' || slug === 'integromat') return BRAND_METADATA['make'];
+  if (slug === 'runway-gen3' || slug === 'runway') return BRAND_METADATA['runway'];
 
   if (BRAND_METADATA[slug]) {
     return BRAND_METADATA[slug];

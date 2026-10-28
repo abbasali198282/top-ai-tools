@@ -1,0 +1,95 @@
+{
+  "slug": "elevenlabs",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "ElevenLabs (elevenlabs.io) is an audio platform built around text to speech. It also covers speech to text, sound effects, music, voice cloning, dubbing and a studio for long-form productions. The voice models are Eleven v4 and Eleven v3.",
+    "Plans are sold in monthly credits. Free gives 10,000 credits, and paid tiers add commercial licensing, voice cloning and higher concurrency. A launch offer cuts the first month to $1 on Starter and $11 on Creator until 1 November."
+  ],
+  "highlights": [
+    {
+      "feature": "Instant and professional cloning",
+      "detail": "Starter unlocks instant voice cloning from a short sample. Creator adds professional cloning, which trains on longer recordings for closer resemblance. Scale includes three professional clones and Business includes ten."
+    },
+    {
+      "feature": "Dubbing Studio",
+      "detail": "Dubbing Studio is included from Starter. It translates speech while keeping timing and tone, and the glossary feature lets you lock brand names so they are not translated by mistake."
+    },
+    {
+      "feature": "Studio and Productions",
+      "detail": "Studio organizes long projects such as audiobooks and podcasts, with per-speaker voices and chapter management. Higher tiers add more projects, and Enterprise adds fully managed dubbing through Productions."
+    },
+    {
+      "feature": "Agents and API",
+      "detail": "The same account powers conversational voice agents and the API. Pro exposes 44.1kHz PCM output and 192kbps audio, while Business advertises low-latency speech at rates as low as five cents per minute."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does ElevenLabs cost?",
+      "paragraphs": [
+        "Free costs nothing and includes 10,000 credits each month. Starter costs $6 per month for 30,000 credits. Creator costs $22 for 121,000 credits. Pro costs $99 for 600,000 credits, Scale $299 for 1.8 million and Business $990 for 6 million.",
+        "Yearly billing lowers the monthly rate to about $5, $18.33, $82.50, $249.17 and $825. Scale adds three workspace seats and Business adds ten. Enterprise pricing is quoted by sales and adds HIPAA BAAs, custom SSO and higher concurrency."
+      ]
+    },
+    {
+      "heading": "What do credits actually pay for?",
+      "paragraphs": [
+        "Credits are shared across products, and each one consumes a different amount. Text to speech is the cheapest per character, while music, dubbing and voice design cost more. The pricing page includes a calculator that converts minutes of audio into a recommended plan.",
+        "The calculator is the honest way to budget. Enter the minutes you expect and the features you need, and it names a tier. Text to speech alone lands lower than a mix of dubbing, music and agents. Re-run the estimate after a pilot, because real usage rarely matches an early guess.",
+        "Unused credits reset with the billing cycle on most plans, so a quiet month does not bank capacity. If a project spikes, Creator and above can buy additional credits. That is cheaper than jumping a tier when the extra usage is temporary."
+      ]
+    },
+    {
+      "heading": "Which plan allows commercial use?",
+      "paragraphs": [
+        "Commercial licensing starts at Starter, not Free. Starter also includes instant cloning and Dubbing Studio, which makes it the first tier most businesses can actually use. Music commercial use is listed from Starter as well.",
+        "Professional cloning begins at Creator. Teams that need several cloned voices, shared seats or team collaboration should look at Scale. Business adds ten seats, ten professional clones and low-latency pricing for high-volume agents.",
+        "Concurrency is the other dividing line. Free and Starter run a small number of simultaneous requests, while higher tiers raise the ceiling. Voice agents that take several calls at once need headroom here, even when their monthly credit use looks modest."
+      ]
+    },
+    {
+      "heading": "How good is the output quality?",
+      "paragraphs": [
+        "Eleven v4 is the default voice model, and v3 is available for expressive reads. Pro raises output to 44.1kHz PCM over the API and 192kbps audio, which matters for broadcast and audiobook delivery. Lower tiers still produce clean speech for social and web use.",
+        "The platform supports dozens of languages through the same voices, and Dubbing Studio keeps timing aligned with the source. For narration, the practical test is a two-minute sample in your target language before you commit a full script."
+      ]
+    }
+  ],
+  "limitations": [
+    "Commercial use requires a paid plan. Free output is for evaluation and personal projects.",
+    "Credits reset each cycle and do not roll over, so unused capacity is lost.",
+    "Professional voice cloning starts at Creator, and team seats only appear at Scale and Business."
+  ],
+  "faq": [
+    {
+      "question": "Is ElevenLabs free to try?",
+      "answer": "Yes. The Free plan includes 10,000 credits per month with no card required, but commercial use and cloning need a paid tier."
+    },
+    {
+      "question": "Can I clone my own voice?",
+      "answer": "Instant cloning is available from Starter. Professional cloning, which uses longer samples, starts at Creator and is included with three clones on Scale."
+    },
+    {
+      "question": "Does ElevenLabs support dubbing?",
+      "answer": "Yes. Dubbing Studio is included from Starter, and Enterprise adds fully managed dubbing through Productions."
+    },
+    {
+      "question": "What is the cheapest plan for a business?",
+      "answer": "Starter at $6 per month is the first plan with a commercial licence. Add Creator if you need professional cloning or extra credits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ElevenLabs pricing",
+      "url": "https://elevenlabs.io/pricing"
+    },
+    {
+      "name": "ElevenLabs text to speech",
+      "url": "https://elevenlabs.io/text-to-speech"
+    },
+    {
+      "name": "ElevenLabs documentation",
+      "url": "https://elevenlabs.io/docs"
+    }
+  ]
+}
