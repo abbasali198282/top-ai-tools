@@ -1,0 +1,97 @@
+{
+  "slug": "github-copilot",
+  "updatedAt": "2026-10-28T00:00:00Z",
+  "intro": [
+    "GitHub Copilot (github.com/features/copilot) is GitHub's AI coding agent. It suggests code as you type, answers questions about a repository, reviews pull requests and can take on issues in the cloud. It works in editors, on github.com, in the terminal and in a desktop app.",
+    "Copilot is sold as a subscription with a monthly AI credit allowance. Paid plans include unlimited code completions, while agents and reviews draw on those credits. The product targets individuals, teams and enterprises that already keep code on GitHub. It covers planning, coding, review and merge inside one platform."
+  ],
+  "highlights": [
+    {
+      "feature": "Code completions",
+      "detail": "Copilot suggests the next line or block as you type, including next edit suggestions. The Free plan includes 2,000 completions per month, and paid plans list completions as unlimited."
+    },
+    {
+      "feature": "Chat and agent mode",
+      "detail": "Chat runs in VS Code, Visual Studio, JetBrains IDEs, Eclipse and Xcode. Agent mode can edit multiple files, run commands and call MCP tools."
+    },
+    {
+      "feature": "Pull request review",
+      "detail": "You can request Copilot as a reviewer on GitHub, and it returns comments labeled high, medium or low severity. Reviews usually finish in under 30 seconds."
+    },
+    {
+      "feature": "Coding agent",
+      "detail": "Assign an issue to Copilot and it works in a cloud environment before opening a pull request. The same agent is reachable from GitHub, the CLI and mobile."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What is GitHub Copilot?",
+      "paragraphs": [
+        "Copilot is built around the places developers already work. In an editor it provides inline suggestions and a chat panel with repository context. Suggestions appear as you type and can be accepted with the Tab key. The chat panel can explain unfamiliar code and propose edits without leaving the editor. On github.com it can summarize pull requests, review code and run assigned tasks.",
+        "GitHub describes Copilot as an agent that covers the software lifecycle. A change can start as an issue, be picked up by an agent, return as a pull request and be reviewed before merge. All of that happens inside the same repository and its existing permissions, while repository indexing gives the agent project-specific context."
+      ]
+    },
+    {
+      "heading": "Can GitHub Copilot review pull requests?",
+      "paragraphs": [
+        "Yes, you can request a review from Copilot by opening a pull request and choosing Copilot next to Reviewers. Copilot reads the diff and the surrounding repository, then leaves comments with suggested changes you can apply. Copilot can also review a single file diff in supported editors.",
+        "By default the review is a comment, not an approval, so it does not satisfy a required review. Administrators can enable automatic reviews and allow Copilot to approve. A review comment can also ask the cloud agent to fix the issue. Reviewers can accept one suggestion or commit a group of suggestions together."
+      ]
+    },
+    {
+      "heading": "How much does GitHub Copilot cost?",
+      "paragraphs": [
+        "Copilot Free costs nothing and includes 2,000 completions per month. Pro costs $10 per month, Pro+ costs $39 and Max costs $100. Business costs $19 per seat, and Enterprise costs $39 per seat. A separate Copilot Student plan is free for verified students.",
+        "Paid plans receive GitHub AI Credits, and each interaction draws from that balance. When credits run out, you can wait for the monthly reset or set a budget for extra usage, since credits cost one cent each. Budgets can be set at the user, organization or enterprise level. On Business and Enterprise, admins can block paid overage so usage pauses until the next cycle."
+      ]
+    },
+    {
+      "heading": "Which models can Copilot use?",
+      "paragraphs": [
+        "Copilot offers models from Anthropic, OpenAI, Google, xAI, Microsoft and others. The list includes Claude Sonnet 5.5, GPT-6.1 Sol, Gemini 4 Argon, Grok 4.7 and MAI-Code-1.1-Flash. Availability depends on your plan and organization policies, so check the model picker before relying on a specific option.",
+        "An Auto option chooses a model for each request. Higher tiers unlock premium models and priority access when demand is high. Administrators can restrict which models a team may select in their settings. Model choice matters most when a team needs stronger reasoning or faster responses, and each model consumes credits at a different rate."
+      ]
+    }
+  ],
+  "limitations": [
+    "The Free plan includes 2,000 completions per month and limited chat or agent usage, with no pull request review or cloud agent.",
+    "Copilot is not available for GitHub Enterprise Server, according to the plans documentation.",
+    "Agent sessions and reviews consume credits at different rates. Long sessions on frontier models can exhaust an allowance, and extra usage requires a budget."
+  ],
+  "faq": [
+    {
+      "question": "Is GitHub Copilot free?",
+      "answer": "Yes. Copilot Free includes 2,000 completions per month plus limited chat and agent usage."
+    },
+    {
+      "question": "Does Copilot work outside GitHub?",
+      "answer": "Yes. It runs in supported IDEs, the CLI, the desktop app, mobile, Slack and Teams."
+    },
+    {
+      "question": "Can Copilot approve a pull request?",
+      "answer": "Only if an administrator configures it to leave approve reviews. By default it leaves comment-only reviews."
+    },
+    {
+      "question": "What happens when Copilot credits run out?",
+      "answer": "You can wait for the monthly reset, switch to a cheaper model, or set a budget for paid overage."
+    }
+  ],
+  "sources": [
+    {
+      "name": "GitHub Copilot product page",
+      "url": "https://github.com/features/copilot"
+    },
+    {
+      "name": "GitHub Copilot plans and pricing",
+      "url": "https://github.com/features/copilot/plans"
+    },
+    {
+      "name": "GitHub Docs: Plans for GitHub Copilot",
+      "url": "https://docs.github.com/en/copilot/get-started/plans"
+    },
+    {
+      "name": "GitHub Docs: Using Copilot code review",
+      "url": "https://docs.github.com/en/copilot/using-github-copilot/code-review/using-copilot-code-review"
+    }
+  ]
+}

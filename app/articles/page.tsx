@@ -6,7 +6,7 @@ import { getAllArticles } from '@/lib/article-store';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'AI, Tech & World Research Articles 2026 | Top AI Tools',
+  title: 'AI, Tech & World Research Articles 2026',
   description:
     'Original, sourced analysis of AI, new technology, laptops, coding and the wider world. Every dispatch cites its reporting, images and books, and links to the primary sources.',
   alternates: {

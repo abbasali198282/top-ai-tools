@@ -1,0 +1,101 @@
+{
+  "slug": "perplexity",
+  "updatedAt": "2026-10-28T00:00:00Z",
+  "intro": [
+    "Perplexity (perplexity.ai) is an AI answer engine. It searches the open web in real time and returns a concise answer with numbered citations. You can ask follow-up questions, choose a model, or run a longer research report. Paid plans add more searches, advanced models, file creation, and access to Perplexity Computer.",
+    "The company also sells Comet, a Chromium-based browser, and an API for developers. Enterprise plans add seat management, internal knowledge search, and data controls. The Free plan costs $0, and paid plans are billed monthly or annually. The core product is available on the web and in mobile apps."
+  ],
+  "highlights": [
+    {
+      "feature": "Cited answers",
+      "detail": "Every answer includes numbered links to the sources Perplexity used. The help center says answers can draw on articles, academic papers, forums, and videos."
+    },
+    {
+      "feature": "Pro Search",
+      "detail": "Pro Search runs automatically when your plan includes it, with no separate toggle. It breaks a question into steps, reads dozens of sources, and returns a longer answer."
+    },
+    {
+      "feature": "Projects",
+      "detail": "Projects are persistent, shareable workspaces for searches, files, instructions, and tools. Projects hold up to 10,000 files and 5 GB in total, with a 100 MB limit per file, according to Perplexity's help center."
+    },
+    {
+      "feature": "Comet",
+      "detail": "Comet is a Chromium-based browser for Windows, Mac, and Linux. It supports Chrome extensions, bookmarks, page translation, and Perplexity's assistant."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Is Perplexity free?",
+      "paragraphs": [
+        "Yes. The Free plan costs $0 and includes basic searches, citations, three Pro Searches per day, and one Research query per month. It does not include advanced models, image generation, or Comet Assistant queries.",
+        "Pro is listed at $17 per month when billed annually. It adds expanded Computer access, 4,000 bonus credits, deep research, top models, model selection, and file and app creation. Max is $167 per month billed annually, with 35,000 bonus credits, 10,000 monthly credits, expert research, and frontier models.",
+        "Education Pro costs $10 per month for verified students and educators. Enterprise Pro starts at $40 per seat per month, or $400 per year per seat. The API is pay-as-you-go and billed separately from the web plans."
+      ]
+    },
+    {
+      "heading": "What is Pro Search?",
+      "paragraphs": [
+        "Pro Search is Perplexity's deeper search mode. It chooses models, crawls multiple sources, and summarizes the results with citations. You can narrow a search to Web, Academic, Finance, or Files, and paid users can switch models.",
+        "Pro Search also includes a code interpreter for running and debugging code. Free users get three Pro Searches a day; paid plans get weekly limits that vary by tier. Deep Research is a separate mode that runs many searches and returns a longer report in two to four minutes.",
+        "A session starts with a question and continues with follow-ups, and Pro Search keeps the earlier context. Every answer keeps its source list, so you can open a citation and check the underlying page."
+      ]
+    },
+    {
+      "heading": "What is Perplexity Comet?",
+      "paragraphs": [
+        "Comet is a browser, not a separate chatbot. It is built on Chromium, so most Chrome extensions work, and it runs on Windows, Mac, and Linux. It adds Perplexity's assistant to the pages you visit.",
+        "Comet Assistant queries are metered by plan. Free users get none, Pro and Max get monthly limits, Enterprise Pro gets 80 per month, and Enterprise Max gets 800 per month. The official help pages do not list a separate Comet subscription price.",
+        "Comet also includes standard browser features such as bookmarks, page translation, and support for most Chrome extensions. Comet installs as a desktop application and updates automatically when you relaunch it."
+      ]
+    },
+    {
+      "heading": "Can Perplexity be used for team research?",
+      "paragraphs": [
+        "Yes. Projects can hold searches, Computer tasks, files, instructions, and connected tools. A project allows up to 10,000 files, 5 GB of storage, 100 MB per file, and five contributors; organization projects allow up to 9,999 contributors.",
+        "Enterprise Pro adds shared Projects, centrally governed File Connectors, and internal file search. The company says enterprise data is never used for model training. Team plans also add seat management and billing controls.",
+        "Projects are also where Perplexity keeps long-running Computer tasks. A task can research, build a document or dashboard, and save the result in the project for later use."
+      ]
+    }
+  ],
+  "limitations": [
+    "The Free plan includes only three Pro Searches per day, one Research query per month, and no Comet Assistant queries.",
+    "A Project is limited to 10,000 files, 5 GB of storage, 100 MB per file, and five contributors unless it belongs to an organization.",
+    "Max annual billing is only available on perplexity.ai, and the API is billed separately with no web Pro features or complimentary credits."
+  ],
+  "faq": [
+    {
+      "question": "Is Perplexity free to use?",
+      "answer": "Yes. The Free plan costs $0 and includes basic searches with citations, three Pro Searches per day, and one Research query per month. Advanced models and file creation require a paid plan."
+    },
+    {
+      "question": "What is the difference between Pro Search and Deep Research?",
+      "answer": "Pro Search answers a question by reading dozens of sources and citing them. Deep Research runs a longer, multi-step investigation and returns a report, which Perplexity says takes two to four minutes."
+    },
+    {
+      "question": "Does Perplexity have its own browser?",
+      "answer": "Yes. Comet is a Chromium-based browser for Windows, Mac, and Linux with Perplexity built in. It supports most Chrome extensions and standard features such as bookmarks and page translation."
+    },
+    {
+      "question": "Can I share Perplexity research with a team?",
+      "answer": "Yes. Projects are shareable workspaces for searches, files, instructions, and tools. A standard project allows up to five contributors, while organization projects allow up to 9,999."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Perplexity pricing",
+      "url": "https://www.perplexity.ai/hub/pricing"
+    },
+    {
+      "name": "Perplexity Help Center: subscription plans",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11187416-which-perplexity-subscription-plan-is-right-for-you"
+    },
+    {
+      "name": "Perplexity Help Center: What is Pro Search?",
+      "url": "https://www.perplexity.ai/help-center/en/articles/10352903-what-is-pro-search"
+    },
+    {
+      "name": "Perplexity Help Center: Getting started with Comet",
+      "url": "https://www.perplexity.ai/help-center/en/articles/11172798-getting-started-with-comet"
+    }
+  ]
+}

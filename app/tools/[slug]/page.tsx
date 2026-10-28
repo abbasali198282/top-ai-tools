@@ -1,5 +1,6 @@
 ﻿import ToolVideoEmbed from '@/components/ToolVideoEmbed';
-import ToolDeepDive from '@/components/ToolDeepDive';
+import ToolEditorialGuide from '@/components/ToolEditorialGuide';
+import { getToolGuide } from '@/lib/tool-guides';
 import EmbedBadgeModal from '@/components/EmbedBadgeModal';
 import { notFound } from 'next/navigation';
 import type { Metadata } from 'next';
@@ -138,13 +139,25 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug === 'deepseek' || slug === 'deepseek-r1') {
     pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, MoE Benchmarks & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of DeepSeek V3 & R1 (deepseek.com). Explore 671B Mixture-of-Experts routing, Multi-Head Latent Attention, reasoning tokens, and local Ollama hosting.';
-  } else if (slug === 'superhuman') {
-    pageTitle = 'Superhuman AI (superhuman.ai) Review, Features & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Superhuman AI (superhuman.ai). Discover split inbox workflows, instant reply drafting, auto labels, and speed benchmarks.';
+  } else if (slug === 'superhuman' || slug === 'superhuman-ai') {
+    pageTitle = 'Superhuman AI (superhuman.com) Review, AI Email Client & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Superhuman AI (superhuman.com). Explore the AI email client from the company formerly known as Grammarly, including split inbox, Instant Reply and Auto Labels.';
+  } else if (slug === 'devin') {
+    pageTitle = 'Devin AI (devin.ai) Review, Autonomous Coding Agent & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Devin AI (devin.ai) by Cognition. Explore autonomous software engineering, parallel cloud agents, pull request reviews, and enterprise deployment.';
+  } else if (slug === 'github-copilot') {
+    pageTitle = 'GitHub Copilot (github.com) Review, AI Pair Programming & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of GitHub Copilot (github.com). Explore inline completions, Copilot Chat, multi-model routing, agent mode, and enterprise code security.';
+  } else if (slug === 'gemini-advanced') {
+    pageTitle = 'Google Gemini Advanced (gemini.google.com) Review, Multimodal AI & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of Google Gemini Advanced (gemini.google.com). Explore multimodal reasoning, 1M-token context, Deep Research, Canvas, and Workspace integration.';
+  } else if (slug === 'v0-dev') {
+    pageTitle = 'v0 by Vercel (v0.dev) Review, AI UI Generation & Benchmarks (2026) | Top AI Tools';
+    pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Explore prompt-to-React generation with shadcn/ui and Tailwind, live previews, and one-click deployment.';
   }
 
   return {
-    title: pageTitle,
+    title: pageTitle.replace(/\s*\|\s*Top AI Tools\s*$/, ''),
     description: pageDesc,
     alternates: {
       canonical: `/tools/${slug}`,
@@ -851,6 +864,82 @@ const BRAND_METADATA: Record<string, {
       'Sub-100ms keyboard navigation with full offline capability'
     ],
   },
+  'devin': {
+    domain: 'devin.ai',
+    url: 'https://devin.ai',
+    cleanName: 'Devin AI (Cognition)',
+    tagline: 'Autonomous software engineering agent that plans, codes, tests and opens pull requests.',
+    tags: ['Autonomous Coding', 'Pull Requests', 'Cloud Sessions', 'Model Choice', 'Workflow Integrations'],
+    paragraphs: [
+      'Devin AI (devin.ai) is Cognition\u2019s autonomous software engineering agent. It takes a written task, maps the repository, writes a plan, edits files, runs commands and checks the result before opening a pull request.',
+      'Sessions run in Cognition\u2019s cloud or on your own machine, and Devin tests builds in its own browser. It picks up work from Slack or Teams threads, Linear and Jira tickets, and repositories on GitHub, GitLab and Bitbucket.',
+      'The pricing page lists Cognition\u2019s SWE-2 model alongside models from OpenAI, Anthropic and Google. Plans are Free, Pro at $20 per month and Max at $200 per month, with daily and weekly usage allowances.'
+    ],
+    features: [
+      'Cloud or local sessions that test builds in Devin\u2019s own browser',
+      'Plan, edit, run and verify work before opening a pull request',
+      'Triggers from Slack, Teams, Linear, Jira and failed CI runs',
+      'Model choice across SWE-2 and models from OpenAI, Anthropic and Google',
+      'Free, Pro ($20/month) and Max ($200/month) plans with usage allowances'
+    ],
+  },
+  'github-copilot': {
+    domain: 'github.com',
+    url: 'https://github.com/features/copilot',
+    cleanName: 'GitHub Copilot',
+    tagline: 'AI pair programmer with inline completions, chat, pull request review and a cloud agent.',
+    tags: ['Inline Completions', 'Copilot Chat', 'Agent Mode', 'PR Review', 'Cloud Agent'],
+    paragraphs: [
+      'GitHub Copilot (github.com/features/copilot) is GitHub\u2019s AI pair programmer. It suggests the next line or block as you type, including next edit suggestions, and its chat runs inside VS Code, Visual Studio, JetBrains IDEs, Eclipse and Xcode.',
+      'Agent mode can edit multiple files, run commands and call MCP tools. On GitHub you can request Copilot as a pull request reviewer, and it labels comments by severity so blocking issues stand out.',
+      'Assign an issue to Copilot and it works in a cloud environment before opening a pull request. The Free plan includes 2,000 completions per month, while paid plans list completions as unlimited.'
+    ],
+    features: [
+      'Inline completions and next edit suggestions as you type',
+      'Copilot Chat in VS Code, Visual Studio, JetBrains IDEs, Eclipse and Xcode',
+      'Agent mode that edits files, runs commands and calls MCP tools',
+      'Pull request reviews with high, medium and low severity labels',
+      'Cloud agent that takes an assigned issue through to a pull request'
+    ],
+  },
+  'gemini-advanced': {
+    domain: 'gemini.google.com',
+    url: 'https://gemini.google.com',
+    cleanName: 'Google Gemini Advanced',
+    tagline: 'Paid Gemini tiers with Gemini 4 Argon, Deep Research, Canvas and Workspace integration.',
+    tags: ['Gemini 4 Argon', 'Deep Research', 'Canvas', 'Gems & Skills', 'Workspace Integration'],
+    paragraphs: [
+      'Google Gemini Advanced (gemini.google.com) is the paid tier of Google\u2019s Gemini app. Google AI Pro costs $19.99 per month and adds Gemini 4 Argon, the Pro and Flash models, 1,000 Flow credits and 5 TB of storage.',
+      'Deep Research builds a plan, reads across Google Search and optional Workspace sources, and returns a report that Google says usually takes five to ten minutes. Canvas opens a workspace beside the chat for documents, slides, code or small apps.',
+      'Skills are reusable instructions Gemini can apply automatically or you can call with a slash. Google is moving Gems to skills for personal accounts starting in November 2026.'
+    ],
+    features: [
+      'Gemini 4 Argon, Pro and Flash models on the AI Pro tier',
+      'Deep Research reports built from Search and optional Workspace sources',
+      'Canvas workspace for documents, slides, code and small apps',
+      'Skills that apply reusable instructions automatically or on demand',
+      'Gemini inside Gmail, Docs and Vids on paid plans'
+    ],
+  },
+  'superhuman-ai': {
+    domain: 'superhuman.com',
+    url: 'https://superhuman.com',
+    cleanName: 'Superhuman AI',
+    tagline: 'AI email client and writing assistant from the company that rebranded from Grammarly.',
+    tags: ['AI Email Client', 'Split Inbox', 'Instant Reply', 'Auto Labels', 'Writing Assistant'],
+    paragraphs: [
+      'Superhuman AI (superhuman.com) is the AI email and writing product from the company that rebranded from Grammarly to Superhuman in late 2025. Its mail client is built for people who work through a high volume of email.',
+      'Split inbox sections group VIPs, teammates and connected tools at the top of the inbox. Instant Reply shows three draft responses at the bottom of the latest message, and Auto Labels sort incoming mail by context.',
+      'Go works in the browser, on desktop and on mobile, offering inline suggestions, chat about the page on screen, and agents that prepare meetings or draft email. Superhuman Mail requires a Gmail or Outlook account.'
+    ],
+    features: [
+      'Split inbox sections for VIPs, teammates and connected tools',
+      'Instant Reply drafts three replies you can preview with Tab',
+      'Auto Labels that sort mail into Marketing, News, Pitch or Social',
+      'Go assistant with inline suggestions, page chat and meeting prep',
+      'Writing assistance carried over from Grammarly'
+    ],
+  },
 };
 
 function resolveToolData(tool: any) {
@@ -872,7 +961,10 @@ function resolveToolData(tool: any) {
   if (slug === 'chatgpt' || slug === 'gpt-4o' || slug === 'gpt') return BRAND_METADATA['chatgpt'];
   if (slug === 'deepl' || slug === 'deepl-translator') return BRAND_METADATA['deepl'];
   if (slug === 'hugging-face' || slug === 'huggingface') return BRAND_METADATA['huggingface'];
-  if (slug === 'v0' || slug === 'v0-by-vercel') return BRAND_METADATA['v0'];
+  if (slug === 'v0' || slug === 'v0-by-vercel' || slug === 'v0-dev') return BRAND_METADATA['v0'];
+  if (slug === 'devin') return BRAND_METADATA['devin'];
+  if (slug === 'github-copilot') return BRAND_METADATA['github-copilot'];
+  if (slug === 'gemini-advanced') return BRAND_METADATA['gemini-advanced'];
   if (slug === 'midjourney' || slug === 'midjourney-v6') return BRAND_METADATA['midjourney'];
   if (slug === 'perplexity' || slug === 'perplexity-ai') return BRAND_METADATA['perplexity'];
   if (slug === 'audiopen') return BRAND_METADATA['audiopen'];
@@ -883,7 +975,7 @@ function resolveToolData(tool: any) {
   if (slug === 'bolt' || slug === 'bolt-new') return BRAND_METADATA['bolt'];
   if (slug === 'whisper' || slug === 'openai-whisper') return BRAND_METADATA['whisper'];
   if (slug === 'agentgpt' || slug === 'agent-gpt') return BRAND_METADATA['agentgpt'];
-  if (slug === 'superhuman') return BRAND_METADATA['superhuman'];
+  if (slug === 'superhuman' || slug === 'superhuman-ai') return BRAND_METADATA['superhuman-ai'];
   if (slug === 'bing' || slug === 'bing-image-creator') return BRAND_METADATA['bing'];
   if (slug === 'babyagi') return BRAND_METADATA['babyagi'];
   if (slug === 'askcodi') return BRAND_METADATA['askcodi'];
@@ -926,9 +1018,7 @@ function resolveToolData(tool: any) {
     tagline: tool?.tagline || 'Empirical AI platform and reasoning engine...',
     tags: defaultTags,
     paragraphs: [
-      tool?.description || 'Empirically benchmarked artificial intelligence platform offering high throughput, verified accuracy, and reliable integration pipelines.',
-      'Engineered for low latency inference and workflow automation, allowing modern teams to streamline complex digital operations and scale productivity.',
-      'Includes clean API access, robust data controls, and scalable infrastructure designed for modern production deployments.'
+      tool?.description || `${tool?.name || 'This platform'} is listed in the Top AI Tools directory. Open the official site for current pricing and availability.`,
     ],
     features: [
       'Low latency inference engine with reliable uptime',
@@ -961,6 +1051,8 @@ export default async function ToolDetailPage(props: any) {
   const resolved = resolveToolData(tool);
   const displayName = resolved.cleanName || tool.name;
   const pricingType = tool.pricing_type || tool.pricing_model || 'Freemium';
+  const guide = getToolGuide(tool.slug);
+  const guideLimits = guide ? guide.limitations.slice(0, 2) : [];
 
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
@@ -1027,35 +1119,39 @@ export default async function ToolDetailPage(props: any) {
             </div>
 
             <h1 className="text-3xl font-black text-white tracking-tight">
-              {displayName}
+              {displayName}{' '}
+              <span className="font-semibold text-slate-500">Review</span>
             </h1>
 
             <div className="space-y-4 text-sm text-slate-300 leading-relaxed">
-              {resolved.paragraphs.map((p: string, idx: number) => (
-                <p key={idx}>
-                  {idx === 0 ? (
-                    <>
-                      <a
-                        href={resolved.url}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="font-bold text-cyan-400 hover:underline mr-1"
-                      >
-                        {displayName}
-                      </a>
-                      {p.replace(displayName, '')}
-                    </>
-                  ) : (
-                    p
-                  )}
-                </p>
-              ))}
+              {resolved.paragraphs.map((p: string, idx: number) => {
+                const baseName = displayName.split(' (')[0];
+                const at = idx === 0 ? p.indexOf(baseName) : -1;
+                return (
+                  <p key={idx}>
+                    {at >= 0 ? (
+                      <>
+                        {p.slice(0, at)}
+                        <a
+                          href={resolved.url}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="font-bold text-cyan-400 hover:underline"
+                        >
+                          {baseName}
+                        </a>
+                        {p.slice(at + baseName.length)}
+                      </>
+                    ) : (
+                      p
+                    )}
+                  </p>
+                );
+              })}
             </div>
 
-            {/* In-Depth Architectural & Benchmark Review (SEO Anchor) */}
-            <div className="pt-6 border-t border-slate-800">
-              <ToolDeepDive tool={tool} />
-            </div>
+            {/* Verified editorial guide: sourced features, workflow and limits */}
+            <ToolEditorialGuide slug={tool.slug} name={displayName} />
 
             {/* Embed Badge Widget to Drive Incoming Backlinks */}
             <div className="pt-6 border-t border-slate-800">
@@ -1081,7 +1177,7 @@ export default async function ToolDetailPage(props: any) {
 
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-5 shadow-lg space-y-4">
               <h2 className="text-base font-bold text-white tracking-tight">
-                Benchmark Comparison & Specs
+                Pricing, Access &amp; Specs
               </h2>
 
               <div className="p-3.5 rounded-xl bg-cyan-950/20 border border-cyan-500/20 text-xs text-cyan-300 leading-relaxed">
@@ -1120,9 +1216,9 @@ export default async function ToolDetailPage(props: any) {
                     ✓ Strengths & Highlights
                   </h3>
                   <ul className="text-xs text-slate-300 space-y-1 list-disc list-inside">
-                    <li>Sub-250ms latency inference</li>
-                    <li>Enterprise encryption standards</li>
-                    <li>REST and WebSocket API endpoints</li>
+                    {resolved.tags.slice(0, 3).map((tag: string) => (
+                      <li key={tag}>{tag}</li>
+                    ))}
                   </ul>
                 </div>
                 <div className="p-3.5 rounded-xl bg-[#140b10] border border-rose-500/20 space-y-1.5">
@@ -1130,8 +1226,11 @@ export default async function ToolDetailPage(props: any) {
                     ✕ Potential Drawbacks
                   </h3>
                   <ul className="text-xs text-slate-300 space-y-1 list-disc list-inside">
-                    <li>Rate throttles apply on free public tiers</li>
-                    <li>Requires active network connectivity</li>
+                    {guideLimits.length > 0 ? (
+                      guideLimits.map((limit: string) => <li key={limit}>{limit}</li>)
+                    ) : (
+                      <li>Plan limits change; confirm current terms on the official pricing page.</li>
+                    )}
                   </ul>
                 </div>
               </div>

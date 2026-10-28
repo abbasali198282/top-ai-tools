@@ -1,0 +1,97 @@
+{
+  "slug": "gemini-advanced",
+  "updatedAt": "2026-10-28T00:00:00Z",
+  "intro": [
+    "Google Gemini (gemini.google.com) is Google's AI assistant app for the web, Android, iOS, Windows, and macOS. It runs on Google's Gemini models and can search the web, analyze files, generate images, and write code. It also works inside Gmail, Docs, and other Workspace apps. Paid plans add higher usage limits, newer models, and more creative credits.",
+    "The lineup is Free, Google AI Plus, Google AI Pro, and Google AI Ultra. A separate Gemini Enterprise line sells seats to businesses. Google lists U.S. prices on its plans page, and availability varies by country; AI Pro is sold in more than 150 countries."
+  ],
+  "highlights": [
+    {
+      "feature": "Gemini 4 Argon",
+      "detail": "Google's frontier model began rolling out to AI Pro and Ultra subscribers in October 2026. Paid tiers also list separate Pro and Flash models, while the free tier uses Flash-Lite."
+    },
+    {
+      "feature": "Deep Research",
+      "detail": "Deep Research builds a plan, reads across Google Search and optional Workspace sources, and returns a report. Google says a report usually takes five to ten minutes."
+    },
+    {
+      "feature": "Canvas",
+      "detail": "Canvas opens a workspace beside the chat for documents, slides, code, or small apps. You can edit directly, ask Gemini to revise a selection, or add Gemini features to an app."
+    },
+    {
+      "feature": "Skills",
+      "detail": "Skills are reusable instructions that Gemini can apply automatically or you can call with a slash. Google is moving Gems to skills starting in November 2026."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Google Gemini cost?",
+      "paragraphs": [
+        "Free costs $0 and includes the Gemini app, image generation, Deep Research, Gemini Live, Canvas, Gems, and 15 GB of storage. Google AI Plus costs $4.99 per month and doubles usage limits, adds the Flash model, 400 GB of storage, and Gemini in Gmail and Vids. Google AI Pro costs $19.99 per month and raises limits to four times the free tier. All paid tiers include the Gemini app; the differences are model access, usage limits, storage, and credits.",
+        "AI Pro adds Gemini 4 Argon, the Pro and Flash models, 1,000 Flow credits, 5 TB of storage, and Gemini in Gmail, Docs, and Vids. Google AI Ultra starts at $99.99 per month with the highest access to Gemini 4 Argon and the largest usage limits."
+      ]
+    },
+    {
+      "heading": "What can Gemini do inside Google Workspace?",
+      "paragraphs": [
+        "Gemini appears in Gmail, Docs, Vids, and other Google apps on paid plans. In Deep Research, you can add Gmail or Drive as sources, but only if the Google Workspace app is connected to Gemini Apps. Google Search remains the default source.",
+        "You can deselect Google Search to limit a report to your own files. Ultra subscribers can get charts and interactive visuals in reports, but that feature is not available when Workspace services are included as sources."
+      ]
+    },
+    {
+      "heading": "What are Gems in Gemini?",
+      "paragraphs": [
+        "Gems are saved custom instructions that you can reuse for a repeated task. A Gem can include a name, instructions, and knowledge files. Google says Gems will transition to skills for personal accounts starting in November 2026, and for work and school accounts in 2027.",
+        "Skills work in much the same way but can be invoked with a slash in any chat, applied automatically, and stacked together. A skill can hold up to 100 MB of files, and skills are currently limited to users aged 18 or over."
+      ]
+    },
+    {
+      "heading": "Does Gemini have a research mode?",
+      "paragraphs": [
+        "Yes. Deep Research creates a research plan that you can edit before it starts. It then reads many sources and produces a report, usually in five to ten minutes. You need to be 18 or over and signed in to the Gemini app.",
+        "Daily research limits apply, and Google does not publish a fixed number on the help page. AI Pro and Ultra subscribers get higher limits. Canvas is separate: it is a working surface for drafting documents, slides, code, or apps alongside the chat."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier uses the Flash-Lite model and omits Gemini 4 Argon, the Pro model, and higher usage limits.",
+    "Deep Research requires an account aged 18 or over, and Ultra report visuals are unavailable when Gmail or Drive is a source.",
+    "Gems are being replaced by skills, starting with personal accounts in November 2026 and work or school accounts in 2027."
+  ],
+  "faq": [
+    {
+      "question": "Is Google Gemini free?",
+      "answer": "Yes. The free tier includes the Gemini app, image generation, Deep Research, Gemini Live, Canvas, Gems, and 15 GB of storage. Usage limits are lower, and the model is Flash-Lite."
+    },
+    {
+      "question": "What is the difference between Google AI Pro and Ultra?",
+      "answer": "Pro costs $19.99 per month and gives four times the free tier's usage, Gemini 4 Argon, 5 TB of storage, and 1,000 Flow credits. Ultra starts at $99.99 per month with the highest access and larger usage limits."
+    },
+    {
+      "question": "Does Gemini work in Gmail and Google Docs?",
+      "answer": "Yes, on paid plans. Gemini appears in Gmail, Docs, Vids, and other Google apps, and Deep Research can use Gmail or Drive as sources once Workspace is connected."
+    },
+    {
+      "question": "What is Canvas in Gemini?",
+      "answer": "Canvas is a side panel where you can create and edit documents, slides, code, or small apps with Gemini. Changes are saved automatically, and you can edit the code or preview the app."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Gemini plans and pricing",
+      "url": "https://gemini.google/subscriptions/"
+    },
+    {
+      "name": "Gemini Apps Help: Use Deep Research",
+      "url": "https://support.google.com/gemini/answer/15719111"
+    },
+    {
+      "name": "Gemini Apps Help: Create docs and apps with Canvas",
+      "url": "https://support.google.com/gemini/answer/16047321"
+    },
+    {
+      "name": "Gemini Apps Help: Gems to skills transition",
+      "url": "https://support.google.com/gemini/answer/18560919"
+    }
+  ]
+}

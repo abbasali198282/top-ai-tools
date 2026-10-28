@@ -345,6 +345,119 @@ export default function ToolVideoEmbed({ toolName = 'AI Tool', slug = '' }: Tool
       { id: 'GU0PuCsxoYk', title: '4. Run DeepSeek Locally in Minutes' },
       { id: 'UV1WDNe4J5w', title: '5. DeepSeek Architecture & Honest Review' },
     ],
+    devin: [
+      { id: 'fjHtjT7GO1c', title: '1. Introducing Devin, the first AI software engineer (Cognition)' },
+      { id: 'KdanG1kICxg', title: '2. Getting Started with Devin in 8 Minutes (Cognition)' },
+      { id: '92VIddlqE8Q', title: '3. Complete Guide to Building With an AI Software Engineer' },
+    ],
+    'github-copilot': [
+      { id: 'IqXNhakuwVc', title: '1. What is GitHub Copilot? (GitHub)' },
+      { id: 'n0NlxUyA7FI', title: '2. Getting started with GitHub Copilot (GitHub)' },
+      { id: 'DGt21BUu7qQ', title: '3. GitHub Copilot: Your AI Companion for Every Workflow (GitHub)' },
+    ],
+    'jasper-ai': [
+      { id: '4GO82RerfcY', title: '1. Marketing, Reimagined with Jasper (Jasper)' },
+      { id: '5ujTEr3w_CY', title: '2. Introducing Jasper Agents & Jasper Canvas (Jasper)' },
+      { id: 'W9y2rodf7Zg', title: '3. Jasper AI Tutorial for Beginners (2026)' },
+    ],
+    descript: [
+      { id: 'Bl9wqNe5J8U', title: '1. Introducing Descript (Descript)' },
+      { id: 'L4lUwaI7NSI', title: '2. Ultimate Descript Tutorial for Beginners (2026)' },
+      { id: 'RgwJNOXGARI', title: '3. Complete Descript Tutorial: Zero to Expert' },
+    ],
+    'gemini-advanced': [
+      { id: '_fuimO6ErKI', title: '1. Google — Welcome to the Gemini era (Google)' },
+      { id: 'KUyRq7szZsM', title: '2. Introducing Gemini Omni: Create Anything from Anything (Google)' },
+      { id: 'POFoYFEosto', title: '3. Gemini AI Masterclass 2026 (Full Course)' },
+    ],
+    'pika-labs': [
+      { id: 'xSLyQdsBdZY', title: '1. Pikapocalypse (Pika Labs)' },
+      { id: 'ARth_tSU3TM', title: '2. How To Use Pika AI Image To Video (Step-By-Step)' },
+      { id: '8Ctkra8Aug4', title: '3. How To Generate AI Videos From Text Using Pika Labs' },
+    ],
+    'replit-agent': [
+      { id: 'aWBiZc5XKJM', title: "1. What's the Replit Agent? Find out in 60 Seconds (Replit)" },
+      { id: 'IYiVPrxY8-Y', title: '2. Meet the Replit Agent (Replit)' },
+      { id: 'G8-6rr3gTj0', title: '3. I Tried Replit Agent 4 - Is It Worth the Hype?' },
+    ],
+    bluewillow: [
+      { id: 'B2UgSmukYGM', title: '1. BlueWillow AI Review: Create Stunning Art for Free' },
+      { id: 'a6G34UBriN0', title: '2. Blue Willow AI: Prompt Guide For Amazing Results' },
+      { id: 'JnOa0oQbMXM', title: '3. BlueWillow - AI SuperModel or BAD Idea?' },
+    ],
+    'artflow-ai': [
+      { id: 'v7UbfC0dRwQ', title: '1. Artflow AI - Review And Full Tutorial (2026)' },
+      { id: 'jZjXACOuIdM', title: '2. Step-by-Step Artflow Tutorial: Characters & Scenes' },
+      { id: 'BEse1BzdyuE', title: '3. Artflow AI Full Tutorial' },
+    ],
+    autodraw: [
+      { id: 'VwRbvVrUXTc', title: '1. AutoDraw: Fast Drawing for Everyone (Google for Developers)' },
+      { id: '9A9ZsNDf5tM', title: '2. Google AutoDraw Tutorial - A.I. Experiment' },
+      { id: 'eFKfS20O248', title: '3. How to use AutoDraw' },
+    ],
+    bark: [
+      { id: '8yzcHGzrBMQ', title: '1. Checking out Bark: a Text to Speech system by Suno AI' },
+      { id: 'lDeeSjShilQ', title: '2. Bark AI Full Tutorial: Free Text-to-Speech' },
+      { id: 'uLM9idTexD0', title: '3. Suno AI/Bark: Free Text-to-Speech Tool with Multilingual Speech' },
+    ],
+    assemblyai: [
+      { id: 'r8KTOBOMm0A', title: '1. AssemblyAI - Build AI applications with spoken data (AssemblyAI)' },
+      { id: '8YLynT_GBg0', title: '2. Live demo of Universal-3.5 Pro Realtime Speech-to-Text (AssemblyAI)' },
+      { id: '9sX7wT7rMbg', title: '3. AssemblyAI Speech-to-Text API Honest Review' },
+    ],
+    'adobe-podcast': [
+      { id: 'y6P2OGL5ItY', title: '1. Adobe Podcast Studio (Adobe Podcast)' },
+      { id: 'S6bpvW03Q34', title: '2. Fix Your Audio Instantly with Adobe Enhance Speech (Adobe Podcast)' },
+      { id: 'qvn8q9FxFoo', title: '3. Adobe Podcast – Enhance Speech v2 is here (Adobe Podcast)' },
+    ],
+    zapier: [
+      { id: 'S3L1Kw087JI', title: '1. Welcome to Zapier! (Zapier)' },
+      { id: 'JtdUgJGI_Oo', title: '2. Zapier AI Tutorial for Beginners: Automation Made Simple' },
+      { id: 'lD8Llq2heis', title: '3. Learn Zapier in 7 minutes: Automation Tutorial' },
+    ],
+    'cast-ai': [
+      { id: '1cLWs6bmL7s', title: '1. CAST AI Kubernetes cost optimization platform (Cast AI)' },
+      { id: '1Jaznn5esFw', title: '2. Questions with CAST AI - What is CAST AI? (Cast AI)' },
+      { id: 'D9eRxDzcNUs', title: '3. Demo: The CAST AI Automated Cloud Native Optimization Platform' },
+    ],
+    akkio: [
+      { id: 'Yy30WMDcmxg', title: '1. Akkio Tutorial: Build Predictive Models from Plain Text' },
+      { id: 'DRVK_wBRBHs', title: '2. How to Use Akkio AI to Generate Data Reports' },
+    ],
+    'aleph-alpha': [
+      { id: '_rVBilbncz8', title: "1. What's new in Aleph Alpha Kolibri, Germany's open AI model?" },
+      { id: 'Mi4Z9_gaRXk', title: '2. Kolibri by Aleph Alpha: Sovereign AI Model Breakdown' },
+    ],
+    arize: [
+      { id: 'MD6vPNCTwdw', title: '1. Arize - AI Observability Overview (Arize AI)' },
+      { id: 'dAoOYFx7ZYw', title: '2. Stop Giving Your Agent Tools. Give It a Sandbox - Arize AI' },
+      { id: 'ImnZ7s68jw8', title: '3. What Does an AI Engineer Do Now? - Arize AI' },
+    ],
+    'topaz-labs': [
+      { id: 'J6vDYRvjbGY', title: '1. Intro to Photo AI (Topaz Labs)' },
+      { id: 'vC01CNmhusU', title: '2. Topaz Labs Video Enhance AI Tutorial (Topaz Labs)' },
+      { id: 'Y_NxAJIyvLE', title: "3. Everything We've Released Recently (Topaz Labs)" },
+    ],
+    'runway-gen3': [
+      { id: 'nByslCkykj8', title: '1. Gen-3 Alpha: Available Now (Runway)' },
+      { id: 'gyCg0yv3Njw', title: '2. Create Cinematic AI Videos with Runway Gen-3' },
+      { id: 'Nd3WM-4Q2ro', title: '3. Runway Gen-3 Text To Video First Look' },
+    ],
+    'notion-ai': [
+      { id: 'Y5FvtQomPh8', title: '1. Getting started with Notion AI (Notion)' },
+      { id: 'S92KX8-Hmlc', title: '2. Introducing the new Notion AI (Notion)' },
+      { id: '_1ZIgz9FOno', title: '3. Getting started with Notion: your AI workspace (Notion)' },
+    ],
+    make: [
+      { id: 'ADpijI_TqnE', title: '1. What is Make? (Make)' },
+      { id: 'XguXU3NjnpE', title: '2. Getting Started with AI Automation in Make (Make)' },
+      { id: 'JSA2oezQWOU', title: '3. Make.com Automation Tutorial for Beginners' },
+    ],
+    'superhuman-ai': [
+      { id: 'K_ydsuIGm_c', title: '1. This AI Suite Is Rewriting How Work Gets Done (Superhuman)' },
+      { id: 'PJ27AqySjCk', title: '2. The AI Tool That Actually Helps My Business (Superhuman)' },
+      { id: 'sPkDsSmfMEY', title: '3. Superhuman Go Tutorial: All-in-One AI Workflow' },
+    ],
   };
 
   let videos = VIDEO_LIBRARY[currentSlug];

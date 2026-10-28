@@ -1,0 +1,97 @@
+{
+  "slug": "chatgpt",
+  "updatedAt": "2026-10-28T00:00:00Z",
+  "intro": [
+    "ChatGPT (chatgpt.com) is OpenAI's general-purpose assistant. It answers questions, writes and edits files, generates images, runs code and searches the web. The same account works on the web, on iOS and Android, and in desktop apps.",
+    "OpenAI sells ChatGPT on six tiers, from a free plan to a $500 Pro plan. Higher plans add frontier models, longer sessions and tools such as deep research and Codex. Business and Enterprise add admin controls and shared workspaces. The product changes often, so the model picker is the best guide to current access. The free tier remains the entry point for most new users."
+  ],
+  "highlights": [
+    {
+      "feature": "Model lineup",
+      "detail": "Paid plans can use GPT-6.1 Sol, GPT-6 Astra, GPT-6 Sol and GPT-5.6 Sol Pro. The model picker shows which options your account can access."
+    },
+    {
+      "feature": "Projects and tasks",
+      "detail": "Projects keep files and instructions together for repeated work. Scheduled tasks can run prompts on a timetable on Go and higher plans."
+    },
+    {
+      "feature": "Voice",
+      "detail": "Voice mode supports spoken conversations, and Go and higher plans add voice with video. Free users receive a limited number of voice chats."
+    },
+    {
+      "feature": "Deep research and Codex",
+      "detail": "Deep research produces sourced reports, while Codex writes and runs code. Both have plan-based limits and appear in the tools menu."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What can you do with ChatGPT?",
+      "paragraphs": [
+        "ChatGPT handles text, images, files and code in one conversation. You can upload a spreadsheet, ask for a chart and have Python run the analysis. Files can include documents, spreadsheets and images, which the assistant can summarize or transform. Images can be edited or generated inside the same chat. Voice and video calls are available in the ChatGPT apps. Search and memory let it pull in current information and remember past preferences.",
+        "ChatGPT Work and Codex extend this to longer tasks. Work runs on desktop, web and mobile for Plus and above, while Codex focuses on code changes. Pro adds Dots, an always-on agent that can keep working in the background. A shared workspace keeps chats, projects and custom instructions together, and scheduled tasks can run prompts automatically on a chosen daily or weekly timetable."
+      ]
+    },
+    {
+      "heading": "How much does ChatGPT cost?",
+      "paragraphs": [
+        "Free costs nothing and includes unlimited text chats with GPT-6 plus limited tools. Go is a lower-cost plan with higher tool limits, and it is available in every country where ChatGPT operates. The pricing page shows Go's current price. Plus costs $20 per month, and Pro comes in $100, $200 and $500 tiers.",
+        "Business costs $25 per user each month, or $20 on annual billing. Premium Business seats cost $125 monthly, or $100 annually, and remove the five-hour usage limit. Business is self-serve and starts at two users, while Enterprise is sold through sales. Annual billing lowers the effective monthly price for teams that commit to a year."
+      ]
+    },
+    {
+      "heading": "What is the difference between Plus and Pro?",
+      "paragraphs": [
+        "Plus adds advanced reasoning models, scheduled tasks, custom GPTs and expanded Codex usage; Projects are available on every plan. Pro adds a choice of three usage tiers and expanded access to GPT-6 Astra. It also raises the reasoning context window to 400K tokens. The three tiers differ mainly in included usage and speed.",
+        "Pro includes Dots, unlimited image creation, maximum deep research and a research preview of new features. The $500 tier adds Ultrafast models and the largest allowance. Pro 200 also includes more usage than Pro 100, and all Pro tiers are billed monthly."
+      ]
+    },
+    {
+      "heading": "Does ChatGPT have usage limits?",
+      "paragraphs": [
+        "Yes, and Free and Go both have unlimited text chats but limited access to tools such as uploads, images and deep research. Plus has expanded limits, and Pro tiers carry larger allowances. Deep research and image generation have their own caps on every plan.",
+        "Business Standard seats have a five-hour usage limit, while Premium seats remove it. OpenAI says limits and model access can change between rollouts. The pricing page lists the current allowance for each plan and model."
+      ]
+    }
+  ],
+  "limitations": [
+    "Go may show ads, and OpenAI says it may test ads in that plan in the future.",
+    "Annual billing is not available for Go, Plus or Pro; those plans are billed monthly.",
+    "New Pro 200 subscriptions include a lower usage allowance than earlier subscribers received, though the price stays at $200."
+  ],
+  "faq": [
+    {
+      "question": "Is ChatGPT free?",
+      "answer": "Yes. The Free plan includes unlimited text chats with GPT-6, subject to abuse guardrails, plus limited tool access."
+    },
+    {
+      "question": "What is ChatGPT Go?",
+      "answer": "Go is a lower-cost tier with higher limits for uploads, images, data analysis and memory than the Free plan."
+    },
+    {
+      "question": "Do ChatGPT plans include API access?",
+      "answer": "No. API usage is billed separately through OpenAI's platform and is not part of any ChatGPT subscription."
+    },
+    {
+      "question": "Does ChatGPT include Codex?",
+      "answer": "Yes. Codex access is limited on Free and expands on Plus and Pro plans."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ChatGPT pricing",
+      "url": "https://chatgpt.com/pricing/"
+    },
+    {
+      "name": "OpenAI Help: What is ChatGPT Plus?",
+      "url": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
+    },
+    {
+      "name": "OpenAI Help: About ChatGPT Pro tiers",
+      "url": "https://help.openai.com/en/articles/9793128-about-chatgpt-pro-tiers"
+    },
+    {
+      "name": "OpenAI Help: ChatGPT Business overview",
+      "url": "https://help.openai.com/en/articles/8792828-chatgpt-business-overview"
+    }
+  ]
+}
