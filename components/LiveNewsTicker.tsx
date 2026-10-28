@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useEffect, useState, useRef } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 
 interface TickerItem {
@@ -49,14 +49,14 @@ const INITIAL_FALLBACK: TickerItem[] = [
   },
 ];
 
+const SCROLL_SPEED_PX_PER_SECOND = 65;
+
 export default function LiveNewsTicker() {
   const [items, setItems] = useState<TickerItem[]>(INITIAL_FALLBACK);
   const [lastSync, setLastSync] = useState<string>('Live');
-  const [isPaused, setIsPaused] = useState<boolean>(false);
 
   const trackRef = useRef<HTMLDivElement>(null);
   const firstHalfRef = useRef<HTMLDivElement>(null);
-  const offsetRef = useRef<number>(0);
 
   async function loadLatestNews() {
     try {
@@ -82,40 +82,60 @@ export default function LiveNewsTicker() {
     return () => clearInterval(refreshTimer);
   }, []);
 
-  // Direct GPU-accelerated pixel transform loop (Zero CSS/Tailwind dependency)
+  // Keep a constant scroll speed: the CSS animation slides the track by exactly
+  // one copy width, so the duration is derived from the measured width.
+  // Re-measures on resize, font load and headline changes, which also heals the
+  // case where the first measurement happened before layout was ready.
   useEffect(() => {
-    let animationFrameId: number;
-    let lastTimestamp = performance.now();
-    const pixelsPerSecond = 65; // Smooth, clearly visible movement speed
+    const track = trackRef.current;
+    const firstHalf = firstHalfRef.current;
+    if (!track) return;
 
-    function animate(now: number) {
-      const dt = (now - lastTimestamp) / 1000;
-      lastTimestamp = now;
+    const applyDuration = () => {
+      const halfWidth = firstHalf?.offsetWidth ?? 0;
+      if (halfWidth <= 0) return;
+      const duration = Math.max(15, halfWidth / SCROLL_SPEED_PX_PER_SECOND);
+      track.style.setProperty('--ticker-duration', `${duration.toFixed(2)}s`);
+    };
 
-      if (!isPaused && trackRef.current && firstHalfRef.current) {
-        const halfWidth = firstHalfRef.current.offsetWidth;
-        if (halfWidth > 0) {
-          offsetRef.current -= pixelsPerSecond * dt;
-          if (Math.abs(offsetRef.current) >= halfWidth) {
-            offsetRef.current += halfWidth;
-          }
-          trackRef.current.style.transform = `translate3d(${offsetRef.current}px, 0, 0)`;
-        }
-      }
+    applyDuration();
 
-      animationFrameId = requestAnimationFrame(animate);
+    const observer = new ResizeObserver(applyDuration);
+    if (firstHalf) observer.observe(firstHalf);
+
+    window.addEventListener('resize', applyDuration);
+    if (document.fonts?.ready) {
+      document.fonts.ready.then(applyDuration).catch(() => {});
     }
 
-    animationFrameId = requestAnimationFrame(animate);
-    return () => cancelAnimationFrame(animationFrameId);
-  }, [isPaused, items]);
+    const retry = window.setTimeout(applyDuration, 250);
+    const retryLate = window.setTimeout(applyDuration, 1200);
+
+    return () => {
+      observer.disconnect();
+      window.removeEventListener('resize', applyDuration);
+      window.clearTimeout(retry);
+      window.clearTimeout(retryLate);
+    };
+  }, [items]);
+
+  const renderItems = (copy: 'c1' | 'c2') =>
+    items.map((item, idx) => (
+      <Link
+        key={`${copy}-${item.id}-${idx}`}
+        href={`/news/${item.id}`}
+        className="inline-flex items-center gap-2 text-xs font-bold text-slate-200 hover:text-cyan-400 transition group shrink-0 whitespace-nowrap"
+      >
+        <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/90 border border-cyan-500/40 px-2 py-0.5 rounded">
+          [{item.sourceName}]
+        </span>
+        <span className="group-hover:underline">{item.title}</span>
+        <span className="text-indigo-400 font-black">→</span>
+      </Link>
+    ));
 
   return (
-    <div
-      className="w-full bg-[#080c15] border-y border-indigo-500/30 text-slate-200 shadow-lg overflow-hidden select-none"
-      onMouseEnter={() => setIsPaused(true)}
-      onMouseLeave={() => setIsPaused(false)}
-    >
+    <div className="ticker-bar w-full bg-[#080c15] border-y border-indigo-500/30 text-slate-200 shadow-lg overflow-hidden select-none">
       <div className="max-w-[1600px] mx-auto px-4 py-2 flex items-center gap-4">
         {/* Left Live Pulse Badge */}
         <Link
@@ -136,47 +156,13 @@ export default function LiveNewsTicker() {
 
         {/* Viewport Window */}
         <div className="flex-1 min-w-0 overflow-hidden relative">
-          {/* Moving Hardware-Accelerated Track */}
-          <div
-            ref={trackRef}
-            style={{
-              display: 'flex',
-              width: 'max-content',
-              willChange: 'transform',
-            }}
-          >
-            {/* Copy 1 (Measured by firstHalfRef for exact pixel loop reset) */}
+          {/* CSS-driven track: copy 1 is measured, copy 2 makes the loop seamless */}
+          <div ref={trackRef} className="ticker-track">
             <div ref={firstHalfRef} className="flex items-center gap-10 pr-10 shrink-0">
-              {items.map((item, idx) => (
-                <Link
-                  key={`c1-${item.id}-${idx}`}
-                  href={`/news/${item.id}`}
-                  className="inline-flex items-center gap-2 text-xs font-bold text-slate-200 hover:text-cyan-400 transition group shrink-0 whitespace-nowrap"
-                >
-                  <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/90 border border-cyan-500/40 px-2 py-0.5 rounded">
-                    [{item.sourceName}]
-                  </span>
-                  <span className="group-hover:underline">{item.title}</span>
-                  <span className="text-indigo-400 font-black">→</span>
-                </Link>
-              ))}
+              {renderItems('c1')}
             </div>
-
-            {/* Copy 2 (Seamless Continuation) */}
             <div className="flex items-center gap-10 pr-10 shrink-0" aria-hidden="true">
-              {items.map((item, idx) => (
-                <Link
-                  key={`c2-${item.id}-${idx}`}
-                  href={`/news/${item.id}`}
-                  className="inline-flex items-center gap-2 text-xs font-bold text-slate-200 hover:text-cyan-400 transition group shrink-0 whitespace-nowrap"
-                >
-                  <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/90 border border-cyan-500/40 px-2 py-0.5 rounded">
-                    [{item.sourceName}]
-                  </span>
-                  <span className="group-hover:underline">{item.title}</span>
-                  <span className="text-indigo-400 font-black">→</span>
-                </Link>
-              ))}
+              {renderItems('c2')}
             </div>
           </div>
         </div>

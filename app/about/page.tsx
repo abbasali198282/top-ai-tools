@@ -26,7 +26,7 @@ export default function EditorialMethodologyPage() {
             Editorial Review Policy & Benchmark Standards
           </h1>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            How Top AI Tools rigorously tests, categorizes, scores, and updates 1,000+ artificial intelligence software solutions.
+            How Top AI Tools rigorously tests, categorizes, scores, and updates every artificial intelligence software solution in its index.
           </p>
         </header>
 

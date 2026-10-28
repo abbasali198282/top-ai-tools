@@ -1,7 +1,10 @@
 ﻿import Link from 'next/link';
 import LiveNewsTicker from '@/components/LiveNewsTicker';
+import { getIndexedToolCount } from '@/lib/site-stats';
 
-export default function NavbarHeader() {
+export default async function NavbarHeader() {
+  const indexedCount = await getIndexedToolCount();
+
   return (
     <header className="sticky top-0 z-50 bg-[#06080e]/95 backdrop-blur-md border-b border-slate-800/80">
       {/* Main Navigation Bar */}
@@ -16,7 +19,7 @@ export default function NavbarHeader() {
                 Top AI Tools 2026
               </span>
               <span className="px-2 py-0.5 text-[10px] font-mono font-bold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
-                1,052 INDEXED
+                {indexedCount.toLocaleString()} INDEXED
               </span>
             </div>
             <p className="text-[10px] text-slate-400 hidden sm:block">

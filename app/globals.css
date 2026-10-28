@@ -1,22 +1,43 @@
 @import "tailwindcss";
 
-@keyframes tickerScroll {
-  0% {
-    transform: translateX(0);
+/* ------------------------------------------------------------------
+   News ticker marquee
+   The track holds the same list twice, so translating it by exactly
+   -50% lines the second copy up where the first one started: the loop
+   is seamless. Duration is set inline by LiveNewsTicker so the scroll
+   speed stays constant (~65 px/s) whatever the headline length.
+------------------------------------------------------------------ */
+@keyframes ticker-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
   }
-  100% {
-    transform: translateX(-33.333%);
+  to {
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
-.animate-ticker-scroll {
+.ticker-track {
   display: flex;
   width: max-content;
-  animation: tickerScroll 30s linear infinite;
+  flex-wrap: nowrap;
+  will-change: transform;
+  animation-name: ticker-marquee;
+  animation-duration: var(--ticker-duration, 60s);
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  animation-play-state: running;
 }
 
-.animate-ticker-scroll:hover {
+/* Pause while the pointer is over the bar (keeps links clickable) */
+.ticker-bar:hover .ticker-track,
+.ticker-bar:focus-within .ticker-track {
   animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation-duration: 240s;
+  }
 }
 
 @layer utilities {

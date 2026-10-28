@@ -2,17 +2,22 @@
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
-import NewsTicker from '@/components/NewsTicker';
+import LiveNewsTicker from '@/components/LiveNewsTicker';
+import { FALLBACK_TOOL_COUNT, getIndexedToolCount } from '@/lib/site-stats';
 
 export const dynamic = 'force-dynamic';
 
-export const metadata: Metadata = {
-  title: 'Top AI Tools 2026: 1,000+ Best AI Software, Reviews, Comparisons & Benchmarks (2026)',
-  description: 'Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, and productivity copilots.',
-  alternates: {
-    canonical: 'https://www.topai-tools.org',
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const indexedCount = await getIndexedToolCount();
+
+  return {
+    title: `Top AI Tools 2026: ${indexedCount.toLocaleString()} Best AI Software, Reviews, Comparisons & Benchmarks (2026)`,
+    description: 'Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, and productivity copilots.',
+    alternates: {
+      canonical: 'https://www.topai-tools.org',
+    },
+  };
+}
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -46,7 +51,7 @@ export default async function HomePage(props: HomePageProps) {
     .order('id', { ascending: true })
     .limit(FETCH_LIMIT);
 
-  const totalIndexed = count || 1048;
+  const totalIndexed = count || FALLBACK_TOOL_COUNT;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
 
   // 🛡️ GLOBAL DEDUPLICATION SHIELD
@@ -157,7 +162,7 @@ export default async function HomePage(props: HomePageProps) {
         </div>
       </header>
 
-      <NewsTicker />
+      <LiveNewsTicker />
 
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-10">
         <section className="text-center max-w-4xl mx-auto space-y-6 pt-4">
@@ -168,7 +173,7 @@ export default async function HomePage(props: HomePageProps) {
           </div>
 
           <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight leading-[1.15]">
-            Top AI Tools 2026: 1,000+ Best AI Software,<br />
+            Top AI Tools 2026: {totalIndexed.toLocaleString()} Best AI Software,<br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-indigo-400 to-cyan-400">
               Reviews, Comparisons &amp; Benchmarks
             </span>
