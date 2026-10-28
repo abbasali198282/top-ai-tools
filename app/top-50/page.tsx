@@ -6,8 +6,8 @@ import Top50Card from '@/components/Top50Card';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'Top 50 2026 | The Empirical AI Leaderboard',
-  description: 'The definitive empirical ranking of the top 50 artificial intelligence tools and models in 2026.',
+  title: 'Best AI Tools 2026: Top 50 Ranked',
+  description: 'The Top 50 AI tools of 2026, ranked by category, with reviews, pricing and feature comparisons for coding, writing, images, audio and research.',
   alternates: {
     canonical: 'https://www.topai-tools.org/top-50',
   },

@@ -1015,7 +1015,7 @@ function resolveToolData(tool: any) {
     domain,
     url: defaultUrl,
     cleanName: tool?.name || 'AI Platform',
-    tagline: tool?.tagline || 'Empirical AI platform and reasoning engine...',
+    tagline: tool?.tagline || 'AI tool listed in the Top AI Tools directory.',
     tags: defaultTags,
     paragraphs: [
       tool?.description || `${tool?.name || 'This platform'} is listed in the Top AI Tools directory. Open the official site for current pricing and availability.`,

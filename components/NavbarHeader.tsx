@@ -23,32 +23,32 @@ export default async function NavbarHeader() {
               </span>
             </div>
             <p className="text-[10px] text-slate-400 hidden sm:block">
-              The Authority Directory &amp; Empirical Benchmark
+              Independent AI Tool Reviews &amp; Pricing
             </p>
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-6 text-xs font-bold text-slate-300">
+        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-[11px] xl:text-xs font-bold text-slate-300 whitespace-nowrap">
           <Link href="/tools" className="hover:text-white transition">
-            Directory
+            AI Directory
           </Link>
           <Link href="/top-50" className="text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
-            ★ Top 50 2026
+            ★ Best AI Tools 2026
           </Link>
           <Link href="/new-launches" className="text-emerald-400 hover:text-emerald-300 transition flex items-center gap-1">
-            ● New Launched AI
+            ● New Tools
           </Link>
           <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
             <span className="px-1.5 py-0.5 text-[9px] rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
               NEW
             </span>
-            Articles &amp; Benchmarks
+            AI Research
           </Link>
           <Link href="/news" className="hover:text-cyan-400 transition">
-            News
+            AI News
           </Link>
           <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 transition">
-            Empirical AI Guides 2026
+            AI Guides &amp; Pricing
           </Link>
         </nav>
 

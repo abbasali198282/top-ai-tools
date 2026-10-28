@@ -17,10 +17,10 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL('https://www.topai-tools.org'),
   title: {
-    default: "Top AI Tools | Empirical Benchmarks & AI Software Directory",
+    default: "Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons",
     template: "%s | Top AI Tools"
   },
-  description: "Objective latency benchmarks, empirical evaluations, and architectural teardowns for every tool in our live index.",
+  description: "Independent reviews of 54 AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.",
   alternates: {
     canonical: './',
   },
@@ -29,13 +29,13 @@ export const metadata: Metadata = {
     locale: 'en_US',
     url: 'https://www.topai-tools.org',
     siteName: 'Top AI Tools',
-    title: 'Top AI Tools | Empirical Benchmarks & AI Software Directory',
-    description: 'Objective latency benchmarks, empirical evaluations, and architectural teardowns for every tool in our live index.',
+    title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
+    description: 'Independent reviews of 54 AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Top AI Tools | Empirical Benchmarks & AI Software Directory',
-    description: 'Objective latency benchmarks, empirical evaluations, and architectural teardowns for every tool in our live index.',
+    title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
+    description: 'Independent reviews of 54 AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.',
   },
 };
 

@@ -293,7 +293,7 @@ export default function NewLaunchCard({
   // 4. Resolve Description
   const displayDescription = matchedMeta
     ? matchedMeta.summary
-    : (description || tagline || 'Empirically evaluated AI platform offering real-time model throughput, verified benchmarks, and low latency inference.');
+    : (description || tagline || 'AI tool listed in the Top AI Tools directory.');
 
   return (
     <div className="flex flex-col justify-between bg-white rounded-2xl border border-slate-200/90 shadow-[0_4px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-200 p-3.5 sm:p-4 font-sans text-slate-800">

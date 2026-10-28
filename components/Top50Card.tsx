@@ -177,7 +177,7 @@ export default function Top50Card({
   }
 
   const displayName = meta ? meta.cleanName : name;
-  const shortTagline = meta ? meta.shortTagline : (tagline || 'Empirical AI platform...');
+  const shortTagline = meta ? meta.shortTagline : (tagline || 'AI tool listed in the Top AI Tools directory.');
   const domain = meta ? meta.domain : (websiteUrl ? new URL(websiteUrl.startsWith('http') ? websiteUrl : 'https://' + websiteUrl).hostname.replace(/^www\./, '') : slug.split('-')[0].replace(/[^a-z0-9]/g, '') + '.com');
 
   const displayBadges = (meta && meta.badges.length > 0)

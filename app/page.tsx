@@ -11,8 +11,8 @@ export async function generateMetadata(): Promise<Metadata> {
   const indexedCount = await getIndexedToolCount();
 
   return {
-    title: `Top AI Tools 2026: ${indexedCount.toLocaleString()} Best AI Software, Reviews, Comparisons & Benchmarks (2026)`,
-    description: 'Explore comprehensive pricing comparisons, raw context benchmark scores, hands-on user feedback, and daily technology breakthroughs for LLMs, autonomous coding agents, and productivity copilots.',
+    title: `Top AI Tools 2026: ${indexedCount.toLocaleString()} Best AI Software, Reviews & Comparisons`,
+    description: `Compare ${indexedCount} AI tools with verified pricing, real features and cited sources. Independent reviews of coding agents, writing assistants, image and audio generators, and research tools.`,
     alternates: {
       canonical: 'https://www.topai-tools.org',
     },
@@ -127,27 +127,27 @@ export default async function HomePage(props: HomePageProps) {
                 </span>
               </div>
               <p className="text-[11px] text-slate-400 tracking-wide">
-                The Authority Directory &amp; Benchmark
+                Independent AI Tool Reviews &amp; Pricing
               </p>
             </div>
           </Link>
 
-          <nav className="hidden lg:flex items-center space-x-7 text-sm font-semibold text-slate-300">
-            <Link href="/tools" className="hover:text-white transition">Directory</Link>
+          <nav className="hidden lg:flex items-center space-x-4 xl:space-x-7 text-[11px] xl:text-sm font-semibold text-slate-300 whitespace-nowrap">
+            <Link href="/tools" className="hover:text-white transition">AI Directory</Link>
             <Link href="/top-50" className="hover:text-amber-400 transition flex items-center gap-1.5 text-slate-200">
-              <span className="text-amber-400">★</span> Top 50 2026
+              <span className="text-amber-400">★</span> Best AI Tools 2026
             </Link>
             <Link href="/new-launches" className="hover:text-emerald-400 transition flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              New Launched AI
+              New Tools
             </Link>
             <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
               <span className="px-1.5 py-0.2 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
-              Articles &amp; Benchmarks
+              AI Research
             </Link>
-            <Link href="/news" className="hover:text-white transition">News</Link>
+            <Link href="/news" className="hover:text-white transition">AI News</Link>
             <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
-              Empirical AI Guides 2026
+              AI Guides &amp; Pricing
             </Link>
           </nav>
 
