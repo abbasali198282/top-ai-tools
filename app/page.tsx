@@ -112,8 +112,8 @@ export default async function HomePage(props: HomePageProps) {
       </div>
 
       <header className="border-b border-slate-800/80 bg-[#070a12]/95 backdrop-blur-md sticky top-0 z-50">
-        <div className="max-w-[1700px] mx-auto px-4 sm:px-6 h-18 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-3 group">
+        <div className="max-w-[1700px] mx-auto px-4 sm:px-6 h-18 flex items-center justify-between gap-3">
+          <Link href="/" className="flex items-center gap-3 group shrink-0">
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 p-0.5 shadow-lg shadow-purple-500/20">
               <div className="w-full h-full bg-[#0b0f19] rounded-[10px] flex items-center justify-center">
                 <span className="text-xl">⚡</span>
@@ -121,43 +121,45 @@ export default async function HomePage(props: HomePageProps) {
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <span className="text-xl font-black text-white tracking-tight">Top AI Tools 2026</span>
-                <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 uppercase tracking-wider">
+                <span className="text-base xl:text-xl font-black text-white tracking-tight whitespace-nowrap">Top AI Tools 2026</span>
+                <span className="hidden xl:inline-block text-[10px] font-bold px-2 py-0.5 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-400 uppercase tracking-wider">
                   {totalIndexed.toLocaleString()} INDEXED
                 </span>
               </div>
-              <p className="text-[11px] text-slate-400 tracking-wide">
+              <p className="text-[10px] xl:text-[11px] text-slate-400 tracking-wide whitespace-nowrap">
                 Independent AI Tool Reviews &amp; Pricing
               </p>
             </div>
           </Link>
 
-          <nav className="hidden lg:flex items-center space-x-4 xl:space-x-7 text-[11px] xl:text-sm font-semibold text-slate-300 whitespace-nowrap">
-            <Link href="/tools" className="hover:text-white transition">AI Directory</Link>
+          <div className="flex items-center gap-4 xl:gap-6">
+          <nav className="hidden lg:flex items-center space-x-3 xl:space-x-5 2xl:space-x-7 text-[10px] xl:text-[11px] 2xl:text-sm font-semibold text-slate-300 whitespace-nowrap">
+            <Link href="/tools" className="hover:text-white transition">AI Directory 2026</Link>
             <Link href="/top-50" className="hover:text-amber-400 transition flex items-center gap-1.5 text-slate-200">
               <span className="text-amber-400">★</span> Best AI Tools 2026
             </Link>
             <Link href="/new-launches" className="hover:text-emerald-400 transition flex items-center gap-1.5">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              New Tools
+              New Tools 2026
             </Link>
             <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
-              <span className="px-1.5 py-0.2 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
-              AI Research
+              <span className="hidden 2xl:inline px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
+              Research Article 2026
             </Link>
-            <Link href="/news" className="hover:text-white transition">AI News</Link>
+            <Link href="/news" className="hover:text-white transition">Latest News 2026</Link>
             <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
-              AI Guides &amp; Pricing
+              Guides &amp; Pricing 2026
             </Link>
           </nav>
 
-          <div className="flex items-center gap-3">
+          <div className="flex items-center gap-3 shrink-0">
             <Link
               href="/submit"
-              className="inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-bold text-slate-900 bg-emerald-400 hover:bg-emerald-300 transition shadow-lg shadow-emerald-500/20 active:scale-95"
+              className="inline-flex items-center gap-1.5 px-3 xl:px-4 py-2 rounded-xl text-xs xl:text-sm font-bold text-slate-900 bg-emerald-400 hover:bg-emerald-300 transition shadow-lg shadow-emerald-500/20 active:scale-95 whitespace-nowrap"
             >
-              <span className="text-base font-black leading-none">＋</span> Submit Tool
+              <span className="text-sm xl:text-base font-black leading-none">＋</span> Submit Tool
             </Link>
+          </div>
           </div>
         </div>
       </header>

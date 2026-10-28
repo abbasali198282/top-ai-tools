@@ -18,7 +18,7 @@ export default async function NavbarHeader() {
               <span className="font-black text-white text-base tracking-tight group-hover:text-cyan-400 transition">
                 Top AI Tools 2026
               </span>
-              <span className="px-2 py-0.5 text-[10px] font-mono font-bold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
+              <span className="hidden xl:inline-block px-2 py-0.5 text-[10px] font-mono font-bold rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/30">
                 {indexedCount.toLocaleString()} INDEXED
               </span>
             </div>
@@ -28,37 +28,39 @@ export default async function NavbarHeader() {
           </div>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-4 xl:gap-6 text-[11px] xl:text-xs font-bold text-slate-300 whitespace-nowrap">
+        <div className="flex items-center gap-4 xl:gap-6">
+        <nav className="hidden lg:flex items-center gap-3 xl:gap-4 2xl:gap-6 text-[10px] xl:text-[11px] 2xl:text-xs font-bold text-slate-300 whitespace-nowrap">
           <Link href="/tools" className="hover:text-white transition">
-            AI Directory
+            AI Directory 2026
           </Link>
           <Link href="/top-50" className="text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
             ★ Best AI Tools 2026
           </Link>
           <Link href="/new-launches" className="text-emerald-400 hover:text-emerald-300 transition flex items-center gap-1">
-            ● New Tools
+            ● New Tools 2026
           </Link>
           <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
-            <span className="px-1.5 py-0.5 text-[9px] rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
+            <span className="hidden 2xl:inline px-1.5 py-0.5 text-[9px] rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
               NEW
             </span>
-            AI Research
+            Research Article 2026
           </Link>
           <Link href="/news" className="hover:text-cyan-400 transition">
-            AI News
+            Latest News 2026
           </Link>
           <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 transition">
-            AI Guides &amp; Pricing
+            Guides &amp; Pricing 2026
           </Link>
         </nav>
 
         <div className="flex items-center gap-3 shrink-0">
           <Link
             href="/submit"
-            className="px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-xs shadow-lg shadow-emerald-500/20 transition"
+            className="px-3 xl:px-4 py-2 rounded-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black text-[11px] xl:text-xs shadow-lg shadow-emerald-500/20 transition whitespace-nowrap"
           >
             + Submit Tool
           </Link>
+        </div>
         </div>
       </div>
 
