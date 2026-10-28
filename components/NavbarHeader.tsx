@@ -29,13 +29,13 @@ export default async function NavbarHeader() {
         </Link>
 
         <nav className="hidden lg:flex items-center gap-6 text-xs font-bold text-slate-300">
-          <Link href="/" className="hover:text-white transition">
+          <Link href="/tools" className="hover:text-white transition">
             Directory
           </Link>
-          <Link href="/?filter=top50" className="text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
+          <Link href="/top-50" className="text-amber-400 hover:text-amber-300 transition flex items-center gap-1">
             ★ Top 50 2026
           </Link>
-          <Link href="/?filter=new" className="text-emerald-400 hover:text-emerald-300 transition flex items-center gap-1">
+          <Link href="/new-launches" className="text-emerald-400 hover:text-emerald-300 transition flex items-center gap-1">
             ● New Launched AI
           </Link>
           <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
@@ -47,7 +47,7 @@ export default async function NavbarHeader() {
           <Link href="/news" className="hover:text-cyan-400 transition">
             News
           </Link>
-          <Link href="/articles" className="text-cyan-400 hover:text-cyan-300 transition">
+          <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 transition">
             Empirical AI Guides 2026
           </Link>
         </nav>
