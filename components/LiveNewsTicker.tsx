@@ -11,48 +11,41 @@ interface TickerItem {
   publishedAt: string;
 }
 
-const INITIAL_FALLBACK: TickerItem[] = [
-  {
-    id: 'superhuman-ai-instant-reply-split-inbox-2026-launch',
-    title: 'Superhuman AI Unveils Autonomous Split Inbox & Sub-50ms Instant Reply Engine (superhuman.ai)',
-    category: 'Productivity AI',
-    sourceName: 'Superhuman Blog',
-    publishedAt: new Date().toISOString(),
-  },
-  {
-    id: 'openai-gpt-5-realtime-api-auto-labels-enterprise',
-    title: 'OpenAI Releases Low-Latency Enterprise Agent API with Native Auto Labels (openai.com)',
-    category: 'Frontier Models',
-    sourceName: 'OpenAI Newsroom',
-    publishedAt: new Date().toISOString(),
-  },
-  {
-    id: 'anthropic-claude-computer-use-sandbox-update',
-    title: 'Anthropic Upgrades Claude Autonomous Browser Sandbox & Instant Reply Workflows (anthropic.com)',
-    category: 'Agent Security',
-    sourceName: 'Anthropic Research',
-    publishedAt: new Date().toISOString(),
-  },
-  {
-    id: 'perplexity-sonar-enterprise-rag-hybrid-search',
-    title: 'Perplexity Sonar Pro Launches Real-Time Citation Engine & Split Inbox Feeds (perplexity.ai)',
-    category: 'AI Search',
-    sourceName: 'Perplexity AI',
-    publishedAt: new Date().toISOString(),
-  },
-  {
-    id: 'cursor-ai-multi-file-composer-ast-refactoring',
-    title: 'Cursor IDE Ships Multi-File Agent Composer with Zero-Latency Code Synthesis (cursor.com)',
-    category: 'Developer Tools',
-    sourceName: 'Cursor Changelog',
-    publishedAt: new Date().toISOString(),
-  },
-];
+// No placeholder headlines: the bar stays empty until the live feed answers,
+// so the ticker never shows an invented story. The module-level cache keeps the
+// last real headlines visible when the ticker remounts during client navigation.
+let cachedStories: TickerItem[] = [];
 
 const SCROLL_SPEED_PX_PER_SECOND = 65;
 
+/** Round-robin across desks so the bar never opens with five stories from one feed. */
+function interleaveByCategory(stories: TickerItem[]): TickerItem[] {
+  const buckets = new Map<string, TickerItem[]>();
+  for (const story of stories) {
+    const key = story.category || 'World';
+    const bucket = buckets.get(key);
+    if (bucket) bucket.push(story);
+    else buckets.set(key, [story]);
+  }
+
+  const queues = Array.from(buckets.values());
+  const ordered: TickerItem[] = [];
+  let picked = true;
+  while (picked) {
+    picked = false;
+    for (const queue of queues) {
+      const next = queue.shift();
+      if (next) {
+        ordered.push(next);
+        picked = true;
+      }
+    }
+  }
+  return ordered;
+}
+
 export default function LiveNewsTicker() {
-  const [items, setItems] = useState<TickerItem[]>(INITIAL_FALLBACK);
+  const [items, setItems] = useState<TickerItem[]>(cachedStories);
   const [lastSync, setLastSync] = useState<string>('Live');
 
   const trackRef = useRef<HTMLDivElement>(null);
@@ -65,7 +58,8 @@ export default function LiveNewsTicker() {
       });
       const data = await res.json();
       if (data?.stories && Array.isArray(data.stories) && data.stories.length > 0) {
-        setItems(data.stories);
+        cachedStories = interleaveByCategory(data.stories);
+        setItems(cachedStories);
         setLastSync(
           new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
         );
@@ -120,7 +114,16 @@ export default function LiveNewsTicker() {
   }, [items]);
 
   const renderItems = (copy: 'c1' | 'c2') =>
-    items.map((item, idx) => (
+    items.length === 0
+      ? (
+        <span className="inline-flex items-center gap-2 text-xs font-bold text-slate-400 shrink-0 whitespace-nowrap">
+          <span className="text-cyan-400 font-mono text-[10px] bg-cyan-950/90 border border-cyan-500/40 px-2 py-0.5 rounded">
+            [Live wire]
+          </span>
+          Connecting to the newsroom…
+        </span>
+      )
+      : items.map((item, idx) => (
       <Link
         key={`${copy}-${item.id}-${idx}`}
         href={`/news/${item.id}`}

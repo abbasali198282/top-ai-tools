@@ -1,5 +1,6 @@
 ﻿import { MetadataRoute } from 'next';
 import { createClient } from '@supabase/supabase-js';
+import { fetchLiveNewsFeed } from '@/lib/news-engine';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
@@ -66,16 +67,14 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.7,
     }));
 
-  // 3. Dynamic Permanent News Dispatches from Supabase
-  const { data: newsItems } = await supabase
-    .from('live_news')
-    .select('id, published_at');
+  // 3. Live sourced stories — only pages that actually resolve today.
+  const liveStories = await fetchLiveNewsFeed();
 
-  const newsRoutes: MetadataRoute.Sitemap = (newsItems || []).map((n) => ({
-    url: `${BASE_URL}/news/${n.id}`,
-    lastModified: n.published_at ? new Date(n.published_at) : new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.7,
+  const newsRoutes: MetadataRoute.Sitemap = liveStories.map((story) => ({
+    url: `${BASE_URL}/news/${story.id}`,
+    lastModified: story.publishedAt ? new Date(story.publishedAt) : new Date(),
+    changeFrequency: 'hourly',
+    priority: 0.6,
   }));
 
   return [...staticRoutes, ...toolRoutes, ...newsRoutes];

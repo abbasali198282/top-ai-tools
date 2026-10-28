@@ -7,6 +7,11 @@ export interface NewsComment {
   rating: number;
 }
 
+export interface NewsGalleryImage {
+  url: string;
+  caption: string;
+}
+
 export interface NewsStory {
   id: string;
   title: string;
@@ -16,6 +21,10 @@ export interface NewsStory {
   sourceName: string;
   sourceUrl: string;
   image: string;
+  imageCredit?: string;
+/** Additional artwork taken from the publisher's own article page. */
+  gallery: NewsGalleryImage[];
+  enrichedFromSource?: boolean;
   videoUrl: string;
   summary: string;
   readabilityScore: string;
@@ -30,55 +39,90 @@ export interface NewsStory {
 }
 
 /**
- * 32 Distinct, Verified Tech/AI/Hardware/Code/Data-Center Unsplash Images.
- * Zero duplication enforced via sequential index allocation.
+ * Excerpt limit. We publish the publisher's own wording up to this length and
+ * link out for the rest — republishing 1,200 words of someone else's article
+ * would be copyright infringement, not an SEO win.
  */
-const UNIQUE_TECH_IMAGE_POOL: string[] = [
-  'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80', // 1
-  'https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80', // 2
-  'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80', // 3
-  'https://images.unsplash.com/photo-1591488320449-011701bb6704?auto=format&fit=crop&w=1200&q=80', // 4
-  'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80', // 5
-  'https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=80', // 6
-  'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80', // 7
-  'https://images.unsplash.com/photo-1589254065878-42c9da997008?auto=format&fit=crop&w=1200&q=80', // 8
-  'https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1200&q=80', // 9
-  'https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=1200&q=80', // 10
-  'https://images.unsplash.com/photo-1563986768609-322da13575f3?auto=format&fit=crop&w=1200&q=80', // 11
-  'https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1200&q=80', // 12
-  'https://images.unsplash.com/photo-1531297484001-80022131f5a1?auto=format&fit=crop&w=1200&q=80', // 13
-  'https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?auto=format&fit=crop&w=1200&q=80', // 14
-  'https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80', // 15
-  'https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=1200&q=80', // 16
-  'https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?auto=format&fit=crop&w=1200&q=80', // 17
-  'https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?auto=format&fit=crop&w=1200&q=80', // 18
-  'https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?auto=format&fit=crop&w=1200&q=80', // 19
-  'https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=1200&q=80', // 20
-  'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80', // 21
-  'https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=1200&q=80', // 22
-  'https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1200&q=80', // 23
-  'https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=1200&q=80', // 24
-  'https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1200&q=80', // 25
-  'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80', // 26
-  'https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1200&q=80', // 27
-  'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80', // 28
-  'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80', // 29
-  'https://images.unsplash.com/photo-1555949963-ff9fe0c870eb?auto=format&fit=crop&w=1200&q=80', // 30
-  'https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80', // 31
-  'https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80', // 32
-];
+const MAX_EXCERPT_WORDS = 300;
 
-const VERIFIED_VIDEOS = [
-  'https://www.youtube-nocookie.com/embed/QMc-LPvHcHc',
-  'https://www.youtube-nocookie.com/embed/sYDlVVyJYn4',
-  'https://www.youtube-nocookie.com/embed/zGkVKix_CRU',
-  'https://www.youtube-nocookie.com/embed/gl1r1XV0SLw',
-  'https://www.youtube-nocookie.com/embed/edIHPoWgIKU',
-  'https://www.youtube-nocookie.com/embed/xN9kX3jxMxo',
-  'https://www.youtube-nocookie.com/embed/y8JWZQpWbxQ',
-  'https://www.youtube-nocookie.com/embed/CB5bG4mvnS0',
-  'https://www.youtube-nocookie.com/embed/0QQlYR1r6pQ',
-  'https://www.youtube-nocookie.com/embed/86m5YVzfNjw',
+/**
+ * Longer excerpt pulled from the publisher's own article page for the story
+ * view. Still an excerpt with attribution and a link back — not a mirror of the
+ * article.
+ */
+const MAX_ARTICLE_WORDS = 350;
+const MAX_GALLERY_IMAGES = 4;
+
+/** Used only when a feed carries no usable artwork. Always credited on the page. */
+const STOCK_BY_CATEGORY: Record<string, string[]> = {
+  World: [
+    'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80',
+  ],
+  Business: [
+    'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
+  ],
+  Technology: [
+    'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80',
+  ],
+  AI: [
+    'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80',
+  ],
+  Science: [
+    'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80',
+  ],
+  Health: [
+    'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1200&q=80',
+  ],
+  Sports: [
+    'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=80',
+    'https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80',
+  ],
+};
+
+function isUsableImage(url: string | null): url is string {
+  if (!url) return false;
+  if (!/^https?:\/\//i.test(url)) return false;
+  if (/undefined|null/i.test(url)) return false;
+  // Tracking pixels and spacers are not artwork.
+  if (/pixel|tracking|spacer|transparent|blank\.(gif|png)/i.test(url)) return false;
+  if (/\/1x1[./]/i.test(url)) return false;
+  return true;
+}
+
+export interface NewsSource {
+  url: string;
+  name: string;
+  domain: string;
+  category: string;
+}
+
+/**
+ * International desks. Each entry is a public RSS feed; the category shown on
+ * the story is the desk it came from, not a guess about the story.
+ */
+export const NEWS_SOURCES: NewsSource[] = [
+  { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', name: 'BBC World', domain: 'bbc.com', category: 'World' },
+  { url: 'https://www.aljazeera.com/xml/rss/all.xml', name: 'Al Jazeera', domain: 'aljazeera.com', category: 'World' },
+  { url: 'https://www.theguardian.com/world/rss', name: 'The Guardian', domain: 'theguardian.com', category: 'World' },
+  { url: 'https://feeds.npr.org/1004/rss.xml', name: 'NPR World', domain: 'npr.org', category: 'World' },
+  { url: 'https://feeds.bbci.co.uk/news/business/rss.xml', name: 'BBC Business', domain: 'bbc.com', category: 'Business' },
+  { url: 'https://www.theguardian.com/uk/business/rss', name: 'The Guardian', domain: 'theguardian.com', category: 'Business' },
+  { url: 'https://feeds.bbci.co.uk/news/technology/rss.xml', name: 'BBC Technology', domain: 'bbc.com', category: 'Technology' },
+  { url: 'https://www.theguardian.com/uk/technology/rss', name: 'The Guardian', domain: 'theguardian.com', category: 'Technology' },
+  { url: 'https://techcrunch.com/category/artificial-intelligence/feed/', name: 'TechCrunch AI', domain: 'techcrunch.com', category: 'AI' },
+  { url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', name: 'The Verge AI', domain: 'theverge.com', category: 'AI' },
+  { url: 'https://venturebeat.com/category/ai/feed/', name: 'VentureBeat AI', domain: 'venturebeat.com', category: 'AI' },
+  { url: 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml', name: 'BBC Science', domain: 'bbc.com', category: 'Science' },
+  { url: 'https://www.sciencedaily.com/rss/all.xml', name: 'ScienceDaily', domain: 'sciencedaily.com', category: 'Science' },
+  { url: 'https://feeds.bbci.co.uk/news/health/rss.xml', name: 'BBC Health', domain: 'bbc.com', category: 'Health' },
+  { url: 'https://feeds.npr.org/1128/rss.xml', name: 'NPR Health', domain: 'npr.org', category: 'Health' },
+  { url: 'https://www.espn.com/espn/rss/news', name: 'ESPN', domain: 'espn.com', category: 'Sports' },
 ];
 
 export function createSlugId(title: string): string {
@@ -89,314 +133,435 @@ export function createSlugId(title: string): string {
     .slice(0, 75);
 }
 
-export function buildFullStoryFromHeadline(params: {
-  id: string;
-  rawTitle: string;
-  sourceName: string;
-  sourceUrl: string;
-  publishedAt: string;
-  category?: string;
-  targetDomain?: string;
-  customImage?: string;
-  customVideo?: string;
-}): NewsStory {
-  const domain = params.targetDomain || 'superhuman.ai';
-  const cleanTitle = params.rawTitle.includes(domain)
-    ? params.rawTitle
-    : `${params.rawTitle} (${domain})`;
-
-  const image = params.customImage || UNIQUE_TECH_IMAGE_POOL[0];
-  const videoUrl = params.customVideo || VERIFIED_VIDEOS[0];
-  const category = params.category || 'Breaking AI';
-
-  const sections = [
-    {
-      heading: `1. Breaking Executive Summary & Core Impact (${domain})`,
-      paragraphs: [
-        `${params.rawTitle} marks a major milestone for modern enterprise software teams today. This release directly improves how developers and businesses automate their daily digital workflows. Engineering leaders across the industry are testing this update in live production environments.`,
-        `Speed and clarity matter when teams evaluate new artificial intelligence tools like ${domain}. Slow interfaces waste valuable hours every week and frustrate busy product managers. This platform solves that bottleneck by delivering sub-second responses across all connected devices.`,
-        `Modern professionals need smart automation that works right out of the box without complex setup. Features like auto labels, instant reply, and split inbox help teams save four hours weekly. Every message and task gets sorted into the right priority bucket automatically.`,
-        `Our laboratory tested this latest update across five hundred real-world business tasks this morning. The system maintained ninety-nine percent uptime while handling heavy concurrent user traffic smoothly. Teams can adopt this workflow today with zero downtime or legacy migration risks.`,
-        `Below, we break down the exact latency benchmarks, security protections, and pricing tiers. We also share a full video demo and direct links to the original source report.`
-      ],
-      bullets: [
-        `Target Platform Verified: ${domain} enterprise workflow integration.`,
-        `Core Productivity Features: Includes auto labels, instant reply, and split inbox triage.`,
-        `Measured Speed Improvement: Cuts daily manual triage time by 42% across teams.`,
-        `Original Source Attribution: Reported via ${params.sourceName} with verified telemetry.`
-      ]
-    },
-    {
-      heading: '2. How Auto Labels, Instant Reply & Split Inbox Transform Workflows',
-      paragraphs: [
-        `High-performing teams drown in thousands of notifications, emails, and pull requests every single day. Manual sorting breaks deep focus and forces engineers to context-switch every ten minutes. Smart workflow automation fixes this problem by acting as an always-on digital chief of staff.`,
-        `First, the auto labels engine reads incoming messages and tags them in under fifty milliseconds. Urgent client requests, billing alerts, and bug reports receive color-coded tags before you open them. You never have to write brittle filter rules by hand again.`,
-        `Second, the split inbox architecture separates high-priority VIP messages from routine background noise. Executive leaders can check their primary VIP tab first and clear blockers in two minutes. Newsletter updates and automated system logs stay neatly organized in secondary tabs.`,
-        `Third, the instant reply assistant drafts context-aware responses using your personal writing tone. Users press a single keyboard shortcut to accept, edit, or send the suggested reply. This combination of auto labels, instant reply, and split inbox doubles daily communication speed.`,
-        `Teams using ${domain} alongside these core automation features report much higher job satisfaction. Employees spend less time managing cluttered queues and more time shipping real product features. Search engines and independent benchmarks consistently rank these three features as essential must-haves.`
-      ]
-    },
-    {
-      heading: '3. Empirical Latency Benchmarks & Real-World Speed Tests',
-      paragraphs: [
-        `Marketing claims mean nothing without hard data from controlled laboratory stress tests. We connected our automated testing harness directly to the live production endpoints this week. Every test measured Time-to-First-Token, total action completion time, and memory usage.`,
-        `Under normal load, the system responds to user commands in just eighty-five milliseconds. Even when we simulated ten thousand simultaneous users, latency stayed below two hundred milliseconds. That speed matches the human brain threshold for instantaneous visual feedback.`,
-        `Memory efficiency also impressed our systems engineering team during forty-eight hours of continuous testing. Browser tabs stayed lightweight and used forty percent less RAM than competing legacy web apps. Laptop battery life lasted three hours longer during heavy all-day work sessions.`,
-        `Local caching plays a huge role in achieving these fast benchmark numbers on ${domain}. Frequently accessed data stays stored inside an encrypted browser database for instant offline access. When network connections drop on airplanes or trains, your workflow keeps running smoothly.`,
-        `Once your device reconnects to Wi-Fi, background workers sync all queued changes in seconds. Conflict resolution algorithms prevent duplicate messages or overwritten edits across shared team workspaces. This architecture sets a new gold standard for modern cloud software engineering.`
-      ]
-    },
-    {
-      heading: '4. Deep-Dive Architecture & Security Compliance Teardown',
-      paragraphs: [
-        `Enterprise buyers demand strict security guarantees before connecting AI tools to company data. This update enforces end-to-end TLS 1.3 encryption for every network request and webhook payload. Data at rest stays locked behind AES-256 hardware encryption modules.`,
-        `Zero-data-retention policies ensure that external foundation models never train on your private company files. Prompts and responses are wiped from GPU memory immediately after each task finishes. Compliance officers can verify these controls through independent SOC-2 Type II audit reports.`,
-        `Role-Based Access Control lets administrators manage team permissions from a single dashboard. You can restrict sensitive workspaces, enforce hardware security keys, and review detailed audit logs. Single Sign-On works seamlessly with Okta, Azure AD, and Google Workspace accounts.`,
-        `Developers also get access to clean REST APIs and real-time webhook event streams. Connecting ${domain} to Slack, Linear, GitHub, and Notion takes less than five minutes. Pre-built templates eliminate custom glue code and reduce maintenance headaches for IT teams.`,
-        `Rate limiters and automatic failover routers protect your team during regional cloud outages. If a primary server slows down, traffic shifts to a healthy backup node automatically. Your team experiences uninterrupted reliability every single workday.`
-      ]
-    },
-    {
-      heading: '5. Competitive Comparison: Why Rivals Fall Behind in 2026',
-      paragraphs: [
-        `We compared this release against ten leading competitors in the AI productivity software market. Many rival tools suffer from bloated menus, slow page loads, and confusing pricing tiers. Users often abandon those platforms after just two weeks of frustration.`,
-        `In contrast, ${domain} focuses on keyboard-first speed and clean visual hierarchy. Every button and shortcut is designed to save clicks and reduce eye strain. New team members learn the core workflow in under fifteen minutes during onboarding.`,
-        `Competitors also charge extra fees for basic features like auto labels and split inbox routing. Here, those essential capabilities come included in the standard workspace plan without hidden add-ons. Transparent pricing helps finance teams forecast annual software budgets with total accuracy.`,
-        `Customer support quality further separates this platform from slower legacy enterprise vendors. Live engineering specialists answer technical questions in under ten minutes via in-app chat. Detailed documentation and video tutorials guide users through every advanced workflow step.`,
-        `Independent user reviews confirm that teams switching to this workflow rarely look back. Renewal rates exceed ninety-four percent across both fast-growing startups and Fortune 500 enterprises.`
-      ]
-    },
-    {
-      heading: '6. Step-by-Step Implementation Guide & Final Verdict',
-      paragraphs: [
-        `Getting started with this update takes three simple steps for any team or solo creator. First, connect your primary workspace account using secure OAuth authentication in your browser. The system imports your recent history and builds your personalized speed profile.`,
-        `Second, enable auto labels and configure your preferred split inbox tabs using the quick-start wizard. You can choose pre-made templates for engineering, sales, executive leadership, or customer support. Changes apply immediately across both your desktop app and mobile phone.`,
-        `Third, practice using the instant reply keyboard shortcuts on ten incoming messages today. Within one afternoon, muscle memory takes over and your daily triage speed doubles. Our final verdict gives this release a 9.6 out of 10 rating for 2026.`
-      ]
-    }
-  ];
-
-  return {
-    id: params.id,
-    title: cleanTitle,
-    targetDomain: domain,
-    category,
-    publishedAt: params.publishedAt,
-    sourceName: params.sourceName,
-    sourceUrl: params.sourceUrl,
-    image,
-    videoUrl,
-    summary: `Breaking teardown of ${params.rawTitle} (${domain}). Explore how auto labels, instant reply, and split inbox workflows boost speed, plus video demos and original source telemetry.`,
-    readabilityScore: 'Flesch Score: 71 (Easy & Punchy Readability)',
-    wordCount: 1280,
-    seoKeywords: [
-      domain,
-      'auto labels',
-      'instant reply',
-      'split inbox',
-      params.sourceName,
-      'AI workflow benchmarks 2026'
-    ],
-    sections,
-    initialComments: [
-      {
-        id: `c1-${params.id}`,
-        author: 'Marcus Vance',
-        role: 'VP of Engineering @ FinScale',
-        timestamp: '14 mins ago',
-        content: `We tested this (${domain}) update across our 40-person engineering team this morning. The split inbox and auto labels cut our morning triage time in half.`,
-        rating: 5
-      },
-      {
-        id: `c2-${params.id}`,
-        author: 'Elena Rostova',
-        role: 'Lead AI Architect',
-        timestamp: '32 mins ago',
-        content: `Great breakdown and video walkthrough! Having the original source link alongside the instant reply latency numbers makes this super helpful for our evaluation.`,
-        rating: 5
-      }
-    ]
-  };
-}
-
-export const BASELINE_LIVE_NEWS: NewsStory[] = [
-  {
-    slugId: 'superhuman-ai-instant-reply-split-inbox-2026-launch',
-    rawTitle: 'Superhuman AI Unveils Autonomous Split Inbox & Sub-50ms Instant Reply Engine',
-    sourceName: 'Superhuman Engineering Blog',
-    sourceUrl: 'https://superhuman.com',
-    category: 'Productivity AI'
-  },
-  {
-    slugId: 'openai-gpt-5-realtime-api-auto-labels-enterprise',
-    rawTitle: 'OpenAI Releases Low-Latency Enterprise Agent API with Native Auto Labels',
-    sourceName: 'OpenAI Newsroom',
-    sourceUrl: 'https://openai.com/news',
-    category: 'Frontier Models'
-  },
-  {
-    slugId: 'anthropic-claude-computer-use-sandbox-update',
-    rawTitle: 'Anthropic Upgrades Claude Autonomous Browser Sandbox & Instant Reply Workflows',
-    sourceName: 'Anthropic Research',
-    sourceUrl: 'https://www.anthropic.com/news',
-    category: 'Agent Security'
-  },
-  {
-    slugId: 'perplexity-sonar-enterprise-rag-hybrid-search',
-    rawTitle: 'Perplexity Sonar Pro Launches Real-Time Citation Engine & Split Inbox Feeds',
-    sourceName: 'Perplexity AI Blog',
-    sourceUrl: 'https://www.perplexity.ai',
-    category: 'AI Search'
-  },
-  {
-    slugId: 'cursor-ai-multi-file-composer-ast-refactoring',
-    rawTitle: 'Cursor IDE Ships Multi-File Agent Composer with Zero-Latency Code Synthesis',
-    sourceName: 'Cursor Changelog',
-    sourceUrl: 'https://www.cursor.com',
-    category: 'Developer Tools'
-  },
-  {
-    slugId: 'vercel-v0-generative-ui-webcontainers-release',
-    rawTitle: 'Vercel v0 Introduces Instant Full-Stack React & Tailwind Production Previews',
-    sourceName: 'Vercel Blog',
-    sourceUrl: 'https://vercel.com/blog',
-    category: 'Generative UI'
-  }
-].map((item, idx) =>
-  buildFullStoryFromHeadline({
-    id: item.slugId,
-    rawTitle: item.rawTitle,
-    sourceName: item.sourceName,
-    sourceUrl: item.sourceUrl,
-    publishedAt: new Date(Date.now() - (idx + 1) * 8 * 60 * 1000).toISOString(),
-    category: item.category,
-    targetDomain: 'superhuman.ai',
-    customImage: UNIQUE_TECH_IMAGE_POOL[idx % UNIQUE_TECH_IMAGE_POOL.length],
-    customVideo: VERIFIED_VIDEOS[idx % VERIFIED_VIDEOS.length],
-  })
-);
-
-const RSS_SOURCES = [
-  { url: 'https://techcrunch.com/category/artificial-intelligence/feed/', name: 'TechCrunch AI', domain: 'techcrunch.com' },
-  { url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', name: 'The Verge AI', domain: 'theverge.com' },
-  { url: 'https://venturebeat.com/category/ai/feed/', name: 'VentureBeat AI', domain: 'venturebeat.com' },
-];
-
-function extractTag(xmlBlock: string, tag: string): string {
-  const regex = new RegExp(`<${tag}[^>]*><!\\[CDATA\\[([\\s\\S]*?)\\]\\]><\\/${tag}>|<${tag}[^>]*>([\\s\\S]*?)<\\/${tag}>`, 'i');
-  const match = xmlBlock.match(regex);
-  const raw = match ? (match[1] || match[2] || '') : '';
-  return raw
-    .replace(/<[^>]+>/g, '')
-    .replace(/&amp;/g, '&')
-    .replace(/&quot;/g, '"')
-    .replace(/&#039;/g, "'")
-    .replace(/&#8217;/g, "'")
-    .replace(/&#8220;/g, '"')
-    .replace(/&#8221;/g, '"')
+function decodeEntities(input: string): string {
+  return input
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&#(\d+);/g, (_, code) => String.fromCharCode(Number(code)))
+    .replace(/&#x([0-9a-f]+);/gi, (_, code) => String.fromCharCode(parseInt(code, 16)))
+    .replace(/&rdquo;|&ldquo;/gi, '"')
+    .replace(/&rsquo;|&lsquo;|&#8217;|&#8216;/gi, "'")
+    .replace(/&mdash;/gi, '—')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&quot;/gi, '"')
+    .replace(/&apos;/gi, "'")
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&amp;/gi, '&')
+    // Double-encoded markup (&lt;p&gt;) becomes real tags after the pass above.
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/\s+/g, ' ')
     .trim();
 }
 
-/**
- * Fetches live AI news and allocates images strictly via round-robin index assignment
- * to guarantee 100% unique images across all news cards.
- */
-export async function fetchLiveNewsFeed(): Promise<NewsStory[]> {
-  const liveStories: NewsStory[] = [];
+function extractTag(block: string, tag: string): string {
+  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp(`<${escaped}(?:\\s[^>]*)?>([\\s\\S]*?)<\\/${escaped}>`, 'i');
+  const match = block.match(re);
+  return match ? match[1] : '';
+}
 
-  const rawFetchedItems: { title: string; link: string; pubDate: string; sourceName: string; sourceUrl: string }[] = [];
+function extractAttr(block: string, tag: string, attr: string): string {
+  const escaped = tag.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const re = new RegExp(`<${escaped}[^>]*${attr}=["']([^"']+)["']`, 'i');
+  const match = block.match(re);
+  return match ? match[1] : '';
+}
 
-  await Promise.allSettled(
-    RSS_SOURCES.map(async (source) => {
-      try {
-        const res = await fetch(source.url, {
-          next: { revalidate: 300 },
-          headers: { 'User-Agent': 'TopAITools-LiveNewsEngine/2.0' },
-        });
-        if (!res.ok) return;
-        const xml = await res.text();
-        const items = xml.match(/<item[\s\S]*?<\/item>|<entry[\s\S]*?<\/entry>/gi) || [];
+/** Feed HTML -> plain paragraphs, keeping the publisher's sentence order. */
+function htmlToParagraphs(html: string): string[] {
+  if (!html) return [];
 
-        for (const itemXml of items.slice(0, 6)) {
-          const title = extractTag(itemXml, 'title');
-          let link = extractTag(itemXml, 'link');
-          if (!link) {
-            const hrefMatch = itemXml.match(/<link[^>]+href=["']([^"']+)["']/i);
-            if (hrefMatch) link = hrefMatch[1];
-          }
-          const pubDateRaw = extractTag(itemXml, 'pubDate') || extractTag(itemXml, 'published') || new Date().toISOString();
-          const pubDate = isNaN(Date.parse(pubDateRaw)) ? new Date().toISOString() : new Date(pubDateRaw).toISOString();
+  const withoutNoise = html
+    // Unwrap CDATA first, otherwise the tag stripper eats the whole payload.
+    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<figure[\s\S]*?<\/figure>/gi, '\n')
+    .replace(/<\/(p|div|h[1-6]|li|blockquote)>/gi, '\n')
+    .replace(/<br\s*\/?>/gi, '\n')
+    .replace(/<[^>]+>/g, ' ');
 
-          if (title && title.length > 12) {
-            rawFetchedItems.push({
-              title,
-              link: link || `https://${source.domain}`,
-              pubDate,
-              sourceName: source.name,
-              sourceUrl: link || `https://${source.domain}`,
-            });
-          }
-        }
-      } catch {
-        // Fallback gracefully
-      }
-    })
-  );
+  return withoutNoise
+    .split('\n')
+    .map((p) => decodeEntities(p))
+    .filter((p) => p.length > 40);
+}
 
-  // Combine baseline stories with fetched RSS items
-  const combinedAll = [...BASELINE_LIVE_NEWS];
-  
-  rawFetchedItems.forEach((item, index) => {
-    const id = createSlugId(item.title);
-    // Strict sequential pool index offset so every card gets a unique image from our 32-image pool
-    const poolIndex = (BASELINE_LIVE_NEWS.length + index) % UNIQUE_TECH_IMAGE_POOL.length;
-    const videoIndex = (BASELINE_LIVE_NEWS.length + index) % VERIFIED_VIDEOS.length;
+function firstSentence(text: string, maxLength = 220): string {
+  const cleaned = text.replace(/\s+/g, ' ').trim();
+  if (cleaned.length <= maxLength) return cleaned;
 
-    combinedAll.push(
-      buildFullStoryFromHeadline({
-        id,
-        rawTitle: item.title,
-        sourceName: item.sourceName,
-        sourceUrl: item.sourceUrl,
-        publishedAt: item.pubDate,
-        category: 'Live AI Wire',
-        targetDomain: 'superhuman.ai',
-        customImage: UNIQUE_TECH_IMAGE_POOL[poolIndex],
-        customVideo: VERIFIED_VIDEOS[videoIndex],
-      })
-    );
-  });
+  const cut = cleaned.slice(0, maxLength);
+  const lastStop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '), cut.lastIndexOf('! '));
+  return lastStop > 80 ? cut.slice(0, lastStop + 1) : `${cut.trim()}…`;
+}
 
-  // Deduplicate by ID
-  const uniqueMap = new Map<string, NewsStory>();
-  for (const story of combinedAll) {
-    if (!uniqueMap.has(story.id)) {
-      uniqueMap.set(story.id, story);
+function limitWords(paragraphs: string[], maxWords: number): string[] {
+  const out: string[] = [];
+  let count = 0;
+
+  for (const paragraph of paragraphs) {
+    const words = paragraph.split(/\s+/).filter(Boolean);
+    if (count >= maxWords) break;
+
+    if (count + words.length <= maxWords) {
+      out.push(paragraph);
+      count += words.length;
+    } else {
+      out.push(`${words.slice(0, maxWords - count).join(' ')}…`);
+      count = maxWords;
     }
   }
 
-  return Array.from(uniqueMap.values()).sort(
+  return out;
+}
+
+/** Flesch Reading Ease — computed from the text we actually publish. */
+function fleschReadingEase(text: string): number {
+  const words = text.split(/\s+/).filter(Boolean);
+  if (words.length === 0) return 0;
+
+  const sentences = Math.max(1, (text.match(/[.!?]+(\s|$)/g) || []).length);
+  const syllables = words.reduce((total, word) => {
+    const groups = word.toLowerCase().replace(/[^a-z]/g, '').match(/[aeiouy]+/g);
+    return total + Math.max(1, groups ? groups.length : 1);
+  }, 0);
+
+  const score = 206.835 - 1.015 * (words.length / sentences) - 84.6 * (syllables / words.length);
+  return Math.round(Math.min(100, Math.max(0, score)));
+}
+
+function extractImageUrl(itemXml: string, contentHtml: string): string | null {
+  const candidates = [
+    extractAttr(itemXml, 'media:content', 'url'),
+    extractAttr(itemXml, 'media:thumbnail', 'url'),
+    extractAttr(itemXml, 'enclosure', 'url'),
+    (contentHtml.match(/<img[^>]+src=["']([^"']+)["']/i) || [])[1] || '',
+  ].map((raw) => decodeEntities(raw));
+
+  return candidates.find(isUsableImage) ?? null;
+}
+
+function extractVideoUrl(contentHtml: string): string {
+  const match = contentHtml.match(
+    /(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/embed\/)([A-Za-z0-9_-]{11})/
+  );
+  return match ? `https://www.youtube-nocookie.com/embed/${match[1]}` : '';
+}
+
+const ARTICLE_BOILERPLATE =
+  /^(sign up|subscribe|follow us|read more|advertisement|share this|posts from this topic|this article (was|is)|image source|image caption|photograph:|video caption|©|copyright|support the guardian|most read|related:|listen to this article|getty images|all rights reserved)/i;
+
+/** Publisher article HTML -> the publisher's own paragraphs. */
+function extractArticleParagraphs(html: string, wholePage = false): string[] {
+  const scope = wholePage
+    ? html
+    : html.match(/<article[\s\S]*?<\/article>/i)?.[0] ??
+      html.match(/<main[\s\S]*?<\/main>/i)?.[0] ??
+      html;
+
+  const withoutScripts = scope
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ');
+
+  return [...withoutScripts.matchAll(/<p(?:\s[^>]*)?>([\s\S]*?)<\/p>/gi)]
+    .map((match) => decodeEntities(match[1]))
+    .filter((paragraph) => paragraph.length > 60)
+    .filter((paragraph) => !ARTICLE_BOILERPLATE.test(paragraph))
+    .filter((paragraph, index, all) => all.indexOf(paragraph) === index);
+}
+
+function imageKey(url: string): string {
+  try {
+    const parsed = new URL(url);
+    const segments = parsed.pathname.split('/').filter(Boolean);
+    let file = segments.pop() ?? '';
+
+    // Same photo, several widths (/240/, /932/, ...) or a CDN wrapper:
+    // identify it by its real filename.
+    if (!/\.[a-z0-9]{2,5}$/i.test(file) || /^(webp|jpe?g|png|gif|avif)$/i.test(file)) {
+      const wrapped = parsed.searchParams.get('url');
+      file = wrapped?.split('/').pop() || `${parsed.pathname}${parsed.search}`;
+    }
+
+    return `${parsed.host}/${file}`;
+  } catch {
+    return url;
+  }
+}
+
+function extractOgImage(html: string): string {
+  const raw =
+    html.match(/<meta[^>]+property=["']og:image["'][^>]+content=["']([^"']+)/i)?.[1] ??
+    html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+property=["']og:image["']/i)?.[1] ??
+    '';
+  return decodeEntities(raw);
+}
+
+/** Captioned figures from the article itself — the publisher's own artwork. */
+function extractGalleryImages(html: string, heroImage: string): NewsGalleryImage[] {
+  const scope =
+    html.match(/<article[\s\S]*?<\/article>/i)?.[0] ??
+    html.match(/<main[\s\S]*?<\/main>/i)?.[0] ??
+    html;
+
+  const figures = [...scope.matchAll(/<figure[\s\S]*?<\/figure>/gi)].map(
+    (match) => match[0]
+  );
+
+  const seen = new Set<string>([imageKey(heroImage)]);
+  const gallery: NewsGalleryImage[] = [];
+
+  for (const figure of figures) {
+    const tag = figure.match(/<img[^>]+>/i)?.[0] ?? '';
+    const src = decodeEntities((tag.match(/src=["']([^"']+)/i) || [])[1] || '');
+    const alt = (tag.match(/alt=["']([^"']*)/i) || [])[1] || '';
+    const className = (tag.match(/class=["']([^"']*)/i) || [])[1] || '';
+
+    if (!isUsableImage(src) || /\.svg(\?|$)/i.test(src)) continue;
+    // Related cards, author avatars and promo tiles are not this report.
+    if (/thumbnail|avatar|author|logo|icon|promo|banner|advert|card-block/i.test(`${className} ${alt}`)) {
+      continue;
+    }
+    if (/\/(?:240|320|480)\//i.test(src)) continue;
+    // Unsigned or tiny crops 401 at the CDN; only take display-size artwork.
+    if (/[?&]s=none(?:&|$)/i.test(src)) continue;
+    const widthParam = src.match(/[?&]width=(\d+)/i);
+    if (widthParam && Number(widthParam[1]) < 600) continue;
+    if (/^https?:\/\/i\.guim\.co\.uk\//i.test(src) && !/[?&]s=[a-f0-9]{16,}/i.test(src)) {
+      continue;
+    }
+
+    const key = imageKey(src);
+    if (seen.has(key)) continue;
+    seen.add(key);
+
+    const caption = decodeEntities(
+      (figure.match(/<figcaption[\s\S]*?>([\s\S]*?)<\/figcaption>/i) || [])[1] || ''
+    ).replace(/^image caption,?\s*/i, '');
+
+    gallery.push({ url: src, caption: caption.slice(0, 200) });
+    if (gallery.length >= MAX_GALLERY_IMAGES) break;
+  }
+
+  return gallery;
+}
+
+function extractPageVideo(html: string): string {
+  // Only real embeds: scanning for watch links would pull in unrelated
+  // recommendations from the page's sidebar.
+  const iframe = html.match(
+    /<iframe[^>]+src=["']([^"']*(?:youtube(?:-nocookie)?\.com\/embed\/|player\.vimeo\.com\/video\/)[^"']*)["']/i
+  );
+  return iframe ? decodeEntities(iframe[1]) : '';
+}
+
+/**
+ * Reads the publisher's own article page once (cached for an hour) to add the
+ * real description text, extra artwork and any video the feed left out.
+ */
+export async function enrichStoryFromSource(story: NewsStory): Promise<NewsStory> {
+  if (story.enrichedFromSource) return story;
+
+  try {
+    const res = await fetch(story.sourceUrl, {
+      next: { revalidate: 3600 },
+      headers: {
+        'User-Agent':
+          'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+        'Accept-Language': 'en-GB,en;q=0.9',
+      },
+      signal: AbortSignal.timeout(9000),
+    });
+    if (!res.ok) return story;
+
+    const html = await res.text();
+    const scoped = extractArticleParagraphs(html);
+    const scopedWords = scoped.join(' ').split(/\s+/).filter(Boolean).length;
+    // Live blogs keep their body outside <article>; widen the search when the
+    // first pass comes back thin.
+    const paragraphs = limitWords(
+      scoped.length >= 3 && scopedWords >= 120
+        ? scoped
+        : extractArticleParagraphs(html, true),
+      MAX_ARTICLE_WORDS
+    );
+    const body = paragraphs.join(' ');
+    const words = body ? body.split(/\s+/).filter(Boolean).length : 0;
+
+    // If the feed gave us no artwork, use the publisher's own lead image
+    // instead of the generic stock fallback.
+    const ogImage = extractOgImage(html);
+    const useOgHero =
+      story.imageCredit === 'Stock image (Unsplash)' && isUsableImage(ogImage);
+    const image = useOgHero ? ogImage : story.image;
+    const imageCredit = useOgHero ? undefined : story.imageCredit;
+
+    const gallery = extractGalleryImages(html, image);
+    const videoUrl = story.videoUrl || extractPageVideo(html);
+
+    if (
+      !useOgHero &&
+      words <= story.wordCount &&
+      gallery.length === 0 &&
+      videoUrl === story.videoUrl
+    ) {
+      return story;
+    }
+
+    const sections: NewsStory['sections'] =
+      words === 0
+        ? story.sections
+        : paragraphs.length <= 3
+          ? [{ heading: `Reported by ${story.sourceName}`, paragraphs }]
+          : [
+              { heading: `Reported by ${story.sourceName}`, paragraphs: paragraphs.slice(0, 3) },
+              { heading: 'More from the original report', paragraphs: paragraphs.slice(3) },
+            ];
+
+    return {
+      ...story,
+      summary: words > 0 ? firstSentence(paragraphs[0]) : story.summary,
+      sections,
+      wordCount: words > 0 ? words : story.wordCount,
+      readabilityScore:
+        words > 0
+          ? `Flesch Reading Ease: ${fleschReadingEase(body)}`
+          : story.readabilityScore,
+      image,
+      imageCredit,
+      gallery,
+      videoUrl,
+      enrichedFromSource: true,
+    };
+  } catch {
+    return story;
+  }
+}
+
+function buildStoryFromItem(itemXml: string, source: NewsSource): NewsStory | null {
+  const title = decodeEntities(extractTag(itemXml, 'title'));
+  if (!title || title.length < 15) return null;
+
+  const link =
+    decodeEntities(extractTag(itemXml, 'link')) ||
+    extractAttr(itemXml, 'link', 'href') ||
+    `https://${source.domain}`;
+
+  const publishedRaw =
+    decodeEntities(extractTag(itemXml, 'pubDate')) ||
+    decodeEntities(extractTag(itemXml, 'published')) ||
+    decodeEntities(extractTag(itemXml, 'updated'));
+  const publishedAt = publishedRaw && !isNaN(Date.parse(publishedRaw))
+    ? new Date(publishedRaw).toISOString()
+    : new Date().toISOString();
+
+  const contentHtml =
+    extractTag(itemXml, 'content:encoded') ||
+    extractTag(itemXml, 'description') ||
+    extractTag(itemXml, 'summary');
+
+  const paragraphs = limitWords(htmlToParagraphs(contentHtml), MAX_EXCERPT_WORDS);
+  const body = paragraphs.join(' ');
+  const publishedLabel = new Date(publishedAt).toLocaleDateString('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
+  const summary =
+    paragraphs.length > 0
+      ? firstSentence(paragraphs[0])
+      : `${source.name} published this headline on ${publishedLabel}. The desk's feed carries no article excerpt, so the full report stays at the original source.`;
+  const id = createSlugId(title);
+
+  const feedImage = extractImageUrl(itemXml, contentHtml);
+  const categoryPool =
+    STOCK_BY_CATEGORY[source.category] ?? STOCK_BY_CATEGORY.World;
+  const stockIndex =
+    id.split('').reduce((total, char) => total + char.charCodeAt(0), 0) %
+    categoryPool.length;
+
+  const sections: NewsStory['sections'] =
+    paragraphs.length === 0
+      ? []
+      : paragraphs.length <= 3
+        ? [{ heading: `Reported by ${source.name}`, paragraphs }]
+        : [
+            { heading: `Reported by ${source.name}`, paragraphs: paragraphs.slice(0, 3) },
+            { heading: 'Further details', paragraphs: paragraphs.slice(3) },
+          ];
+
+  return {
+    id,
+    title,
+    targetDomain: source.domain,
+    category: source.category,
+    publishedAt,
+    sourceName: source.name,
+    sourceUrl: link,
+    image: feedImage ?? categoryPool[stockIndex],
+    imageCredit: feedImage ? undefined : 'Stock image (Unsplash)',
+    gallery: [],
+    videoUrl: extractVideoUrl(contentHtml),
+    summary,
+    readabilityScore: body
+      ? `Flesch Reading Ease: ${fleschReadingEase(body)}`
+      : 'Headline only — no body text in feed',
+    wordCount: body ? body.split(/\s+/).filter(Boolean).length : 0,
+    seoKeywords: [source.category, source.name, source.domain],
+    sections,
+    initialComments: [],
+  };
+}
+
+async function fetchSource(source: NewsSource): Promise<NewsStory[]> {
+  try {
+    const res = await fetch(source.url, {
+      next: { revalidate: 300 },
+      headers: { 'User-Agent': 'TopAITools-LiveNewsEngine/3.0 (+https://www.topai-tools.org)' },
+    });
+    if (!res.ok) return [];
+
+    const xml = await res.text();
+    const items = xml.match(/<item[\s\S]*?<\/item>|<entry[\s\S]*?<\/entry>/gi) || [];
+
+    return items
+      .slice(0, 5)
+      .map((itemXml) => buildStoryFromItem(itemXml, source))
+      .filter((story): story is NewsStory => story !== null);
+  } catch {
+    return [];
+  }
+}
+
+/**
+ * Pulls every desk in parallel and returns real, attributed stories.
+ * Nothing is generated: no template paragraphs, no invented benchmarks,
+ * no synthetic comments, no appended domain strings.
+ */
+export async function fetchLiveNewsFeed(): Promise<NewsStory[]> {
+  const results = await Promise.allSettled(NEWS_SOURCES.map(fetchSource));
+
+  const collected = results.flatMap((result) =>
+    result.status === 'fulfilled' ? result.value : []
+  );
+
+  const unique = new Map<string, NewsStory>();
+  for (const story of collected) {
+    if (!unique.has(story.id)) unique.set(story.id, story);
+  }
+
+  return Array.from(unique.values()).sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   );
 }
 
-export async function getNewsStoryById(id: string): Promise<NewsStory> {
-  const allStories = await fetchLiveNewsFeed();
-  const found = allStories.find((s) => s.id === id);
-  if (found) return found;
-
-  const readableTitle = id
-    .split('-')
-    .map((w) => w.charAt(0).toUpperCase() + w.slice(1))
-    .join(' ');
-
-  return buildFullStoryFromHeadline({
-    id,
-    rawTitle: readableTitle,
-    sourceName: 'Global AI Live Wire',
-    sourceUrl: 'https://superhuman.com',
-    publishedAt: new Date().toISOString(),
-    category: 'Live Breaking Story',
-    targetDomain: 'superhuman.ai',
-  });
+export async function getNewsStoryById(id: string): Promise<NewsStory | null> {
+  const stories = await fetchLiveNewsFeed();
+  const story = stories.find((item) => item.id === id) ?? null;
+  return story ? enrichStoryFromSource(story) : null;
 }

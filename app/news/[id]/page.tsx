@@ -1,5 +1,6 @@
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
+import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import NewsComments from '@/components/NewsComments';
 import { getNewsStoryById } from '@/lib/news-engine';
@@ -14,8 +15,12 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const { id } = await params;
   const story = await getNewsStoryById(id);
 
+  if (!story) {
+    return { title: 'Story not found | Top AI Tools' };
+  }
+
   return {
-    title: `${story.title} - Full Review, Video & Source | Top AI Tools`,
+    title: `${story.title} — ${story.sourceName}`,
     description: story.summary,
     keywords: story.seoKeywords,
     alternates: {
@@ -34,6 +39,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 export default async function NewsStoryDetailPage({ params }: PageProps) {
   const { id } = await params;
   const story = await getNewsStoryById(id);
+
+  if (!story) notFound();
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -70,12 +77,12 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
               href="/news"
               className="text-xs font-bold text-cyan-400 hover:text-cyan-300 transition"
             >
-              ← Back to Live AI Newsroom
+              ← Back to the news wire
             </Link>
             <div className="flex items-center gap-2 text-xs font-mono text-emerald-400 bg-emerald-950/40 border border-emerald-500/30 px-3 py-1 rounded-full">
-              <span>✓ {story.readabilityScore}</span>
+              <span>{story.readabilityScore}</span>
               <span>•</span>
-              <span>{story.wordCount}+ Words</span>
+              <span>{story.wordCount > 0 ? `${story.wordCount} words from the publisher` : 'Headline only'}</span>
             </div>
           </div>
 
@@ -84,7 +91,7 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
               {story.category}
             </span>
             <span className="text-xs text-slate-400 font-mono">
-              Source: <strong className="text-white">{story.sourceName}</strong> • Synced:{' '}
+              Published by <strong className="text-white">{story.sourceName}</strong> •{' '}
               {new Date(story.publishedAt).toLocaleString()}
             </span>
             <a
@@ -93,7 +100,7 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
               rel="noopener noreferrer"
               className="px-3 py-1 rounded-full text-xs font-bold bg-cyan-500/10 border border-cyan-500/30 text-cyan-300 hover:bg-cyan-500/20 transition"
             >
-              Verify Original Source ({story.sourceName}) ↗
+              Open Original Report ({story.sourceName}) ↗
             </a>
           </div>
 
@@ -106,34 +113,104 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
           </p>
         </header>
 
-        <figure className="relative w-full h-72 sm:h-96 rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl">
-          <img
-            src={story.image}
-            alt={story.title}
-            loading="eager"
-            className="w-full h-full object-cover block"
-          />
-        </figure>
-
-        <section className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xl">
-          <div className="flex items-center justify-between">
-            <h2 className="text-lg font-black text-white flex items-center gap-2">
-              <span className="text-cyan-400">▶</span> Live Product Demo &amp; Video Walkthrough ({story.targetDomain})
-            </h2>
-            <span className="text-xs font-mono text-slate-400">HD Embedded Player</span>
-          </div>
-          <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-950">
-            <iframe
-              src={story.videoUrl}
-              title={`${story.title} video demo`}
-              className="w-full h-full border-0"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowFullScreen
+        <figure className="relative w-full rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl">
+          <div className="w-full h-72 sm:h-96">
+            <img
+              src={story.image}
+              alt={story.title}
+              loading="eager"
+              className="w-full h-full object-cover block"
             />
           </div>
-        </section>
+          <figcaption className="px-4 py-2 text-[11px] font-mono text-slate-400 bg-[#0b101b] border-t border-slate-800">
+            {story.imageCredit
+              ? `${story.imageCredit} — the publisher supplied no artwork for this item.`
+              : `Image supplied by ${story.sourceName}.`}
+          </figcaption>
+        </figure>
+
+        {story.videoUrl && (
+          <section className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xl">
+            <div className="flex items-center justify-between">
+              <h2 className="text-lg font-black text-white flex items-center gap-2">
+                <span className="text-cyan-400">▶</span> Video published with this report ({story.targetDomain})
+              </h2>
+              <span className="text-xs font-mono text-slate-400">Embedded from source</span>
+            </div>
+            <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-950">
+              <iframe
+                src={story.videoUrl}
+                title={`${story.title} video`}
+                className="w-full h-full border-0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          </section>
+        )}
+
+        {story.gallery.length > 0 && (
+          <section className="space-y-3">
+            <div className="flex items-center justify-between">
+              <h2 className="text-lg font-black text-white">
+                More images from the original report
+              </h2>
+              <span className="text-xs font-mono text-slate-400">{story.sourceName}</span>
+            </div>
+            <div
+              className={`grid gap-3 ${
+                story.gallery.length === 1
+                  ? 'grid-cols-1'
+                  : story.gallery.length === 2
+                    ? 'grid-cols-2'
+                    : 'grid-cols-2 sm:grid-cols-4'
+              }`}
+            >
+              {story.gallery.map((image, index) => (
+                <figure
+                  key={image.url}
+                  className="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900"
+                >
+                  <a
+                    href={story.sourceUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={`block relative overflow-hidden group ${
+                      story.gallery.length === 1 ? 'aspect-video' : 'aspect-[4/3]'
+                    }`}
+                  >
+                    <img
+                      src={image.url}
+                      alt={
+                        image.caption ||
+                        `${story.title} — image ${index + 1} published by ${story.sourceName}`
+                      }
+                      loading="lazy"
+                      className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
+                    />
+                  </a>
+                  {image.caption && (
+                    <figcaption className="px-3 py-2 text-[11px] leading-snug text-slate-400 border-t border-slate-800">
+                      {image.caption}
+                    </figcaption>
+                  )}
+                </figure>
+              ))}
+            </div>
+            <p className="text-[11px] font-mono text-slate-500">
+              Images {story.sourceName} published with this report. Click one to open the source.
+            </p>
+          </section>
+        )}
 
         <article className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-10 space-y-10 text-slate-200 text-sm sm:text-base leading-relaxed shadow-2xl">
+          {story.sections.length === 0 && (
+            <p className="text-slate-300 leading-relaxed">
+              This desk publishes headline-only briefs, so no article text came with the feed.
+              The headline above is the publisher&apos;s own wording; open the original report below
+              to read the full story on {story.targetDomain}.
+            </p>
+          )}
           {story.sections.map((sec, idx) => (
             <section key={idx} className="space-y-4">
               <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight border-b border-slate-800 pb-2">
@@ -160,10 +237,10 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
           <div className="p-5 rounded-2xl bg-indigo-950/30 border border-indigo-500/30 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div>
               <div className="text-xs font-bold uppercase tracking-wider text-indigo-400">
-                Original Source Attribution &amp; Verification
+                Original Source Attribution
               </div>
               <div className="text-sm font-bold text-white mt-0.5">
-                Published via {story.sourceName} • Indexed for {story.targetDomain}
+                Published via {story.sourceName} • Source domain: {story.targetDomain}
               </div>
             </div>
             <a

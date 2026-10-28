@@ -6,8 +6,8 @@ import { fetchLiveNewsFeed } from '@/lib/news-engine';
 export const revalidate = 300; // Auto-refresh every 5 minutes
 
 export const metadata: Metadata = {
-  title: 'Live AI News Wire, Product Launches & Workflow Reviews (superhuman.ai) 2026',
-  description: 'Real-time AI breaking news ticker refreshed every 5 minutes. Every headline generates a full 1,200+ word story with video demos, auto labels, instant reply, split inbox analysis, and client comments.',
+  title: 'World & AI News Wire 2026 — Live Headlines from 16 International Desks',
+  description: 'A five-minute refresh of sourced headlines across world, business, technology, science, health and sport — each with the publisher credited, the artwork the desk supplied and a link to the original report.',
   alternates: {
     canonical: 'https://www.topai-tools.org/news',
   },
@@ -23,13 +23,15 @@ export default async function NewsIndexPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-400 text-xs font-semibold">
-            ● Live AI Newsroom • Refreshes Every 5 Minutes • {stories.length} Active Full Stories
+            ● Live Newsroom • Refreshes Every 5 Minutes • {stories.length} Sourced Stories
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Breaking AI News &amp; Live Wire (superhuman.ai)
+            Breaking AI &amp; World News Wire
           </h1>
           <p className="text-sm text-slate-400 max-w-3xl leading-relaxed">
-            Every live ticker headline automatically generates a complete 1,200+ word story featuring video walkthroughs, original source links, high-readability workflow analysis (auto labels, instant reply, split inbox), and open client comments.
+            Every headline below is pulled from a published newsroom feed and refreshed every five minutes.
+            Each entry keeps the original publisher, artwork and link, and summarises only what that
+            publisher reported. Nothing is written in place of the source.
           </p>
         </header>
 
@@ -52,7 +54,11 @@ export default async function NewsIndexPage() {
                       {story.category}
                     </span>
                     <span className="px-2.5 py-1 rounded-full text-[10px] font-bold bg-slate-950/90 text-cyan-400 border border-cyan-500/30">
-                      ▶ Video + 1,280 Words
+                      {story.videoUrl
+                        ? '▶ Video + Summary'
+                        : story.wordCount > 0
+                          ? `${story.wordCount} Words`
+                          : 'Headline only'}
                     </span>
                   </div>
                 </Link>
@@ -80,7 +86,7 @@ export default async function NewsIndexPage() {
                   href={`/news/${story.id}`}
                   className="text-xs font-bold text-cyan-400 hover:text-cyan-300 transition"
                 >
-                  Read Full Story &amp; Comments →
+                  Read Sourced Summary →
                 </Link>
                 <a
                   href={story.sourceUrl}
