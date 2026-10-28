@@ -130,7 +130,7 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     date: 'Oct 27, 2026',
     readTime: '14 min read',
     summary: 'Exploring how sparse active parameter selection, top-k gating networks, and expert load balancing reduce enterprise GPU compute overhead without sacrificing reasoning depth.',
-    image: 'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80',
     videoUrl: 'https://www.youtube-nocookie.com/embed/sYDlVVyJYn4',
     seoKeywords: ['Mixture of Experts MoE', 'sparse parameter routing', 'open weight LLM architecture', 'VRAM memory optimization', 'top-k gating network'],
     keyTakeaways: [
@@ -479,7 +479,7 @@ export const MASTER_ARTICLES_DATABASE: ArticleItem[] = [
     date: 'Oct 23, 2026',
     readTime: '11 min read',
     summary: 'Teardown of browser-native WebContainers, AST-validated React & Tailwind CSS synthesis, visual screenshot-to-code feedback loops, and WCAG accessibility automation.',
-    image: 'https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1607799279861-4dd421887fb3?auto=format&fit=crop&w=1200&q=80',
     videoUrl: 'https://www.youtube-nocookie.com/embed/xN9kX3jxMxo',
     seoKeywords: ['multimodal generative UI', 'prompt to React Tailwind code', 'browser WebContainers', 'AST code validation', 'AI frontend synthesis'],
     keyTakeaways: [
