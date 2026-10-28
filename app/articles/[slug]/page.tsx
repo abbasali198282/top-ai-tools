@@ -1,15 +1,22 @@
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
-import { MASTER_ARTICLES_DATABASE, ArticleItem } from '@/lib/articles';
+import { MASTER_ARTICLES_DATABASE, SCHEDULED_ARTICLES_QUEUE, ArticleItem } from '@/lib/articles';
+
+export const revalidate = 3600;
 
 interface PageProps {
   params: Promise<{ slug: string }>;
 }
 
+const ALL_ARTICLES: ArticleItem[] = [
+  ...SCHEDULED_ARTICLES_QUEUE,
+  ...MASTER_ARTICLES_DATABASE,
+];
+
 function findArticleBySlug(slug: string): ArticleItem {
   return (
-    MASTER_ARTICLES_DATABASE.find(
+    ALL_ARTICLES.find(
       (a) => a.slug === slug || a.shortSlug === slug
     ) || MASTER_ARTICLES_DATABASE[0]
   );
@@ -17,7 +24,7 @@ function findArticleBySlug(slug: string): ArticleItem {
 
 export async function generateStaticParams() {
   const params: { slug: string }[] = [];
-  for (const article of MASTER_ARTICLES_DATABASE) {
+  for (const article of ALL_ARTICLES) {
     params.push({ slug: article.slug });
     params.push({ slug: article.shortSlug });
   }
@@ -101,7 +108,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
       <NavbarHeader />
 
       <main className="max-w-4xl mx-auto px-4 sm:px-6 py-12 space-y-10">
-        {/* Breadcrumb & Article Header */}
         <header className="space-y-4">
           <nav aria-label="Breadcrumb" className="flex items-center gap-2 text-xs font-semibold text-slate-400">
             <Link href="/" className="hover:text-cyan-400 transition">Home</Link>
@@ -129,7 +135,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           </p>
         </header>
 
-        {/* Guaranteed Visible Featured Hero Image */}
         <figure className="relative w-full h-72 sm:h-96 rounded-3xl overflow-hidden border border-slate-800 bg-slate-900 shadow-2xl">
           <img
             src={article.image}
@@ -139,7 +144,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           />
         </figure>
 
-        {/* Executive Key Takeaways Box (Boosts Dwell Time & Featured Snippets) */}
         <section className="bg-indigo-950/20 border border-indigo-500/30 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xl">
           <h2 className="text-sm font-black uppercase tracking-wider text-indigo-400 flex items-center gap-2">
             ✦ Executive Engineering Takeaways
@@ -154,7 +158,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           </ul>
         </section>
 
-        {/* Empirical Benchmark Telemetry Table */}
         <section className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-8 space-y-4 shadow-xl overflow-x-auto">
           <h2 className="text-lg font-black text-white tracking-tight">
             Empirical Laboratory Benchmark Telemetry (2026 Test Suite)
@@ -181,7 +184,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           </table>
         </section>
 
-        {/* Deep-Dive 1,200+ Word Structured Article Body */}
         <article className="bg-[#0b101b] border border-slate-800 rounded-3xl p-6 sm:p-10 space-y-10 text-slate-300 text-sm sm:text-base leading-relaxed shadow-2xl">
           {article.sections.map((sec, idx) => (
             <section key={idx} className="space-y-4">
@@ -210,7 +212,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             </section>
           ))}
 
-          {/* Single Verified Contextual Video Walkthrough */}
           <section className="pt-6 border-t border-slate-800/80 space-y-4">
             <h2 className="text-lg font-extrabold text-white tracking-tight flex items-center gap-2">
               <span className="text-cyan-400">▶</span> Technical Video Walkthrough &amp; Architecture Demo
@@ -226,7 +227,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             </div>
           </section>
 
-          {/* Frequently Asked Questions (Schema.org FAQPage Indexed) */}
           <section className="pt-6 border-t border-slate-800/80 space-y-4">
             <h2 className="text-xl font-black text-white tracking-tight">
               Frequently Asked Engineering Questions (FAQ)
@@ -246,7 +246,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           </section>
         </article>
 
-        {/* Semantic SEO Keyword Footer Tags */}
         <div className="flex flex-wrap items-center gap-2 pt-2">
           <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider mr-2">Indexed Topics:</span>
           {article.seoKeywords.map((kw, idx) => (
@@ -256,7 +255,6 @@ export default async function ArticleDetailPage({ params }: PageProps) {
           ))}
         </div>
 
-        {/* Internal Linking Footer */}
         <div className="pt-6 border-t border-slate-800 flex items-center justify-between">
           <Link href="/articles" className="text-xs font-bold text-indigo-400 hover:text-indigo-300 transition">
             ← View All Articles &amp; Benchmarks

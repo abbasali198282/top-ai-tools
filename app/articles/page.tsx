@@ -1,7 +1,10 @@
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
-import { MASTER_ARTICLES_DATABASE } from '@/lib/articles';
+import { getPublishedArticles } from '@/lib/articles';
+
+// Automatically re-check and publish newly unlocked 4-hour articles without needing a rebuild
+export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: 'Empirical AI Articles, Benchmarks & Architectural Teardowns 2026',
@@ -12,6 +15,8 @@ export const metadata: Metadata = {
 };
 
 export default function ArticlesIndexPage() {
+  const articles = getPublishedArticles();
+
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
       <NavbarHeader />
@@ -19,7 +24,7 @@ export default function ArticlesIndexPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold">
-            ✦ Empirical Research &amp; Benchmarks • {MASTER_ARTICLES_DATABASE.length} Deep-Dive Engineering Guides
+            ✦ Empirical Research &amp; Benchmarks • {articles.length} Deep-Dive Engineering Guides • Auto-Updated Every 4 Hours
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             Articles &amp; Architecture Teardowns
@@ -30,7 +35,7 @@ export default function ArticlesIndexPage() {
         </header>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {MASTER_ARTICLES_DATABASE.map((article) => (
+          {articles.map((article) => (
             <Link 
               key={article.slug} 
               href={`/articles/${article.slug}`}
