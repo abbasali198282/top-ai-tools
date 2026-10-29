@@ -1,6 +1,37 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
-import type { AlternativesEntry } from '@/lib/alternatives-content';
+import AlternativesVideo from '@/components/AlternativesVideo';
+import type { AlternativesEntry, MediaFigure } from '@/lib/alternatives-content';
+
+function Figure({ figure, priority = false }: { figure: MediaFigure; priority?: boolean }) {
+  return (
+    <figure className="space-y-3">
+      <div className="overflow-hidden rounded-2xl border border-slate-800 bg-white">
+        <Image
+          src={figure.src}
+          alt={figure.alt}
+          width={figure.width}
+          height={figure.height}
+          sizes="(max-width: 1100px) 100vw, 1100px"
+          className="h-auto w-full"
+          priority={priority}
+        />
+      </div>
+      <figcaption className="text-xs text-slate-500 leading-relaxed">
+        {figure.caption}{' '}
+        <a
+          href={figure.sourceUrl}
+          target="_blank"
+          rel="nofollow noopener"
+          className="text-indigo-400 hover:text-indigo-300 underline underline-offset-2"
+        >
+          {figure.sourceLabel}
+        </a>
+      </figcaption>
+    </figure>
+  );
+}
 
 export default function AlternativesEditorial({ entry }: { entry: AlternativesEntry }) {
   const url = `https://www.topai-tools.org/alternatives/${entry.slug}`;
@@ -8,6 +39,22 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
   const jsonLd = {
     '@context': 'https://schema.org',
     '@graph': [
+      {
+        '@type': 'Article',
+        headline: entry.h1,
+        description: entry.metaDescription,
+        image: [`https://www.topai-tools.org${entry.hero.src}`],
+        datePublished: '2026-10-29',
+        dateModified: '2026-10-29',
+        mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+        author: { '@type': 'Organization', name: 'Top AI Tools', url: 'https://www.topai-tools.org' },
+        publisher: {
+          '@type': 'Organization',
+          name: 'Top AI Tools',
+          url: 'https://www.topai-tools.org',
+        },
+        about: entry.competitors.map((c) => ({ '@type': 'Organization', name: c.name, url: c.url })),
+      },
       {
         '@type': 'BreadcrumbList',
         itemListElement: [
@@ -74,6 +121,8 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
           </div>
         </header>
 
+        <Figure figure={entry.hero} priority />
+
         <section className="space-y-4">
           {entry.intro.map((p, i) => (
             <p key={i} className="text-slate-300 text-sm sm:text-base leading-relaxed">
@@ -85,7 +134,7 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
         <section className="space-y-4">
           <h2 className="text-2xl font-bold text-white tracking-tight">{entry.baselineHeading}</h2>
           <div className="w-full overflow-x-auto rounded-2xl border border-slate-800 bg-[#0b101b]">
-            <table className="w-full text-left text-xs sm:text-sm">
+            <table className="w-full text-left text-xs sm:text-sm" style={{ minWidth: 720 }}>
               <thead>
                 <tr className="border-b border-slate-700 text-slate-300">
                   <th className="py-3 px-4">Vendor</th>
@@ -116,6 +165,23 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
             >
               Source
             </a>
+          </p>
+        </section>
+
+        <section className="space-y-5">
+          <h2 className="text-2xl font-bold text-white tracking-tight">Watch these explained</h2>
+          <p className="text-slate-400 text-sm sm:text-base leading-relaxed max-w-3xl">
+            Two public videos that walk through {entry.name} in practice. The player only loads from
+            YouTube once you press play, so nothing is fetched from YouTube while you read.
+          </p>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+            {entry.videos.map((video) => (
+              <AlternativesVideo key={video.id} {...video} />
+            ))}
+          </div>
+          <p className="text-xs text-slate-500 leading-relaxed">
+            Titles and channels were confirmed through YouTube’s oEmbed endpoint on 29 October 2026.
+            Each video is hosted and owned by its creator, not by Top AI Tools.
           </p>
         </section>
 
@@ -170,6 +236,7 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
               </article>
             ))}
           </div>
+          <Figure figure={entry.inlineFigure} />
         </section>
 
         <section className="space-y-10">
@@ -201,6 +268,15 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
               </details>
             ))}
           </div>
+        </section>
+
+        <section className="space-y-3 border-t border-slate-800 pt-8">
+          <h2 className="text-2xl font-bold text-white tracking-tight">How we checked these prices</h2>
+          {entry.methodology.map((paragraph, i) => (
+            <p key={i} className="text-slate-300 text-sm sm:text-base leading-relaxed">
+              {paragraph}
+            </p>
+          ))}
         </section>
 
         <section className="space-y-3 border-t border-slate-800 pt-8">

@@ -16,6 +16,23 @@ export type Competitor = {
   source: string;
 };
 
+export type MediaFigure = {
+  src: string;
+  width: number;
+  height: number;
+  alt: string;
+  caption: string;
+  sourceLabel: string;
+  sourceUrl: string;
+};
+
+export type VideoItem = {
+  id: string;
+  title: string;
+  channel: string;
+  thumbnail: string;
+};
+
 export type AlternativesEntry = {
   slug: string;
   name: string;
@@ -24,16 +41,20 @@ export type AlternativesEntry = {
   metaDescription: string;
   h1: string;
   standfirst: string;
+  hero: MediaFigure;
   intro: string[];
   baselineHeading: string;
   baselineNote: string;
   baseline: PriceRow[];
   baselineSource: string;
+  videos: VideoItem[];
   comparisonHeading: string;
   comparisonIntro: string;
   competitors: Competitor[];
+  inlineFigure: MediaFigure;
   sections: { heading: string; paragraphs: string[] }[];
   faq: { q: string; a: string }[];
+  methodology: string[];
   sources: { label: string; url: string; accessed: string }[];
   related: { label: string; href: string }[];
 };
@@ -51,6 +72,16 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
     h1: 'Tavily Alternatives: Five Search APIs Compared on Published Prices',
     standfirst:
       'Every figure on this page comes from the vendor’s own pricing page, checked on 29 October 2026. Nothing is estimated.',
+    hero: {
+      src: '/images/alternatives/tavily-plans-pricing.png',
+      width: 1440,
+      height: 858,
+      alt: 'Tavily pricing page with four plan cards: Researcher free, Pay As You Go at $0.008 per credit, Project at $30 per month, and Enterprise custom',
+      caption:
+        'Tavily’s four plan cards, captured from tavily.com/pricing on 29 October 2026. The Project card carries a “slide to adjust plan” control; $30 per month for 4,000 API credits is the setting shown here.',
+      sourceLabel: 'tavily.com/pricing',
+      sourceUrl: 'https://www.tavily.com/pricing',
+    },
     intro: [
       'Tavily sells web search to AI agents through a credit system. The free Researcher plan includes 1,000 API credits each month with no card required. Pay as you go costs $0.008 per credit, and the Project plan costs $30 per month for 4,000 credits with higher rate limits.',
       'That pricing is simple, but it is not the cheapest way to run a high-volume agent. Several providers publish lower per-request rates, and each one returns a different shape of data. This page compares the five alternatives that developers ask about most.',
@@ -92,6 +123,20 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
       },
     ],
     baselineSource: 'https://www.tavily.com/pricing',
+    videos: [
+      {
+        id: 'PDy9qnbD7VA',
+        title: 'Getting Started with the Tavily Search API',
+        channel: 'Tavily',
+        thumbnail: '/images/alternatives/yt-PDy9qnbD7VA.jpg',
+      },
+      {
+        id: 'hnfprm6T7wM',
+        title: 'How to Create a Tavily API Key – Step-by-Step Tutorial',
+        channel: 'AIDailyHub',
+        thumbnail: '/images/alternatives/yt-hnfprm6T7wM.jpg',
+      },
+    ],
     comparisonHeading: 'Five alternatives and what each one costs',
     comparisonIntro:
       'These are list prices, not quotes. Where a vendor sells credit packs or instance hours, the price is shown in the unit that vendor publishes.',
@@ -187,6 +232,16 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
         source: 'https://www.firecrawl.dev/pricing',
       },
     ],
+    inlineFigure: {
+      src: '/images/alternatives/exa-products-pricing.png',
+      width: 1440,
+      height: 790,
+      alt: 'Exa pricing page product row showing Search from $4 per 1,000 requests, Agent at $0.012 to $1.00 per run, Contents at $1 per 1,000 pages and Monitors at $15 per 1,000 requests',
+      caption:
+        'Exa’s product row on the same day. Search is listed from $4 per 1,000 requests, Contents at $1 per 1,000 pages, Agent runs from $0.012, and Monitors at $15 per 1,000 requests.',
+      sourceLabel: 'exa.ai/pricing',
+      sourceUrl: 'https://exa.ai/pricing',
+    },
     sections: [
       {
         heading: 'What does each provider cost per 1,000 searches?',
@@ -243,6 +298,11 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
         a: 'Every figure was read from the vendor’s pricing page on 29 October 2026. Prices change without notice, so confirm on the linked source before you commit to a plan.',
       },
     ],
+    methodology: [
+      'Every vendor page linked in this article was opened on 29 October 2026 in a browser with no account signed in. Prices were copied as published, in the unit the vendor uses, and stored next to the URL they came from.',
+      'Where a page sells credits rather than searches, this article converts the figure to a per-1,000 price in the text and shows the arithmetic. It does not assume that one credit equals one search unless the vendor states that.',
+      'No latency, accuracy or uptime claim on this page comes from testing. Nothing here is paid placement, and no vendor reviewed the article before publication. If a vendor does not publish a number, the page says so instead of filling the gap.',
+    ],
     sources: [
       { label: 'Tavily pricing', url: 'https://www.tavily.com/pricing', accessed: ACCESSED },
       { label: 'Exa API pricing', url: 'https://exa.ai/pricing', accessed: ACCESSED },
@@ -273,6 +333,16 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
     h1: 'Perplexity API Alternatives: Retrieval and Answer Costs Compared',
     standfirst:
       'Perplexity splits search from generation. This comparison keeps that split visible, using vendor prices checked on 29 October 2026.',
+    hero: {
+      src: '/images/alternatives/perplexity-api-pricing-page.png',
+      width: 1440,
+      height: 900,
+      alt: 'Perplexity API pricing page with the cost estimator set to 1,000 standard Search API requests, showing an estimate of $5',
+      caption:
+        'The pricing page captured 29 October 2026, with the Search API tab set to 1,000 requests. The estimate reads $0.005 per request and notes that it uses search_type “web” at $5 per 1,000 requests.',
+      sourceLabel: 'docs.perplexity.ai/getting-started/pricing',
+      sourceUrl: 'https://docs.perplexity.ai/getting-started/pricing',
+    },
     intro: [
       'Perplexity’s developer platform now sells several products under one account. The Search API returns ranked web results as JSON. The Agent API runs hosted models with tools. An Embeddings API covers vectors, and a Decisions API answers scored questions.',
       'That structure matters when you shop for alternatives. A cheap per-request search price does not include a written answer, and an answer API does not always expose raw results. Comparing the two as if they were the same product produces bad decisions.',
@@ -320,6 +390,20 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
       },
     ],
     baselineSource: 'https://docs.perplexity.ai/getting-started/pricing',
+    videos: [
+      {
+        id: 'rasKjj2OZM0',
+        title: 'How to use Perplexity Search API | Python | UV | Demo',
+        channel: 'Coders Academy',
+        thumbnail: '/images/alternatives/yt-rasKjj2OZM0.jpg',
+      },
+      {
+        id: '46XRqjOjzE0',
+        title: 'Walkthrough of Perplexity Labs AI API',
+        channel: 'Janakiram MSV',
+        thumbnail: '/images/alternatives/yt-46XRqjOjzE0.jpg',
+      },
+    ],
     comparisonHeading: 'Five alternatives, split by what they deliver',
     comparisonIntro:
       'Three of these can return a finished answer, and two return retrieval only. The price column shows which is which.',
@@ -415,6 +499,16 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
         source: 'https://serper.dev/',
       },
     ],
+    inlineFigure: {
+      src: '/images/alternatives/perplexity-api-tool-pricing-table.png',
+      width: 1440,
+      height: 700,
+      alt: 'Perplexity API documentation Tool Pricing table listing web search at $0.0025 per invocation, fast search at $0.001 and image search at $0.0025',
+      caption:
+        'The Tool Pricing table further down the same page. Agent tool calls are billed per invocation on top of the model’s token rate, which is why a single agent answer carries several line items.',
+      sourceLabel: 'docs.perplexity.ai/getting-started/pricing',
+      sourceUrl: 'https://docs.perplexity.ai/getting-started/pricing',
+    },
     sections: [
       {
         heading: 'What does a Perplexity API request actually cost?',
@@ -460,6 +554,11 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
         a: 'The documentation now lists Search, Agent, Embeddings and Decisions APIs, and includes a migration guide for Sonar. Check the current docs before you write new code against the old model names.',
       },
     ],
+    methodology: [
+      'The Perplexity rows come from the developer pricing page read on 29 October 2026, including the tool table that sits below the main estimator. Search, tool and token prices were recorded separately because Perplexity bills them separately.',
+      'Failed requests are excluded from the per-1,000 figures because Perplexity states that invalid, rate-limited and failed requests are not billed. The page’s own note that a successful response can still return no results is reported as-is.',
+      'No answer-quality or latency test was run for this article. Nothing here is paid placement, and no vendor reviewed the page. Competitor prices were read from their own pages on the same day.',
+    ],
     sources: [
       {
         label: 'Perplexity API pricing',
@@ -494,6 +593,16 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
     h1: 'Cohere Alternatives: Embedding, Rerank and Language Model Prices',
     standfirst:
       'Cohere publishes instance rates and enterprise contact forms. These five alternatives publish per-token prices, checked on 29 October 2026.',
+    hero: {
+      src: '/images/alternatives/cohere-model-vault-pricing.png',
+      width: 1440,
+      height: 798,
+      alt: 'Cohere pricing page Model Vault table listing Embed 5 Fast at $3.00 per hour or $2,000 per month, Rerank 5 at $4.00 per hour or $2,500 per month, and Parse 5 XL at $7.00 per hour or $4,300 per month',
+      caption:
+        'The Model Vault table on cohere.com/pricing, captured 29 October 2026. Every row is priced per instance hour or per month: Embed 5 from $3.00 per hour, Rerank 5 at $4.00 per hour, Parse 5 XL at $7.00 per hour. No token prices appear in this table.',
+      sourceLabel: 'cohere.com/pricing',
+      sourceUrl: 'https://cohere.com/pricing',
+    },
     intro: [
       'Cohere’s public pricing page is built for enterprise buyers. North and Compass are sold through a contact form. Model Vault, the dedicated inference platform, is priced per instance hour or per month. Current self-serve API rates are not listed there: the page’s FAQ quotes prices for older Command models instead.',
       'That is a problem for developers who want to estimate a bill before a sales call. The five alternatives below publish per-million-token prices, which makes a cost model possible in a spreadsheet.',
@@ -547,6 +656,20 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
       },
     ],
     baselineSource: 'https://cohere.com/pricing',
+    videos: [
+      {
+        id: 'OP9Y8AD72zs',
+        title: 'Building a RAG app using Cohere LLM, Embedding, and Reranker in Langflow',
+        channel: 'Langflow',
+        thumbnail: '/images/alternatives/yt-OP9Y8AD72zs.jpg',
+      },
+      {
+        id: 'Uh9bYiVrW_s',
+        title: 'RAG But Better: Rerankers with Cohere AI',
+        channel: 'James Briggs',
+        thumbnail: '/images/alternatives/yt-Uh9bYiVrW_s.jpg',
+      },
+    ],
     comparisonHeading: 'Five alternatives with published token prices',
     comparisonIntro:
       'These split into two jobs: vectors for retrieval and models for generation. Decide which job you are replacing before comparing prices.',
@@ -642,6 +765,16 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
         source: 'https://docs.perplexity.ai/getting-started/pricing',
       },
     ],
+    inlineFigure: {
+      src: '/images/alternatives/voyage-ai-embedding-pricing.png',
+      width: 1440,
+      height: 658,
+      alt: 'Voyage AI pricing page text embedding table listing voyage-4 at $0.06 per million tokens, voyage-4-large at $0.12 and 200 million free tokens for every account',
+      caption:
+        'Voyage AI’s text embedding table on 29 October 2026. The note above it says the first 200 million tokens are free for every account on the voyage-4 family; the same page documents a 33 percent discount for the batch API.',
+      sourceLabel: 'docs.voyageai.com/docs/pricing',
+      sourceUrl: 'https://docs.voyageai.com/docs/pricing',
+    },
     sections: [
       {
         heading: 'Why do teams look for Cohere alternatives?',
@@ -694,6 +827,11 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
         q: 'Can I replace Cohere Rerank directly?',
         a: 'Voyage AI sells reranking at $0.05 per 1M tokens for rerank-3, and the first 200 million tokens are free. The API shape differs, so plan for integration work rather than a drop-in swap.',
       },
+    ],
+    methodology: [
+      'Cohere’s pricing page was read on 29 October 2026. It lists North and Compass as contact-sales products and prices Model Vault per instance hour and per month. The token rates quoted in this article belong to older Command models and are labelled that way.',
+      'Competitor prices were copied from each vendor’s own page in US dollars, per million tokens, unless the page uses a different unit. Free allowances are listed only where the vendor publishes them, such as Voyage AI’s 200 million free tokens.',
+      'No embedding quality, rerank accuracy or latency test was run for this article. Embedding spaces are not interchangeable, so a cheaper vendor is not automatically a drop-in replacement. Nothing here is paid placement, and no vendor reviewed the page.',
     ],
     sources: [
       { label: 'Cohere pricing', url: 'https://cohere.com/pricing', accessed: ACCESSED },

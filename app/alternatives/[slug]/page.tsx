@@ -28,6 +28,22 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: curated.metaDescription,
         url: `https://www.topai-tools.org/alternatives/${curated.slug}`,
         type: 'article',
+        publishedTime: '2026-10-29T00:00:00.000Z',
+        modifiedTime: '2026-10-29T00:00:00.000Z',
+        images: [
+          {
+            url: curated.hero.src,
+            width: curated.hero.width,
+            height: curated.hero.height,
+            alt: curated.hero.alt,
+          },
+        ],
+      },
+      twitter: {
+        card: 'summary_large_image',
+        title: curated.metaTitle,
+        description: curated.metaDescription,
+        images: [curated.hero.src],
       },
     };
   }
@@ -88,7 +104,7 @@ export default async function AlternativesPage({ params }: Props) {
           Best <span className="text-indigo-400">{currentTool.name}</span> Alternatives & Competitors
         </h1>
         <p className="text-slate-400 text-sm sm:text-base mt-2">
-          Compare verified software in the <strong className="text-slate-200">{currentTool.category}</strong> ecosystem with active benchmarks and ratings.
+          Compare software in the <strong className="text-slate-200">{currentTool.category}</strong> ecosystem by category, published pricing and rating.
         </p>
       </div>
 
