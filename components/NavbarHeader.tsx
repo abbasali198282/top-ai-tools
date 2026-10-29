@@ -29,7 +29,7 @@ export default async function NavbarHeader() {
         </Link>
 
         <div className="flex items-center gap-4 xl:gap-6">
-        <nav className="hidden lg:flex items-center gap-3 xl:gap-4 2xl:gap-6 text-[10px] xl:text-[11px] 2xl:text-xs font-bold text-slate-300 whitespace-nowrap">
+        <nav className="hidden lg:flex items-center gap-2.5 xl:gap-3 2xl:gap-5 text-[10px] xl:text-[11px] 2xl:text-xs font-bold text-slate-300 whitespace-nowrap">
           <Link href="/tools" className="hover:text-white transition">
             AI Directory 2026
           </Link>
@@ -43,9 +43,9 @@ export default async function NavbarHeader() {
             <span className="hidden 2xl:inline px-1.5 py-0.5 text-[9px] rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
               NEW
             </span>
-            Research Article 2026
+            Research 2026
           </Link>
-          <Link href="/news" className="hidden xl:inline hover:text-cyan-400 transition">
+          <Link href="/news" className="hidden 2xl:inline hover:text-cyan-400 transition">
             Latest News 2026
           </Link>
           <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 transition">
@@ -53,6 +53,9 @@ export default async function NavbarHeader() {
           </Link>
           <Link href="/alternatives" className="text-cyan-400 hover:text-cyan-300 transition">
             Alternatives 2026
+          </Link>
+          <Link href="/compare" className="text-fuchsia-400 hover:text-fuchsia-300 transition">
+            Compare Tools
           </Link>
         </nav>
 
