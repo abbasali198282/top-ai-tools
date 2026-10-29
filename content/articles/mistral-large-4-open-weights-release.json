@@ -1,0 +1,222 @@
+{
+  "slug": "mistral-large-4-open-weights-release",
+  "title": "Mistral releases Large 4 open weights: Europe's 1T-parameter coding model",
+  "metaTitle": "Mistral Large 4 open weights: scores, price, licence",
+  "metaDescription": "Mistral released open weights for its 1T-parameter Large 4 on 29 October 2026. Here are its coding scores, API price, licence terms and self-hosting needs.",
+  "category": "Coding",
+  "keyword": "Mistral Large 4 open weights",
+  "summary": "Mistral published open weights for Mistral Large 4 on 29 October 2026. The 1-trillion-parameter model scores 41% on Terminal-Bench 4.0 and 48% on the Artificial Analysis Coding Agent Index, tied with GLM-5.3. It costs $0.70 per million input tokens.",
+  "publishedAt": "2026-10-29T17:30:00Z",
+  "heroImage": "https://mistral.ai/cms-media/api/media/file/cover-mistral-sovereign%20copie.webp",
+  "heroImageCredit": "Mistral AI",
+  "heroImageSourceUrl": "https://mistral.ai/news/mistral-large-4-oss/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2040,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Total and active parameters",
+      "value": "About 1 trillion total, 52 billion active including embeddings and output layers",
+      "source": "Hugging Face model card"
+    },
+    {
+      "label": "Terminal-Bench 4.0 score",
+      "value": "41%, up from 28% at the October preview",
+      "source": "Mistral AI"
+    },
+    {
+      "label": "Coding Agent Index",
+      "value": "48%, tied with GLM-5.3 while using 47% fewer tokens per task",
+      "source": "Mistral AI / Artificial Analysis"
+    },
+    {
+      "label": "API price",
+      "value": "$0.70 per million input tokens, $2.10 per million output tokens",
+      "source": "Mistral AI"
+    },
+    {
+      "label": "Download size",
+      "value": "About 1.06 terabytes across 54 safetensors shards",
+      "source": "Hugging Face"
+    },
+    {
+      "label": "Intelligence Index v5",
+      "value": "26 points, against a median of 23 for comparable open models",
+      "source": "Artificial Analysis"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Mistral release on 29 October 2026?",
+      "paragraphs": [
+        "On 29 October 2026, Mistral AI published the weights of Mistral Large 4, the model it nicknames Le Chonk. The release came three weeks after a public preview on 6 October. At preview, Mistral said the weights would drop by the end of the month.",
+        "The checkpoint is a mixture-of-experts model with about one trillion total parameters. Fifty-two billion are active, including embeddings and output layers, and 49 billion are active per token. It routes across 128 experts, four at a time, plus one shared expert, according to the model card on Hugging Face.",
+        "Mistral Large 4 accepts text and images and returns text. It handles a 1M-token context window and uses a Pixtral-style vision encoder. The company says it is fluent in more than 160 languages, including every official language of the European Union.",
+        "Mistral trained the model from scratch on 3,800 Nvidia Grace Blackwell GPUs in its own European data centres. The weights sit on Hugging Face as 54 safetensors shards totalling about 1.06 terabytes. A separate NVFP4 quantised checkpoint targets Blackwell GPUs.",
+        "Developers can reach the model through the Mistral API and Studio, on OpenRouter, or through Microsoft Foundry. Microsoft describes Foundry as the first cloud provider to offer it. Nvidia also hosts an optimised NIM container, and self-hosting is supported with vLLM or SGLang.",
+        "Open weights change who can use the model. A bank or a government agency can run it inside its own network. It can fine-tune the model on private data and keep an audit trail. That is the argument Mistral has built its business around, and this is the largest model it has released under it."
+      ]
+    },
+    {
+      "heading": "How good is Mistral Large 4 at coding?",
+      "paragraphs": [
+        "Mistral's headline claim is that Large 4 is the best open-weight model for coding. The clearest evidence comes from Terminal-Bench 4.0, a benchmark of command-line tasks. The model scored 41%, up from 28% at preview, a gain of 13 percentage points.",
+        "That puts it one point ahead of GLM-5.3, an open model from the Chinese lab Zhipu. Mistral says the improvement came from three more weeks of reinforcement learning. The team built tasks in-house that grew harder as training progressed.",
+        "Terminal-Bench 4.0 is one of the few widely used tests of agentic coding. It asks a model to finish tasks inside a terminal, including installing software and fixing build failures. Scores below 50% are normal even for frontier systems, which is why a 13-point jump draws attention.",
+        "On the Artificial Analysis Coding Agent Index, Mistral reports 48%, which it calls effectively tied with GLM-5.3. The company also says Large 4 uses 47% fewer tokens per task. Token efficiency matters for agents that read repositories and run tests, because cost scales with tokens.",
+        "On Cognition's FrontierCode 2.0, which asks whether a maintainer would merge the agent's change, Large 4 leads open models at 19.7%. Claude Opus 5.5 scores 46% on the same benchmark, according to The Decoder.",
+        "Mistral also commissioned a blind human evaluation through Surge. Graders preferred Large 4's code over output from GLM-5.3, Kimi K3 and DeepSeek V4.1 Flash more often than not. Against Claude Opus 5.5, it won 22% of matchups.",
+        "Two caveats matter. FrontierCode is a private benchmark run by Cognition, and the human study was paid for by Mistral. Independent replication of these results is still thin, because the release is hours old.",
+        "The ranking may also be short-lived. Moonshot's Kimi K3.1 Pro scores 67% on Terminal-Bench 4.0, well above Large 4, but its weights are not public yet. The Decoder reports that Moonshot plans to release them by 4 November 2026."
+      ]
+    },
+    {
+      "heading": "Is Mistral Large 4 the best open model overall?",
+      "paragraphs": [
+        "The picture is less flattering on Artificial Analysis's Intelligence Index, version 5. Large 4 scored 26. The median for comparable open-weight models is 23, so it sits above average.",
+        "It does not lead. DeepSeek V4.1 Flash and GLM-5.3 each score 32, and MiMo-V2.6-Pro scores 30. Kimi K3.1 Pro reaches 46 and tops the open table. Its weights are unreleased, so the score describes a model most developers cannot run.",
+        "The open-weight field has moved quickly this year. DeepSeek, Zhipu and Moonshot now publish models that compete with western labs on many tasks. That pressure shows in Mistral's messaging, which compares Large 4 with Chinese models more often than with American ones.",
+        "Closed models remain far ahead. Google's Gemini 4 Carbon leads at 59, one point above Claude Opus 5.5 at 58. Gemini 4 Carbon is currently limited to selected cybersecurity partners, which limits its practical use.",
+        "Mistral's own model card concedes the point. It says 26 is the highest among western open-weight models, and that Chinese open models score higher on the aggregate index.",
+        "The company's counterargument is cost and speed. Large 4 generates 161 tokens per second, up from 111 at preview, and cost $2.06 per index task against $5.54 before. Only DeepSeek V4.1 Flash and Muse Wonder were faster in Artificial Analysis's comparison.",
+        "How much weight the index deserves is a fair question. Version 5 combines nine evaluations. The Decoder reports that three-fifths of it now relies on tests whose tasks or solutions are not public. That makes outside checking harder.",
+        "Europe is where the commercial argument gets stronger. Large 4 was trained in Europe. Mistral says it also operates a European deployment end to end, under European law and independent of other providers. The release names La Banque Postale, Credit Agricole, ABN AMRO, Belfius, ASML and ESA's Phi-lab as partners citing residency or auditability.",
+        "That is a procurement argument, not a benchmark argument. An organisation that cannot legally send data to a US API gains more from a weaker model it controls. A stronger model it cannot use is worth less than that. Both claims can be true at once, and Mistral is selling the second one hardest."
+      ]
+    },
+    {
+      "heading": "What does Mistral Large 4 cost, and what is the licence catch?",
+      "paragraphs": [
+        "Mistral cut the list price at release. Large 4 now costs $0.70 per million input tokens, $0.07 per million cached input tokens and $2.10 per million output tokens.",
+        "At preview the list price was $1.36 and $4.18. Mistral had already discounted the preview to $0.68 and $2.09 for two weeks. The new list price roughly matches that promotion, The Decoder notes.",
+        "Per task, the drop is larger than the sticker suggests. Artificial Analysis puts the average Intelligence Index task at $2.06, down from $5.54. That undercuts GLM-5.3 at $5.01 and Kimi K3.1 Pro at $3.68, but sits well above DeepSeek V4.1 Flash at $0.60.",
+        "The licence is the part enterprises need to read closely. Mistral calls it the Mistral Ecosystem Open-Weight License, a modified MIT licence. Use, modification, fine-tuning, sublicensing and commercial deployment are all permitted.",
+        "Condition two is the exception. A company that operates a model-as-a-service business must sign a separate commercial licence with Mistral before commercial use. The text defines that as giving third parties inference or post-training access. The third party must be able to control inputs, parameters or training data.",
+        "The clause carves out end-user products that embed the model in specific features. It also excludes services that merely relay requests to models hosted elsewhere. Because of the field-of-use restriction, the model is not OSI-approved open source, even though anyone can download the weights.",
+        "That distinction has commercial teeth. A startup that resells hosted inference on Large 4 needs a deal. A security team running it internally does not. Mistral keeps a route to revenue from exactly the companies that benefit most from free weights.",
+        "The clause also shapes which platforms can offer the model. Microsoft Foundry, OpenRouter and Nvidia's hosted endpoints appear in the release, which implies agreements are in place. Smaller inference providers may face a slower path, and that could concentrate access among large partners."
+      ]
+    },
+    {
+      "heading": "Can you actually run Mistral Large 4 yourself?",
+      "paragraphs": [
+        "Downloading the weights is easy. Serving them is not. The repository is roughly 1.06 terabytes across 54 shards, before any serving overhead.",
+        "Mistral's own examples use tensor parallelism across eight GPUs. The Decoder, citing SGLang's documentation, reports that the standard checkpoint runs on eight Nvidia B300 GPUs. A more heavily compressed variant fits on four GB300 GPUs.",
+        "A quantised NVFP4 checkpoint is published alongside the main model. Mistral says it targets Blackwell hardware, runs on vLLM and SGLang, and keeps the same performance with a smaller memory footprint.",
+        "The checkpoint also ships a speculative decoding draft head called DSpark. Mistral says it raised throughput by up to 1.9 times in its own tests, without changing outputs. Gains depend on hardware and workload.",
+        "The 1M context window is the other constraint. Long contexts consume memory. The model card tells operators to lower the maximum sequence length or concurrency when GPU memory runs short.",
+        "Ownership has a cost the API price hides. Eight B300 GPUs, the servers around them and the power to run them are capital purchases, not a monthly bill. For most teams, self-hosting only pays off at sustained high volume or when residency rules leave no alternative.",
+        "The practical conclusion is that Large 4 is a data-centre model. A single workstation will not hold it at usable precision. Teams that want the capability without the capital cost will use the API, Foundry, OpenRouter or Nvidia's hosted endpoints."
+      ]
+    },
+    {
+      "heading": "Why does the cybersecurity angle matter?",
+      "paragraphs": [
+        "Mistral is selling Large 4 as a security tool as much as a coding tool. On the Artificial Analysis Cyber Index, which tests finding, reproducing and patching vulnerabilities, it scores 51%.",
+        "Mistral says that places it in the global top five and ahead of open models built outside China. Its own chart is more specific: DeepSeek V4.1 Flash scores 57% and MiMo-V2.6-Pro 56%, so Large 4 is third among open models. Kimi K3.1 Pro leads the index at 64%.",
+        "The refusal numbers are the interesting part. Mistral says Large 4 refuses 96.6% of malicious cyber requests, the highest rate it measured among open models.",
+        "Mistral argues that open weights matter here because closed labs can revoke access. It claims Claude Opus 5.5 and GPT-6 Astra score near zero on a vulnerability reproduction test because they refuse the task. That claim comes from Mistral and has not been independently verified.",
+        "The company also admits risk. It says monitoring of live traffic showed the model refusing black-box attacks on live targets. Even so, Mistral sees potential for uplift to conduct real attacks. Guardrails are being changed, and Mistral says more updates will follow.",
+        "A specialised variant with fewer restrictions goes to vetted partners such as Orange Cyberdefense for penetration testing. Access requires review and contractual limits to owned or authorised systems. ENISA, the EU cybersecurity agency, says it is testing the model for vulnerability identification and log analysis.",
+        "For buyers, the trade-off is explicit. The same weights that let a defender patch a vulnerability let an attacker study how the model behaves. Mistral's answer is refusal training plus a gated variant, not a closed model.",
+        "Independent evidence beyond vendor numbers is limited. Mistral reports 97.1% attack resistance on the B3 agent security benchmark, up from 93.3%, and 84.5% on BrowseComp. Both figures come from the release post and await outside replication."
+      ]
+    },
+    {
+      "heading": "What should developers and buyers watch next?",
+      "paragraphs": [
+        "The first test is whether independent evaluators reproduce Mistral's gains. Artificial Analysis has published 26 on its aggregate index, a single point above preview and well below the coding claims. More third-party runs on Terminal-Bench and FrontierCode would settle the question.",
+        "The second is Kimi K3.1 Pro. If Moonshot releases weights by 4 November as reported, the open-weight coding lead Mistral is claiming may last days rather than months.",
+        "The third is product breadth. Mistral says Large 4 will be the base for specialised models but declined to discuss smaller versions. Cheaper distilled variants would matter more to most developers than a trillion-parameter flagship.",
+        "The fourth is licensing. If hosting providers need separate deals, the practical openness of the model depends on how Mistral negotiates. Microsoft, Nvidia and OpenRouter already have access, which suggests terms are available.",
+        "The fifth is European procurement. Banks, defence agencies and governments say they want models they can run themselves. Large 4 is the first European model at this scale that they can download. For that audience, it may matter more than a few points on a benchmark.",
+        "The release also sets a marker for what open weights mean in 2026. A trillion-parameter model is now downloadable, even if few organisations can serve it. The gap between publishing weights and making a model usable remains the real dividing line, and Mistral has crossed only the first."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Chip War: The Fight for the World's Most Critical Technology",
+      "author": "Chris Miller",
+      "year": "2022",
+      "link": "https://openlibrary.org/works/OL27846746W",
+      "note": "Explains why training a frontier model on thousands of Nvidia accelerators is a geopolitical as well as an engineering decision."
+    },
+    {
+      "title": "The Alignment Problem: Machine Learning and Human Values",
+      "author": "Brian Christian",
+      "year": "2020",
+      "link": "https://openlibrary.org/works/OL20781447W",
+      "note": "Frames the tension Mistral describes between refusing harmful requests and allowing legitimate defensive security work."
+    },
+    {
+      "title": "Atlas of AI: Power, Politics, and the Planetary Costs of Artificial Intelligence",
+      "author": "Kate Crawford",
+      "year": "2021",
+      "link": "https://openlibrary.org/works/OL21659515W",
+      "note": "Provides context for the sovereignty argument, connecting data, compute and infrastructure to political control."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mistral AI - Mistral Large 4 (Le Chonk) is now open weight",
+      "url": "https://mistral.ai/news/mistral-large-4-oss/"
+    },
+    {
+      "name": "Mistral AI - Introducing Mistral Large 4 (6 October preview)",
+      "url": "https://mistral.ai/news/mistral-large-4/"
+    },
+    {
+      "name": "The Decoder - Paris-based Mistral releases Le Chonk, a strong coding model that still trails China overall",
+      "url": "https://the-decoder.com/paris-based-mistral-releases-le-chonk-a-strong-coding-model-that-still-trails-china-overall/"
+    },
+    {
+      "name": "ZDNET - Mistral's Le Chonk is now a top open model for coding",
+      "url": "https://www.zdnet.com/innovation/mistral-large-4-weights-release/"
+    },
+    {
+      "name": "Artificial Analysis - Mistral Large 4 (high) intelligence, performance and price analysis",
+      "url": "https://artificialanalysis.ai/models/mistral-large-4"
+    },
+    {
+      "name": "Hugging Face - mistralai/Mistral-Large-4-1T-A52B model card",
+      "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Mistral Large 4 open source?",
+      "answer": "Not in the strict sense. It is open weight under the Mistral Ecosystem Open-Weight License, a modified MIT licence that requires a separate commercial deal for model-as-a-service businesses. The weights are free to download, modify and deploy."
+    },
+    {
+      "question": "How many parameters does Mistral Large 4 have?",
+      "answer": "About one trillion in total, with 52 billion active including embeddings and output layers. Mistral says 49 billion are active per token."
+    },
+    {
+      "question": "How much does Mistral Large 4 cost?",
+      "answer": "The API charges $0.70 per million input tokens, $0.07 per million cached input tokens and $2.10 per million output tokens. The October preview listed at $1.36 and $4.18."
+    },
+    {
+      "question": "Can Mistral Large 4 run on a single GPU?",
+      "answer": "No. The published weights total about 1.06 terabytes, and Mistral's serving examples use eight GPUs. The NVFP4 checkpoint reduces the footprint but still targets Blackwell data-centre hardware."
+    },
+    {
+      "question": "Does Mistral Large 4 beat Claude Opus 5.5?",
+      "answer": "Not overall. It trails Claude Opus 5.5 on the Artificial Analysis Intelligence Index and on FrontierCode 2.0, and it won 22% of blind coding matchups against it. Its advantages are price, speed and self-hosting."
+    },
+    {
+      "question": "When will Moonshot release Kimi K3.1 Pro weights?",
+      "answer": "The Decoder reports that Moonshot plans to release them by 4 November 2026. Kimi K3.1 Pro already tops Terminal-Bench 4.0 at 67%."
+    }
+  ],
+  "tags": [
+    "mistral",
+    "open-weight models",
+    "ai coding",
+    "ai licensing",
+    "european ai",
+    "llm benchmarks"
+  ]
+}
