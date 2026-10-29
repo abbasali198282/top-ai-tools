@@ -39,17 +39,20 @@ export default async function NavbarHeader() {
           <Link href="/new-launches" className="text-emerald-400 hover:text-emerald-300 transition flex items-center gap-1">
             ● New Tools 2026
           </Link>
-          <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
+          <Link href="/articles" className="hidden xl:inline hover:text-cyan-400 transition items-center gap-1.5">
             <span className="hidden 2xl:inline px-1.5 py-0.5 text-[9px] rounded bg-cyan-500/20 text-cyan-300 border border-cyan-500/30">
               NEW
             </span>
             Research Article 2026
           </Link>
-          <Link href="/news" className="hover:text-cyan-400 transition">
+          <Link href="/news" className="hidden xl:inline hover:text-cyan-400 transition">
             Latest News 2026
           </Link>
           <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 transition">
             Guides &amp; Pricing 2026
+          </Link>
+          <Link href="/alternatives" className="text-cyan-400 hover:text-cyan-300 transition">
+            Alternatives 2026
           </Link>
         </nav>
 

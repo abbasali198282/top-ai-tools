@@ -82,6 +82,9 @@ export default function RootLayout({
               <Link href="/articles" className="hover:text-cyan-400 transition">
                 Articles
               </Link>
+              <Link href="/alternatives" className="hover:text-cyan-400 transition">
+                Alternatives
+              </Link>
               <Link href="/about" className="hover:text-cyan-400 transition">
                 About Us
               </Link>

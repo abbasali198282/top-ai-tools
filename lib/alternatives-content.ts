@@ -861,3 +861,7 @@ export function getAlternativesEntry(slug: string): AlternativesEntry | undefine
 export function getAlternativesSlugs(): string[] {
   return Object.keys(ALTERNATIVES_CONTENT);
 }
+
+export function getAllAlternatives(): AlternativesEntry[] {
+  return Object.values(ALTERNATIVES_CONTENT);
+}

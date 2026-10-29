@@ -35,6 +35,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/alternatives`,
+      lastModified: new Date('2026-10-29'),
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/guides/tavily-api`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
