@@ -1,0 +1,93 @@
+{
+  "slug": "gamma",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Gamma turns a prompt, pasted text or imported file into a presentation, document or webpage. The output opens as an editable draft at gamma.app.",
+    "There is a free plan and paid tiers with larger credit allowances. Gamma does not publish a single starting price on its pricing page, so this review does not quote one.",
+    "A public API is documented for every plan, including Free. That is unusual for a design tool and matters if you want to generate drafts from your own systems."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt to deck",
+      "detail": "You describe the topic and Gamma builds a first draft. Slides arrive with structure and placeholder copy. You then edit text, images and layout in the browser."
+    },
+    {
+      "feature": "Paste and restructure",
+      "detail": "Existing text can be pasted straight in. Gamma splits it into slides or sections. This is faster than rebuilding an old deck by hand."
+    },
+    {
+      "feature": "Import files and URLs",
+      "detail": "You can import a document or a link and convert it into Gamma content. The imported material becomes the source for the draft. Check facts after conversion, because layout changes can drop context."
+    },
+    {
+      "feature": "Documents and webpages",
+      "detail": "Gamma is not only for slides. It also produces long-form documents and simple webpages. One workspace can hold all three formats."
+    },
+    {
+      "feature": "API on every plan",
+      "detail": "Gamma documents API keys for Free users as well as paid users. Teams can generate drafts programmatically without upgrading first. Rate limits and credits still apply."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How a Gamma draft is built",
+      "paragraphs": [
+        "Start with a prompt, a block of text, a file or a URL. Pick the output type: presentation, document or webpage. Gamma returns an editable draft.",
+        "The draft uses a card-based layout. Blocks reflow as you add or remove content. You can restyle a whole deck by changing the theme rather than editing each slide.",
+        "Export options and sharing settings sit in the editor. Check the export format you need before you build a large deck. Vendor plans can change which formats are included."
+      ]
+    },
+    {
+      "heading": "Pricing and credits",
+      "paragraphs": [
+        "Gamma runs on credits. The free plan includes an allowance, and paid tiers raise it. The pricing page lists the current tiers and what each credit covers.",
+        "We do not quote a starting price here. At the time of checking, the page did not present one headline figure that applied to all regions and billing periods.",
+        "If you generate at volume, model the credit cost per deck. A long document can consume more than a short presentation. The vendor page is the source for current rates."
+      ]
+    },
+    {
+      "heading": "Where Gamma fits",
+      "paragraphs": [
+        "It suits founders, consultants and marketers who need a polished first draft quickly. It is weaker for pixel-exact brand templates, where a dedicated design tool still wins.",
+        "Teachers and internal teams use it for training material and one-page sites. The editable output means a non-designer can fix copy without a redesign.",
+        "Agencies can pair it with a review step. Generate the structure in Gamma, then finish typography and imagery in the client's brand kit."
+      ]
+    },
+    {
+      "heading": "What to verify before paying",
+      "paragraphs": [
+        "Check the credit allowance against your monthly output. Count the decks and documents you actually ship, not the ones you start.",
+        "Confirm the export formats your team needs. PowerPoint exchange and PDF are common requirements, and plan details can change.",
+        "Read the API terms if you plan to automate. Keys are available on all plans, but usage still draws on credits."
+      ]
+    }
+  ],
+  "limitations": [
+    "Gamma does not publish one headline starting price, so costs vary by tier and billing period.",
+    "AI drafts need a factual review before they go to a client.",
+    "Credit allowances are shared across generated content.",
+    "Exact brand templates may still need a dedicated design tool."
+  ],
+  "faq": [
+    {
+      "question": "Is Gamma free?",
+      "answer": "Yes. Gamma has a free plan with a credit allowance. Paid tiers add more credits and features. The pricing page lists the current limits."
+    },
+    {
+      "question": "Can Gamma export to PowerPoint?",
+      "answer": "Gamma supports exporting decks, but the available formats depend on your plan. Check the export menu or the pricing page before you rely on a format."
+    },
+    {
+      "question": "Does Gamma have an API?",
+      "answer": "Yes. Gamma documents a public API and API keys for all plans, including Free. Usage still counts against your credits."
+    },
+    {
+      "question": "Is Gamma only for presentations?",
+      "answer": "No. It also creates documents and webpages. The same editor handles all three output types."
+    }
+  ],
+  "sources": [
+    { "name": "Gamma homepage", "url": "https://gamma.app" },
+    { "name": "Gamma pricing", "url": "https://gamma.app/pricing" }
+  ]
+}

@@ -468,7 +468,191 @@ export default function ToolVideoEmbed({ toolName = 'AI Tool', slug = '' }: Tool
     ],
   };
 
-  let videos = VIDEO_LIBRARY[currentSlug];
+
+  // Videos for listings added on 29 October 2026. Every ID below was
+  // confirmed through YouTube oEmbed before it was added here.
+  const EXTRA_VIDEOS: Record<string, VideoItem[]> = {
+    'grok': [
+      { id: 'G6AwOYT-Gbw', title: '1. How to Use Grok Bot for Beginners (Kevin Stratvert)' },
+      { id: 'lGSQV0lIGus', title: '2. How to Use Grok – Complete Beginner\'s Tutorial (2026) (Kevin Stratvert)' },
+    ],
+    'mistral-le-chat': [
+      { id: '639GmZPna_4', title: '1. Mistral Le Chat: Complete Tutorial (Sam Ganguly)' },
+    ],
+    'cohere': [
+      { id: '4J8-D0sgU9A', title: '1. Cohere: Building enterprise LLM agents that work (AI Engineer)' },
+    ],
+    'qwen': [
+      { id: '36zn_Ts4cd0', title: '1. How to Get Started Using Qwen AI: Full Beginner Tutorial (Learn AI Tools)' },
+    ],
+    'microsoft-copilot': [
+      { id: 'd-CuF6dlqLg', title: '1. Microsoft Copilot Tutorial (Kevin Stratvert)' },
+      { id: 'WclbTYaieHo', title: '2. Microsoft Copilot for Organizations – Complete Tutorial (Kevin Stratvert)' },
+    ],
+    'google-ai-studio': [
+      { id: '6RWf1peGyog', title: '1. GOOGLE AI STUDIO Masterclass FREE* | Learn in 30 Mins 🔥 (Damini Tripathi)' },
+      { id: 'IHOJUJjZbzc', title: '2. Google AI Studio for Beginners (Google Cloud Tech)' },
+    ],
+    'openrouter': [
+      { id: 'fjd2hm6-qtM', title: '1. What is OpenRouter | All about OpenRouter in 10 minutes (codebasics)' },
+      { id: 'iZM2DcOhaaY', title: '2. How to Use OpenRouter (Tutorial for Beginners) (MMX)' },
+    ],
+    'ollama': [
+      { id: 'UtSSMs6ObqY', title: '1. Learn Ollama in 15 Minutes - Run LLM Models Locally for FREE (Tech With Tim)' },
+      { id: '5RIOQuHOihY', title: '2. What is Ollama? Running Local LLMs Made Simple (IBM Technology)' },
+    ],
+    'claude-code': [
+      { id: 'ntDIxaeo3Wg', title: '1. Claude Code - Full Tutorial for Beginners (Tech With Tim)' },
+      { id: 'WdZjoMi6W7Y', title: '2. Ultimate Claude Code Tutorial: How to Use Claude Code for Beginners in 2026 (AI Master)' },
+    ],
+    'openai-codex': [
+      { id: '7XzjQa8z0uc', title: '1. How to Use OpenAI Codex (Step-by-Step Tutorial) (Kevin Stratvert)' },
+      { id: 'h-aSOm4Gkr0', title: '2. OpenAI Codex Complete Tutorial (Telusko)' },
+    ],
+    'lovable': [
+      { id: 'rqvtLxwMklo', title: '1. Master Lovable In 24 Minutes (Lovable)' },
+      { id: 'y4IJbZ1E1DM', title: '2. Lovable AI Tutorial for Beginners - Build Your First App (Kevin Stratvert)' },
+    ],
+    'zed': [
+      { id: '6JJxg3iG2nE', title: '1. Zed Tutorial 2026: How to Code Smarter with This Code Editor (Dan - Smart Tutorials)' },
+      { id: 'K1K84PSgp5g', title: '2. How to use the Agent Panel in Zed (Zed Industries)' },
+    ],
+    'cline': [
+      { id: 'f33Fw6NiPpw', title: '1. Getting Started with Cline—The Best VS Code AI Plugin (ZazenCodes)' },
+      { id: 'UBqh6ud5LqY', title: '2. Ideal Setup for Cline (Cline)' },
+    ],
+    'amazon-q-developer': [
+      { id: 'wBM1X6-EDGw', title: '1. 6 Ways to Boost Your Coding Productivity with Amazon Q Developer (AWS Developers)' },
+      { id: 'cA8KrHFm4So', title: '2. Amazon Q - Build on AWS like a Pro using Amazon\'s new AI coding assistant (TechWorld with Nana)' },
+    ],
+    'google-jules': [
+      { id: 'LWqxbq2smp0', title: '1. Easily Automate Your Coding With Google Jules - Beginner Tutorial (Nathan Sebhastian)' },
+      { id: '2d_bbZwAuUQ', title: '2. How to Use Google Jules AI: Step-by-Step Coding Guide (2026) (Teach That AI)' },
+    ],
+    'ideogram': [
+      { id: '0v2eXIAwTTk', title: '1. Ideogram AI Tutorial for Beginners (2026) (Emma\'s Productivity Lab)' },
+      { id: 'ncwXwv2fVz8', title: '2. Quick Tutorial: Ideogram Character Consistency from One Image (Ideogram)' },
+    ],
+    'stability-ai': [
+      { id: 'Nea5jVgn3vA', title: '1. Stability AI Review: Best AI Image Generation Platform in 2026? (WebCraft)' },
+    ],
+    'recraft': [
+      { id: 'pAsj9wjPOSY', title: '1. Recraft Tutorial - 2026 | Where AI meets Artistry | How to Use Recraft (Dan - Smart Tutorials)' },
+      { id: '4JP_JQwl0_A', title: '2. Recraft Studio: New Interface Overview (Recraft)' },
+    ],
+    'gamma': [
+      { id: 'KcbXKUR7-a0', title: '1. How to Use Gamma AI (Full Tutorial for Presentations, Websites & More) (Kevin Stratvert)' },
+      { id: 'Slr6iP5roLU', title: '2. Gamma AI Tutorial: Create Presentations with AI (Kevin Stratvert)' },
+    ],
+    'synthesia': [
+      { id: 'VY0HP6H9AY0', title: '1. AI Video in 3 Minutes with Synthesia (Full Tutorial) (Synthesia)' },
+      { id: 'tgf6Csx17Fw', title: '2. The Only Synthesia AI Tutorial You Will Ever Need (FOR BEGINNERS) (Simon Crowe)' },
+    ],
+    'heygen': [
+      { id: 'RTmlxuroR50', title: '1. How to Use HeyGen in 2026 (Step-by-Step Beginner Tutorial) (Simon Crowe)' },
+      { id: 'wi5rDmZTBXs', title: '2. HeyGen Tutorial: How to Create Talking Avatars and AI Videos in 2026 (Step by Step Tutorial) (Grow With Miz)' },
+    ],
+    'kling-ai': [
+      { id: 'PzOH1v5GaW0', title: '1. Kling AI 4.0 Tutorial | How to Make Cinematic AI Videos (FILM CRUX)' },
+      { id: 'EWBsU0fSgPs', title: '2. STOP Wasting Credits & Become a Kling AI Master in 8 Minutes (Roboverse)' },
+    ],
+    'luma-ai': [
+      { id: 'vEMcSYOO2RE', title: '1. Luma AI (2025) | The Ultimate Dream Machine Full Tutorial (iyaKen)' },
+      { id: 'b0uFzGEcllw', title: '2. How To Use Luma AI | Quick & Easy (Tutorial Library)' },
+    ],
+    'murf-ai': [
+      { id: 'EQ3IYVbyVmc', title: '1. Murf AI Tutorial – How to Use This Voice Generator (Step-by-Step) (Kevin Stratvert)' },
+      { id: 'Yo_0pWdsCi4', title: '2. 🔥 Murf AI Review 2026 | Create Realistic AI Voiceovers & Text-to-Speech (TryThisAI)' },
+    ],
+    'speechify': [
+      { id: 'A_0DMgvW7bg', title: '1. How to use Speechify - Tutorial (Speechify)' },
+      { id: 'zdgZQqN4OdM', title: '2. How To Use Speechify (2025) | Speechify Tutorial Step-By-Step (Digit Wise)' },
+    ],
+    'otter-ai': [
+      { id: 'yUxlIDKIHhA', title: '1. Otter AI Tutorial: How To Use Otter AI For Beginners (AI Transcribe) (Tutorials by Manizha & Ryan)' },
+      { id: 'SyqipCxv0EY', title: '2. How To Use Otter AI To Transcribe Audio - Features and Overview (Elegant Themes)' },
+    ],
+    'fireflies-ai': [
+      { id: 'lRS9cDDA0m4', title: '1. Best AI Tool for Meetings & Lectures: Fireflies.ai Tutorial (JDVM TECH TUTORIALS )' },
+      { id: 'tCCrg8AwSbs', title: '2. Fireflies AI Tutorial: How To Use Fireflies AI For Meeting Notes? (Thebusinessdive)' },
+    ],
+    'grammarly': [
+      { id: '_LeqrEmV28g', title: '1. Grammarly Tutorial for Beginners 2026 (Howfinity)' },
+      { id: 'fU7OCJwA1a8', title: '2. Grammarly Tutorial: How to Improve Your Writing Instantly (Kevin Stratvert)' },
+    ],
+    'copy-ai': [
+      { id: 'QqAd7wo7uVU', title: '1. How to use Copy.ai | Best AI writing software for small business (Copy.ai tutorial) (Stewart Gauld)' },
+      { id: '5dynFzQd_Ao', title: '2. Copy.ai Tutorial 2026 | How To Use Copy.ai (Ai Writing Software) (Tutorials by Manizha & Ryan)' },
+    ],
+    'writesonic': [
+      { id: 'QRj9tY7beg0', title: '1. Writesonic Tutorial for Beginners | AI Content Writing Made Easy (Explified Labs)' },
+      { id: 'rpePvRdPZPY', title: '2. Writesonic Tutorial (Beginner to AI EXPERT in 7 MINUTES) (AI Marketing & Creator Tools)' },
+    ],
+    'surfer-seo': [
+      { id: 'aYqQCA1Eq9o', title: '1. Official Surfer Tutorial: A Complete Guide on How to Use SurferSEO (Surfer Academy)' },
+    ],
+    'glean': [
+      { id: 'cWu4gqjX2G0', title: '1. Glean feature walkthrough (Glean)' },
+      { id: '7P-C3I0XM1M', title: '2. Intro to Glean (Glean)' },
+    ],
+    'n8n': [
+      { id: 'UIf-SlmMays', title: '1. n8n Tutorial – Zero to Hero Course (freeCodeCamp.org)' },
+      { id: 'e3OV3LnrS7o', title: '2. Master 80% of n8n in 36 Minutes (Futurepedia)' },
+    ],
+    'relevance-ai': [
+      { id: 'DoXwynwX7h4', title: '1. Relevance AI Beginner Tutorial 2026 (Start using ASAP) (Tutorials with Jordan)' },
+      { id: 'EIvAMkNXfY0', title: '2. Build Your First No-Code AI Agent | Full Relevance AI Tutorial (Ben AI)' },
+    ],
+    'lindy-ai': [
+      { id: 'D-m-eJp8DhE', title: '1. How to Use Lindy AI (Beginner Tutorial for Your First Agent) (Kevin Stratvert)' },
+      { id: 'JHjNV0BYxTI', title: '2. Lindy AI Tutorial: Automate Your Workflow with a No-Code AI Assistant (Beginner’s Guide) (AI Academy)' },
+    ],
+    'pinecone': [
+      { id: '2aZ90zcJUJI', title: '1. Pinecone Vector Database Tutorial 2026 | Getting Started With Pinecone Vector Database | Simplilearn (Simplilearn)' },
+      { id: 'H6kCi7esgw0', title: '2. Getting Started with Pinecone (Pinecone)' },
+    ],
+    'weaviate': [
+      { id: 'F2HOo3h0hd8', title: '1. Mastering Vector Databases with Weaviate  l Basic to Advance | Generative AI Series (Code Commander)' },
+      { id: 'GRtB9a-AOnY', title: '2. How to set up Weaviate Embedded with Python (Weaviate vector database)' },
+    ],
+    'qdrant': [
+      { id: 'DWP_-jMTNH0', title: '1. Qdrant: Perfect Vector Store For RAG in Python (NeuralNine)' },
+      { id: '6iVj0eOQEJc', title: '2. What is Qdrant & Why It’s Used | Beginner Guide to Vector Database (JG universe)' },
+    ],
+    'langchain': [
+      { id: 'AOQyRiwydyo', title: '1. Langchain Tutorial For Beginners (2026 Guide) | AI Agents For Data Engineers (Ansh Lamba)' },
+      { id: 'cQUUkZnyoD0', title: '2. LangChain Tutorial for Beginners | Generative AI Series 🔥 (CodeWithHarry)' },
+    ],
+    'llamaindex': [
+      { id: 'IWyUUrvmb2A', title: '1. LlamaIndex tutorial in less than 15 mins  (AI Bites)' },
+      { id: 'dkisb6FlU-g', title: '2. LlamaIndex Crash Course - AI Agents in Python (NeuralNine)' },
+    ],
+    'firecrawl': [
+      { id: '5nA14JLCWfU', title: '1. Firecrawl MCP + n8n: The Ultimate Web Scraping AI Agent Tutorial (Eric Tech)' },
+      { id: '6lxC487hYdI', title: '2. Claude + Firecrawl Just Changed How We Browse the Internet Forever! (Tutorial) (Samin Yasar)' },
+    ],
+    'exa': [
+      { id: '6BctPbNSjqg', title: '1. Introducing Exa Websets (Exa AI Labs)' },
+      { id: 'qvwjHF3_J84', title: '2. How to Build Web Search for AI Agents at Scale (Render)' },
+    ],
+    'tavily': [
+      { id: 'PDy9qnbD7VA', title: '1. Getting Started with the Tavily Search API (Tavily)' },
+      { id: 'aJs89KXDRxk', title: '2. What is Tavily? The Real-Time Web Search Engine Powering Smarter AI Agents! #tavily (Neuro_Nerds)' },
+    ],
+    'deepgram': [
+      { id: 'GOT3M5RJCAM', title: '1. How to Create Voice AI Agents Using Deepgram (How to Tutor)' },
+      { id: 'IoXAQDiwE-A', title: '2. Deepgram Tutorial for Newbies | Voice Agent Software Demo (BizGuide)' },
+    ],
+    'replicate': [
+      { id: '1VOJNDK7yqg', title: '1. Replicate.com EASY AI Setup for Beginners  (updated) (pixel platter)' },
+      { id: 'MzOkH3r_5Q8', title: '2. How to Use Replicate to Run AI Models & Generate Content in 2026 (Easy Tutorial) (WebCraft)' },
+    ],
+    'together-ai': [
+      { id: 'RiaundHy1Xc', title: '1. How to run open source AI models on Together AI (Inference + fine-tuning) (Together AI)' },
+    ],
+  };
+
+  let videos = VIDEO_LIBRARY[currentSlug] || EXTRA_VIDEOS[currentSlug];
   if (!videos) {
     if (currentSlug.includes('beautiful')) {
       videos = VIDEO_LIBRARY['beautiful-ai'];

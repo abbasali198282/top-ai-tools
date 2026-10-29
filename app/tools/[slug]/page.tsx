@@ -9,6 +9,7 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import ReviewForm from '@/components/ReviewForm';
 import ToolBrandSquircle from '@/components/ToolBrandSquircle';
+import { getToolScreenshot } from '@/lib/tool-screenshots';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -25,14 +26,25 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   const slug = (resolvedParams?.slug || '').toLowerCase();
   const { data: tool } = await supabase
     .from('tools')
-    .select('name, tagline, description')
+    .select('name, tagline, description, website_url')
     .eq('slug', slug)
     .single();
 
   if (!tool) return {};
 
-  let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Pricing (2026) | Top AI Tools';
-  let pageDesc = tool.tagline || tool.description;
+  let siteDomain = '';
+  try {
+    siteDomain = new URL(
+      tool.website_url?.startsWith('http') ? tool.website_url : 'https://' + (tool.website_url || '')
+    ).hostname.replace(/^www\./, '');
+  } catch {}
+
+  const domainSuffix = siteDomain ? ` (${siteDomain})` : '';
+  let pageTitle =
+    (tool.name || 'AI Tool') + domainSuffix + ' Review, Features & Pricing (2026) | Top AI Tools';
+  let pageDesc = siteDomain
+    ? `${tool.name} (${siteDomain}) review: ${tool.tagline || tool.description}`
+    : tool.tagline || tool.description;
 
   if (slug === 'beautiful-ai' || slug === 'beautiful') {
     pageTitle = 'Beautiful.ai (beautiful.ai) Review, Smart Slides & Pricing (2026) | Top AI Tools';
@@ -1551,9 +1563,11 @@ export default async function ToolDetailPage(props: any) {
 
   const resolved = resolveToolData(tool);
   const displayName = resolved.cleanName || tool.name;
+  const h1Name = displayName.replace(/\s*\([^)]*\.[a-z]{2,}\)\s*$/i, '');
   const pricingType = tool.pricing_type || tool.pricing_model || 'Freemium';
   const guide = getToolGuide(tool.slug);
   const guideLimits = guide ? guide.limitations.slice(0, 2) : [];
+  const screenshot = getToolScreenshot(tool.slug);
 
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
@@ -1620,8 +1634,8 @@ export default async function ToolDetailPage(props: any) {
             </div>
 
             <h1 className="text-3xl font-black text-white tracking-tight">
-              {displayName}{' '}
-              <span className="font-semibold text-slate-500">Review</span>
+              {h1Name}{' '}
+              <span className="font-semibold text-slate-500">({resolved.domain}) Review</span>
             </h1>
 
             <div className="space-y-4 text-sm text-slate-300 leading-relaxed">
@@ -1650,6 +1664,21 @@ export default async function ToolDetailPage(props: any) {
                 );
               })}
             </div>
+
+            {screenshot && (
+              <figure className="space-y-2 pt-4 border-t border-slate-800">
+                <img
+                  src={screenshot.file}
+                  alt={`${displayName} homepage at ${resolved.domain}, captured ${screenshot.captured}`}
+                  className="w-full rounded-xl border border-slate-800 bg-slate-900"
+                  loading="lazy"
+                />
+                <figcaption className="text-[11px] text-slate-500 leading-relaxed">
+                  {displayName} homepage at {resolved.domain}, captured on {screenshot.captured}.
+                  Live interface and offers can change after that date.
+                </figcaption>
+              </figure>
+            )}
 
             {/* Verified editorial guide: sourced features, workflow and limits */}
             <ToolEditorialGuide slug={tool.slug} name={displayName} />
@@ -1684,8 +1713,10 @@ export default async function ToolDetailPage(props: any) {
               </h2>
 
               <div className="p-3.5 rounded-xl bg-cyan-950/20 border border-cyan-500/20 text-xs text-cyan-300 leading-relaxed">
-                <strong className="text-cyan-200 font-bold">(Seo Experts Says : </strong>
-                Directories that deliver deep objective benchmarks, verified community ratings, and real-time updates dominate search rankings and user trust.)
+                <strong className="text-cyan-200 font-bold">How we check pricing: </strong>
+                every figure here is read from the vendor&apos;s own pricing page, with the
+                check date shown on this page. Where a vendor publishes no figure, we say so
+                instead of estimating.
               </div>
 
               <div className="grid grid-cols-2 gap-3 text-xs">

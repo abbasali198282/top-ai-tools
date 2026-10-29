@@ -48,7 +48,7 @@ export default function ToolBrandSquircle({
           </span>
         ) : (
           <span className="text-[10px] font-bold uppercase tracking-wider text-cyan-400 px-2 py-0.5 rounded bg-cyan-500/10 border border-cyan-500/20">
-            Top Ranked
+            Verified listing
           </span>
         )}
         <span className="text-[10px] text-slate-500 font-mono">2026</span>
