@@ -64,7 +64,17 @@ function cardLabel(value: boolean | null): string {
   return 'Not stated';
 }
 
-function ToolMark({ name, url, size = 40 }: { name: string; url: string | null; size?: number }) {
+function ToolMark({
+  name,
+  url,
+  size = 40,
+  onLight = false,
+}: {
+  name: string;
+  url: string | null;
+  size?: number;
+  onLight?: boolean;
+}) {
   const [failed, setFailed] = useState(false);
   const host = hostOf(url);
   const src = host ? `https://icons.duckduckgo.com/ip3/${host}.ico` : '';
@@ -72,7 +82,10 @@ function ToolMark({ name, url, size = 40 }: { name: string; url: string | null; 
 
   return (
     <span
-      className="shrink-0 rounded-xl border border-white/10 bg-slate-900 flex items-center justify-center overflow-hidden"
+      className={
+        'shrink-0 rounded-xl border flex items-center justify-center overflow-hidden ' +
+        (onLight ? 'border-slate-200 bg-white' : 'border-white/10 bg-slate-900')
+      }
       style={{ width: size, height: size }}
     >
       {!failed && src ? (
@@ -86,7 +99,9 @@ function ToolMark({ name, url, size = 40 }: { name: string; url: string | null; 
           onError={() => setFailed(true)}
         />
       ) : (
-        <span className="text-[11px] font-black text-cyan-300">{initials}</span>
+        <span className={'text-[11px] font-black ' + (onLight ? 'text-slate-700' : 'text-cyan-300')}>
+          {initials}
+        </span>
       )}
     </span>
   );
@@ -305,13 +320,15 @@ export default function ComparisonBuilder({ tools }: Props) {
             ))
           )}
           <span className="ml-auto text-xs font-mono text-slate-500">
-            {chosen.length}/{count} selected
+            {chosen.length === count
+              ? `${count}/${count} · comparison ready`
+              : `${chosen.length}/${count} selected · pick ${count - chosen.length} more`}
           </span>
         </div>
       </section>
 
       {/* Step 3: picker */}
-      <section className={`min-w-0 space-y-4 ${chosen.length >= 2 ? 'order-3' : 'order-2'}`}>
+      <section className={`min-w-0 space-y-4 ${chosen.length === count ? 'order-3' : 'order-2'}`}>
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div className="flex items-center gap-2">
             <StepBadge n={3} />
@@ -400,40 +417,29 @@ export default function ComparisonBuilder({ tools }: Props) {
         ) : null}
       </section>
 
-      {/* Results */}
-      <div ref={resultsRef} className={`min-w-0 scroll-mt-24 ${chosen.length >= 2 ? 'order-2' : 'order-3'}`}>
-        {chosen.length < 2 ? (
-          <section className="rounded-3xl border border-dashed border-slate-700 bg-[#0a0e16] p-8 text-center space-y-2">
-            <p className="text-sm font-semibold text-slate-300">
-              Select at least two tools to see the side-by-side comparison.
-            </p>
-            <p className="text-xs text-slate-500">
-              The table compares published pricing, API access, fit and features only. No scores are invented.
-            </p>
-          </section>
-        ) : (
-          <section className="space-y-6">
-            <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-800 bg-[#0b0f16] px-5 py-4">
+      {/* Results: rendered only once every requested tool is picked */}
+      {chosen.length === count ? (
+        <div ref={resultsRef} className="order-2 min-w-0 scroll-mt-24">
+          <section className="space-y-5 rounded-3xl border border-slate-200 bg-white p-4 text-slate-900 shadow-2xl shadow-black/40 sm:p-6">
+            <div className="flex flex-wrap items-center justify-between gap-3">
               <div className="space-y-1">
-                <h2 className="text-lg sm:text-xl font-black text-white tracking-tight">
+                <h2 className="text-lg font-black tracking-tight text-slate-900 sm:text-xl">
                   Comparison result: {chosen.length} tools side by side
                 </h2>
-                <p className="text-xs text-slate-400">
-                  {chosen.map((t) => t.name).join(' · ')}
-                </p>
+                <p className="text-xs text-slate-500">{chosen.map((t) => t.name).join(' · ')}</p>
               </div>
               <div className="flex items-center gap-2">
                 <button
                   type="button"
                   onClick={copyLink}
-                  className="rounded-xl border border-slate-700 bg-[#070a11] px-3.5 py-2 text-xs font-bold text-slate-200 transition hover:border-cyan-500/50 hover:text-cyan-300"
+                  className="rounded-xl bg-slate-900 px-3.5 py-2 text-xs font-bold text-white transition hover:bg-slate-700"
                 >
                   {copied ? 'Link copied ✓' : 'Copy share link'}
                 </button>
                 <button
                   type="button"
                   onClick={reset}
-                  className="rounded-xl border border-slate-700 bg-[#070a11] px-3.5 py-2 text-xs font-bold text-slate-400 transition hover:border-slate-500 hover:text-white"
+                  className="rounded-xl border border-slate-300 bg-white px-3.5 py-2 text-xs font-bold text-slate-600 transition hover:border-slate-400 hover:text-slate-900"
                 >
                   Start over
                 </button>
@@ -441,13 +447,13 @@ export default function ComparisonBuilder({ tools }: Props) {
             </div>
 
             <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
-              <span className="rounded-full border border-emerald-500/30 bg-emerald-500/10 px-3 py-1 text-emerald-300">
+              <span className="rounded-full border border-emerald-200 bg-emerald-50 px-3 py-1 text-emerald-700">
                 {freeCount} of {chosen.length} list a free or open-source tier
               </span>
-              <span className="rounded-full border border-cyan-500/30 bg-cyan-500/10 px-3 py-1 text-cyan-300">
+              <span className="rounded-full border border-cyan-200 bg-cyan-50 px-3 py-1 text-cyan-700">
                 {apiCount} of {chosen.length} offer an API
               </span>
-              <span className="rounded-full border border-slate-700 bg-slate-800/40 px-3 py-1 text-slate-300">
+              <span className="rounded-full border border-slate-200 bg-slate-50 px-3 py-1 text-slate-600">
                 Checked against vendor pages, October 2026
               </span>
             </div>
@@ -456,18 +462,18 @@ export default function ComparisonBuilder({ tools }: Props) {
             <p className="text-[11px] text-slate-500 sm:hidden">
               Swipe the table sideways to see all {chosen.length} tools →
             </p>
-            <div className="overflow-x-auto rounded-2xl border border-slate-800 bg-[#0b0f16]">
+            <div className="overflow-x-auto rounded-2xl border border-slate-200 bg-white">
               <table className="w-full min-w-[720px] border-collapse text-sm">
                 <thead>
-                  <tr className="border-b border-slate-800">
-                    <th className="sticky left-0 z-10 bg-[#0b0f16] p-4 text-left text-[11px] font-black uppercase tracking-wider text-slate-500 w-40">
+                  <tr className="border-b border-slate-200 bg-slate-50">
+                    <th className="sticky left-0 z-10 w-40 bg-slate-50 p-4 text-left text-[11px] font-black uppercase tracking-wider text-slate-500">
                       Field
                     </th>
                     {chosen.map((t) => (
-                      <th key={t.slug} className="min-w-[200px] p-4 text-left align-top">
+                      <th key={t.slug} className="min-w-[200px] bg-slate-50 p-4 text-left align-top">
                         <span className="flex items-center gap-2">
-                          <ToolMark name={t.name} url={t.website_url} size={30} />
-                          <span className="text-sm font-bold text-white">{t.name}</span>
+                          <ToolMark name={t.name} url={t.website_url} size={30} onLight />
+                          <span className="text-sm font-bold text-slate-900">{t.name}</span>
                         </span>
                       </th>
                     ))}
@@ -480,7 +486,7 @@ export default function ComparisonBuilder({ tools }: Props) {
                     label="Starting price"
                     tools={chosen}
                     render={(t) => (
-                      <span className={t.starting_price ? 'font-semibold text-emerald-300' : 'text-slate-400'}>
+                      <span className={t.starting_price ? 'font-semibold text-emerald-600' : 'text-slate-400'}>
                         {priceLabel(t)}
                       </span>
                     )}
@@ -502,10 +508,10 @@ export default function ComparisonBuilder({ tools }: Props) {
                     tools={chosen}
                     render={(t) =>
                       t.features && t.features.length ? (
-                        <ul className="space-y-1.5 text-[13px] leading-snug text-slate-300">
+                        <ul className="space-y-1.5 text-[13px] leading-snug text-slate-600">
                           {t.features.slice(0, 5).map((f) => (
                             <li key={f} className="flex gap-1.5">
-                              <span className="text-cyan-400">•</span>
+                              <span className="text-cyan-600">•</span>
                               <span>{f}</span>
                             </li>
                           ))}
@@ -524,7 +530,7 @@ export default function ComparisonBuilder({ tools }: Props) {
                           href={t.website_url}
                           target="_blank"
                           rel="noopener noreferrer nofollow"
-                          className="text-cyan-400 hover:underline"
+                          className="font-semibold text-cyan-700 hover:underline"
                         >
                           {hostOf(t.website_url)} ↗
                         </a>
@@ -545,30 +551,30 @@ export default function ComparisonBuilder({ tools }: Props) {
               {chosen.map((t) => (
                 <article
                   key={t.slug}
-                  className="flex flex-col gap-3 rounded-2xl border border-slate-800 bg-[#0b0f16] p-5"
+                  className="flex flex-col gap-3 rounded-2xl border border-slate-200 bg-slate-50 p-5"
                 >
                   <div className="flex items-center gap-3">
-                    <ToolMark name={t.name} url={t.website_url} size={44} />
+                    <ToolMark name={t.name} url={t.website_url} size={44} onLight />
                     <div className="min-w-0">
-                      <h3 className="truncate text-base font-bold text-white">{t.name}</h3>
+                      <h3 className="truncate text-base font-bold text-slate-900">{t.name}</h3>
                       <p className="truncate text-[11px] text-slate-500">{t.category || 'Uncategorised'}</p>
                     </div>
                   </div>
-                  <p className="text-[13px] leading-relaxed text-slate-400">{t.tagline}</p>
+                  <p className="text-[13px] leading-relaxed text-slate-600">{t.tagline}</p>
                   <dl className="grid grid-cols-2 gap-2 text-[11px]">
-                    <div className="rounded-lg border border-slate-800 bg-slate-900/50 p-2">
+                    <div className="rounded-lg border border-slate-200 bg-white p-2">
                       <dt className="text-slate-500">Pricing</dt>
-                      <dd className="mt-0.5 font-semibold text-slate-200">{t.pricing_type || 'Not stated'}</dd>
+                      <dd className="mt-0.5 font-semibold text-slate-900">{t.pricing_type || 'Not stated'}</dd>
                     </div>
-                    <div className="rounded-lg border border-slate-800 bg-slate-900/50 p-2">
+                    <div className="rounded-lg border border-slate-200 bg-white p-2">
                       <dt className="text-slate-500">From</dt>
-                      <dd className="mt-0.5 font-semibold text-slate-200">{priceLabel(t)}</dd>
+                      <dd className="mt-0.5 font-semibold text-slate-900">{priceLabel(t)}</dd>
                     </div>
                   </dl>
                   <div className="mt-auto flex items-center gap-2 pt-1">
                     <Link
                       href={`/tools/${t.slug}`}
-                      className="flex-1 rounded-xl bg-cyan-500 px-3 py-2 text-center text-xs font-black text-slate-950 transition hover:bg-cyan-400"
+                      className="flex-1 rounded-xl bg-slate-900 px-3 py-2 text-center text-xs font-black text-white transition hover:bg-slate-700"
                     >
                       Full review →
                     </Link>
@@ -577,7 +583,7 @@ export default function ComparisonBuilder({ tools }: Props) {
                         href={t.website_url}
                         target="_blank"
                         rel="noopener noreferrer nofollow"
-                        className="rounded-xl border border-slate-700 px-3 py-2 text-xs font-bold text-slate-300 transition hover:border-cyan-500/50 hover:text-cyan-300"
+                        className="rounded-xl border border-slate-300 bg-white px-3 py-2 text-xs font-bold text-slate-600 transition hover:border-slate-400 hover:text-slate-900"
                       >
                         Visit site ↗
                       </a>
@@ -587,8 +593,8 @@ export default function ComparisonBuilder({ tools }: Props) {
               ))}
             </div>
           </section>
-        )}
-      </div>
+        </div>
+      ) : null}
     </div>
   );
 }
@@ -603,15 +609,15 @@ function Row({
   render: (tool: CompareTool) => ReactNode;
 }) {
   return (
-    <tr className="border-b border-slate-800/70 last:border-0">
+    <tr className="border-b border-slate-100 last:border-0">
       <th
         scope="row"
-        className="sticky left-0 z-10 bg-[#0b0f16] p-4 text-left text-[11px] font-black uppercase tracking-wider text-slate-500"
+        className="sticky left-0 z-10 bg-white p-4 text-left text-[11px] font-black uppercase tracking-wider text-slate-500"
       >
         {label}
       </th>
       {tools.map((t) => (
-        <td key={t.slug} className="p-4 text-[13px] leading-relaxed text-slate-300">
+        <td key={t.slug} className="p-4 text-[13px] leading-relaxed text-slate-700">
           {render(t)}
         </td>
       ))}
