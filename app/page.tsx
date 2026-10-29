@@ -153,6 +153,9 @@ export default async function HomePage(props: HomePageProps) {
             <Link href="/alternatives" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
               Alternatives 2026
             </Link>
+            <Link href="/compare" className="text-fuchsia-400 hover:text-fuchsia-300 font-semibold transition flex items-center gap-1">
+              Compare Tools 2026
+            </Link>
           </nav>
 
           <div className="flex items-center gap-3 shrink-0">
