@@ -9,7 +9,9 @@ const BASE_URL = 'https://www.topai-tools.org';
 export const dynamic = 'force-dynamic';
 
 export const metadata: Metadata = {
-  title: 'AI Tool Comparison 2026: Compare 2–4 Tools Side by Side | Top AI Tools',
+  title: {
+    absolute: 'AI Tool Comparison 2026: Compare 2–4 Tools Side by Side | Top AI Tools',
+  },
   description:
     'Choose a category, select two, three or four AI tools and compare published pricing, API access, best-fit use cases, ratings and features side by side.',
   alternates: { canonical: `${BASE_URL}/compare` },
