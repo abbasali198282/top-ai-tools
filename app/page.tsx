@@ -142,13 +142,16 @@ export default async function HomePage(props: HomePageProps) {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               New Tools 2026
             </Link>
-            <Link href="/articles" className="hover:text-cyan-400 transition flex items-center gap-1.5">
+            <Link href="/articles" className="hidden 2xl:inline hover:text-cyan-400 transition">
               <span className="hidden 2xl:inline px-1.5 py-0.5 rounded text-[10px] font-extrabold bg-cyan-500/20 text-cyan-300">NEW</span>
               Research Article 2026
             </Link>
-            <Link href="/news" className="hover:text-white transition">Latest News 2026</Link>
+            <Link href="/news" className="hidden 2xl:inline hover:text-white transition">Latest News 2026</Link>
             <Link href="/guides" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
               Guides &amp; Pricing 2026
+            </Link>
+            <Link href="/alternatives" className="text-cyan-400 hover:text-cyan-300 font-semibold transition flex items-center gap-1">
+              Alternatives 2026
             </Link>
           </nav>
 
