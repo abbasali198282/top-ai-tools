@@ -31,7 +31,7 @@ export async function generateMetadata(props: any): Promise<Metadata> {
 
   if (!tool) return {};
 
-  let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Benchmarks (2026) | Top AI Tools';
+  let pageTitle = (tool.name || 'AI Tool') + ' Review, Features & Pricing (2026) | Top AI Tools';
   let pageDesc = tool.tagline || tool.description;
 
   if (slug === 'beautiful-ai' || slug === 'beautiful') {
@@ -1498,9 +1498,10 @@ function resolveToolData(tool: any) {
   }
 
   const categoryTag = tool?.category || 'AI Innovation';
-  const defaultTags = Array.isArray(tool?.tags) && tool.tags.length > 0
-    ? tool.tags
-    : [categoryTag, 'Generative AI', 'Workflow Automation', 'Cloud API', 'Productivity'];
+  const defaultTags = [categoryTag];
+  const storedFeatures = Array.isArray(tool?.features)
+    ? tool.features.filter((feature: unknown) => typeof feature === 'string' && feature.trim().length > 0)
+    : [];
 
   let domain = '';
   if (tool?.website_url && !tool.website_url.includes('topai-tools.org') && !tool.website_url.startsWith('/')) {
@@ -1526,13 +1527,7 @@ function resolveToolData(tool: any) {
     paragraphs: [
       tool?.description || `${tool?.name || 'This platform'} is listed in the Top AI Tools directory. Open the official site for current pricing and availability.`,
     ],
-    features: [
-      'Low latency inference engine with reliable uptime',
-      'Automated workflow pipeline with custom triggers',
-      'Clean developer API endpoints with comprehensive documentation',
-      'Intuitive web management dashboard and team workspaces',
-      'Enterprise security and data encryption standards'
-    ],
+    features: storedFeatures,
   };
 }
 
@@ -1667,6 +1662,7 @@ export default async function ToolDetailPage(props: any) {
 
           {/* RIGHT COLUMN: Features + Specs Matrix */}
           <div className="lg:col-span-4 space-y-6">
+            {resolved.features.length > 0 && (
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-5 shadow-lg space-y-3.5">
               <h2 className="text-base font-bold text-white tracking-tight">
                 Key Capabilities & Features
@@ -1680,6 +1676,7 @@ export default async function ToolDetailPage(props: any) {
                 ))}
               </ul>
             </div>
+            )}
 
             <div className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-5 shadow-lg space-y-4">
               <h2 className="text-base font-bold text-white tracking-tight">
@@ -1699,19 +1696,29 @@ export default async function ToolDetailPage(props: any) {
                 <div className="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
                   <span className="text-slate-500 block text-[11px] mb-0.5">Payment</span>
                   <span className="font-semibold text-slate-200">
-                    {tool.payment_required ? 'Card Req.' : 'No Card Req.'}
+                    {tool.no_cc_required === true
+                      ? 'No Card Req.'
+                      : tool.no_cc_required === false
+                        ? 'Card Req.'
+                        : 'Not stated'}
                   </span>
                 </div>
                 <div className="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
                   <span className="text-slate-500 block text-[11px] mb-0.5">API Access</span>
                   <span className="font-semibold text-slate-200">
-                    {tool.has_api ? 'Available' : 'Web Only'}
+                    {tool.api_available === true
+                      ? 'Available'
+                      : tool.api_available === false
+                        ? 'Web Only'
+                        : 'Not stated'}
                   </span>
                 </div>
                 <div className="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
                   <span className="text-slate-500 block text-[11px] mb-0.5">Verified Score</span>
                   <span className="font-semibold text-amber-400">
-                    ★ {tool.rating || '4.8'} ({tool.review_count || 1})
+                    {tool.rating
+                      ? `★ ${tool.rating} (${tool.review_count || 0})`
+                      : 'Not yet rated'}
                   </span>
                 </div>
               </div>

@@ -361,7 +361,9 @@ export default function InteractiveDirectoryControls({
                         </div>
                       </div>
                       <div className="flex items-center gap-3 text-xs">
-                        <span className="text-amber-400">★ {t.rating}</span>
+                        <span className="text-amber-400">
+                          {t.rating ? `★ ${t.rating}` : 'New listing'}
+                        </span>
                         <span className="text-emerald-400">{t.pricing_type}</span>
                       </div>
                     </label>
@@ -476,9 +478,11 @@ export default function InteractiveDirectoryControls({
                           {t.pricing_type}
                         </span>
                         <div className="text-[11px] text-slate-400 mt-1">
-                          {t.starting_price && t.starting_price !== '$0'
-                            ? `Starts at ${t.starting_price}`
-                            : 'Free tier available, Pro upgrades optional'}
+                          {t.starting_price
+                            ? t.starting_price === '$0'
+                              ? 'Free to use'
+                              : `Starts at ${t.starting_price}`
+                            : 'Pricing on the vendor site'}
                         </div>
                       </td>
                     ))}
@@ -490,12 +494,21 @@ export default function InteractiveDirectoryControls({
                     </td>
                     {selectedTools.map((t) => (
                       <td key={t.id} className="py-4 px-4">
-                        <div className="text-amber-400 font-bold text-sm">
-                          ★ {t.rating} / 5.0
-                        </div>
-                        <div className="text-[11px] text-slate-400 mt-0.5">
-                          {t.review_count || 512} verified takes
-                        </div>
+                        {t.rating ? (
+                          <>
+                            <div className="text-amber-400 font-bold text-sm">
+                              ★ {t.rating} / 5.0
+                            </div>
+                            <div className="text-[11px] text-slate-400 mt-0.5">
+                              {t.review_count || 0} verified takes
+                            </div>
+                          </>
+                        ) : (
+                          <div className="text-slate-400 text-xs">
+                            Not yet rated
+                            <div className="text-[11px] text-slate-500 mt-0.5">No reviews yet</div>
+                          </div>
+                        )}
                       </td>
                     ))}
                   </tr>
@@ -506,7 +519,7 @@ export default function InteractiveDirectoryControls({
                     </td>
                     {selectedTools.map((t) => (
                       <td key={t.id} className="py-4 px-4 text-cyan-400 font-bold">
-                        {Math.floor(90 + (t.rating * 1.8))}/100 (Enterprise Mode)
+                        {t.rating ? `${Math.floor(90 + (t.rating * 1.8))}/100 (Enterprise Mode)` : 'Not rated'}
                       </td>
                     ))}
                   </tr>

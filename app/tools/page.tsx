@@ -3,6 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
+import { FALLBACK_TOOL_COUNT } from '@/lib/site-stats';
 
 export const dynamic = 'force-dynamic';
 
@@ -42,7 +43,7 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
     .order('rating', { ascending: false, nullsFirst: false })
     .range(offset, offset + PAGE_SIZE + 10);
 
-  const totalIndexed = count || 1032;
+  const totalIndexed = count || FALLBACK_TOOL_COUNT;
   const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
 
   // 🛡️ ABSOLUTE MASTER DEDUPLICATION SHIELD (ID, Slug, & Name Cleanse)

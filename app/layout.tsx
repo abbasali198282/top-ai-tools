@@ -2,6 +2,7 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
 import Script from "next/script";
+import { getIndexedToolCount } from "@/lib/site-stats";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -14,30 +15,35 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  metadataBase: new URL('https://www.topai-tools.org'),
-  title: {
-    default: "Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons",
-    template: "%s | Top AI Tools"
-  },
-  description: "Independent reviews of 54 AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.",
-  alternates: {
-    canonical: './',
-  },
-  openGraph: {
-    type: 'website',
-    locale: 'en_US',
-    url: 'https://www.topai-tools.org',
-    siteName: 'Top AI Tools',
-    title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
-    description: 'Independent reviews of 54 AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.',
-  },
-  twitter: {
-    card: 'summary_large_image',
-    title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
-    description: 'Independent reviews of 54 AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.',
-  },
-};
+export async function generateMetadata(): Promise<Metadata> {
+  const indexedCount = await getIndexedToolCount();
+  const description = `Independent reviews of ${indexedCount} AI tools, with verified pricing, features, limitations and cited sources. Compare AI software for coding, writing, images, audio and research.`;
+
+  return {
+    metadataBase: new URL('https://www.topai-tools.org'),
+    title: {
+      default: "Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons",
+      template: "%s | Top AI Tools"
+    },
+    description,
+    alternates: {
+      canonical: './',
+    },
+    openGraph: {
+      type: 'website',
+      locale: 'en_US',
+      url: 'https://www.topai-tools.org',
+      siteName: 'Top AI Tools',
+      title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
+      description,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
+      description,
+    },
+  };
+}
 
 export default function RootLayout({
   children,

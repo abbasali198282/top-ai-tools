@@ -6,7 +6,7 @@ import { createClient } from '@supabase/supabase-js';
  * Both the home header and the shared NavbarHeader read this, so the two
  * numbers can never drift apart again.
  */
-export const FALLBACK_TOOL_COUNT = 1048;
+export const FALLBACK_TOOL_COUNT = 100;
 
 export const getIndexedToolCount = cache(async (): Promise<number> => {
   try {
