@@ -1,0 +1,109 @@
+{
+  "slug": "ideogram",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Ideogram is an image generator with a focus on text, logos and design work. It produces images from prompts or reference images and includes editing and upscaling tools.",
+    "A free account includes weekly credits. Paid plans start at $15 per month when billed annually, and the API is sold at one cent per credit."
+  ],
+  "highlights": [
+    {
+      "feature": "Text that renders correctly",
+      "detail": "Ideogram is known for placing readable text inside images. Posters, labels and social graphics need fewer manual fixes. That saves time in design iteration."
+    },
+    {
+      "feature": "Logos and cutouts",
+      "detail": "The platform generates logos and isolated subjects on transparent backgrounds. Cutouts are useful for product mock-ups. You can refine them further with the editing tools."
+    },
+    {
+      "feature": "Layer-based editing",
+      "detail": "You can edit, extend and add text in layers. Changes stay separate rather than flattening into one image. That keeps revisions cleaner than a single prompt loop."
+    },
+    {
+      "feature": "Brand style training",
+      "detail": "A custom model can learn from your own images. Output then follows a consistent visual style. Teams use this to keep campaigns on brand."
+    },
+    {
+      "feature": "Remix and upscale",
+      "detail": "Reference images can seed new versions through remix. Upscaling raises resolution with optional controls. Both features help when a draft is right but the finish is not."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Ideogram does",
+      "paragraphs": [
+        "Ideogram generates images from a text prompt, a reference image or both. The strength is typography and graphic design rather than photorealism alone.",
+        "The editor adds control after generation. You can extend a canvas, change text and work with layers. That makes it closer to a design tool than a one-shot generator.",
+        "A brand model can be trained on your images. Once trained, prompts produce output in that style, which reduces the prompt engineering needed per asset."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "The free account includes weekly credits, which is enough for occasional use. Paid plans start at $15 per month billed annually.",
+        "Plans differ by credit volume and included features. Check ideogram.ai/pricing for the current inclusions.",
+        "The API is billed at one cent per credit. That makes cost predictable per image once you know the credit price of each model."
+      ]
+    },
+    {
+      "heading": "Where it fits in a workflow",
+      "paragraphs": [
+        "Marketing teams use it for social graphics and ad variants. Text rendering is the main reason they choose it over general image models.",
+        "Designers use it for moodboards and quick concepts. The output is a starting point that they refine in a vector or raster editor.",
+        "Developers call the API to generate assets inside an app. Per-credit pricing keeps the cost model simple."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Compare the licence terms with your intended use. Commercial rights and model training rules matter for client work.",
+        "Test text rendering in your language. Latin scripts work well, and results vary for other writing systems.",
+        "Keep a human review step for logos. A generated mark can resemble an existing brand more closely than you expect.",
+        "Write prompts that separate subject, style and text. Naming the exact words you want rendered reduces the number of retries needed for a usable graphic.",
+        "Save prompts that work for recurring formats. A template prompt for social posts saves more time than a clever one-off instruction.",
+        "Compare a generated image at full size before you approve it. Small text errors are invisible in a thumbnail and obvious on a printed poster.",
+        "Check the credit cost of each model before batch work. The price per image changes with resolution and features, and a large batch multiplies small differences.",
+        "Group similar images into one session so the style stays close. Consistency matters more than variety when a set of assets sits side by side on a page.",
+        "Use a fixed seed when you need near-identical variants for a layout. Small changes then affect one element instead of redrawing the whole composition.",
+        "Export at the resolution the final channel needs rather than resizing a small draft. Text and thin lines lose definition quickly when an image is enlarged for print."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits are consumed per generation, and failed attempts still count.",
+    "Text rendering quality varies by language and prompt.",
+    "Commercial usage depends on your plan and the current terms.",
+    "We did not run a blind quality comparison against other image models."
+  ],
+  "faq": [
+    {
+      "question": "Is Ideogram free?",
+      "answer": "Yes. A free account includes weekly credits. Paid plans start at $15 per month billed annually."
+    },
+    {
+      "question": "Can Ideogram generate logos?",
+      "answer": "Yes. The platform includes tools for logos and cutouts, plus layer-based text and editing."
+    },
+    {
+      "question": "Does Ideogram have an API?",
+      "answer": "Yes. API usage is billed at one cent per credit."
+    },
+    {
+      "question": "Can I train it on my brand?",
+      "answer": "Yes. A supported plan lets you train a model on your own images to match a brand style."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ideogram",
+      "url": "https://ideogram.ai"
+    },
+    {
+      "name": "Ideogram pricing",
+      "url": "https://ideogram.ai/pricing/"
+    },
+    {
+      "name": "Ideogram API documentation",
+      "url": "https://docs.ideogram.ai/"
+    }
+  ]
+}

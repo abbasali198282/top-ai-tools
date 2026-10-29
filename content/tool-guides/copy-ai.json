@@ -1,0 +1,119 @@
+{
+  "slug": "copy-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Copy.ai is an AI-native go-to-market platform. It combines prospecting, content creation and deal workflows in one workspace.",
+    "The product includes agents, tables, chat and workflow automation connected to CRM and sales systems. Paid plans start at $24 per month and target marketing and revenue teams."
+  ],
+  "highlights": [
+    {
+      "feature": "Workflow automation",
+      "detail": "Copy.ai builds multi-step workflows that move data between tools. A workflow can research an account, draft a message and log the result. That replaces a chain of manual tasks."
+    },
+    {
+      "feature": "Prospecting cockpit",
+      "detail": "The platform gathers account intelligence for sales teams. Reps see relevant context before outreach. The aim is fewer tabs and better-timed messages."
+    },
+    {
+      "feature": "Content with brand voice",
+      "detail": "Content tools follow a defined brand voice. Marketing teams produce variants without rewriting the same brief. Brand controls keep output recognisable."
+    },
+    {
+      "feature": "Deal coaching",
+      "detail": "Deal features track opportunities and support forecasting. Managers get a view of pipeline health. The value depends on how clean your CRM data already is."
+    },
+    {
+      "feature": "Agents, tables and chat",
+      "detail": "Agents handle recurring jobs, tables hold structured data and chat answers questions. The three modules share one workspace. Teams can start with one and add the others later."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Copy.ai is now",
+      "paragraphs": [
+        "Copy.ai began as a copywriting tool and repositioned as a go-to-market platform. The current product is closer to workflow software than a text generator.",
+        "The core idea is to connect data, prompts and actions. A workflow reads from your CRM, enriches a record and writes back a result.",
+        "That makes it useful for teams with repetitive processes but weak tooling. It is less useful for one-off creative writing."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Paid plans start at $24 per month. There is no permanent free plan, though trials are offered.",
+        "Check copy.ai/pricing for the current seat and workflow limits. Usage is usually metered by credits or workflow runs.",
+        "Enterprise plans add controls and support. Those are quoted rather than listed."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Sales teams automate account research before a call. A short brief arrives with recent news and relevant contacts.",
+        "Marketing teams generate campaign variants from one brief. The brand voice setting keeps the output consistent.",
+        "Revenue operations teams connect CRM data to outreach tools. The workflow replaces a spreadsheet and a set of manual steps."
+      ]
+    },
+    {
+      "heading": "What to plan for",
+      "paragraphs": [
+        "Clean data matters more than prompt quality. A workflow that reads bad CRM records produces confident nonsense.",
+        "Start with one workflow that saves measurable time. Broad rollouts without a baseline are hard to justify.",
+        "Assign an owner for each workflow. Unattended automations break quietly when a connected tool changes."
+      ]
+    },
+    {
+      "heading": "Limits worth knowing",
+      "paragraphs": [
+        "Credit limits can interrupt a busy month. Check what a workflow run costs before you schedule it daily.",
+        "The platform is built around go-to-market work. Teams outside sales and marketing will find less value.",
+        "Generated outreach still needs review. A personalised message with a wrong detail damages trust more than a generic one."
+      ]
+    },
+    {
+      "heading": "Making workflows dependable",
+      "paragraphs": [
+        "Give every workflow an owner and a review date. Automations break quietly when a connected tool changes a field, and nobody notices until a report is wrong.",
+        "Test with records you know well. A workflow that produces a plausible but incorrect brief is harder to catch than one that fails outright.",
+        "Keep a human approval step for anything customer-facing. The speed gain is real, and so is the cost of a personalised message with the wrong detail.",
+        "Measure one number per workflow. Minutes saved, replies booked or records enriched are all defensible, while a vague sense of efficiency is not."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no permanent free plan.",
+    "Workflow quality depends on clean CRM data.",
+    "Plans are credit-based and can run out during heavy use.",
+    "We did not measure output quality or automation reliability."
+  ],
+  "faq": [
+    {
+      "question": "How much does Copy.ai cost?",
+      "answer": "Paid plans start at $24 per month. Trials are available, but there is no permanent free plan."
+    },
+    {
+      "question": "What does Copy.ai do now?",
+      "answer": "It is a go-to-market platform with agents, tables, chat and workflow automation for sales and marketing teams."
+    },
+    {
+      "question": "Does it connect to a CRM?",
+      "answer": "Yes. CRM enrichment and integrations with sales systems are core features."
+    },
+    {
+      "question": "Is it only for copywriting?",
+      "answer": "No. Copywriting is one module inside a broader workflow platform."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Copy.ai",
+      "url": "https://www.copy.ai/"
+    },
+    {
+      "name": "Copy.ai pricing",
+      "url": "https://www.copy.ai/pricing"
+    },
+    {
+      "name": "Copy.ai documentation",
+      "url": "https://docs.copy.ai/"
+    }
+  ]
+}

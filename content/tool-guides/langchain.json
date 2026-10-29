@@ -1,0 +1,119 @@
+{
+  "slug": "langchain",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "LangChain provides open-source frameworks for building applications with large language models. The ecosystem covers model integrations, agent orchestration and observability.",
+    "LangGraph handles stateful agents, and LangSmith adds tracing, evaluation and monitoring. The frameworks are free to use, and LangSmith is sold as a separate platform."
+  ],
+  "highlights": [
+    {
+      "feature": "Model-agnostic building blocks",
+      "detail": "LangChain connects to many model providers through one interface. Switching models is a configuration change rather than a rewrite. That flexibility is the main reason teams adopt it."
+    },
+    {
+      "feature": "LangGraph for stateful agents",
+      "detail": "LangGraph models an agent as a graph of steps with shared state. Loops, branches and human checkpoints become explicit. That structure is easier to debug than a single prompt chain."
+    },
+    {
+      "feature": "Deep Agents",
+      "detail": "Deep Agents targets long-running tasks that need planning and tool use. The agent can break work into steps and keep going. It is aimed at complex automation rather than chat."
+    },
+    {
+      "feature": "Tracing and debugging",
+      "detail": "LangSmith records each step of a run with inputs and outputs. That makes a failure visible instead of mysterious. Tracing is often the feature teams value most."
+    },
+    {
+      "feature": "Evaluation and monitoring",
+      "detail": "LangSmith supports evaluation datasets and production monitoring. Teams can compare prompts before a release. Monitoring catches drift after deployment."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What LangChain includes",
+      "paragraphs": [
+        "The project is a set of libraries rather than one product. LangChain covers integrations and common patterns.",
+        "LangGraph adds orchestration for agents that need memory and branching. It is a lower-level tool than a visual builder.",
+        "LangSmith is the commercial layer. It provides tracing, evaluation and monitoring across runs."
+      ]
+    },
+    {
+      "heading": "Open source and paid parts",
+      "paragraphs": [
+        "The LangChain and LangGraph frameworks are open source and free to use. You pay only for the models and infrastructure you connect.",
+        "LangSmith has free and paid tiers. Check langchain.com/pricing for current seat and trace limits.",
+        "There is no single price for the ecosystem because the cost lives in the models you call."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Engineering teams use LangGraph for multi-step agents that call tools and keep state. The graph makes the control flow reviewable.",
+        "Data teams build retrieval pipelines with LangChain integrations. Changing a vector store or model is a small code change.",
+        "Platform teams use LangSmith to compare prompt versions. Evaluation datasets turn opinion into evidence."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "The ecosystem moves quickly. Pin versions and read release notes before upgrading a production agent.",
+        "Abstractions can hide important details. Know what your chain sends to the model before you debug quality.",
+        "Tracing captures prompts and outputs. Check the data policy before you send customer content."
+      ]
+    },
+    {
+      "heading": "Getting started",
+      "paragraphs": [
+        "Start with a small chain that answers from a fixed document set. Add tools and branching only when the simple version works.",
+        "Add tracing before you tune prompts. Without a record of each step, improvements are guesswork.",
+        "Write a few evaluation cases early. They become the regression test for every later change."
+      ]
+    },
+    {
+      "heading": "Keeping an agent maintainable",
+      "paragraphs": [
+        "Pin versions and upgrade deliberately. The ecosystem moves quickly, and a casual dependency bump can change how a chain handles tools or memory.",
+        "Trace before you tune. Without a record of each step, prompt changes are guesses, and a trace usually shows that the problem sits in retrieval or tool output.",
+        "Keep graphs small. A LangGraph with three clear nodes is easier to debug than one with twelve, and most agents do not need the extra branches.",
+        "Check what tracing stores. Prompts and responses can contain customer data, so the data policy matters before you enable it across a team."
+      ]
+    }
+  ],
+  "limitations": [
+    "The frameworks are free, but model usage is not.",
+    "Frequent releases can require code updates.",
+    "LangSmith is a separate paid product.",
+    "We did not benchmark agent performance for this review."
+  ],
+  "faq": [
+    {
+      "question": "Is LangChain free?",
+      "answer": "The LangChain and LangGraph frameworks are open source and free. You pay for the models and infrastructure you use."
+    },
+    {
+      "question": "What is LangSmith?",
+      "answer": "LangSmith is a platform for tracing, evaluating and monitoring LLM applications. It has free and paid tiers."
+    },
+    {
+      "question": "What is LangGraph used for?",
+      "answer": "LangGraph orchestrates stateful agents with branching, loops and human checkpoints."
+    },
+    {
+      "question": "Does LangChain work with any model?",
+      "answer": "It supports many model providers through integrations, so most common models can be used."
+    }
+  ],
+  "sources": [
+    {
+      "name": "LangChain",
+      "url": "https://www.langchain.com/"
+    },
+    {
+      "name": "LangChain pricing",
+      "url": "https://www.langchain.com/pricing"
+    },
+    {
+      "name": "LangChain documentation",
+      "url": "https://python.langchain.com/"
+    }
+  ]
+}

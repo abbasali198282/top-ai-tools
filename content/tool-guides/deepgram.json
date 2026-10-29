@@ -1,0 +1,120 @@
+{
+  "slug": "deepgram",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Deepgram provides speech-to-text, text-to-speech and voice agent APIs. It handles real-time and pre-recorded audio.",
+    "Nova speech models cover transcription, speaker diarization and multilingual audio. Usage starts at $0.46 per hour, and new accounts receive $200 in free credit."
+  ],
+  "highlights": [
+    {
+      "feature": "Real-time transcription",
+      "detail": "Audio streams are transcribed as they arrive. That supports live captions and voice interfaces. Latency is the number that decides whether the experience feels natural."
+    },
+    {
+      "feature": "Pre-recorded transcription",
+      "detail": "Batch audio is transcribed after upload. Meetings, calls and archives can be processed at scale. Diarization separates speakers where the audio allows."
+    },
+    {
+      "feature": "Multilingual support",
+      "detail": "Nova models handle several languages. That covers multilingual support lines and global teams. Accuracy varies by language and audio quality."
+    },
+    {
+      "feature": "Text to speech",
+      "detail": "The API generates speech with selectable voices. Output can be streamed for conversational use. Voice quality and latency both matter here."
+    },
+    {
+      "feature": "Voice agent API",
+      "detail": "A dedicated API supports conversational audio agents. It combines listening and speaking in one flow. Teams use it for support and scheduling."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Deepgram offers",
+      "paragraphs": [
+        "Deepgram is an API company. Developers call it to turn audio into text or text into audio.",
+        "The speech-to-text models handle both streaming and batch input. The same account covers both.",
+        "Voice agents combine the two directions. That is the piece most product teams are adding now."
+      ]
+    },
+    {
+      "heading": "Pricing and free credit",
+      "paragraphs": [
+        "Transcription starts at $0.46 per hour. Text-to-speech and agent usage are metered separately.",
+        "New accounts receive $200 in free credit according to the vendor. That is a substantial trial for building a prototype.",
+        "Check deepgram.com/pricing for the current per-minute rates and add-ons such as diarization."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Support teams transcribe calls for quality review. Search across transcripts finds recurring problems.",
+        "Media teams generate captions for video. Batch processing fits a publishing schedule.",
+        "Product teams build voice interfaces with the agent API. Streaming keeps the conversation responsive."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Test on your own audio, not a clean sample. Background noise and accents change accuracy.",
+        "Measure latency end to end, including your own network and processing.",
+        "Check data handling for recordings. Voice data is sensitive and often regulated."
+      ]
+    },
+    {
+      "heading": "Before production",
+      "paragraphs": [
+        "Estimate minutes per month before you compare plans. Hourly rates add up quickly at scale.",
+        "Add retries and fallbacks for streaming connections. Networks drop, and a voice interface must recover.",
+        "Keep a sample of corrected transcripts. They become the test set for future model changes."
+      ]
+    },
+    {
+      "heading": "Planning a voice integration",
+      "paragraphs": [
+        "Decide early whether you need streaming or batch transcription. A live caption feature has different latency needs from an archive that is processed overnight, and the two paths are tuned differently.",
+        "Record a realistic sample before you commit. A quiet studio recording will flatter any speech model, while a support call with background noise and two overlapping speakers is the honest test.",
+        "Treat the free credit as a prototyping budget rather than a free tier. Build the integration, measure the minutes you actually consume, and only then compare plans against your projected volume.",
+        "Plan for a provider outage. A voice interface that fails silently is worse than one that shows a clear error, and a short recorded message is often enough.",
+        "Compare the cost of the features you actually enable. Diarization and multilingual processing can add to the base hourly rate, and the total matters more than the headline figure."
+      ]
+    }
+  ],
+  "limitations": [
+    "Accuracy varies with audio quality, accents and language.",
+    "Streaming voice agents require careful latency management.",
+    "Free credit is one-time, not recurring.",
+    "We did not benchmark word error rates for this review."
+  ],
+  "faq": [
+    {
+      "question": "What does Deepgram do?",
+      "answer": "Deepgram provides speech-to-text, text-to-speech and voice agent APIs for developers."
+    },
+    {
+      "question": "How much does Deepgram cost?",
+      "answer": "Transcription starts at $0.46 per hour. Other services are metered separately."
+    },
+    {
+      "question": "Is there free credit?",
+      "answer": "Yes. New accounts receive $200 in free credit according to the vendor."
+    },
+    {
+      "question": "Does Deepgram support multiple languages?",
+      "answer": "Yes. Nova models support multilingual audio, with accuracy varying by language."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Deepgram",
+      "url": "https://deepgram.com"
+    },
+    {
+      "name": "Deepgram pricing",
+      "url": "https://deepgram.com/pricing"
+    },
+    {
+      "name": "Deepgram documentation",
+      "url": "https://developers.deepgram.com/"
+    }
+  ]
+}

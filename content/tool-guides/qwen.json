@@ -1,0 +1,118 @@
+{
+  "slug": "qwen",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Qwen is Alibaba's family of language and multimodal models. You can use it through the Qwen Chat app or through Alibaba Cloud Model Studio, which hosts the model series.",
+    "Model Studio covers text, vision, image, video, speech and embedding models. Selected models include a free token quota. After that, usage is billed per token at the rates on Alibaba Cloud's billing page."
+  ],
+  "highlights": [
+    {
+      "feature": "A broad model family",
+      "detail": "Model Studio hosts the Qwen series in several sizes and specialisations. You pick a model by task rather than by brand. That gives teams a single vendor for many workloads."
+    },
+    {
+      "feature": "Text and visual understanding",
+      "detail": "Qwen models handle text generation and image understanding. A document with charts can be read as input. The answer can describe or extract what the image contains."
+    },
+    {
+      "feature": "Image, video and speech",
+      "detail": "The platform also lists image, video and speech generation. Creative and media tasks stay inside the same account. Billing still follows the model you call."
+    },
+    {
+      "feature": "Embeddings for retrieval",
+      "detail": "Embedding models turn text into vectors for search and retrieval. They support the common retrieval-augmented pattern over private documents."
+    },
+    {
+      "feature": "Free quota and a chat app",
+      "detail": "Selected models include a free token allowance. Qwen Chat gives mobile and web users a direct way in. Developers can test ideas before they spend on production traffic."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What you get with Model Studio",
+      "paragraphs": [
+        "Model Studio is Alibaba Cloud's model platform. It exposes Qwen models through an API with per-model pricing. You create a key, choose a model and send requests.",
+        "The catalogue is wide. It spans small fast models and larger reasoning models. It also includes vision, generation and embedding endpoints.",
+        "The free quota applies to selected models. Read the billing page to see which ones and for how long. Quotas change without much notice."
+      ]
+    },
+    {
+      "heading": "Pricing and access",
+      "paragraphs": [
+        "Text models are listed from $0.022 per million tokens on the billing page. That figure refers to the entry model, not to every model in the family.",
+        "Larger and multimodal models cost more per token. Check the table for the model you plan to use. Prices are quoted per million tokens.",
+        "Qwen Chat is a separate consumer surface. It is the fastest way to try the models without writing code."
+      ]
+    },
+    {
+      "heading": "How teams use Qwen",
+      "paragraphs": [
+        "Product teams use the cheaper models for high-volume tasks such as classification and short replies. They reserve larger models for harder reasoning.",
+        "Media teams use the visual and generation endpoints for drafts. A human still reviews output before it ships.",
+        "Developers building RAG pipelines pair Qwen chat models with Qwen embeddings. Keeping both on one platform simplifies keys and billing."
+      ]
+    },
+    {
+      "heading": "What to check before you commit",
+      "paragraphs": [
+        "Confirm the region and data terms for your account. Cloud terms differ by location.",
+        "Test the model you intend to ship, not the flagship. Cost and latency vary widely across the family.",
+        "Watch the free quota expiry. A prototype can start failing once the allowance ends."
+      ]
+    },
+    {
+      "heading": "A sensible evaluation plan",
+      "paragraphs": [
+        "Pick ten real tasks from your own workflow before you compare models. Include a mix of easy extraction, a reasoning question and one document with an image. Run each task on two or three Qwen models and score the answers yourself.",
+        "Cost is only half of the decision. A cheap model that needs three attempts can cost more than a larger model that answers once. Track attempts per successful answer, not just tokens per call.",
+        "Latency also matters for interactive products. Test with the same prompt length and output length you expect in production, because both change the wait your users feel. Record the numbers rather than relying on impressions."
+      ]
+    },
+    {
+      "heading": "Language and locale notes",
+      "paragraphs": [
+        "The Qwen family is strong in Chinese and English, and quality can vary in other languages. Test your actual locale rather than assuming that a high score on an English benchmark will carry over.",
+        "Output formatting also differs between model sizes. A smaller model may drift from a strict JSON schema that a larger one follows without complaint. Validate the response in code and retry when parsing fails."
+      ]
+    }
+  ],
+  "limitations": [
+    "Prices and free quotas differ per model and change often.",
+    "Some models are available only in certain regions or accounts.",
+    "The platform is tied to Alibaba Cloud, which may matter for procurement.",
+    "We did not benchmark Qwen models against competitors for this review.",
+    "Benchmarks published by the vendor may not reflect your documents, language or latency requirements."
+  ],
+  "faq": [
+    {
+      "question": "Is Qwen free to use?",
+      "answer": "Qwen Chat is free to try, and selected models on Model Studio include a free token quota. Production usage is billed per token after that."
+    },
+    {
+      "question": "What does Qwen cost?",
+      "answer": "Text models are listed from $0.022 per million tokens. Each model has its own rate on Alibaba Cloud's billing page."
+    },
+    {
+      "question": "Does Qwen support images and video?",
+      "answer": "Yes. Model Studio lists visual understanding plus image, video and speech generation models."
+    },
+    {
+      "question": "Is there a Qwen API?",
+      "answer": "Yes. Model Studio provides API access to the Qwen model family, including embedding models."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Qwen",
+      "url": "https://qwen.ai"
+    },
+    {
+      "name": "Alibaba Cloud Model Studio billing",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/billing-for-model-studio"
+    },
+    {
+      "name": "Alibaba Cloud Model Studio docs",
+      "url": "https://www.alibabacloud.com/help/en/model-studio"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "speechify",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Speechify is a text-to-speech app that reads documents, PDFs and web pages aloud in natural voices. It also covers voice typing, dubbing, captions and AI podcasts.",
+    "It runs on mobile, desktop and in the browser. Paid plans start at $29 per month, and a developer API covers speech generation and voice cloning."
+  ],
+  "highlights": [
+    {
+      "feature": "Listen to almost anything",
+      "detail": "Speechify reads PDFs, documents and web pages aloud. You can import a file or use the browser extension. That makes long reading tasks possible during a commute or workout."
+    },
+    {
+      "feature": "Voice typing",
+      "detail": "Dictation turns speech into text across apps. It suits people who think faster than they type. Accuracy improves with a good microphone and a quiet room."
+    },
+    {
+      "feature": "Voice generation and dubbing",
+      "detail": "The platform generates voiceovers and dubs video. Captions are part of the same toolkit. Creators can finish a short video without a separate audio suite."
+    },
+    {
+      "feature": "AI podcasts",
+      "detail": "Documents or descriptions can become a podcast-style audio summary. That is useful for turning reports into something you can listen to. The output still needs a check for names and numbers."
+    },
+    {
+      "feature": "Apps everywhere",
+      "detail": "Mobile, desktop and browser apps share one account. Playback position and library carry across devices. The cross-device experience is the main reason people stay."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Speechify does",
+      "paragraphs": [
+        "Speechify is built around listening. The core action is turning written content into audio with a voice you can tolerate for a long session.",
+        "The reading tools handle PDFs, ebooks, articles and email. A browser extension and mobile apps remove the need to copy text into another program.",
+        "The creator tools are a second product line. Voice generation, dubbing and captions target people publishing video and audio."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Paid plans start at $29 per month. A free tier offers limited listening and basic voices.",
+        "Check speechify.com/pricing for current tiers. Features such as premium voices, offline listening and dubbing depend on the plan.",
+        "API usage is billed separately for developers who generate speech in their own products."
+      ]
+    },
+    {
+      "heading": "Who benefits most",
+      "paragraphs": [
+        "Students use it for reading assignments and research papers. Speed controls let them move faster without losing comprehension.",
+        "Professionals with dyslexia or heavy reading loads use it to get through documents. The value is access, not novelty.",
+        "Creators use the voice and dubbing tools for short-form video. A consistent narrator is easier to maintain than booking a session for every clip."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Test premium voices before you pay. Voice preference is personal, and the best demo voice is not always the most comfortable for hours of listening.",
+        "Check offline support if you travel. Streaming playback depends on a connection.",
+        "Review the licence terms for generated audio and cloned voices before commercial use."
+      ]
+    },
+    {
+      "heading": "Listening without friction",
+      "paragraphs": [
+        "Adjust speed gradually. Most people can follow faster playback after a week, but jumping straight to the maximum usually hurts retention.",
+        "Use the browser extension for long articles and the mobile app for books. Each surface handles a different kind of content well.",
+        "Check scanned PDFs before you rely on them. Image-only pages need text recognition, and the result is only as good as the scan.",
+        "Try a chapter with names and numbers first. Those are the places where a synthetic voice most often misreads, and the errors are easy to spot.",
+        "Keep a short list of documents for offline listening if you travel. Streaming is convenient until the connection disappears.",
+        "Set a daily listening goal when you start. The habit matters more than the playback speed, and a modest goal is easier to keep for a month."
+      ]
+    }
+  ],
+  "limitations": [
+    "Premium voices and advanced features require a paid plan.",
+    "PDF reading can struggle with complex layouts and scanned pages.",
+    "Voice cloning requires consent and is subject to plan limits.",
+    "We did not evaluate voice quality across languages."
+  ],
+  "faq": [
+    {
+      "question": "How much does Speechify cost?",
+      "answer": "Paid plans start at $29 per month. A limited free tier is also available."
+    },
+    {
+      "question": "What can Speechify read?",
+      "answer": "It reads PDFs, documents and web pages, and works across mobile, desktop and browser apps."
+    },
+    {
+      "question": "Does Speechify have an API?",
+      "answer": "Yes. A developer API covers speech generation and voice cloning."
+    },
+    {
+      "question": "Can Speechify dub video?",
+      "answer": "Yes. Dubbing, captions and AI podcast creation are part of the platform."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Speechify",
+      "url": "https://speechify.com"
+    },
+    {
+      "name": "Speechify pricing",
+      "url": "https://speechify.com/pricing"
+    },
+    {
+      "name": "Speechify API documentation",
+      "url": "https://docs.sws.speechify.com/"
+    }
+  ]
+}

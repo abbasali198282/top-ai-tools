@@ -1,0 +1,119 @@
+{
+  "slug": "writesonic",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Writesonic is an AI search growth platform focused on generative engine optimisation. It tracks how a brand appears inside AI answer systems.",
+    "The product audits AI crawler access, prioritises content fixes and drafts outreach. Paid plans start at $79 per month, with SEO auditing and reporting alongside."
+  ],
+  "highlights": [
+    {
+      "feature": "Brand visibility in AI answers",
+      "detail": "The platform monitors how often a brand is mentioned in AI-generated answers. That shows whether the brand appears at all for a category. It is a different question from a Google ranking."
+    },
+    {
+      "feature": "Fix prioritisation",
+      "detail": "Recommendations are ranked by likely impact. Teams know which pages to update first. A short list is easier to act on than a broad audit."
+    },
+    {
+      "feature": "Crawler access audit",
+      "detail": "The platform checks whether AI crawlers can reach your content. A blocked crawler makes every other optimisation pointless. This is a common and invisible problem."
+    },
+    {
+      "feature": "Outreach drafting",
+      "detail": "The tool drafts outreach and content updates. That shortens the gap between a finding and a fix. A person still approves what goes out."
+    },
+    {
+      "feature": "SEO audit and reporting",
+      "detail": "Classic SEO auditing sits beside the AI visibility features. One dashboard covers both search and answer engines. Reporting is aimed at stakeholders rather than specialists."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Why AI search visibility matters",
+      "paragraphs": [
+        "More people now ask an assistant instead of opening ten tabs. The answer they receive shapes what they believe about a category.",
+        "A brand that never appears in those answers is invisible at the moment of discovery. Rankings alone no longer describe that gap.",
+        "Writesonic measures mentions and citations across answer systems. The data is a starting point for content decisions."
+      ]
+    },
+    {
+      "heading": "How tracking works",
+      "paragraphs": [
+        "You define prompts and topics that matter to your business. The platform runs them across supported AI systems and records the output.",
+        "Mentions are compared over time. A rise or fall is visible without manual checking. That makes the metric usable in a monthly report.",
+        "The crawler audit checks access rules and technical blockers. Fixing those is often the fastest way to improve visibility."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Paid plans start at $79 per month. Tiers differ by tracked prompts, seats and reporting options.",
+        "Check writesonic.com/pricing for current limits. AI visibility tracking is metered by the number of queries you monitor.",
+        "Start with a small number of tracked prompts to see whether the tool detects your brand in the categories you care about."
+      ]
+    },
+    {
+      "heading": "A practical workflow",
+      "paragraphs": [
+        "Start with ten buying-intent questions. Those are the prompts where visibility has commercial value.",
+        "Fix crawler access before rewriting content. If the source cannot be read, the copy will not be cited.",
+        "Update one page at a time and watch the effect. Broad rewrites make it impossible to know what worked."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "AI answers change between runs. Treat a single snapshot as noise and look for trends over weeks.",
+        "The tracked systems are a sample of the market. A strong score does not guarantee visibility everywhere.",
+        "Content quality still decides whether a citation is useful. The tool measures presence, not persuasion."
+      ]
+    },
+    {
+      "heading": "Turning visibility data into work",
+      "paragraphs": [
+        "Define a fixed prompt set and keep it stable for a quarter. Changing the questions every month makes trends impossible to read.",
+        "Fix technical access before writing new content. A crawler that cannot reach the page makes every other improvement irrelevant.",
+        "Review a sample of AI answers by hand. Scores show presence, while reading the answer shows whether the brand is described accurately.",
+        "Share one page of findings with the people who write content. A long dashboard rarely changes behaviour, and three specific fixes often do."
+      ]
+    }
+  ],
+  "limitations": [
+    "AI answers are non-deterministic, so results vary between runs.",
+    "Tracking covers supported systems only, not the whole market.",
+    "There is no free plan for ongoing use.",
+    "We did not verify the accuracy of visibility scores."
+  ],
+  "faq": [
+    {
+      "question": "What is Writesonic now?",
+      "answer": "It is an AI search growth platform that tracks brand visibility in AI answers, audits crawler access and supports SEO reporting."
+    },
+    {
+      "question": "How much does Writesonic cost?",
+      "answer": "Paid plans start at $79 per month. Limits depend on the number of tracked prompts and seats."
+    },
+    {
+      "question": "Does it replace SEO tools?",
+      "answer": "It includes SEO auditing, but its main focus is visibility in AI answer systems."
+    },
+    {
+      "question": "Why does crawler access matter?",
+      "answer": "If AI crawlers cannot read your site, your content cannot be cited in generated answers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Writesonic",
+      "url": "https://writesonic.com/"
+    },
+    {
+      "name": "Writesonic pricing",
+      "url": "https://writesonic.com/pricing"
+    },
+    {
+      "name": "Writesonic API",
+      "url": "https://writesonic.com/api"
+    }
+  ]
+}

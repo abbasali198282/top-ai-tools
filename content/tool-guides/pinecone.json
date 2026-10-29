@@ -1,0 +1,119 @@
+{
+  "slug": "pinecone",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Pinecone is a fully managed vector database for AI search and retrieval. It stores embeddings and returns the nearest matches for a query.",
+    "The service supports dense and sparse vectors, BM25 full-text search and metadata filters. Plans start at $20 per month, and the API is serverless."
+  ],
+  "highlights": [
+    {
+      "feature": "Dense and sparse vectors",
+      "detail": "Pinecone handles both vector types in one index. Dense vectors capture meaning, while sparse vectors capture exact terms. Combining them improves retrieval for technical content."
+    },
+    {
+      "feature": "Full-text search",
+      "detail": "BM25 search with Lucene-style query syntax is built in. That covers keyword queries that embeddings handle poorly. Teams can run hybrid retrieval without a second database."
+    },
+    {
+      "feature": "Namespaces for isolation",
+      "detail": "An index supports up to 100,000 namespaces. Each customer or tenant can have its own space. That simplifies multi-tenant applications."
+    },
+    {
+      "feature": "Metadata filtering",
+      "detail": "Queries can filter on metadata alongside vector similarity. A search can be limited to one product line or date range. Filtering happens before results are returned."
+    },
+    {
+      "feature": "Serverless operations",
+      "detail": "The service manages infrastructure and scaling. Teams do not size clusters or patch nodes. That is the main reason to choose a managed database over a self-hosted one."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What a vector database does",
+      "paragraphs": [
+        "Embedding models turn text into lists of numbers. A vector database stores those numbers and finds the closest matches to a query.",
+        "That is the retrieval half of a RAG pipeline. The matches become context for a language model.",
+        "Pinecone handles storage, indexing and search. Your application handles chunking, embedding and prompting."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Plans start at $20 per month on the serverless tier. A free tier supports small projects and evaluation.",
+        "Check pinecone.io/pricing for current limits on storage, reads and writes. Costs scale with the amount of data and query volume.",
+        "Enterprise features and support are quoted separately."
+      ]
+    },
+    {
+      "heading": "Design choices that matter",
+      "paragraphs": [
+        "Choose your chunk size before you embed. Chunks that are too large dilute relevance, and chunks that are too small lose context.",
+        "Use namespaces for tenant isolation rather than filtering by a tenant field. It is simpler to reason about access.",
+        "Store metadata you will filter on. Adding fields later means re-indexing the corpus."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Support teams ground answers in help centre articles. Retrieval keeps responses tied to approved content.",
+        "Product teams add semantic search to documentation. Users find pages by meaning rather than exact keywords.",
+        "Security teams search incident reports and policies. Metadata filters keep results within the right scope."
+      ]
+    },
+    {
+      "heading": "Before you commit",
+      "paragraphs": [
+        "Estimate query volume, not just storage. Reads often drive cost more than the index size.",
+        "Test recall on your own queries. A database can be fast and still return the wrong passages.",
+        "Check the region and data handling terms. Retrieval often involves customer content."
+      ]
+    },
+    {
+      "heading": "Running it in production",
+      "paragraphs": [
+        "Model your namespaces before the first import. Tenant isolation is simple at the start and awkward to retrofit once data is spread across a large index.",
+        "Choose metadata fields with filtering in mind. Every field you might filter on should be stored at write time, because adding it later means re-indexing.",
+        "Measure cost per answered query rather than per stored vector. Reads and re-ranking often dominate the bill in a busy support application.",
+        "Keep the source text outside the database. Vectors can be rebuilt, and the original documents are what you need when the embedding model changes."
+      ]
+    }
+  ],
+  "limitations": [
+    "It is a managed service, so there is no self-hosted option.",
+    "Costs grow with both storage and query volume.",
+    "Retrieval quality depends on your chunking and embeddings.",
+    "We did not benchmark latency or recall for this review."
+  ],
+  "faq": [
+    {
+      "question": "What is Pinecone?",
+      "answer": "Pinecone is a fully managed vector database used for semantic search and retrieval in AI applications."
+    },
+    {
+      "question": "How much does Pinecone cost?",
+      "answer": "Plans start at $20 per month. A free tier is available for small projects."
+    },
+    {
+      "question": "Does Pinecone support keyword search?",
+      "answer": "Yes. It supports BM25 full-text search alongside dense and sparse vector search."
+    },
+    {
+      "question": "How many namespaces can an index have?",
+      "answer": "Pinecone documents up to 100,000 namespaces per index."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pinecone",
+      "url": "https://www.pinecone.io/"
+    },
+    {
+      "name": "Pinecone pricing",
+      "url": "https://www.pinecone.io/pricing/"
+    },
+    {
+      "name": "Pinecone documentation",
+      "url": "https://docs.pinecone.io/"
+    }
+  ]
+}

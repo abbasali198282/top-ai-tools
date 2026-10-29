@@ -1,0 +1,120 @@
+{
+  "slug": "replicate",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Replicate hosts a large library of open-source machine learning models. You run them through a cloud API or the web interface.",
+    "Billing is per second of active compute, so setup and idle time are not charged. Hosted usage starts at $0.09 per hour, and custom models can be deployed behind an API."
+  ],
+  "highlights": [
+    {
+      "feature": "A broad model library",
+      "detail": "Replicate hosts official and community models across image, audio, video and language tasks. You can try a model before you build around it. The catalogue changes as the community publishes."
+    },
+    {
+      "feature": "Per-second billing",
+      "detail": "You pay only while compute is active. Cold starts and idle time are not billed as usage. That makes experimentation affordable."
+    },
+    {
+      "feature": "Custom deployments",
+      "detail": "Your own model can run behind a Replicate API. The platform handles packaging and scaling. That removes infrastructure work for small teams."
+    },
+    {
+      "feature": "Fine-tuning",
+      "detail": "Supported models can be fine-tuned on your data. A tuned model runs the same way as a hosted one. That keeps the integration stable."
+    },
+    {
+      "feature": "Streaming and webhooks",
+      "detail": "Output can stream as it is generated. Webhooks notify your app when a long job finishes. Both features help with slow generative tasks."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Replicate works",
+      "paragraphs": [
+        "You pick a model and call it with inputs. Replicate runs it on managed hardware and returns the output.",
+        "Each model has its own input schema and pricing. The web interface shows examples and expected costs.",
+        "Teams that need a private model can push their own. The deployment then behaves like any other model on the platform."
+      ]
+    },
+    {
+      "heading": "Pricing and cost control",
+      "paragraphs": [
+        "Hosted usage starts at $0.09 per hour of compute. The exact rate depends on the hardware a model requires.",
+        "Billing is per second, which makes short jobs cheap. Long video or training jobs are priced accordingly.",
+        "Check replicate.com/pricing for current hardware rates and any minimums."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Product teams add image generation without running GPUs. The API is a few lines of code.",
+        "Researchers compare open models on the same task. The library covers many options in one place.",
+        "Small teams deploy a fine-tuned model without building a serving stack."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "Cold starts add latency to infrequent models. A warm deployment costs more but responds faster.",
+        "Model licences differ. Check the licence before commercial use, especially for community uploads.",
+        "Output quality varies between versions. Pin the model version you tested."
+      ]
+    },
+    {
+      "heading": "A sensible rollout",
+      "paragraphs": [
+        "Prototype with a public model, then decide whether a dedicated deployment is worth the cost.",
+        "Measure the full request time, including cold starts, against your product's expectations.",
+        "Keep a fallback model for peak demand. Capacity is shared and can queue."
+      ]
+    },
+    {
+      "heading": "Managing cost and latency",
+      "paragraphs": [
+        "Pin the model version you tested. Community models are updated often, and an unpinned integration can change behaviour between one deploy and the next.",
+        "Measure the cost of a usable output rather than a single call. Image and video models often need several attempts, so the real price includes the ones you discard.",
+        "Use webhooks for long jobs instead of holding a request open. A video render can take minutes, and a connection that times out loses the result.",
+        "Warm the models your product depends on. A cold start is cheap but slow, and the trade-off between cost and response time should be a deliberate choice.",
+        "Write down a fallback model for each production endpoint. Capacity and availability change, and a tested alternative keeps a feature alive when the first choice queues."
+      ]
+    }
+  ],
+  "limitations": [
+    "Cold starts affect latency for rarely used models.",
+    "Costs scale with GPU time, which can be high for video or training.",
+    "Community model licences vary and need checking.",
+    "We did not benchmark model quality or throughput."
+  ],
+  "faq": [
+    {
+      "question": "What is Replicate?",
+      "answer": "Replicate is a cloud platform for running and deploying open-source machine learning models through an API."
+    },
+    {
+      "question": "How is Replicate billed?",
+      "answer": "Billing is per second of active compute, starting at $0.09 per hour depending on hardware."
+    },
+    {
+      "question": "Can I deploy my own model?",
+      "answer": "Yes. Replicate supports custom deployments behind an API."
+    },
+    {
+      "question": "Does Replicate support fine-tuning?",
+      "answer": "Yes, for supported models. The tuned model runs like any other hosted model."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Replicate",
+      "url": "https://replicate.com"
+    },
+    {
+      "name": "Replicate pricing",
+      "url": "https://replicate.com/pricing"
+    },
+    {
+      "name": "Replicate documentation",
+      "url": "https://replicate.com/docs"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "ollama",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Ollama runs open models on your own machine or in its cloud. You pull a model with one command and then talk to it through the CLI or a local REST API.",
+    "The company says prompts are never stored or trained on. A free tier is available, while paid cloud plans add usage credits and higher concurrency. Local use of the software stays free."
+  ],
+  "highlights": [
+    {
+      "feature": "Local models, one command",
+      "detail": "The CLI pulls a model and starts it without a container setup. You keep weights and prompts on your own disk. That suits confidential work and offline environments."
+    },
+    {
+      "feature": "A REST API you can call",
+      "detail": "A local endpoint accepts chat and generation requests. Existing tools can point at it like any hosted API. The same client code can switch between local and cloud models."
+    },
+    {
+      "feature": "A curated model library",
+      "detail": "Ollama maintains a library of open models with ready-made tags. You choose a size that fits your memory. The library saves the work of converting and quantising weights."
+    },
+    {
+      "feature": "Cloud with usage credits",
+      "detail": "Paid plans run larger models on hosted hardware. The Pro plan includes $60 of usage credits each month according to the vendor. That covers spikes that a laptop cannot handle."
+    },
+    {
+      "feature": "Concurrency and team billing",
+      "detail": "The free tier allows three concurrent requests. Team plans add unlimited users and shared billing. Those controls matter when a small group shares one account."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Ollama works",
+      "paragraphs": [
+        "Ollama is a runtime plus a model registry. The runtime loads a model and exposes an HTTP API on your machine. The registry supplies the weights and configuration.",
+        "You can run a chat in the terminal, call the API from a script, or connect an editor that supports a local endpoint. The same model serves all three paths.",
+        "Cloud plans use the same interface. You change the base URL and authenticate, then keep your prompts and request shapes unchanged."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "The local application is free to download and use. Cloud usage is sold on a subscription with included credits, and the Pro plan starts at $20 per month.",
+        "Check ollama.com/pricing for the current credit allowance and concurrency limits. Plan details have changed several times since launch.",
+        "Local use still costs money in hardware and electricity. A model that needs a large GPU may be cheaper to rent by the hour than to host at home."
+      ]
+    },
+    {
+      "heading": "Where it fits in a stack",
+      "paragraphs": [
+        "Developers use Ollama for private experiments before they send data to a hosted API. Removing network calls also removes a common source of latency.",
+        "Teams building retrieval systems keep embeddings and generation on the same machine during development. That makes the pipeline reproducible on a laptop.",
+        "Companies with strict data rules run small models locally for classification and drafting. They reserve hosted models for tasks that need more capability."
+      ]
+    },
+    {
+      "heading": "What to check first",
+      "paragraphs": [
+        "Confirm the model fits your memory. A model that spills to system RAM will run, but far more slowly than the demo suggested.",
+        "Read the licence of each model you pull. Ollama distributes weights that carry their own terms, and some restrict commercial use.",
+        "Test the API shape before you wire it into an app. Tool calling and structured output support vary by model."
+      ]
+    },
+    {
+      "heading": "Running it without surprises",
+      "paragraphs": [
+        "Start with a small model and confirm the whole path works before you download a large one. Pulling tens of gigabytes over a slow connection is the most common first setback.",
+        "Watch memory during a long conversation. Context grows with every turn, and a model that fits at the start can slow down once the window fills. Restarting the session is often the quickest fix.",
+        "If you plan to expose the API beyond your machine, put it behind authentication. The default local endpoint assumes a trusted network and does not protect itself.",
+        "Keep a note of the exact model tag you tested. Tags point at specific versions, and a silent update can change the answers your application produces."
+      ]
+    }
+  ],
+  "limitations": [
+    "Local performance depends on your hardware, especially GPU memory.",
+    "Model licences differ and may restrict commercial deployment.",
+    "Cloud plan credits and concurrency limits change; confirm them on the pricing page.",
+    "We did not benchmark tokens per second for this review.",
+    "The default local API has no built-in authentication and should not be exposed publicly without a proxy."
+  ],
+  "faq": [
+    {
+      "question": "Is Ollama free?",
+      "answer": "The local application is free. Cloud plans are paid and start at $20 per month, with included usage credits."
+    },
+    {
+      "question": "Does Ollama work offline?",
+      "answer": "Yes. Local models run without a network connection once they are downloaded."
+    },
+    {
+      "question": "Can I call Ollama from my own code?",
+      "answer": "Yes. Ollama exposes a REST API for local and cloud models, and official libraries wrap it."
+    },
+    {
+      "question": "Are my prompts used for training?",
+      "answer": "Ollama states that prompts are never stored or trained on. Review the current terms before you rely on that for regulated data."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Ollama",
+      "url": "https://ollama.com"
+    },
+    {
+      "name": "Ollama pricing",
+      "url": "https://ollama.com/pricing"
+    },
+    {
+      "name": "Ollama documentation",
+      "url": "https://docs.ollama.com/"
+    }
+  ]
+}

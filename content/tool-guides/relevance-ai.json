@@ -1,0 +1,122 @@
+{
+  "slug": "relevance-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Relevance AI is a platform for building and deploying specialist AI agents. Each agent handles a defined task rather than acting as a general assistant.",
+    "Agents connect to more than 1,000 apps and can be triggered by events or an API. Pricing is quoted on the vendor site, and enterprise controls cover access, audit and data residency."
+  ],
+  "highlights": [
+    {
+      "feature": "Specialist agents",
+      "detail": "The platform encourages narrow agents with clear jobs. A prospecting agent and a support agent are separate builds. Narrow scope makes behaviour easier to test and monitor."
+    },
+    {
+      "feature": "1,000+ app connections",
+      "detail": "Agents can read and write across a large app catalogue. That lets one workflow span CRM, email and internal tools. Coverage is the practical limit on what an agent can do."
+    },
+    {
+      "feature": "Monitoring and tracing",
+      "detail": "Real-time monitoring shows what an agent did on each run. Full tracing exposes the steps behind a result. That visibility is essential when an agent acts on customer data."
+    },
+    {
+      "feature": "Cost visibility",
+      "detail": "The platform reports the cost of agent runs. Teams can see which agents are expensive. That data drives decisions about model choice and scope."
+    },
+    {
+      "feature": "Enterprise controls",
+      "detail": "Access management, audit trails and data residency guarantees target regulated buyers. Those controls are why some teams choose a platform over a custom build."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Relevance AI works",
+      "paragraphs": [
+        "You build an agent by defining its job, tools and data sources. The platform provides the interface and the runtime.",
+        "Agents can run on a schedule, from an event or through an API call. A sales team might trigger one when a new lead appears.",
+        "Monitoring records each run. You can inspect the steps, the tools used and the result. That is where most debugging happens."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Relevance AI publishes pricing tiers on its site, but the starting point depends on seats and usage. We do not quote a single figure here.",
+        "Check relevanceai.com/pricing for the current structure. Agent runs and credits are usually the variable cost.",
+        "Enterprise terms cover residency and audit requirements. Those are negotiated rather than listed."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Sales teams run research agents that enrich leads before outreach. The agent gathers context and writes a short brief.",
+        "Support teams build triage agents that route tickets and draft replies. A person approves anything that goes to a customer.",
+        "Operations teams automate internal requests across systems. The agent replaces a chain of manual handoffs."
+      ]
+    },
+    {
+      "heading": "Before you deploy",
+      "paragraphs": [
+        "Define a measurable success test for each agent. Without one, you cannot tell whether changes improve behaviour.",
+        "Limit the tools an agent can use. Broad permissions turn a small mistake into a large one.",
+        "Review the audit trail after the first week. Real usage always differs from the demo."
+      ]
+    },
+    {
+      "heading": "Questions to ask the vendor",
+      "paragraphs": [
+        "How are agent runs metered, and what counts as a run?",
+        "Which audit records are available for compliance reviews?",
+        "Where is data stored, and can residency be guaranteed?",
+        "What rate limits apply to API-triggered agents?",
+        "How do you handle model provider outages?",
+        "What support is included at our tier?"
+      ]
+    },
+    {
+      "heading": "Scaling agents responsibly",
+      "paragraphs": [
+        "Start with one agent and one measurable job. A narrow agent that saves an hour a day is easier to defend than a broad assistant with no clear owner.",
+        "Limit tools and data at the agent level. Least privilege is the difference between a mistake and an incident when an agent writes to a live system.",
+        "Read the traces after the first week. Real usage exposes loops and unnecessary tool calls that a demo never shows.",
+        "Review cost per successful run, not per run. An agent that retries often can look cheap per call and expensive per outcome."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pricing depends on usage and is not a single public figure.",
+    "Agent quality depends on the model you connect.",
+    "Broad tool permissions increase operational risk.",
+    "We did not test agent reliability under load."
+  ],
+  "faq": [
+    {
+      "question": "What is Relevance AI?",
+      "answer": "Relevance AI is a platform for building and deploying specialist AI agents that connect to business apps and run from events or API calls."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "Pricing depends on seats and agent usage. The vendor publishes tiers on its pricing page, and we do not quote a single starting figure."
+    },
+    {
+      "question": "How many apps can agents connect to?",
+      "answer": "Relevance AI lists more than 1,000 app connections."
+    },
+    {
+      "question": "Does it offer enterprise controls?",
+      "answer": "Yes. Access management, audit trails and data residency guarantees are listed for enterprise buyers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Relevance AI",
+      "url": "https://relevanceai.com/"
+    },
+    {
+      "name": "Relevance AI pricing",
+      "url": "https://relevanceai.com/pricing"
+    },
+    {
+      "name": "Relevance AI documentation",
+      "url": "https://docs.relevanceai.com/"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "otter-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Otter.ai is an AI meeting notetaker. It records and transcribes meetings from a computer, phone or the web, then produces summaries and action items.",
+    "Notes are searchable, and the assistant can answer questions across past conversations. Plans start at $8.33 per user per month, with a free tier for light use."
+  ],
+  "highlights": [
+    {
+      "feature": "Automatic meeting notes",
+      "detail": "Otter joins calls or records in person and writes a transcript. Speakers are separated where the audio allows. You leave the meeting with a written record instead of a memory."
+    },
+    {
+      "feature": "Summaries and action items",
+      "detail": "Each meeting gets a summary and a list of next steps. That short version is what most people actually read. Action items can be shared with the team."
+    },
+    {
+      "feature": "Chat over past meetings",
+      "detail": "You can ask questions that span previous conversations. The assistant answers from transcripts and linked tools. That turns old meetings into searchable knowledge."
+    },
+    {
+      "feature": "Prep and live guidance",
+      "detail": "Otter can prepare background before a meeting and offer guidance during it. Those features target sales and customer calls. They depend on connected data sources."
+    },
+    {
+      "feature": "CRM and team sync",
+      "detail": "Notes can sync with CRM and sales systems. Shared topic spaces keep related meetings together. That helps teams that live in a CRM all day."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Otter works",
+      "paragraphs": [
+        "You connect a calendar, and Otter joins scheduled meetings or records from the app. The transcript appears while the call runs.",
+        "After the meeting, the summary and action items are generated. You can edit both before sharing them with people who missed the call.",
+        "Search and chat work across the archive. A question about a decision from last quarter can be answered from the transcript where it was made."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Plans start at $8.33 per user per month when billed annually. A free tier covers limited minutes and features.",
+        "Check otter.ai/pricing for current minute allowances and team features. Recording limits are the number most teams hit first.",
+        "Enterprise plans add admin controls and integrations. Those are quoted rather than listed."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Sales teams use it to capture discovery calls. Notes sync to the CRM, so the next person has context without asking the customer to repeat themselves.",
+        "Project teams use summaries to close meetings with agreed actions. The written record reduces the usual disagreement about what was decided.",
+        "Recruiters and researchers use transcripts for interviews. Search across past conversations saves hours of listening."
+      ]
+    },
+    {
+      "heading": "Before you record",
+      "paragraphs": [
+        "Tell participants that the meeting is being recorded. Consent rules differ by region, and a visible notice is the simplest safeguard.",
+        "Review who can access each workspace. Transcripts often contain sensitive commercial detail.",
+        "Check transcription quality for accents and technical vocabulary before you rely on the archive. A wrong name in a summary can travel far."
+      ]
+    },
+    {
+      "heading": "Keeping notes trustworthy",
+      "paragraphs": [
+        "Use a decent microphone or the platform's native audio. Transcription quality drops sharply when a room has echo or a speaker is far from the mic.",
+        "Rename speakers after the first meeting. Correct names make summaries and search results far more useful than labels like Speaker 2.",
+        "Edit the summary before you share it. The generated version is a draft, and a wrong action item can send a team in the wrong direction.",
+        "Archive meetings that no longer matter. A searchable archive is only useful when the results are relevant.",
+        "Check access before you invite a client. Shared spaces can expose internal discussions that were never meant for external readers.",
+        "Decide which meetings should not be recorded. Sensitive conversations deserve a deliberate exception rather than an automatic yes."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free-tier recording minutes are limited.",
+    "Transcript accuracy varies with audio quality and accents.",
+    "Recording laws differ by region; consent is your responsibility.",
+    "We did not measure transcription accuracy for this review."
+  ],
+  "faq": [
+    {
+      "question": "How much does Otter.ai cost?",
+      "answer": "Paid plans start at $8.33 per user per month when billed annually. A free tier is available with limits."
+    },
+    {
+      "question": "Does Otter join meetings automatically?",
+      "answer": "Yes. Otter can join scheduled meetings from a connected calendar and also record from its apps."
+    },
+    {
+      "question": "Can I search old meetings?",
+      "answer": "Yes. Transcripts are searchable, and a chat interface can answer questions across past conversations."
+    },
+    {
+      "question": "Does Otter sync with a CRM?",
+      "answer": "Yes. Otter lists CRM and sales system sync among its features."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Otter.ai",
+      "url": "https://otter.ai/"
+    },
+    {
+      "name": "Otter.ai pricing",
+      "url": "https://otter.ai/pricing"
+    },
+    {
+      "name": "Otter.ai integrations",
+      "url": "https://otter.ai/integrations"
+    }
+  ]
+}

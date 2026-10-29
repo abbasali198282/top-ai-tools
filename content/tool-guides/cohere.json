@@ -1,0 +1,111 @@
+{
+  "slug": "cohere",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Cohere is an enterprise AI platform built around language, embedding and reranking models. It sells to companies that need control over where models run and how data is handled.",
+    "The product line includes Command models for generation, Embed and Rerank for retrieval, North for agentic workplace assistants, and Model Vault for isolated inference. Free trial API keys are available, and production usage is billed as you go."
+  ],
+  "highlights": [
+    {
+      "feature": "Command generation models",
+      "detail": "Command models produce text for chat, summarisation and business workflows. They are tuned for enterprise tasks rather than consumer chat. Developers call them through Cohere's API."
+    },
+    {
+      "feature": "Embed and Rerank for retrieval",
+      "detail": "Embed turns documents into vectors. Rerank reorders search results by relevance to a query. Together they power retrieval systems that answer from your own content."
+    },
+    {
+      "feature": "North for workplace agents",
+      "detail": "North is Cohere's agentic platform for workplace assistants. It connects to business systems and helps staff complete tasks. It sits on top of the same model stack."
+    },
+    {
+      "feature": "Model Vault isolation",
+      "detail": "Model Vault provides isolated inference with end-to-end encryption. Sensitive workloads can run in a dedicated environment. That matters for regulated industries and confidential data."
+    },
+    {
+      "feature": "Deploy where you need it",
+      "detail": "Cohere supports its managed cloud and private deployment in your own environment. Teams can keep data inside their network. The vendor publishes deployment options in its docs."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the platform covers",
+      "paragraphs": [
+        "Cohere is not a single chatbot. It is a set of models and products that developers and enterprises assemble into an application. The API is the main building block.",
+        "Generation, embeddings and reranking cover the common retrieval-augmented pattern. You embed your documents, retrieve matches, rerank them and pass the best passages to a model. That pattern reduces wrong answers from missing context.",
+        "North adds a ready-made assistant layer for employees. Model Vault adds a hardened inference option. Buyers can mix these pieces instead of adopting one fixed product."
+      ]
+    },
+    {
+      "heading": "Pricing and evaluation",
+      "paragraphs": [
+        "Cohere lists API pricing on its site and offers free trial keys for evaluation. Production use is pay-as-you-go. Enterprise contracts with private deployment are quoted, not posted as a single list price.",
+        "We do not invent a starting price when the vendor page does not show one. Check cohere.com/pricing for the current per-token rates and trial terms.",
+        "A trial key is the cheapest way to test quality on your own documents. Run a small retrieval set before you negotiate a contract."
+      ]
+    },
+    {
+      "heading": "Where Cohere fits",
+      "paragraphs": [
+        "Support teams use retrieval over help centre content. A reranked answer is more likely to cite the right article than a plain vector search.",
+        "Financial and healthcare buyers care about deployment control. Private inference and encryption features are aimed at exactly that requirement.",
+        "Developers already on another cloud can still call Cohere models through the API. The models are not tied to one application suite."
+      ]
+    },
+    {
+      "heading": "What to check before buying",
+      "paragraphs": [
+        "Confirm which models are available in the region you need. Availability can differ between cloud and private deployment.",
+        "Ask how trial keys differ from production keys. Limits and support levels usually change with the contract.",
+        "Test reranking on your own queries. The gain depends on your content and on how you chunk it."
+      ]
+    },
+    {
+      "heading": "A typical retrieval build",
+      "paragraphs": [
+        "A first project usually starts with a document set that already has good answers written down, such as a help centre or policy library. You chunk those documents, embed them, and store the vectors in a database you control.",
+        "When a user asks a question, the system retrieves candidate passages and sends them to Rerank. The best few passages then go to a Command model with a strict instruction to answer only from that context. This pattern keeps answers tied to approved material.",
+        "Teams measure the pipeline in two places. Retrieval quality shows whether the right passage appeared at all. Generation quality shows whether the model used it faithfully. Fixing the first problem is usually cheaper than prompting around the second."
+      ]
+    }
+  ],
+  "limitations": [
+    "Cohere does not publish one headline price for its enterprise platform; private deployment is quoted.",
+    "The product set is aimed at developers and enterprises, so there is no simple consumer subscription.",
+    "Model names and availability change; confirm them in the current documentation.",
+    "We ran no independent benchmark and make no accuracy claims.",
+    "Retrieval quality depends on how you chunk and index documents; the models cannot fix a poor corpus."
+  ],
+  "faq": [
+    {
+      "question": "Is Cohere free to try?",
+      "answer": "Yes. Cohere offers free trial API keys for evaluation. Production usage is billed pay-as-you-go."
+    },
+    {
+      "question": "What is Cohere North?",
+      "answer": "North is Cohere's agentic enterprise platform. It provides workplace assistants that connect to business systems."
+    },
+    {
+      "question": "Can Cohere run inside my own environment?",
+      "answer": "Yes. Cohere lists private deployment options alongside its managed cloud. Model Vault adds isolated inference with end-to-end encryption."
+    },
+    {
+      "question": "Does Cohere offer embeddings?",
+      "answer": "Yes. Embed and Rerank are core parts of the platform and are used for retrieval and search."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cohere",
+      "url": "https://cohere.com"
+    },
+    {
+      "name": "Cohere pricing",
+      "url": "https://cohere.com/pricing"
+    },
+    {
+      "name": "Cohere documentation",
+      "url": "https://docs.cohere.com/"
+    }
+  ]
+}

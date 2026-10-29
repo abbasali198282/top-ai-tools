@@ -1,0 +1,118 @@
+{
+  "slug": "microsoft-copilot",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Microsoft Copilot is an AI assistant that sits across Windows, the web, mobile and the Microsoft 365 apps. It answers questions, drafts content and helps with multi-step work.",
+    "The key difference from a standalone chatbot is context. Copilot can ground answers in your work content and act inside Word, Excel, PowerPoint, Outlook and Teams. A free tier works with a signed-in Microsoft account."
+  ],
+  "highlights": [
+    {
+      "feature": "Inside the Office apps",
+      "detail": "Copilot appears in Word, Excel, PowerPoint, Outlook and Teams. You can draft, summarise and analyse without leaving the document. That removes the copy-and-paste step between chat and work."
+    },
+    {
+      "feature": "Answers grounded in your work",
+      "detail": "Copilot can use your organisation's content as context. Answers refer to files, mail and chats you can already access. Permissions still apply, so it should not reveal what you cannot open."
+    },
+    {
+      "feature": "Multi-step task handling",
+      "detail": "The assistant can take on longer jobs that span applications. You describe the outcome and it plans the steps. Complex tasks still need review before you rely on the result."
+    },
+    {
+      "feature": "Builds small apps and trackers",
+      "detail": "Copilot can create dashboards, trackers and simple apps from a description. That helps teams that need a working tool without a developer queue."
+    },
+    {
+      "feature": "Voice, keyboard or pen",
+      "detail": "You can talk to Copilot, type or use a pen on supported devices. The same assistant follows you across desktop, mobile and web. Input method matters less than the account you sign in with."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Copilot is",
+      "paragraphs": [
+        "Copilot is Microsoft's brand for AI features across its products. The consumer app and the business offering share a name but differ in data handling.",
+        "The consumer version helps with everyday questions, writing and planning. The business version adds work context through Microsoft 365 and organisational controls.",
+        "Because the brand covers many surfaces, check which one you are buying. A Windows feature and a Microsoft 365 licence are not the same product."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Microsoft lists free and paid tiers on its Copilot pricing pages. Consumer and business plans are priced separately.",
+        "We do not quote a figure that the vendor page did not show when this review was written. Check microsoft.com/copilot/pricing before you budget.",
+        "Some features require a Microsoft 365 subscription on top of a Copilot plan. Read the inclusions column carefully."
+      ]
+    },
+    {
+      "heading": "Where it helps most",
+      "paragraphs": [
+        "Teams that already live in Outlook and Teams get the most value. Summaries of long threads and meeting notes save real time.",
+        "Analysts use Copilot in Excel for formula help and quick analysis. The output still needs a sanity check on the numbers.",
+        "Managers use Copilot to turn a rough brief into a deck outline. The first draft is faster, and the edit is still manual."
+      ]
+    },
+    {
+      "heading": "Before you roll it out",
+      "paragraphs": [
+        "Confirm how your tenant handles data and retention. Business terms differ from consumer terms.",
+        "Pilot with one team and measure time saved. Broad rollouts without a baseline are hard to justify.",
+        "Check which apps are covered by your licence. Feature lists vary by plan and by release channel."
+      ]
+    },
+    {
+      "heading": "A practical pilot",
+      "paragraphs": [
+        "Choose one team with a clear, repetitive task. Meeting summaries and first drafts of status updates are common starting points because the time saving is easy to see. Measure the minutes saved per person over two weeks.",
+        "Give the pilot group a short guide on what Copilot does well and where it fails. People who expect perfect answers stop using it after the first wrong one. People who treat it as a fast first draft tend to keep it.",
+        "Review the data controls before the pilot, not after. Confirm what content Copilot can read, how long prompts are retained, and which administrators can change those settings. Those answers decide whether a wider rollout is even allowed."
+      ]
+    },
+    {
+      "heading": "What it will not do for you",
+      "paragraphs": [
+        "Copilot drafts and summarises well, but it does not know your business rules unless they appear in the content it can read. A confident answer can still be wrong about a policy that lives in someone’s head.",
+        "Treat every generated number, citation and customer detail as unverified until a person checks it. The assistant is fastest at the first draft, and slowest at the final review, which is exactly where mistakes cost the most."
+      ]
+    }
+  ],
+  "limitations": [
+    "The Copilot name covers several products with different data terms.",
+    "Full work context requires a business licence and configured permissions.",
+    "Feature availability varies by app, plan and region.",
+    "We did not test answer accuracy or measure time savings for this review.",
+    "Licence stacking is common; some features need both a Copilot plan and a Microsoft 365 subscription."
+  ],
+  "faq": [
+    {
+      "question": "Is Microsoft Copilot free?",
+      "answer": "Yes. A free tier works with a signed-in Microsoft account. Paid consumer and business plans add features and higher limits."
+    },
+    {
+      "question": "Does Copilot work in Word and Excel?",
+      "answer": "Yes. Copilot is integrated into Word, Excel, PowerPoint, Outlook and Teams on eligible plans."
+    },
+    {
+      "question": "Is Copilot Pro the same as Copilot for business?",
+      "answer": "No. They are separate plans with different pricing and data terms. Check the Microsoft pricing pages before choosing."
+    },
+    {
+      "question": "Can Copilot build apps?",
+      "answer": "Microsoft states that Copilot can build dashboards, trackers and apps from a description. Review the output before you rely on it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Microsoft Copilot",
+      "url": "https://copilot.com"
+    },
+    {
+      "name": "Copilot pricing for individuals",
+      "url": "https://www.microsoft.com/en-us/copilot/pricing/individuals"
+    },
+    {
+      "name": "Microsoft Learn Copilot docs",
+      "url": "https://learn.microsoft.com/en-us/copilot/"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "synthesia",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Synthesia is an AI video platform for business. It turns a script into a video with an AI avatar and a synthetic voiceover, without a camera or studio.",
+    "The platform also handles dubbing, translation, screen recording and interactive avatars. A free Basic tier is available, with paid Starter, Pro and Enterprise plans above it."
+  ],
+  "highlights": [
+    {
+      "feature": "Videos from a script",
+      "detail": "You paste a script and pick an avatar and voice. The platform renders a presentable video in minutes. Updates mean editing text rather than reshooting."
+    },
+    {
+      "feature": "Dubbing and translation",
+      "detail": "Existing videos can be dubbed into other languages. Synthesia lists support for more than 130 languages. That makes one recording usable across markets."
+    },
+    {
+      "feature": "AI screen recorder",
+      "detail": "A screen recorder captures a walkthrough and turns it into a narrated video. Product and support teams use it for tutorials. No separate editing suite is required."
+    },
+    {
+      "feature": "Interactive avatars",
+      "detail": "Interactive avatars support roleplay and training conversations. Learners respond to a synthetic character instead of a static quiz. That suits compliance and sales training."
+    },
+    {
+      "feature": "Templates and brand kits",
+      "detail": "Templates keep videos on brand without a designer for each one. Teams can standardise intros, captions and layouts. Consistency matters when many people publish."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Synthesia produces",
+      "paragraphs": [
+        "Synthesia is aimed at business communication rather than film. Typical output includes training modules, onboarding videos and product explainers.",
+        "The workflow is script-first. You write or paste text, choose an avatar and voice, and render. Editing the script regenerates the video.",
+        "Dubbing extends the same asset to other languages. The visuals stay the same while the audio changes, which keeps production costs down."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "A free Basic tier lets you create short videos with limited features. Paid Starter, Pro and Enterprise plans add minutes, avatars and controls.",
+        "Synthesia does not publish one headline price for every tier in a way we can quote reliably here. Check synthesia.io/pricing for current figures.",
+        "Enterprise plans usually add security reviews, custom avatars and support terms. Those are quoted rather than listed."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Learning teams update training content without booking a studio. A policy change becomes a script edit instead of a reshoot.",
+        "Global teams localise the same message for several markets. Dubbing keeps a consistent presenter across languages.",
+        "Sales teams produce personalised explainers at scale. The avatar handles the delivery while the rep focuses on the conversation."
+      ]
+    },
+    {
+      "heading": "Before you publish",
+      "paragraphs": [
+        "Review the avatar consent and usage terms. A synthetic presenter should not imply an endorsement that the person did not give.",
+        "Check how the platform handles your scripts and recordings. Enterprise buyers need this in writing.",
+        "Watch for the uncanny details. Small pronunciation errors are common in technical vocabulary, and a quick listen catches most of them.",
+        "Write for the ear rather than the page. Short sentences and spelled-out numbers are easier for a synthetic voice to deliver clearly.",
+        "Record a pronunciation list for product names and acronyms. Adding those to the script early avoids a round of re-renders after review.",
+        "Keep videos short and split long topics into chapters. Viewers finish short clips more often, and updates only require re-rendering one chapter.",
+        "Check captions and on-screen text against the narration. Small mismatches are common when a script changes late in production.",
+        "Review a video on a phone before you send it to a client. Small text and quiet audio are easy to miss on a large monitor with good speakers.",
+        "Agree who signs off the final cut before you start. A clear owner stops a finished video from bouncing between reviewers for another week.",
+        "Re-record the audio when a script changes rather than editing around the change. A clean take sounds more natural and avoids awkward cuts in the middle of a sentence.",
+        "Store the final script beside every published video. When a policy or product name changes, the script is the fastest way to find every asset that needs an update.",
+        "Keep a short internal style guide for avatar videos. Framing, captions and intro length are easier to enforce when they are written down once."
+      ]
+    }
+  ],
+  "limitations": [
+    "Avatar and voice choices depend on your plan.",
+    "Synthetic speech can mispronounce specialised terms.",
+    "Video minutes are limited per tier, and overages may cost extra.",
+    "We did not evaluate avatar realism or dubbing accuracy."
+  ],
+  "faq": [
+    {
+      "question": "What is Synthesia?",
+      "answer": "Synthesia is an AI video platform that creates business videos from scripts using avatars and synthetic voiceovers."
+    },
+    {
+      "question": "Does Synthesia dub videos?",
+      "answer": "Yes. The platform offers AI dubbing and translation, with support listed for more than 130 languages."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. A free Basic tier is available, with paid Starter, Pro and Enterprise plans above it."
+    },
+    {
+      "question": "Can I use my own avatar?",
+      "answer": "Custom avatar options depend on your plan. Check the pricing page and terms for eligibility."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Synthesia",
+      "url": "https://www.synthesia.io"
+    },
+    {
+      "name": "Synthesia pricing",
+      "url": "https://www.synthesia.io/pricing"
+    },
+    {
+      "name": "Synthesia documentation",
+      "url": "https://docs.synthesia.io/"
+    }
+  ]
+}

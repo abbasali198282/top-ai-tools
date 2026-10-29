@@ -1,0 +1,120 @@
+{
+  "slug": "exa",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Exa is a search API built for AI applications. It returns ranked web results together with page contents, highlights and summaries.",
+    "The same API adds deep research, cited answers and page monitors. Requests start at $4 per 1,000, and each account receives $10 of free credits every month."
+  ],
+  "highlights": [
+    {
+      "feature": "Neural search",
+      "detail": "Queries are matched by meaning rather than keywords. Results arrive with page text attached. That suits agents that need relevant context, not a list of links."
+    },
+    {
+      "feature": "Contents endpoint",
+      "detail": "A second call fetches highlights and summaries for chosen results. You can keep responses small. Token budgets stay under control."
+    },
+    {
+      "feature": "Deep research",
+      "detail": "Deep Search runs a multi-step investigation and returns cited findings. It is slower and more expensive than a simple query. The output suits briefing work."
+    },
+    {
+      "feature": "Cited answers",
+      "detail": "The answer endpoint responds to a question with sources. Each claim can be traced to a page. That makes the output easier to check."
+    },
+    {
+      "feature": "Monitors",
+      "detail": "Monitors watch pages for changes and notify you. A competitor page or a policy update can trigger an alert. That turns search into ongoing monitoring."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Exa does",
+      "paragraphs": [
+        "Exa indexes the web for semantic search. It is designed to be called by software, not typed into by people.",
+        "A request returns results with metadata and optional content. Developers choose how much text comes back.",
+        "The API also covers research and monitoring, so one integration covers several jobs."
+      ]
+    },
+    {
+      "heading": "Pricing and credits",
+      "paragraphs": [
+        "Requests start at $4 per 1,000. Deep research and content retrieval cost more per call.",
+        "Each account gets $10 of free credits per month. That is enough to build and test an integration.",
+        "Check exa.ai/pricing for the current rate card and limits."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Agents research companies before outreach. Results include recent pages and summaries.",
+        "Analysts build monitoring jobs for policy and competitor changes. Alerts arrive without manual checks.",
+        "Product teams add web grounding to chat features. Cited answers reduce unsupported claims."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Watch content size. Full page text is useful and expensive, so request highlights when you can.",
+        "Test latency for your use case. Deep research is not suitable for interactive chat.",
+        "Confirm how the service handles paywalled and blocked pages. Coverage varies."
+      ]
+    },
+    {
+      "heading": "A practical workflow",
+      "paragraphs": [
+        "Start with search and a small content request. Add research endpoints only when the simple path is not enough.",
+        "Cache results for repeat questions. Web content changes slowly for most topics.",
+        "Log which sources were used. Citation quality is easier to audit with a record."
+      ]
+    },
+    {
+      "heading": "Using search results well",
+      "paragraphs": [
+        "Ask for highlights when you only need the relevant passages. Full page text raises token cost and buries the useful sentence inside navigation and boilerplate.",
+        "Set a freshness expectation for each job. A competitor monitor wants recent pages, while background research can accept older material that is still accurate.",
+        "Store the source URL with every result. Citations are easier to trust when the link is available beside the claim, and users can check it themselves.",
+        "Watch how often deep research is genuinely needed. Most agent questions are answered by a single search, and reserving the slower path keeps latency and spend under control.",
+        "Phrase queries the way a person would describe the topic. Neural search rewards meaning over keyword lists, and a full sentence often retrieves better pages than a string of terms."
+      ]
+    }
+  ],
+  "limitations": [
+    "Deep research calls cost more than simple search.",
+    "Web coverage varies for paywalled and blocked pages.",
+    "Free credits are monthly and do not roll over.",
+    "We did not benchmark result relevance for this review."
+  ],
+  "faq": [
+    {
+      "question": "What is Exa?",
+      "answer": "Exa is a search API for AI applications that returns ranked web results with content, highlights and summaries."
+    },
+    {
+      "question": "How much does Exa cost?",
+      "answer": "Requests start at $4 per 1,000. Each account receives $10 of free credits per month."
+    },
+    {
+      "question": "Does Exa return page content?",
+      "answer": "Yes. A contents endpoint adds text, highlights and summaries to results."
+    },
+    {
+      "question": "Can Exa monitor pages?",
+      "answer": "Yes. Monitors watch pages for changes and send notifications."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Exa",
+      "url": "https://exa.ai"
+    },
+    {
+      "name": "Exa pricing",
+      "url": "https://exa.ai/pricing"
+    },
+    {
+      "name": "Exa documentation",
+      "url": "https://docs.exa.ai/"
+    }
+  ]
+}

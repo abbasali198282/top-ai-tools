@@ -1,0 +1,117 @@
+{
+  "slug": "zed",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Zed is a code editor written in Rust, built for speed and real-time collaboration. It also runs AI agents beside your code.",
+    "The editor is open source with optional AI features. It works on macOS, Linux and Windows. Paid plans start at $10 per month."
+  ],
+  "highlights": [
+    {
+      "feature": "Built for speed",
+      "detail": "Zed uses Rust and GPU rendering to keep input responsive. Large files open without the usual pause. That matters more as projects grow."
+    },
+    {
+      "feature": "Parallel agents",
+      "detail": "You can run several AI agents at once in the same workspace. Each works on a separate task. Results arrive side by side for comparison."
+    },
+    {
+      "feature": "Multiplayer editing",
+      "detail": "Zed supports real-time collaboration and screen sharing. Two people can edit the same file without a separate session tool."
+    },
+    {
+      "feature": "Open source core",
+      "detail": "The editor is open source, with AI as an optional layer. Teams can inspect the code and choose how much AI they enable."
+    },
+    {
+      "feature": "Cross-platform",
+      "detail": "Builds exist for macOS, Linux and Windows. A team on mixed machines can standardise on one editor."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Zed is",
+      "paragraphs": [
+        "Zed is a native code editor, not a browser-based IDE. It focuses on fast editing, minimal chrome and keyboard-driven work.",
+        "AI features are integrated rather than bolted on. Agents can read the project and propose edits inside the editor. You still review every change.",
+        "The collaboration layer is built in. That makes Zed appealing to pair programmers and small teams that work together remotely."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Paid plans start at $10 per month according to the vendor. A free tier covers the editor and limited AI use.",
+        "Check zed.dev/pricing for current AI allowances and team pricing. The AI quota is the part that changes most often.",
+        "Because the editor is open source, you can build it yourself. That path suits teams with strict procurement rules."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Developers who want a fast local editor with modern AI features are the core audience. It competes with established editors rather than replacing an IDE suite.",
+        "Teams that pair program benefit from built-in multiplayer. There is no separate plugin to install.",
+        "Engineers working on large repositories notice the rendering speed. The difference is clearest on older laptops."
+      ]
+    },
+    {
+      "heading": "Before you switch",
+      "paragraphs": [
+        "List the extensions you rely on. A new editor means replacing plugins, debuggers and language servers.",
+        "Trial the AI features on a real repository. Agent quality depends on how well the editor indexes your project.",
+        "Check the licence and support terms if you deploy it across a company."
+      ]
+    },
+    {
+      "heading": "Settling into the editor",
+      "paragraphs": [
+        "Spend the first hour on keybindings and themes. Zed is keyboard-first, and the default map is close to other editors but not identical. Small adjustments remove most of the friction.",
+        "Install the language servers you need and confirm diagnostics appear. A fast editor with no diagnostics is a text pad, not a development environment.",
+        "Try the agent panel on a small change before you trust it with a larger one. You will learn how it selects context and where it needs a clearer prompt.",
+        "If your team pairs remotely, test the collaboration flow on a throwaway project. Screen sharing and shared editing behave differently from a call plus a screen share.",
+        "Check the extension list against your stack before you commit. Missing support for one tool can send a whole team back to its old editor.",
+        "Try a large file from your own repository. Synthetic benchmarks rarely match the way a real project loads.",
+        "Install a theme and a font you like, then import your old keymap if the editor supports it. Comfort affects how long you keep using a tool, and switching cost is mostly habit.",
+        "Keep the editor updated between major releases rather than skipping several versions. Small upgrades are easier to debug than one large jump that changes keybindings and language servers together.",
+        "Ask a colleague to open the same project before a team rollout. Fresh eyes find setup problems that you stopped noticing after the first week of use."
+      ]
+    }
+  ],
+  "limitations": [
+    "The extension ecosystem is smaller than established editors.",
+    "AI usage is capped by plan and can change.",
+    "Some language tooling may need manual configuration.",
+    "We did not benchmark editor performance for this review.",
+    "Some proprietary language tooling and debuggers are not available, which can block specific stacks."
+  ],
+  "faq": [
+    {
+      "question": "Is Zed free?",
+      "answer": "Yes, the editor is open source and free to use. Paid plans start at $10 per month and add AI features and team options."
+    },
+    {
+      "question": "Does Zed run AI agents?",
+      "answer": "Yes. Zed can run multiple AI agents in parallel inside the editor."
+    },
+    {
+      "question": "Which platforms are supported?",
+      "answer": "Zed runs on macOS, Linux and Windows."
+    },
+    {
+      "question": "Can two people edit together?",
+      "answer": "Yes. Real-time collaboration and screen sharing are built into the editor."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Zed",
+      "url": "https://zed.dev"
+    },
+    {
+      "name": "Zed pricing",
+      "url": "https://zed.dev/pricing"
+    },
+    {
+      "name": "Zed AI documentation",
+      "url": "https://zed.dev/docs/ai/overview"
+    }
+  ]
+}

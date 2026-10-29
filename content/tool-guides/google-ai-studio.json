@@ -1,0 +1,118 @@
+{
+  "slug": "google-ai-studio",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Google AI Studio is a browser workspace for building with Gemini models. You write prompts, test ideas and generate an API key without installing anything.",
+    "It is aimed at developers who want to move from a prompt to a working app. A free tier offers limited model access. Production traffic runs through the Gemini API at per-token prices."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt work in the browser",
+      "detail": "AI Studio gives you a prompt editor with model controls. You can compare outputs and tune settings live. Nothing needs to be installed to start."
+    },
+    {
+      "feature": "A key in a few clicks",
+      "detail": "You can create an API key from the same interface. That key works with the Gemini API in your own code. The handoff from prototype to app is short."
+    },
+    {
+      "feature": "Very long context inputs",
+      "detail": "The studio lets you test a context window of up to one million tokens. Long PDFs and codebases can be sent as input. That changes what a single prompt can cover."
+    },
+    {
+      "feature": "Prompt gallery",
+      "detail": "A gallery of Gemini examples shows working prompts. You can open one and adapt it. It is a faster starting point than a blank page."
+    },
+    {
+      "feature": "Free tier and paid tokens",
+      "detail": "A free tier gives limited access for testing. Paid usage is billed per token by model. You can start free and move to paid without changing tools."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What AI Studio is for",
+      "paragraphs": [
+        "AI Studio is a development surface, not a consumer chatbot. It exists to test prompts and parameters against Gemini models.",
+        "The workflow is simple. Pick a model, write a prompt, attach media if needed, and inspect the answer. When the prompt works, copy the key and code into your app.",
+        "It also documents the API. That keeps the browser test and the production call on the same model family."
+      ]
+    },
+    {
+      "heading": "Pricing and limits",
+      "paragraphs": [
+        "Gemini API pricing starts at $0.375 per million tokens for the model listed at that rate. Other models cost more, and the pricing page shows each one.",
+        "A free tier is available with limited model access and free tokens. Free-tier limits change, so check the current table.",
+        "Paid usage is metered per token. Input and output tokens can carry different rates. Cache and batch options may change the effective cost."
+      ]
+    },
+    {
+      "heading": "How developers use it",
+      "paragraphs": [
+        "Teams prototype a prompt in the studio, then move it into a backend. The same key works across both steps.",
+        "Analysts use the long context window to test document question answering. A whole report can be sent in one request.",
+        "Product teams compare two models on the same prompt before choosing. The studio makes that comparison quick."
+      ]
+    },
+    {
+      "heading": "What to check before launch",
+      "paragraphs": [
+        "Confirm the model you tested is the one you will call in production. Names and versions change.",
+        "Read the free-tier terms. Free usage often has different data handling from paid usage.",
+        "Add error handling for quota and rate limits before you ship."
+      ]
+    },
+    {
+      "heading": "A practical first project",
+      "paragraphs": [
+        "A good first project is a document question-answering prompt over material you already understand. Upload a report, ask five questions with known answers, and note where the model invents detail. That baseline guides your safety instructions.",
+        "Next, move the same prompt into code with the API key. Keep the model name and settings in one configuration file so you can change them without editing logic. Small differences between the studio and your app are easier to spot that way.",
+        "Finally, add a cost guard. Log tokens per request and set an alert when daily usage passes a threshold. Prototype traffic is tiny, and production traffic rarely stays that way."
+      ]
+    },
+    {
+      "heading": "Limits worth knowing early",
+      "paragraphs": [
+        "Free-tier requests can be used at a lower rate than paid ones, and the quota resets on a fixed schedule. If your test suite runs in a loop, you may hit those limits before you finish the comparison you planned.",
+        "Long context is useful, but it is not free in practice. A million-token prompt takes longer to process and costs more per call than a short one. Send the sections you need rather than the whole archive when you can."
+      ]
+    }
+  ],
+  "limitations": [
+    "AI Studio is a developer tool, not a finished end-user app.",
+    "Free-tier access is limited and can change without notice.",
+    "Model names and prices are updated often; the pricing page is authoritative.",
+    "We did not benchmark Gemini models for this review.",
+    "The studio is built for experimentation; production apps still need their own error handling and monitoring."
+  ],
+  "faq": [
+    {
+      "question": "Is Google AI Studio free?",
+      "answer": "Yes. It offers a free tier with limited model access and free tokens. Paid usage runs through the Gemini API."
+    },
+    {
+      "question": "Do I need a Google Cloud account?",
+      "answer": "You need a Google account to sign in. Billing is handled through Google's API console when you move to paid usage."
+    },
+    {
+      "question": "What context window can I test?",
+      "answer": "AI Studio lets you try a context window of up to one million tokens on supported models."
+    },
+    {
+      "question": "Can I use the API key in my own app?",
+      "answer": "Yes. Keys created in AI Studio work with the Gemini API from your own code."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com"
+    },
+    {
+      "name": "Gemini API pricing",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing"
+    },
+    {
+      "name": "Gemini API documentation",
+      "url": "https://ai.google.dev/gemini-api/docs"
+    }
+  ]
+}

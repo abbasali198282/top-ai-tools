@@ -1,0 +1,120 @@
+{
+  "slug": "llamaindex",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "LlamaIndex is an open-source framework for building AI agents over private data. It covers ingestion, parsing, indexing and retrieval.",
+    "The core libraries are available in Python and TypeScript under the MIT licence. LlamaCloud adds managed document parsing and extraction for teams that do not want to run that pipeline themselves."
+  ],
+  "highlights": [
+    {
+      "feature": "Many file types",
+      "detail": "The framework parses more than 50 unstructured file types. PDFs, slides and spreadsheets become text you can index. That breadth matters when a corpus grew without a standard."
+    },
+    {
+      "feature": "Schema-based extraction",
+      "detail": "Agents can extract structured fields using a schema and a model. A contract becomes a set of known attributes. The schema keeps output usable in a database."
+    },
+    {
+      "feature": "Chunking and embeddings",
+      "detail": "The pipeline splits documents into chunks and creates embeddings. Node relationships preserve context around each chunk. That improves retrieval quality on long documents."
+    },
+    {
+      "feature": "Indexing and retrieval",
+      "detail": "Several index types support different query patterns. Retrieval can combine vector search with keyword matching. Teams tune the mix for their content."
+    },
+    {
+      "feature": "Managed parsing with LlamaCloud",
+      "detail": "LlamaCloud handles parsing and extraction as a service. It suits teams that want the data pipeline without the operations. The open-source framework still works without it."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What LlamaIndex does",
+      "paragraphs": [
+        "LlamaIndex sits between your documents and a language model. It loads data, prepares it and retrieves the right pieces for a query.",
+        "The framework is code-first. You write a pipeline in Python or TypeScript and control each stage.",
+        "LlamaCloud is the hosted option. It handles the messy parts of parsing real-world documents, including scanned pages and complex tables."
+      ]
+    },
+    {
+      "heading": "Open source and hosted",
+      "paragraphs": [
+        "The framework is free under the MIT licence. You pay for models, storage and compute.",
+        "LlamaCloud is a paid service with usage-based pricing. Check llamaindex.ai/pricing for current credits.",
+        "There is no single price for the framework, because the cost lives in the services you connect."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Teams build internal search over contracts and policies. Extraction turns documents into structured records.",
+        "Analysts query reports without reading them end to end. Retrieval returns the relevant passages with citations.",
+        "Developers prototype RAG quickly, then replace parts with their own code as requirements harden."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "Parsing quality decides retrieval quality. A bad extraction cannot be fixed by a better prompt.",
+        "Chunking choices matter more than model choice on many corpora. Test both before you tune prompts.",
+        "The library changes quickly. Pin versions for anything in production."
+      ]
+    },
+    {
+      "heading": "A sensible first build",
+      "paragraphs": [
+        "Start with twenty documents you know well. Ask questions with known answers and record where retrieval fails.",
+        "Add extraction only after retrieval works. Structured fields are a second problem, not the first.",
+        "Keep an evaluation set from day one. It is the only way to tell whether a change helped."
+      ]
+    },
+    {
+      "heading": "Building a pipeline that survives",
+      "paragraphs": [
+        "Parse first, then evaluate. Most disappointing RAG systems fail at extraction, not at generation, and a quick look at the parsed text usually shows why.",
+        "Version your index alongside your code. A prompt change and an index change shipped together make it impossible to know which one helped.",
+        "Keep the evaluation set small and honest. Twenty questions with known answers tell you more than a benchmark you cannot reproduce.",
+        "Decide early whether LlamaCloud is worth it. Managed parsing removes real work, but the open-source path keeps full control for teams that need it.",
+        "Ask where LlamaCloud processes and stores documents before you send sensitive material. Managed parsing is convenient, and the data terms decide whether it is allowed."
+      ]
+    }
+  ],
+  "limitations": [
+    "The framework is free, but models and hosting are not.",
+    "Parsing complex PDFs remains difficult without a managed service.",
+    "Frequent releases can break pinned integrations.",
+    "We did not benchmark retrieval quality for this review."
+  ],
+  "faq": [
+    {
+      "question": "Is LlamaIndex free?",
+      "answer": "The Python and TypeScript frameworks are open source under the MIT licence. You pay for the models and infrastructure you use."
+    },
+    {
+      "question": "What is LlamaCloud?",
+      "answer": "LlamaCloud is a managed service for document parsing and extraction that works alongside the open-source framework."
+    },
+    {
+      "question": "How many file types can it parse?",
+      "answer": "LlamaIndex lists support for more than 50 unstructured file types."
+    },
+    {
+      "question": "Does it support TypeScript?",
+      "answer": "Yes. The framework is available in both Python and TypeScript."
+    }
+  ],
+  "sources": [
+    {
+      "name": "LlamaIndex",
+      "url": "https://www.llamaindex.ai/"
+    },
+    {
+      "name": "LlamaIndex pricing",
+      "url": "https://www.llamaindex.ai/pricing"
+    },
+    {
+      "name": "LlamaIndex documentation",
+      "url": "https://docs.llamaindex.ai/"
+    }
+  ]
+}

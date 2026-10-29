@@ -1,0 +1,111 @@
+{
+  "slug": "recraft",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Recraft is an AI design platform for images, editable vector graphics and mock-ups. It is built for design work rather than one-off image generation.",
+    "A free plan is available, and paid plans start at $12 per month. Custom styles can be trained from your own reference images, and an API serves developers."
+  ],
+  "highlights": [
+    {
+      "feature": "Editable vector output",
+      "detail": "Recraft generates vectors that stay editable in design tools. That removes the usual tracing step. Brand assets and icons can be refined rather than redrawn."
+    },
+    {
+      "feature": "Custom brand styles",
+      "detail": "You can train a style from reference images. New generations follow that look. Consistency across a campaign becomes a setting instead of a prompt trick."
+    },
+    {
+      "feature": "Mock-up generator",
+      "detail": "Designs can be placed into product mock-ups. That speeds up client presentations. The result is presentable without a separate 3D tool."
+    },
+    {
+      "feature": "Photoreal and illustrative modes",
+      "detail": "The platform covers photorealism and illustration. Teams can pick a mode that fits the brief. One subscription covers both ends of the range."
+    },
+    {
+      "feature": "API access",
+      "detail": "Developers can call Recraft from their own products. Credit-based plans make the cost predictable. The API mirrors the same style and vector features."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Recraft is for",
+      "paragraphs": [
+        "Recraft targets designers who need production-ready assets. The emphasis on vectors and brand styles separates it from general image generators.",
+        "You start with a prompt or a reference. The output can stay raster or become an editable vector, depending on the mode you choose.",
+        "Mock-ups and style training sit on top of generation. They turn a model into a small design system rather than a novelty."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "A free plan lets you test the tool with limited credits. Paid plans start at $12 per month and add credits and features.",
+        "Check recraft.ai/pricing for the current credit allowance. Vector generation and style training may cost more credits than a simple image.",
+        "The API is billed separately from the design app. Confirm both rates if your team uses each surface."
+      ]
+    },
+    {
+      "heading": "How design teams use it",
+      "paragraphs": [
+        "Brand teams train a style once and reuse it across campaigns. The output looks consistent without a designer rewriting prompts each time.",
+        "Icon and illustration work benefits from editable vectors. A generated icon can be adjusted in a vector editor instead of rebuilt.",
+        "Agencies present concepts inside mock-ups. The client sees the design in context before production begins."
+      ]
+    },
+    {
+      "heading": "What to verify",
+      "paragraphs": [
+        "Check the commercial licence for generated assets. Style training also raises questions about the reference images you upload.",
+        "Test vector quality on your own brand shapes. Complex logos still need manual work.",
+        "Confirm how credits are consumed before a large batch. Iteration is where budgets disappear.",
+        "Build a small style library before a campaign. Two or three trained styles cover most needs and keep output consistent across a team of designers.",
+        "Generate at the size you need rather than upscaling later. Vector output especially benefits from starting at the right scale for the final artwork.",
+        "Keep source prompts beside finished assets. When a client asks for a variation, a saved prompt is faster than reverse engineering the original image.",
+        "Review the export settings for each design tool your team uses. A vector that opens correctly in one editor may need cleanup in another.",
+        "Name files before export rather than after. A clear naming rule saves sorting time once a campaign grows past a dozen assets, and clients notice the difference.",
+        "Check the generated vector on a dark background as well as a light one. Strokes and fills that look correct on white can disappear in a dark interface.",
+        "Keep a short brand note beside the project. Colours, fonts and spacing rules are easier to apply when they are written down rather than remembered.",
+        "Compare two style models on the same prompt before you commit. The difference is often clearer in a side-by-side test than in a written description of the style.",
+        "Keep one project per client rather than one per campaign. That makes it easier to find old styles, prompts and assets when a client returns six months later."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits are consumed per generation, including attempts you discard.",
+    "Vector output still needs manual refinement for complex logos.",
+    "Style training depends on the reference images you provide.",
+    "We did not compare output quality against other design tools."
+  ],
+  "faq": [
+    {
+      "question": "Is Recraft free?",
+      "answer": "A free plan is available with limited credits. Paid plans start at $12 per month."
+    },
+    {
+      "question": "Does Recraft generate vectors?",
+      "answer": "Yes. Editable vector graphics generation is a core feature of the platform."
+    },
+    {
+      "question": "Can I use my own brand style?",
+      "answer": "Yes. Recraft can learn a custom style from reference images you provide."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Recraft offers API access for developers on top of its design app."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Recraft",
+      "url": "https://www.recraft.ai"
+    },
+    {
+      "name": "Recraft pricing",
+      "url": "https://www.recraft.ai/pricing"
+    },
+    {
+      "name": "Recraft documentation",
+      "url": "https://www.recraft.ai/docs"
+    }
+  ]
+}

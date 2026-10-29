@@ -1,0 +1,113 @@
+{
+  "slug": "luma-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Luma AI is a generative video and image platform built around its Ray and Uni models. It positions itself as a creative partner for motion and still image work.",
+    "You create through the web app or the API. Individual Plus, Pro and Ultra plans start at $30 per month, with Team and Enterprise plans for businesses."
+  ],
+  "highlights": [
+    {
+      "feature": "Ray video model",
+      "detail": "Ray3.2 is Luma's current video model. It generates clips from text or images with control over camera and motion. The version number matters when you compare results over time."
+    },
+    {
+      "feature": "Uni image model",
+      "detail": "Uni-1.1 handles image generation and is available through the API. Stills can seed video work in the same account. That keeps a project's look consistent."
+    },
+    {
+      "feature": "Text and image to video",
+      "detail": "Both input modes are supported. A written brief is faster, while an image gives tighter control of composition. Teams pick the mode that matches the shot."
+    },
+    {
+      "feature": "Plans for individuals and teams",
+      "detail": "Plus, Pro and Ultra cover individual creators. Team and Enterprise plans add collaboration and business terms. The entry paid plan starts at $30 per month."
+    },
+    {
+      "feature": "API access",
+      "detail": "Developers can call the models from their own tools. That suits product teams adding generative video to an app. Usage is separate from the creative subscription."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Luma offers",
+      "paragraphs": [
+        "Luma is a model company with a creative app on top. The app is where most people start, and the API is where products integrate.",
+        "Ray covers video and Uni covers images. Both are generative models rather than editing tools, so post-production still happens elsewhere.",
+        "The company targets filmmakers, designers and product teams. Each group uses a different surface but the same underlying models."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Individual plans start at $30 per month. Plus, Pro and Ultra differ in credits, resolution and queue priority.",
+        "Team and Enterprise plans add seats, shared billing and business terms. Those are quoted by the vendor.",
+        "Check lumalabs.ai/pricing for the current credit allowance. Generation costs vary with length and resolution."
+      ]
+    },
+    {
+      "heading": "A practical workflow",
+      "paragraphs": [
+        "Start with a still image for shots that need a specific composition. Image-to-video holds the frame better than a long text prompt.",
+        "Generate several short variations before committing to a longer sequence. Comparing options early is cheaper than fixing a finished clip.",
+        "Keep notes on prompts and settings that worked. Generative models are sensitive to small wording changes, and a saved prompt is a reusable asset."
+      ]
+    },
+    {
+      "heading": "Before you rely on it",
+      "paragraphs": [
+        "Read the commercial terms for your plan. Rights for generated footage can differ between individual and business accounts.",
+        "Check output resolution against your delivery channel. A clip that looks fine on a phone may not hold up on a large screen.",
+        "Plan a review step for motion artefacts. Wheels, hands and text are still unreliable in generated video."
+      ]
+    },
+    {
+      "heading": "Working within the limits",
+      "paragraphs": [
+        "Plan for short shots. A generated clip covers a few seconds, so a scene is built from several generations and an edit.",
+        "Keep the camera instruction simple. One movement per clip reads as intentional, while three movements in four seconds look like a glitch.",
+        "Match the aspect ratio to the channel before you generate. Cropping later loses composition and sometimes the subject.",
+        "Expect variation between runs. Two generations from the same prompt will differ, so choose the take that serves the edit rather than the one that looks best alone.",
+        "Review the licence for the plan you buy. Business use, client work and redistribution can carry different terms.",
+        "Save a project note for every approved clip. Recording the prompt, model and settings makes a reshoot far easier months later."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier for sustained use; paid plans start at $30 per month.",
+    "Generated clips are short and need editing for longer pieces.",
+    "Credits are consumed by unsuccessful attempts.",
+    "We did not benchmark Ray or Uni against competing models."
+  ],
+  "faq": [
+    {
+      "question": "How much does Luma AI cost?",
+      "answer": "Individual paid plans start at $30 per month. Team and Enterprise plans are quoted separately."
+    },
+    {
+      "question": "What models does Luma use?",
+      "answer": "Luma lists Ray3.2 for video and Uni-1.1 for images."
+    },
+    {
+      "question": "Can I generate video from an image?",
+      "answer": "Yes. Image-to-video is a supported mode alongside text-to-video."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Luma offers API access to its models for developers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Luma AI",
+      "url": "https://lumalabs.ai"
+    },
+    {
+      "name": "Luma AI pricing",
+      "url": "https://lumalabs.ai/pricing"
+    },
+    {
+      "name": "Luma Ray",
+      "url": "https://lumalabs.ai/ray"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "claude-code",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Claude Code is Anthropic's agentic coding tool. It reads a codebase, edits files, runs commands and connects to the tools a team already uses.",
+    "It runs in the terminal, in IDE extensions, as a desktop app and in the browser. Use requires a paid Claude plan or an Anthropic Console account. Paid plans start at $20 per month."
+  ],
+  "highlights": [
+    {
+      "feature": "Works inside the codebase",
+      "detail": "The agent explores files before it writes. It can run tests and read the output. That loop lets it correct its own mistakes without you copying errors back into a chat."
+    },
+    {
+      "feature": "Several places to run it",
+      "detail": "You can start in the terminal, an IDE, the desktop app or a browser session. Mobile access is listed as well. The same account follows you between surfaces."
+    },
+    {
+      "feature": "Review and pull requests",
+      "detail": "Claude Code supports code review workflows and pull requests. It can comment on a diff and suggest changes. Teams keep human approval before anything merges."
+    },
+    {
+      "feature": "Integrations and an SDK",
+      "detail": "The product connects to CI, GitHub and Slack, and ships an Agent SDK with plugins and skills. Developers can embed the agent in their own automation."
+    },
+    {
+      "feature": "Remote and cloud sessions",
+      "detail": "Remote control and cloud sessions let work continue away from the local machine. That helps with long test runs and tasks started from a phone."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Claude Code is",
+      "paragraphs": [
+        "Claude Code is a coding agent, not an autocomplete plugin. It takes a task in natural language and works through the repository to complete it.",
+        "The agent can read files, propose edits and execute shell commands. Every risky step can require your approval depending on the mode you choose.",
+        "Anthropic positions it for professional codebases. That means large repositories, existing test suites and real deployment workflows."
+      ]
+    },
+    {
+      "heading": "Plans and access",
+      "paragraphs": [
+        "There is no free tier for Claude Code according to the vendor. You need a paid Claude plan or a Console account with API billing.",
+        "Paid plans start at $20 per month. Higher tiers raise usage limits. API billing is metered separately from a chat subscription.",
+        "Check claude.com/pricing before you plan a team rollout. Seat pricing and usage allowances are the two numbers that decide the budget."
+      ]
+    },
+    {
+      "heading": "How teams adopt it",
+      "paragraphs": [
+        "A common start is test coverage. The agent writes tests for an existing module, and a developer reviews the diff. This is low-risk work with a clear pass or fail signal.",
+        "Next comes small bug fixing and documentation updates. Both benefit from the agent's ability to read surrounding code before it writes.",
+        "Mature teams add CI and Slack integrations so reviews and reports arrive where people already work. That reduces the need to watch a terminal."
+      ]
+    },
+    {
+      "heading": "Before you give it access",
+      "paragraphs": [
+        "Decide which commands the agent may run without approval. Shell access is powerful, and a sandbox is safer than trust.",
+        "Review how your plan handles code and prompts. Enterprise buyers should confirm retention and training terms in writing.",
+        "Measure the review time the agent adds. Faster code generation only helps if review does not become the bottleneck."
+      ]
+    },
+    {
+      "heading": "Getting consistent results",
+      "paragraphs": [
+        "Write the task as if you were briefing a contractor who cannot ask follow-up questions. Name the files, the expected behaviour and the command that proves the change works.",
+        "Keep a project instruction file with build and test commands. The agent reads it at the start of a session, which removes a long round of discovery on every task.",
+        "Review diffs in small batches. A single large change is harder to judge than three focused ones, even when the total line count is the same.",
+        "Track which tasks the agent finishes unaided and which need several corrections. That record tells you where to invest in tests and where to keep work manual.",
+        "Connect the agent to a staging environment rather than production. Most useful tasks involve running a command, and staging lets it see real output without risking customer data.",
+        "Rotate any key the agent can read after a trial. A secret in a repository is visible to every tool that opens that repository."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier; a paid Claude plan or Console account is required.",
+    "Usage limits depend on your plan and can interrupt long sessions.",
+    "Agent output needs human review before it reaches production.",
+    "We did not benchmark task completion rates for this review.",
+    "Session limits apply to long tasks, and a large refactor may need to be split across several runs."
+  ],
+  "faq": [
+    {
+      "question": "Is Claude Code free?",
+      "answer": "No. The vendor requires a paid Claude plan or an Anthropic Console account. Paid plans start at $20 per month."
+    },
+    {
+      "question": "Where can I run Claude Code?",
+      "answer": "In the terminal, IDE extensions, a desktop app and the browser. Mobile access is also listed."
+    },
+    {
+      "question": "Does it work with GitHub?",
+      "answer": "Yes. Claude Code integrates with GitHub and supports code review and pull request workflows."
+    },
+    {
+      "question": "Can I build on it?",
+      "answer": "Yes. Anthropic provides an Agent SDK, plugins and skills for embedding the agent in your own tools."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Claude Code",
+      "url": "https://claude.com/product/claude-code"
+    },
+    {
+      "name": "Claude pricing",
+      "url": "https://claude.com/pricing"
+    },
+    {
+      "name": "Claude Code documentation",
+      "url": "https://docs.claude.com/en/docs/claude-code/overview"
+    }
+  ]
+}

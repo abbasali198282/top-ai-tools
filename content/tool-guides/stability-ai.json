@@ -1,0 +1,108 @@
+{
+  "slug": "stability-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Stability AI develops generative models for images, audio, video and 3D. The company sells access through its Platform API, self-hosted licences and apps such as Stable Audio.",
+    "API usage is billed in credits priced at one cent each. New accounts receive 25 free credits to start, which is enough for a short evaluation."
+  ],
+  "highlights": [
+    {
+      "feature": "Image generation and editing",
+      "detail": "Stable Image models generate and edit images through the API. Editing includes changes to existing pictures rather than only new generations. That covers common production needs."
+    },
+    {
+      "feature": "Stable Audio",
+      "detail": "Stable Audio creates music and sound through an app and the API. Teams use it for background tracks and effects. Licensing terms differ from consumer music libraries."
+    },
+    {
+      "feature": "Video and 3D services",
+      "detail": "The platform lists video and 3D model services alongside images. One vendor can cover several media types. Each service is billed through the same credit system."
+    },
+    {
+      "feature": "Self-hosted licences",
+      "detail": "Enterprise customers can license models to run on their own infrastructure. That suits companies that cannot send data to a third party. The licence is separate from API credits."
+    },
+    {
+      "feature": "Simple credit pricing",
+      "detail": "Credits cost one cent each, and the price per generation depends on the model and settings. A 25-credit trial shows the real cost. There is no monthly subscription on the API."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Stability offers",
+      "paragraphs": [
+        "Stability AI is a model company rather than a single app. Its models cover image, audio, video and 3D generation, and developers reach them through the Platform API.",
+        "The consumer-facing apps, such as Stable Audio, show what the models can do. Production teams usually integrate the API into their own pipeline.",
+        "Self-hosted licences are the enterprise option. They keep inference inside your network and avoid per-call billing, at the cost of running the hardware yourself."
+      ]
+    },
+    {
+      "heading": "Pricing and credits",
+      "paragraphs": [
+        "API usage is billed in credits at one cent per credit. Each endpoint consumes a different number of credits depending on model and resolution.",
+        "New accounts get 25 free credits. That is a trial, not a production budget, so plan a paid top-up before launch.",
+        "Check docs.stability.ai/pricing for the current credit cost per endpoint. The rates change as models are added."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Media companies generate concept art and background assets. The API lets them batch requests instead of working one image at a time.",
+        "Audio teams use Stable Audio for short beds and stingers. Human composers still handle anything that needs a specific structure.",
+        "Enterprises with data residency rules choose self-hosting. The licence cost is justified when volume is high and privacy is non-negotiable."
+      ]
+    },
+    {
+      "heading": "Before you build",
+      "paragraphs": [
+        "Read the licence for each model. Some allow commercial use and others restrict it, and the rules differ from the app terms.",
+        "Budget for retries. Generation is not deterministic, so a usable asset may take several attempts and several credits.",
+        "Check content filters and moderation rules. They affect what your product can generate and what it must block.",
+        "Begin with a single endpoint and measure the credits per usable asset. A model that looks cheap per call can be expensive once you count the attempts you discard.",
+        "Store the seed and settings for anything you might reproduce. Generation is not deterministic, and a client revision is much easier when the original parameters are recorded.",
+        "Test moderation rules before launch. A filter that rejects legitimate prompts will frustrate users, and one that misses bad input creates a different kind of problem.",
+        "If you plan to self-host, size the GPU before you sign a licence. The model that fits your quality bar may need hardware your team does not currently run.",
+        "Keep a written note of the licence for every model you ship. The terms differ across the family, and a single mistaken assumption can hold up a release.",
+        "Rotate API keys between projects so a leaked key has a small blast radius. Shared keys make usage harder to attribute and harder to revoke safely."
+      ]
+    }
+  ],
+  "limitations": [
+    "The Platform API is prepaid credit-based, with no free production tier.",
+    "Model licences vary and must be checked for commercial use.",
+    "Self-hosting requires your own GPU infrastructure.",
+    "We did not benchmark image or audio quality for this review."
+  ],
+  "faq": [
+    {
+      "question": "Is Stability AI free?",
+      "answer": "New accounts receive 25 free credits. After that, API usage is billed at one cent per credit."
+    },
+    {
+      "question": "What models are available?",
+      "answer": "Stability lists image, audio, video and 3D model services, including Stable Image and Stable Audio."
+    },
+    {
+      "question": "Can I run the models myself?",
+      "answer": "Yes. Stability offers self-hosted licences for organisations that need inference inside their own environment."
+    },
+    {
+      "question": "How is pricing calculated?",
+      "answer": "Usage is metered in credits. Each endpoint consumes credits based on the model and settings you choose."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stability AI",
+      "url": "https://stability.ai"
+    },
+    {
+      "name": "Stability AI pricing",
+      "url": "https://docs.stability.ai/pricing"
+    },
+    {
+      "name": "Stability Platform API reference",
+      "url": "https://platform.stability.ai/docs/api-reference"
+    }
+  ]
+}

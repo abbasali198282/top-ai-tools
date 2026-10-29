@@ -1,0 +1,107 @@
+{
+  "slug": "amazon-q-developer",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Amazon Q Developer is AWS's generative AI assistant for software work. It runs in IDEs and the command line and handles agentic coding, code transformation and AWS questions.",
+    "A free tier exists, and the Pro tier starts at $19 per user per month. It supports VS Code, JetBrains, Visual Studio and Eclipse, so teams can keep their current editor."
+  ],
+  "highlights": [
+    {
+      "feature": "Agentic coding in your IDE",
+      "detail": "Amazon Q can plan and carry out changes across several files. It implements features, writes tests and refactors existing code. Developers review each change inside the editor they already use."
+    },
+    {
+      "feature": "Java and .NET transformation",
+      "detail": "A dedicated transformation workflow upgrades older Java and .NET applications. That is a large, repetitive job where automation saves weeks. The output still needs testing against real workloads."
+    },
+    {
+      "feature": "Works with AWS services",
+      "detail": "The assistant answers questions about AWS services and configuration. Answers draw on AWS documentation and your account context. Teams building on AWS get help without leaving the console."
+    },
+    {
+      "feature": "A real free tier",
+      "detail": "The free tier includes 50 agentic requests per month according to AWS. That is enough to evaluate the assistant on real tasks. Paid plans raise the limits."
+    },
+    {
+      "feature": "Pro adds cover and limits",
+      "detail": "The Pro tier increases usage limits and adds IP indemnity. Larger organisations often require that cover before they allow generated code into production. The per-user price is listed on the AWS pricing page."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the assistant covers",
+      "paragraphs": [
+        "Amazon Q Developer sits across the software lifecycle. It suggests code in the editor, answers questions in chat and runs agentic tasks that touch multiple files.",
+        "The command line interface handles tasks outside the editor, such as scanning a repository or working with AWS resources. The same account and permissions apply across both surfaces.",
+        "Code transformation is the most specialised feature. It targets upgrades of Java and .NET codebases, which are common in enterprises that cannot rewrite from scratch."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "The free tier includes 50 agentic requests each month. Individual developers can test the main workflows without a purchase.",
+        "The Pro tier costs $19 per user per month and raises the limits. It also adds IP indemnity, which matters for legal review in larger companies.",
+        "Check the AWS pricing page for the current allowances. Feature availability also differs between IDE plugins and the command line."
+      ]
+    },
+    {
+      "heading": "Where it earns its place",
+      "paragraphs": [
+        "AWS-heavy teams benefit most because the assistant understands the surrounding services. A question about a failing deployment can reference the actual configuration.",
+        "Migration projects use code transformation to clear a backlog of version upgrades. The repetitive nature of the work suits automation better than manual edits.",
+        "Enterprises like the per-user pricing and the ability to keep work inside an existing AWS agreement. Procurement is often the hidden cost of adding another AI vendor."
+      ]
+    },
+    {
+      "heading": "Before a team rollout",
+      "paragraphs": [
+        "Test the IDE plugin on your real stack. Framework support varies, and a demo project rarely shows the gaps.",
+        "Review the data handling terms for your account. Confirm what code is sent, how long it is retained and whether it is used for training.",
+        "Agree a review rule for generated code. Faster suggestions only help if the team still tests what ships.",
+        "Start with inline suggestions before you enable agentic tasks. Inline completion is easy to judge, and it shows how well the assistant understands your framework and naming conventions.",
+        "Keep a small evaluation repository with known problems. Run each plugin update against it so you can compare results instead of relying on memory of last month's demo.",
+        "Ask the assistant to explain its change before you accept it. A short explanation often reveals a wrong assumption faster than reading the diff line by line.",
+        "Check how the plugin behaves when the network drops. Editor extensions that fail badly can interrupt work, and a clear fallback plan keeps the team productive.",
+        "Keep the plugin and the CLI on the same release channel where possible. Mixed versions sometimes behave differently, and that makes support harder to pin down."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free-tier agentic requests are capped at 50 per month.",
+    "IP indemnity is limited to the Pro tier.",
+    "Framework and language support varies between IDEs.",
+    "We did not benchmark suggestion quality or time savings."
+  ],
+  "faq": [
+    {
+      "question": "Is Amazon Q Developer free?",
+      "answer": "There is a free tier with 50 agentic requests per month. The Pro tier costs $19 per user per month and adds higher limits and IP indemnity."
+    },
+    {
+      "question": "Which IDEs are supported?",
+      "answer": "Amazon Q Developer supports VS Code, JetBrains, Visual Studio and Eclipse, plus a command-line interface."
+    },
+    {
+      "question": "Can it upgrade Java applications?",
+      "answer": "Yes. Code transformation for Java and .NET is a listed feature of the product."
+    },
+    {
+      "question": "Does it work outside AWS?",
+      "answer": "It is an AWS product, but it works on general software development tasks in supported IDEs and the CLI."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Amazon Q Developer",
+      "url": "https://aws.amazon.com/q/developer/"
+    },
+    {
+      "name": "Amazon Q Developer pricing",
+      "url": "https://aws.amazon.com/q/developer/pricing/"
+    },
+    {
+      "name": "Amazon Q documentation",
+      "url": "https://docs.aws.amazon.com/amazonq/"
+    }
+  ]
+}

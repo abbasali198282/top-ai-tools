@@ -1,0 +1,113 @@
+{
+  "slug": "kling-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Kling AI is a generative video and image platform from Kuaishou. It creates video from text or from a still image, and also generates images from prompts.",
+    "The current family includes Kling 3.0 and 3.0 Omni models. A free Basic membership is listed, paid tiers add credits, and developers can use an API billed per unit."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to video",
+      "detail": "You describe a scene and Kling renders a clip. Camera movement, subject action and lighting come from the prompt. Short clips are the practical unit of work."
+    },
+    {
+      "feature": "Image to video",
+      "detail": "A still image can become a moving shot. That helps animators and marketers extend a key visual. The model keeps the original composition as a starting frame."
+    },
+    {
+      "feature": "Extension and lip sync",
+      "detail": "Clips can be extended beyond the first render. Lip sync aligns speech with a face on screen. Both features reduce the need for a separate editing pass."
+    },
+    {
+      "feature": "Image generation",
+      "detail": "Kling also generates and edits images. Storyboards and key frames can come from the same platform. That keeps a visual style consistent across stills and motion."
+    },
+    {
+      "feature": "A developer API",
+      "detail": "The API is priced per unit rather than by subscription. Teams can generate clips inside their own products. Rate limits and model access depend on the account tier."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Kling produces",
+      "paragraphs": [
+        "Kling is built around short generative video. Output is measured in seconds, and longer pieces are assembled from several clips.",
+        "The image tools support the video workflow. You can create a key frame first and animate it, which gives more control than text alone.",
+        "Kling 3.0 and 3.0 Omni are the current model names. Omni suggests broader input handling, and the vendor documents the supported modes."
+      ]
+    },
+    {
+      "heading": "Plans and credits",
+      "paragraphs": [
+        "A free Basic membership is listed with limited credits. Paid tiers add credits and features such as higher resolution or faster queues.",
+        "Kling does not publish a single starting price that applies to every region. Check kling.ai/pricing for the current tiers and credit costs.",
+        "API usage is billed per unit. That model suits products with spiky demand better than a fixed monthly plan."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Marketing teams use short clips for social channels. A ten-second product shot is cheaper to generate than to film.",
+        "Filmmakers use image-to-video for previsualisation. A storyboard frame becomes a moving shot that communicates pacing to a client.",
+        "Developers add generative video to apps for greetings, ads or personalised content. Per-unit pricing keeps the cost tied to usage."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "Check the commercial licence for your plan and region. Terms for generated video differ between consumer and API use.",
+        "Review every clip for artefacts. Hands, text and fast motion remain common failure points in generative video.",
+        "Plan for retries. A usable clip often takes several generations, and each one consumes credits."
+      ]
+    },
+    {
+      "heading": "Getting usable clips",
+      "paragraphs": [
+        "Write the shot, not the story. One prompt should describe one camera move and one action, because a clip is too short to carry a plot.",
+        "Use a reference image when composition matters. Text-to-video is faster, but an image gives the model a fixed starting frame and fewer surprises.",
+        "Generate at the lowest resolution that tells you whether the idea works. Rendering a final-quality clip before the concept is settled wastes credits.",
+        "Check the first and last frames. Most artefacts appear at the edges of a clip, where the model has the least context to work with.",
+        "Keep a folder of prompts and seeds that produced good results. A reusable recipe is worth more than a lucky one-off generation.",
+        "Compare the same prompt at two durations before a campaign. The shorter render often looks cleaner, and a tight cut suits social feeds better anyway."
+      ]
+    }
+  ],
+  "limitations": [
+    "Clips are short, so longer sequences need editing and stitching.",
+    "Credit costs and plan features vary by region.",
+    "Fast motion and text can produce visible artefacts.",
+    "We did not benchmark video quality against other models."
+  ],
+  "faq": [
+    {
+      "question": "What is Kling AI?",
+      "answer": "Kling AI is a generative video and image platform offering text-to-video, image-to-video and image generation with its Kling 3.0 models."
+    },
+    {
+      "question": "Is Kling free?",
+      "answer": "A free Basic membership is listed with limited credits. Paid tiers and an API are also available."
+    },
+    {
+      "question": "Does Kling have an API?",
+      "answer": "Yes. Kling offers a developer API with per-unit pricing."
+    },
+    {
+      "question": "Can I extend a clip?",
+      "answer": "Yes. Video extension and lip sync are listed features of the platform."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kling AI",
+      "url": "https://kling.ai"
+    },
+    {
+      "name": "Kling AI pricing",
+      "url": "https://kling.ai/pricing"
+    },
+    {
+      "name": "Kling API documentation",
+      "url": "https://app.klingai.com/global/dev/document-api"
+    }
+  ]
+}

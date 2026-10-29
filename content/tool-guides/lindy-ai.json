@@ -1,0 +1,122 @@
+{
+  "slug": "lindy-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Lindy is an AI assistant that connects to business tools and handles recurring work. It learns workflows through editable memory.",
+    "The vendor lists 1,500+ integrations, including Gmail, Slack, Notion and HubSpot. Plans start at $29.99 per month, and the assistant asks for approval before it sends or writes anything."
+  ],
+  "highlights": [
+    {
+      "feature": "Work across connected tools",
+      "detail": "Lindy reads and acts across email, chat, documents and CRM. A single request can span several systems. The integration list is what makes that useful."
+    },
+    {
+      "feature": "Editable memory",
+      "detail": "The assistant remembers preferences and past work. You can edit or delete what it keeps. That control matters when memory shapes future decisions."
+    },
+    {
+      "feature": "Skills and routines",
+      "detail": "The platform ships more than 40 skills and supports scheduled routines. Recurring jobs run without a new prompt each time. Routines suit weekly reports and follow-ups."
+    },
+    {
+      "feature": "Approval before actions",
+      "detail": "Anything that sends or writes requires approval according to the vendor. That guardrail reduces the risk of an assistant emailing the wrong person. You can review the draft first."
+    },
+    {
+      "feature": "Event triggers",
+      "detail": "Tasks can start from an event such as a new email or form submission. That turns the assistant into a lightweight automation layer. It is simpler than building a full workflow system."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Lindy does",
+      "paragraphs": [
+        "Lindy is positioned as an assistant rather than a workflow builder. You describe the job and connect the accounts it needs.",
+        "The assistant executes steps across those accounts. For example, it can read an email, check a CRM record and draft a reply.",
+        "Memory and routines separate it from a one-off chatbot. The assistant improves as it learns your preferences and repeats the same jobs on a schedule."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Plans start at $29.99 per month. A free tier offers limited tasks for evaluation.",
+        "Check lindy.ai/pricing for current task limits. Usage is usually metered by tasks or credits rather than seats alone.",
+        "Larger teams should confirm seat and permission options before a rollout. Access control is the part that matters at scale."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Founders use it to handle inbox triage and meeting follow-ups. Those tasks are repetitive and easy to describe.",
+        "Sales teams automate lead follow-up and CRM updates. The assistant drafts, and a person approves before sending.",
+        "Operations teams run recurring reports and reminders. Routines replace a set of calendar entries and manual checks."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "Grant the narrowest account access that still does the job. A broad token is convenient and risky.",
+        "Review the drafts for the first two weeks. Tone and detail need calibration before you let messages go out.",
+        "Check how memory is stored and whether it can be exported. Memory is useful until you need to audit it."
+      ]
+    },
+    {
+      "heading": "Questions to ask the vendor",
+      "paragraphs": [
+        "What counts as a task, and how is usage metered?",
+        "Can approvals be required for every outbound message?",
+        "Where is memory stored, and can it be deleted?",
+        "Which integrations are officially supported?",
+        "How are failed runs retried?",
+        "What happens when a connected app changes its API?"
+      ]
+    },
+    {
+      "heading": "Keeping an assistant trustworthy",
+      "paragraphs": [
+        "Connect one account at a time and watch what the assistant does. Broad access at the start makes it hard to tell which permission caused a problem.",
+        "Require approval for anything external for the first month. Drafts are easy to review, and the habit builds confidence before you loosen the rule.",
+        "Prune memory regularly. Stale preferences produce confident but wrong behaviour, and a quarterly review keeps the assistant aligned with how the team works now.",
+        "Log what the assistant sends. A simple record of messages and actions makes an incident investigation possible without guesswork."
+      ]
+    }
+  ],
+  "limitations": [
+    "Task limits depend on the plan and can run out during busy periods.",
+    "The assistant needs broad account access to be useful, which raises risk.",
+    "Memory must be reviewed to avoid stale preferences.",
+    "We did not test task success rates for this review."
+  ],
+  "faq": [
+    {
+      "question": "How much does Lindy cost?",
+      "answer": "Plans start at $29.99 per month. A free tier is available with limited tasks."
+    },
+    {
+      "question": "What can Lindy connect to?",
+      "answer": "The vendor lists 1,500+ integrations, including Gmail, Slack, Notion and HubSpot."
+    },
+    {
+      "question": "Does Lindy send emails without asking?",
+      "answer": "The vendor states that it requests approval before actions that write or send."
+    },
+    {
+      "question": "Can Lindy run tasks on a schedule?",
+      "answer": "Yes. Routines support repeated scheduled work, and event triggers can start tasks automatically."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lindy",
+      "url": "https://www.lindy.ai/"
+    },
+    {
+      "name": "Lindy pricing",
+      "url": "https://www.lindy.ai/pricing"
+    },
+    {
+      "name": "Lindy documentation",
+      "url": "https://docs.lindy.ai/"
+    }
+  ]
+}

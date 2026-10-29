@@ -1,0 +1,122 @@
+{
+  "slug": "glean",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Glean is an enterprise AI platform built on search across company knowledge. It connects to workplace apps and returns results each person is allowed to see.",
+    "An AI assistant, agents and automation sit on top of that index. Glean sells to organisations and quotes pricing directly rather than publishing a list price."
+  ],
+  "highlights": [
+    {
+      "feature": "Permission-aware search",
+      "detail": "Glean respects the access rules of every connected system. A result only appears if the person could open the source. That is the feature that makes enterprise search safe to deploy."
+    },
+    {
+      "feature": "Assistant over company knowledge",
+      "detail": "The assistant answers questions using internal documents, messages and tickets. Answers point back to the source. Staff spend less time asking colleagues where something lives."
+    },
+    {
+      "feature": "Agents for repeated work",
+      "detail": "Agents automate common workplace tasks across systems. A request can trigger a search, a summary and an update. The work happens without switching between apps."
+    },
+    {
+      "feature": "Connectors to core tools",
+      "detail": "Glean connects to tools such as Slack and Salesforce, plus document stores. The connector list is the practical limit on coverage. Missing systems mean missing answers."
+    },
+    {
+      "feature": "Developer APIs",
+      "detail": "APIs cover search, chat and indexing. Teams can embed Glean in their own applications. That turns the index into infrastructure rather than a single interface."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Glean solves",
+      "paragraphs": [
+        "Large companies lose knowledge in silos. The answer exists in a chat thread, a wiki page or a CRM record, and nobody can find it.",
+        "Glean indexes those sources and applies permissions at query time. The result is one search box that behaves like the company already works.",
+        "The assistant adds a conversational layer. Instead of reading five documents, a person asks a question and checks the cited sources."
+      ]
+    },
+    {
+      "heading": "Pricing and procurement",
+      "paragraphs": [
+        "Glean does not publish a public price list. Pricing is quoted based on seats, connectors and deployment needs.",
+        "That means a trial usually starts with a sales conversation. Ask for the connector list and the seat minimum before you plan a budget.",
+        "We do not invent a figure. Treat any price you see outside the vendor as unverified."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Support teams find answers across help centres and internal notes. Faster answers reduce escalation volume.",
+        "Sales teams search CRM records and call notes before a meeting. The context is already in the systems they use.",
+        "Engineering teams search documentation and incident history. A past outage report is easier to find than to reconstruct."
+      ]
+    },
+    {
+      "heading": "Before a rollout",
+      "paragraphs": [
+        "Audit the connectors you need. A gap in a core system undermines trust in every result.",
+        "Check how permissions are inherited and how often the index refreshes. Stale permissions are a security problem.",
+        "Plan a pilot with one department and measure search success. Broad deployment without a baseline is hard to defend."
+      ]
+    },
+    {
+      "heading": "Questions to ask the vendor",
+      "paragraphs": [
+        "Which connectors are included, and which cost extra?",
+        "How quickly does the index reflect a permission change?",
+        "What happens when a source system is unavailable?",
+        "Can the assistant answer without exposing restricted content?",
+        "How is pricing structured as seats grow?",
+        "What support and uptime commitments apply to our tier?"
+      ]
+    },
+    {
+      "heading": "Making enterprise search work",
+      "paragraphs": [
+        "Prioritise connectors by where answers actually live. A perfect index of an unused wiki helps nobody, while a CRM connector can transform a sales team.",
+        "Test permission inheritance with two real accounts. Ask a restricted user to search for a document they should not see, and confirm that nothing leaks.",
+        "Publish a short guide on how to ask good questions. Adoption depends more on habit than on model quality in the first month.",
+        "Measure time to answer, not search volume. More searches can mean worse results, and the goal is fewer repeated questions."
+      ]
+    }
+  ],
+  "limitations": [
+    "Glean does not publish public pricing; quotes are handled by sales.",
+    "Coverage depends entirely on the connectors you deploy.",
+    "Enterprise deployment requires IT involvement and a pilot.",
+    "We did not test answer accuracy or permission handling."
+  ],
+  "faq": [
+    {
+      "question": "What is Glean?",
+      "answer": "Glean is an enterprise AI platform that provides permission-aware search, an assistant and agents across connected workplace apps."
+    },
+    {
+      "question": "How much does Glean cost?",
+      "answer": "Glean quotes pricing directly. It does not publish a public list price, so we do not state one here."
+    },
+    {
+      "question": "Which apps does Glean connect to?",
+      "answer": "Glean lists connectors for tools such as Slack and Salesforce, alongside document and knowledge systems."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Glean offers developer APIs for search, chat and indexing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Glean",
+      "url": "https://www.glean.com/"
+    },
+    {
+      "name": "Glean developer docs",
+      "url": "https://developers.glean.com/"
+    },
+    {
+      "name": "Glean on enterprise search",
+      "url": "https://www.glean.com/product"
+    }
+  ]
+}

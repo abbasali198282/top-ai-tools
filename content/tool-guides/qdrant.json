@@ -1,0 +1,119 @@
+{
+  "slug": "qdrant",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Qdrant is an open-source vector search engine written in Rust. It combines dense and sparse vectors with keyword search.",
+    "Filters are applied during index traversal, and quantization reduces memory use. Cloud plans start at $25 per month, and it can also run in hybrid, private or edge deployments."
+  ],
+  "highlights": [
+    {
+      "feature": "Written in Rust",
+      "detail": "The engine is built in Rust for performance and memory safety. That matters at high query volumes. Teams choose it when latency is a hard requirement."
+    },
+    {
+      "feature": "Hybrid search",
+      "detail": "Dense and sparse vectors are supported natively. Keyword search can be combined with semantic matching. One engine covers both retrieval styles."
+    },
+    {
+      "feature": "Filtering during traversal",
+      "detail": "Filters apply while the index is searched, not afterwards. That keeps results accurate when a query is restricted to a subset. Post-filtering can return too few matches."
+    },
+    {
+      "feature": "Quantization",
+      "detail": "Scalar, binary and asymmetric quantization shrink vectors in memory. Larger collections fit on smaller machines. The trade-off is a small loss in recall."
+    },
+    {
+      "feature": "Flexible deployment",
+      "detail": "Qdrant runs in the cloud, on hybrid infrastructure, privately or at the edge. Regulated teams can keep data on their own hardware. The same API works across modes."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Qdrant provides",
+      "paragraphs": [
+        "Qdrant stores vectors with payload metadata. Queries return the closest points that match a filter.",
+        "The API is available over REST and gRPC, with official client libraries. Most teams start with the Python client.",
+        "The project is open source, and a managed cloud is available for teams that do not want to operate it."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Cloud plans start at $25 per month. A free tier supports small projects and testing.",
+        "Check qdrant.tech/pricing/ for current limits on storage, RAM and requests. Memory is usually the constraint that drives the plan.",
+        "Private and hybrid deployments are quoted based on infrastructure and support."
+      ]
+    },
+    {
+      "heading": "Design choices that matter",
+      "paragraphs": [
+        "Choose the distance metric before you ingest data. Changing it later requires re-indexing.",
+        "Index the payload fields you filter on. Unindexed filters slow queries as collections grow.",
+        "Test quantization on a sample. The memory saving is real, and so is the recall change."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Search products use Qdrant for semantic and hybrid retrieval. Filtering keeps results within a catalogue or region.",
+        "RAG pipelines use it to fetch passages for a model. Payload filters can restrict retrieval to permitted documents.",
+        "Edge deployments run Qdrant close to users where network latency matters."
+      ]
+    },
+    {
+      "heading": "Before you commit",
+      "paragraphs": [
+        "Size for RAM, not disk. Vector search is memory-bound in most deployments.",
+        "Check the client library for your language. Official clients reduce integration work.",
+        "Plan a re-index path for model changes. Embedding updates are routine, not exceptional."
+      ]
+    },
+    {
+      "heading": "Operating a collection",
+      "paragraphs": [
+        "Create one collection per embedding model rather than mixing dimensions in one place. A model change then becomes a new collection and a controlled cutover instead of a painful migration.",
+        "Index the payload fields you filter on before traffic grows. Filters that work on a thousand points can become slow on a million, and the fix is easier before launch.",
+        "Keep a copy of your source documents outside the database. Vectors can be regenerated, and having the original text makes a re-embedding job far less frightening.",
+        "Monitor memory rather than only disk. A collection that fits on disk can still fail to load when the machine runs out of RAM, and the failure often appears during a restart."
+      ]
+    }
+  ],
+  "limitations": [
+    "Memory is the main cost driver for large collections.",
+    "Quantization trades recall for memory savings.",
+    "Self-hosting requires operational expertise.",
+    "We did not benchmark latency or recall for this review."
+  ],
+  "faq": [
+    {
+      "question": "Is Qdrant open source?",
+      "answer": "Yes. Qdrant is open source, with a managed cloud and private deployment options."
+    },
+    {
+      "question": "How much does Qdrant Cloud cost?",
+      "answer": "Cloud plans start at $25 per month, with a free tier for small projects."
+    },
+    {
+      "question": "Does Qdrant support hybrid search?",
+      "answer": "Yes. It combines dense and sparse vectors with keyword search natively."
+    },
+    {
+      "question": "What is quantization used for?",
+      "answer": "Quantization reduces vector memory use so larger collections fit on smaller machines."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Qdrant",
+      "url": "https://qdrant.tech/"
+    },
+    {
+      "name": "Qdrant pricing",
+      "url": "https://qdrant.tech/pricing/"
+    },
+    {
+      "name": "Qdrant documentation",
+      "url": "https://qdrant.tech/documentation/"
+    }
+  ]
+}

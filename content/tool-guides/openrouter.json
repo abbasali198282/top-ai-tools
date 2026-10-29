@@ -1,0 +1,118 @@
+{
+  "slug": "openrouter",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "OpenRouter puts one API in front of hundreds of chat models from many providers. You keep one key and one billing account instead of signing up with each vendor.",
+    "The service adds routing, fallbacks and cost tracking. Usage is pay-as-you-go per token at provider list price, with a platform fee on credit purchases. More than 25 models are usable free under rate limits."
+  ],
+  "highlights": [
+    {
+      "feature": "One endpoint, many models",
+      "detail": "A single API shape works across model providers. You change the model name, not the integration. That makes comparison testing cheap in engineering time."
+    },
+    {
+      "feature": "Routing and fallbacks",
+      "detail": "Requests can fall back to another model when one provider fails. Teams keep a working answer path during outages. Routing rules are configured per request or per app."
+    },
+    {
+      "feature": "Cost tracking",
+      "detail": "The dashboard records spend across providers. You can attribute cost to a project or key. That visibility is hard to get when each vendor bills separately."
+    },
+    {
+      "feature": "Free model tier",
+      "detail": "More than 25 models can be used free within rate limits. That suits prototypes and low-volume tests. Production traffic should expect to pay."
+    },
+    {
+      "feature": "Flexible credit purchase",
+      "detail": "Credits can be bought by card, crypto or AliPay. A platform fee applies to credit purchases. The fee is separate from per-token usage."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What OpenRouter solves",
+      "paragraphs": [
+        "Model choice changes quickly. A team may want one vendor for reasoning and another for speed. OpenRouter hides that complexity behind one contract.",
+        "The API is compatible with common chat formats. Existing code often needs only a base URL and key change. That lowers the cost of trying a new model.",
+        "Fallbacks are the practical feature. If a provider rate-limits you, the request can move to a backup model instead of failing."
+      ]
+    },
+    {
+      "heading": "Pricing model",
+      "paragraphs": [
+        "Token prices follow the provider list price. OpenRouter adds a fee when you buy credits, not a markup hidden inside each token.",
+        "We do not quote a single starting price because the range is wide. Some models cost cents per million tokens, while frontier models cost far more.",
+        "Check openrouter.ai/pricing for the current fee and the model catalogue. Free models have rate limits and may be logged for training by their providers."
+      ]
+    },
+    {
+      "heading": "How teams use it",
+      "paragraphs": [
+        "Product teams route easy requests to cheap models and hard ones to larger models. The same code path serves both.",
+        "Researchers compare answers across vendors on one prompt. The results land in one place, which makes evaluation simpler.",
+        "Startups use it to avoid five vendor contracts during a pilot. They can consolidate later once usage settles."
+      ]
+    },
+    {
+      "heading": "Before you depend on it",
+      "paragraphs": [
+        "Read the data policy for each model. Free models can have different terms from paid ones.",
+        "Set spending limits per key. A runaway loop is expensive when every call is metered.",
+        "Test fallback behaviour. A backup model may answer in a different style or with different limits."
+      ]
+    },
+    {
+      "heading": "A practical setup",
+      "paragraphs": [
+        "Create separate keys for development and production. Set a credit limit on each one and give them clear names, so a spike in the dashboard points at the right project. Shared keys make cost incidents hard to trace.",
+        "Pick a primary model and one fallback that you have actually tested. A fallback that answers in a very different style can break downstream parsing. Run the same evaluation set against both models before you rely on the pair.",
+        "Log the model that served each request. OpenRouter can route to a backup without your code noticing, and your quality data is meaningless if you cannot tell which model produced an answer. Store that field with every response."
+      ]
+    },
+    {
+      "heading": "Where the gateway stops",
+      "paragraphs": [
+        "OpenRouter standardises the request format, but it does not standardise model behaviour. Two models behind the same endpoint can differ in tone, refusal patterns and output structure, so your prompts still need per-model testing.",
+        "Support and data terms follow the provider behind each model. If your contract or regulator requires a specific vendor, confirm that the routed model matches it before you send production traffic through a shared gateway."
+      ]
+    }
+  ],
+  "limitations": [
+    "OpenRouter is a gateway, so the underlying model terms still apply.",
+    "Free models carry rate limits and variable availability.",
+    "A platform fee applies to credit purchases, separate from token costs.",
+    "We did not benchmark routing latency or model quality for this review.",
+    "Model availability and free-tier limits can change without notice, so pin versions where the API allows it."
+  ],
+  "faq": [
+    {
+      "question": "Is OpenRouter free?",
+      "answer": "There is no subscription. More than 25 models are free under rate limits, and other usage is pay-as-you-go per token."
+    },
+    {
+      "question": "How does OpenRouter make money?",
+      "answer": "It charges a platform fee on credit purchases. Token usage follows provider list prices."
+    },
+    {
+      "question": "Can I switch models without changing code?",
+      "answer": "Yes. The API accepts a model name per request, so most integrations only change that value."
+    },
+    {
+      "question": "Does OpenRouter support fallbacks?",
+      "answer": "Yes. You can configure fallback models so a failed request moves to another provider."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenRouter",
+      "url": "https://openrouter.ai"
+    },
+    {
+      "name": "OpenRouter pricing",
+      "url": "https://openrouter.ai/pricing"
+    },
+    {
+      "name": "OpenRouter documentation",
+      "url": "https://openrouter.ai/docs"
+    }
+  ]
+}

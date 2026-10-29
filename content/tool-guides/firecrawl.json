@@ -1,0 +1,119 @@
+{
+  "slug": "firecrawl",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Firecrawl is a web data API for AI agents. It scrapes, crawls, maps and searches websites and returns clean markdown or structured JSON.",
+    "The service handles JavaScript rendering and proxy management. Plans start at $19 per month, and one credit balance is shared across all endpoints."
+  ],
+  "highlights": [
+    {
+      "feature": "Scrape as markdown",
+      "detail": "A single page becomes clean markdown, HTML or JSON. Boilerplate and navigation are removed. That saves the parsing work most agents otherwise repeat."
+    },
+    {
+      "feature": "Crawl whole sites",
+      "detail": "A crawl follows links with configurable depth and limits. You can capture a documentation site in one job. Limits keep a crawl from running away."
+    },
+    {
+      "feature": "Search and scrape together",
+      "detail": "A search endpoint finds pages and scrapes them in one call. Agents get results with content attached. That removes a second request per result."
+    },
+    {
+      "feature": "Map before you crawl",
+      "detail": "The map endpoint lists URLs on a site. You can plan a crawl without fetching every page. It is a cheap way to understand a domain first."
+    },
+    {
+      "feature": "Structured extraction",
+      "detail": "Schemas and prompts turn pages into structured fields. A pricing page becomes a table of plans. The output is easier to store and compare."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Firecrawl is for",
+      "paragraphs": [
+        "Agents need web content in a usable form. Raw HTML is noisy and heavy.",
+        "Firecrawl fetches pages, renders JavaScript and returns text an LLM can read. It also handles proxies and retries.",
+        "The API is a building block rather than an end-user product. You call it from your own pipeline."
+      ]
+    },
+    {
+      "heading": "Credits and pricing",
+      "paragraphs": [
+        "Plans start at $19 per month. A free tier offers a small credit allowance for testing.",
+        "Check firecrawl.dev/pricing for current credit costs. A crawl consumes more credits than a single scrape.",
+        "One balance covers all endpoints, which makes budgeting simpler than separate meters per feature."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "RAG pipelines ingest documentation and support articles. Clean markdown reduces token waste.",
+        "Sales tools monitor competitor pricing pages. Structured extraction turns a page into comparable rows.",
+        "Agents research a company before a meeting. A crawl gathers the public site in one job."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Respect robots.txt and site terms. A fast crawler can still cause problems for a small site.",
+        "Test JavaScript-heavy pages. Rendering helps, but some sites still block automated access.",
+        "Set crawl limits before you start. A large site can consume a month of credits in an hour."
+      ]
+    },
+    {
+      "heading": "A practical workflow",
+      "paragraphs": [
+        "Map the site first, then crawl only the sections you need. Depth limits are cheaper than post-processing.",
+        "Cache results on your side. Re-scraping unchanged pages wastes credits.",
+        "Version the extracted data. Pages change, and you will want to know when a number moved."
+      ]
+    },
+    {
+      "heading": "Keeping crawls under control",
+      "paragraphs": [
+        "Start with the map endpoint and a small crawl limit. Understanding the site structure first prevents a job from wandering into archives, tag pages and duplicate URLs.",
+        "Check robots.txt and the site terms before a large crawl. A small site can be genuinely harmed by an aggressive job, and the reputational cost lands on your brand.",
+        "Cache the markdown you receive. Content changes slowly on most sites, and re-fetching the same pages every day is the quickest way to exhaust a credit balance.",
+        "Version the extracted fields. When a pricing page changes its layout, you want to know which records came from the old structure before you act on the new one."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits are consumed per page, and crawls add up quickly.",
+    "Some sites block automated access regardless of rendering.",
+    "Pricing changes with plan and endpoint.",
+    "We did not test extraction accuracy across site types."
+  ],
+  "faq": [
+    {
+      "question": "What is Firecrawl?",
+      "answer": "Firecrawl is a web data API that scrapes, crawls, maps and searches websites for AI applications."
+    },
+    {
+      "question": "How much does Firecrawl cost?",
+      "answer": "Plans start at $19 per month. A free tier is available with limited credits."
+    },
+    {
+      "question": "Does it handle JavaScript?",
+      "answer": "Yes. Firecrawl renders JavaScript and manages proxies as part of the service."
+    },
+    {
+      "question": "Can it return structured data?",
+      "answer": "Yes. Schema-based extraction turns pages into structured JSON."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Firecrawl",
+      "url": "https://www.firecrawl.dev"
+    },
+    {
+      "name": "Firecrawl pricing",
+      "url": "https://www.firecrawl.dev/pricing"
+    },
+    {
+      "name": "Firecrawl documentation",
+      "url": "https://docs.firecrawl.dev/"
+    }
+  ]
+}

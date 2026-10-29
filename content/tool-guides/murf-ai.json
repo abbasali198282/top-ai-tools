@@ -1,0 +1,113 @@
+{
+  "slug": "murf-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Murf AI is a voice platform for text-to-speech, voice replication and conversational voice agents. It includes a studio for producing spoken audio.",
+    "The platform lists more than 200 voices plus translation and localisation tools. Developer APIs cover speech synthesis, and subscription prices appear on a client-rendered pricing page."
+  ],
+  "highlights": [
+    {
+      "feature": "A large voice library",
+      "detail": "More than 200 AI voices cover different accents, ages and styles. You can preview a voice before committing. That range matters when a brand needs one consistent narrator."
+    },
+    {
+      "feature": "Voice replication",
+      "detail": "A replica can be trained from a person's recording. It then reads new scripts in a similar voice. Consent and clear usage terms are essential before you clone anyone."
+    },
+    {
+      "feature": "Conversational agents",
+      "detail": "Murf supports voice agents that handle spoken interactions. Those agents suit support lines and simple bookings. They are a different product from a recorded voiceover."
+    },
+    {
+      "feature": "Translation and localisation",
+      "detail": "Audio can be translated into other languages and adapted for local delivery. That lets one script serve several markets. A native speaker should still review the result."
+    },
+    {
+      "feature": "APIs for developers",
+      "detail": "Speech synthesis APIs let products generate audio on demand. Usage is billed separately from the studio subscription. The docs cover endpoints and voice options."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Murf covers",
+      "paragraphs": [
+        "Murf started as a text-to-speech studio and now spans voice agents and localisation. The studio remains the main surface for recorded audio.",
+        "A typical project is a script, a chosen voice and a timeline with music and pacing. Export produces an audio file for video, e-learning or a podcast.",
+        "The agent product uses the same voice technology for live conversations. It needs different testing because latency and turn-taking matter more than studio polish."
+      ]
+    },
+    {
+      "heading": "Pricing and plans",
+      "paragraphs": [
+        "Murf shows subscription tiers on a pricing page that renders prices in the browser. We do not quote a figure that we could not read reliably at the time of writing.",
+        "Check murf.ai/pricing in a normal browser for current plans. Tiers usually differ by export minutes, voice access and commercial rights.",
+        "API usage is billed separately. If you plan to generate speech inside a product, ask for the API rate card."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "E-learning teams narrate courses without booking a voice actor for every revision. A script change becomes a quick re-render.",
+        "Marketing teams produce ad variants with different voices. Testing a few deliveries is cheaper than a studio session.",
+        "Product teams add spoken prompts and accessibility features through the API. The same voice set keeps the experience consistent."
+      ]
+    },
+    {
+      "heading": "Before you publish",
+      "paragraphs": [
+        "Confirm the commercial licence for the voices you use. Some voices carry restrictions on certain types of advertising.",
+        "Review pronunciation of brand and technical terms. A custom pronunciation list saves repeated corrections.",
+        "Test the agent flow with real callers if you deploy conversational voice. Scripted demos rarely expose awkward interruptions."
+      ]
+    },
+    {
+      "heading": "Producing audio that sounds right",
+      "paragraphs": [
+        "Write for speech rather than for print. Contractions, short clauses and spelled-out numbers all help the voice sound natural.",
+        "Add pauses deliberately. A short break before a key point does more for clarity than increasing the volume.",
+        "Pick the voice after you hear the script, not before. Some voices suit explainers and others suit ads, and the same words can land differently.",
+        "Keep music low under narration. A track that sounds subtle on headphones can bury consonants on a phone speaker.",
+        "Export a test clip to the final platform before the full production. Loudness and compression behave differently across video hosts and podcast apps.",
+        "Test the voice on a phone speaker before final export. Studio headphones hide problems that are obvious on a small device in a noisy room."
+      ]
+    }
+  ],
+  "limitations": [
+    "Subscription prices are shown on a client-rendered page and need a browser to read.",
+    "Voice cloning requires consent and may be limited by plan.",
+    "Synthetic speech can mispronounce specialised vocabulary.",
+    "We did not measure voice naturalness for this review."
+  ],
+  "faq": [
+    {
+      "question": "What is Murf AI?",
+      "answer": "Murf AI is a voice platform for text-to-speech, voice replication and conversational voice agents, with a studio for spoken audio."
+    },
+    {
+      "question": "How many voices does Murf offer?",
+      "answer": "Murf lists more than 200 AI voices across accents and styles."
+    },
+    {
+      "question": "Can I clone my voice?",
+      "answer": "Voice replication is offered, subject to consent and plan limits."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Murf provides speech synthesis APIs for developers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Murf AI",
+      "url": "https://murf.ai"
+    },
+    {
+      "name": "Murf AI pricing",
+      "url": "https://murf.ai/pricing"
+    },
+    {
+      "name": "Murf API documentation",
+      "url": "https://murf.ai/api/docs/introduction/overview"
+    }
+  ]
+}

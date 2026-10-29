@@ -1,0 +1,113 @@
+{
+  "slug": "heygen",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "HeyGen is an AI video platform that makes videos with realistic avatars. You write a script or a prompt, and the platform produces a presenter-led video without a camera.",
+    "It also translates videos with lip-sync across more than 175 languages. Paid plans start at $29 per month, and developer APIs cover generation, translation and lip-sync."
+  ],
+  "highlights": [
+    {
+      "feature": "Avatars trained on you",
+      "detail": "HeyGen can build a digital twin from a short recording of a person. The avatar then speaks new scripts in that person's likeness and voice. Consent and review matter before a team uses this at scale."
+    },
+    {
+      "feature": "Video Agent",
+      "detail": "Video Agent turns a prompt into an editable video draft. You describe the goal and the platform assembles scenes and narration. The result is a timeline you can adjust rather than a single fixed file."
+    },
+    {
+      "feature": "AI Studio controls",
+      "detail": "AI Studio gives script-level control over scenes, avatars and voice. Teams that need precise wording use this instead of the prompt-driven agent. Both surfaces produce the same kind of output."
+    },
+    {
+      "feature": "Translation with lip-sync",
+      "detail": "Videos can be translated into more than 175 languages with lip-sync. The presenter appears to speak the new language. That keeps one recording usable across markets without reshooting."
+    },
+    {
+      "feature": "APIs for developers",
+      "detail": "HeyGen offers APIs for video generation, translation and lip-sync. Product teams can embed avatar video in their own tools. Usage is billed separately from the app plans."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What HeyGen is used for",
+      "paragraphs": [
+        "HeyGen targets business communication rather than entertainment. Common uses include sales outreach, onboarding, product explainers and localised training.",
+        "The core object is a talking presenter. You choose an avatar, write a script and render. Changes mean editing text and rendering again instead of booking a studio.",
+        "Translation extends the same asset into other languages. The visuals and timing stay close to the original, which keeps a campaign consistent across regions."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Paid plans start at $29 per month according to the vendor. Free trials and lower tiers exist with limits on video length and features.",
+        "Check heygen.com/pricing for the current minutes, resolution and avatar options. Higher tiers typically add longer videos, brand controls and faster rendering.",
+        "API pricing is separate. Confirm both the subscription and the API rate if your team uses the platform and embeds it in a product."
+      ]
+    },
+    {
+      "heading": "Where teams get value",
+      "paragraphs": [
+        "Sales teams produce personalised videos at a volume a camera team could not match. A short clip with the prospect's name is easy to generate from a template.",
+        "Learning teams update training when a policy changes. A script edit replaces a full production day, and the avatar stays consistent.",
+        "Global teams localise a single message into many languages. Lip-sync keeps the delivery believable enough for internal communication."
+      ]
+    },
+    {
+      "heading": "What to check before you publish",
+      "paragraphs": [
+        "Confirm consent for any avatar built from a real person. The recording should cover the intended uses and the duration of the agreement.",
+        "Review pronunciation for product names and acronyms. Synthetic voices misread unusual words, and a quick listen catches most errors.",
+        "Check the disclosure rules in your market. Some jurisdictions require viewers to know that a presenter is synthetic."
+      ]
+    },
+    {
+      "heading": "Common mistakes with avatar video",
+      "paragraphs": [
+        "The first mistake is treating a synthetic presenter as a replacement for every video. Emotional stories and comedy still work better with a human on camera.",
+        "The second is skipping the script review. A flat delivery is usually a writing problem, not a voice problem, and punctuation changes the pacing more than people expect.",
+        "The third is ignoring the brand details. Logos, lower thirds and captions need the same review they would get in a filmed production.",
+        "The fourth is publishing before a consent check. If a real person's likeness appears, the agreement should cover the channels you plan to use.",
+        "The fifth is measuring success by video count. A dozen clips nobody watches costs more than one clip that answers a customer question.",
+        "Keep a library of approved scripts and reusable scenes. Rebuilding the same layout for every video is the slowest part of a weekly publishing schedule."
+      ]
+    }
+  ],
+  "limitations": [
+    "Avatar minutes and video length are limited by plan.",
+    "Synthetic delivery can sound flat on emotional or comic scripts.",
+    "Custom avatar creation requires recorded consent from the person.",
+    "We did not evaluate realism or lip-sync accuracy for this review."
+  ],
+  "faq": [
+    {
+      "question": "How much does HeyGen cost?",
+      "answer": "Paid plans start at $29 per month. Free and lower tiers have limits on video length and features."
+    },
+    {
+      "question": "Can HeyGen translate my videos?",
+      "answer": "Yes. It offers video translation with lip-sync across more than 175 languages."
+    },
+    {
+      "question": "Can I create my own avatar?",
+      "answer": "Yes. HeyGen supports avatars trained on a person's recording, subject to consent requirements."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. HeyGen provides APIs for video generation, translation and lip-sync."
+    }
+  ],
+  "sources": [
+    {
+      "name": "HeyGen",
+      "url": "https://www.heygen.com"
+    },
+    {
+      "name": "HeyGen pricing",
+      "url": "https://www.heygen.com/pricing"
+    },
+    {
+      "name": "HeyGen API documentation",
+      "url": "https://docs.heygen.com/"
+    }
+  ]
+}

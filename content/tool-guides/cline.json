@@ -1,0 +1,115 @@
+{
+  "slug": "cline",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Cline is an open-source coding agent that runs in IDEs, a desktop app, the terminal and through an SDK. It plans work, edits multiple files and runs commands.",
+    "The software is free and open source. You bring your own model keys or use Cline's inference provider, so the running cost depends on the model you choose."
+  ],
+  "highlights": [
+    {
+      "feature": "Multi-file edits with diffs",
+      "detail": "Cline shows every change as a diff before it applies. Checkpoints let you roll back. That visibility makes agent work easier to review."
+    },
+    {
+      "feature": "Plan, then act",
+      "detail": "A plan mode lays out the approach before any file changes. You approve the step, then the agent executes. The two-phase design reduces surprise edits."
+    },
+    {
+      "feature": "Bring your own model",
+      "detail": "You can connect API keys from several providers or use Cline's own inference. Costs and quality follow the model you pick."
+    },
+    {
+      "feature": "Runs commands and reacts",
+      "detail": "The agent can run bash commands and read the output. It adjusts its next step based on what happened. That closes the loop on test failures."
+    },
+    {
+      "feature": "Everywhere you work",
+      "detail": "IDE extensions, a desktop app, a CLI and an SDK cover individual and automated use. An MCP marketplace adds tools without custom glue."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Cline is",
+      "paragraphs": [
+        "Cline is an autonomous coding agent with a strong review workflow. It is not a hosted IDE. You install it into the environment you already use.",
+        "The agent reads your project, proposes a plan and waits. After approval it edits files and runs commands, reporting results as it goes.",
+        "Because the project is open source, teams can inspect how it handles keys, files and approvals. That matters for security reviews."
+      ]
+    },
+    {
+      "heading": "Cost and model choice",
+      "paragraphs": [
+        "The extension itself is free. You pay the model provider for tokens, or you buy inference through Cline.",
+        "There is no single price to quote. A small model costs cents per task, while a frontier model can cost dollars on a long run.",
+        "Check cline.bot/pricing and your provider's rates before a large rollout. Set spending limits on the API key you connect."
+      ]
+    },
+    {
+      "heading": "How teams use it",
+      "paragraphs": [
+        "Developers use plan mode on unfamiliar code. Reading the proposed approach is faster than reading a large diff cold.",
+        "Teams add MCP tools for internal systems. The agent can query a staging database or open a ticket using the same approval flow.",
+        "Platform engineers embed the SDK in scripts for repetitive upgrades. The CLI keeps those jobs reproducible."
+      ]
+    },
+    {
+      "heading": "Before you install it",
+      "paragraphs": [
+        "Decide which commands are safe to run without approval. Shell access is the biggest risk in any coding agent.",
+        "Keep API keys in a secret store rather than a project file. The agent can read files, including ones you forget about.",
+        "Test checkpoints on a throwaway branch. Knowing how to roll back is more useful than hoping you never need to."
+      ]
+    },
+    {
+      "heading": "A safe way to start",
+      "paragraphs": [
+        "Begin in a scratch repository with a task you can verify in one command. A failing test that should pass is the cleanest signal that the agent understood the brief.",
+        "Leave command approval on until you know which operations are routine. Reading ten prompts is a small price for avoiding an unintended delete.",
+        "Keep context files short and factual. A long instruction file wastes tokens on every turn and dilutes the rules that matter most.",
+        "Review the checkpoint history after a session. It shows how the agent reached a result, which is useful when the final diff looks correct but the approach was wasteful.",
+        "Set a token budget per task and stop the run when it is exceeded. A loop that keeps retrying a failing test can spend more than the fix is worth.",
+        "Keep a short log of prompts that worked. Reusing a proven brief is faster than rewriting instructions from memory each time.",
+        "Run a small task with a cheap model first to test your setup. If approvals, paths and diffs behave, then spend on a stronger model for the real work."
+      ]
+    }
+  ],
+  "limitations": [
+    "Model costs are separate from the free, open-source agent.",
+    "Autonomous command execution needs careful approval settings.",
+    "Quality varies widely with the model you connect.",
+    "We did not benchmark task success rates for this review.",
+    "Long autonomous sessions can consume a large amount of model credit before you notice the cost."
+  ],
+  "faq": [
+    {
+      "question": "Is Cline free?",
+      "answer": "The agent is free and open source. You pay for model usage through your provider or Cline's inference service."
+    },
+    {
+      "question": "Which models can Cline use?",
+      "answer": "Cline supports bring-your-own keys across multiple providers and its own inference option."
+    },
+    {
+      "question": "Does Cline run in VS Code?",
+      "answer": "Cline runs as an IDE extension, and also as a desktop app, CLI and SDK."
+    },
+    {
+      "question": "Can I undo changes?",
+      "answer": "Yes. Cline uses checkpoints so you can roll back agent edits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cline",
+      "url": "https://cline.bot"
+    },
+    {
+      "name": "Cline pricing",
+      "url": "https://cline.bot/pricing"
+    },
+    {
+      "name": "Cline documentation",
+      "url": "https://docs.cline.bot/"
+    }
+  ]
+}

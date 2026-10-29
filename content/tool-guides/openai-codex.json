@@ -1,0 +1,115 @@
+{
+  "slug": "openai-codex",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "OpenAI Codex is a coding agent that works in the terminal, an IDE, the cloud and ChatGPT. It can explore a codebase, implement features and review changes.",
+    "The product includes a CLI, an IDE extension, cloud tasks, an SDK and an app-server protocol. Paid plans start at $8 per month, and some access is available on free and low-cost tiers."
+  ],
+  "highlights": [
+    {
+      "feature": "CLI for terminal work",
+      "detail": "The Codex CLI runs in your shell and can be scripted. It reads the repository and proposes edits. Terminal users get the agent without leaving their workflow."
+    },
+    {
+      "feature": "Cloud tasks and IDE",
+      "detail": "Codex Cloud runs tasks in a hosted environment, while the IDE extension keeps work beside the editor. You can start a job in one place and review it in another."
+    },
+    {
+      "feature": "Automatic code review",
+      "detail": "Codex can review pull requests and flag problems. The GitHub integration posts findings where the team already discusses changes."
+    },
+    {
+      "feature": "Project instructions",
+      "detail": "AGENTS.md files tell the agent how your repository works. Subagents can take separate parts of a larger task. Clear instructions improve consistency across runs."
+    },
+    {
+      "feature": "Sandbox and approvals",
+      "detail": "Commands run in a sandbox by default, and approvals control what leaves it. That balance keeps the agent useful without giving it silent access to everything."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Codex includes",
+      "paragraphs": [
+        "Codex is a family of surfaces around one coding agent. The CLI and IDE extension cover local work. The cloud covers tasks that should run away from your machine.",
+        "An SDK and app-server protocol let teams embed the agent in their own tooling. That is aimed at platform teams rather than individual developers.",
+        "ChatGPT access gives a lighter entry point. You can hand off a task and review the result without installing anything."
+      ]
+    },
+    {
+      "heading": "Pricing and plans",
+      "paragraphs": [
+        "Paid plans start at $8 per month according to the vendor pricing page. Higher tiers add limits and features.",
+        "API usage is billed separately for teams that call the models directly. Chat plans and API keys are different products with different meters.",
+        "Check learn.chatgpt.com/codex/pricing for the current inclusions. The page is the only reliable source for usage caps."
+      ]
+    },
+    {
+      "heading": "A practical workflow",
+      "paragraphs": [
+        "Give the agent a scoped task with a clear definition of done. A failing test is a better brief than a vague request to improve a module.",
+        "Review the diff before running it. Sandboxing reduces risk, but it does not replace a person reading the change.",
+        "Keep AGENTS.md current. Small notes about build commands and conventions save repeated corrections on every run."
+      ]
+    },
+    {
+      "heading": "Where it struggles",
+      "paragraphs": [
+        "Large monorepos with unusual build systems need explicit instructions. The agent will guess without them, and guesses cost time.",
+        "Tasks that depend on visual design judgement still need a designer. Codex can implement a layout, but it cannot decide what looks right for your brand.",
+        "Long-running cloud tasks need a review plan. Someone must own the pull request when the agent finishes."
+      ]
+    },
+    {
+      "heading": "Working well with the agent",
+      "paragraphs": [
+        "Describe the outcome and the constraint, not the implementation. Tell the agent which command must pass and which files are off limits, then let it choose the approach.",
+        "Ask for a plan on anything larger than a single function. Reading five bullet points takes less time than reviewing a hundred changed lines.",
+        "Keep the repository's test suite fast enough to run on every task. The agent relies on that signal, and a slow suite turns each attempt into a long wait.",
+        "Review cloud sessions before you merge them. A task that finishes while you are away still needs an owner who understands the change.",
+        "Write the review criteria down before the agent starts. A short checklist for tests, logging and error handling makes the final diff faster to judge.",
+        "Keep one human owner per task. Shared ownership of an agent-generated pull request is how unreviewed code reaches production.",
+        "Ask the agent to summarise what it changed and why. A short explanation beside the diff is easier to review than a wall of code alone."
+      ]
+    }
+  ],
+  "limitations": [
+    "Usage limits vary by plan and can change between releases.",
+    "Cloud tasks still need human review before merge.",
+    "Repository conventions must be documented for consistent results.",
+    "We did not benchmark Codex against other coding agents.",
+    "Cloud sessions and long tasks consume plan limits, so heavy use may require a higher tier."
+  ],
+  "faq": [
+    {
+      "question": "How much does Codex cost?",
+      "answer": "Paid plans start at $8 per month. API usage is billed separately, and the vendor pricing page lists current limits."
+    },
+    {
+      "question": "Does Codex work in the terminal?",
+      "answer": "Yes. The Codex CLI runs in the terminal and can be scripted alongside the IDE and cloud options."
+    },
+    {
+      "question": "Can Codex review pull requests?",
+      "answer": "Yes. Automatic code review and GitHub integration are part of the product."
+    },
+    {
+      "question": "Is there an SDK?",
+      "answer": "Yes. OpenAI documents an SDK and an app-server protocol for embedding Codex in other tools."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI Codex",
+      "url": "https://openai.com/codex/"
+    },
+    {
+      "name": "Codex pricing",
+      "url": "https://learn.chatgpt.com/codex/pricing"
+    },
+    {
+      "name": "Codex developer documentation",
+      "url": "https://developers.openai.com/codex/"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "fireflies-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Fireflies.ai is an AI meeting assistant that joins calls on major video platforms. It records the conversation and produces a transcript with a summary.",
+    "Teams search past calls, pull out action items and push notes into CRM and project tools. Plans start at $10 per seat per month, and a public GraphQL API supports custom integrations."
+  ],
+  "highlights": [
+    {
+      "feature": "Joins the call for you",
+      "detail": "Fireflies connects to a calendar and joins scheduled meetings as a participant. It records and transcribes without a local install. That covers remote calls and a large share of hybrid meetings."
+    },
+    {
+      "feature": "Summaries and action items",
+      "detail": "Each call gets a summary with decisions and follow-up tasks. The short version is what most people read. Action items can be assigned and tracked after the meeting."
+    },
+    {
+      "feature": "Search across calls",
+      "detail": "AskFred answers questions using your meeting history. A question about a past commitment can be answered from the transcript where it was made. That turns a call archive into a searchable record."
+    },
+    {
+      "feature": "Pushes to other tools",
+      "detail": "Notes can be sent to CRM and project management tools. The team keeps working in the systems it already uses. That avoids a separate copy of every conversation."
+    },
+    {
+      "feature": "Analytics and an API",
+      "detail": "Conversation analytics show activity across the team. A public GraphQL API supports custom reporting and integrations. Larger teams use it to connect meeting data to their own dashboards."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Fireflies works",
+      "paragraphs": [
+        "You connect a calendar and choose which meetings the assistant should join. Fireflies appears in the call and records the audio.",
+        "After the call, the transcript is processed into a summary. Speakers are labelled where the audio allows, and you can correct names afterwards.",
+        "The recording stays in a searchable library. You can play a section, search for a phrase or ask a question that spans several meetings."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Plans start at $10 per seat per month. A free tier offers limited transcription credits for evaluation.",
+        "Check fireflies.ai/pricing for current credit allowances. Storage length and advanced analytics depend on the tier.",
+        "Enterprise plans add admin controls and security options. Those are quoted by the vendor rather than listed as a single price."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Sales teams record discovery calls and sync notes to the CRM. The next account owner has context without asking the customer to repeat themselves.",
+        "Product teams capture customer interviews and search them later. A quote that supported a decision is easy to find again.",
+        "Operations teams use analytics to see how much time goes into internal meetings. The data is a starting point for changing the calendar."
+      ]
+    },
+    {
+      "heading": "What to check before recording",
+      "paragraphs": [
+        "Tell participants that the call is recorded. Consent rules differ by region, and a spoken notice is the simplest safeguard.",
+        "Review who can access each meeting. Transcripts often contain pricing, hiring or legal detail.",
+        "Test accuracy on your own accents and vocabulary. A wrong product name in a summary can spread quickly."
+      ]
+    },
+    {
+      "heading": "A sensible rollout",
+      "paragraphs": [
+        "Start with one team and a clear policy on which meetings are recorded. Ambiguity is what makes people uncomfortable.",
+        "Check the first ten summaries by hand. You will see whether the action items are reliable enough to share without editing.",
+        "Review storage and retention settings after a month. Keeping every transcript forever adds cost and risk without adding much value."
+      ]
+    },
+    {
+      "heading": "Building a useful meeting archive",
+      "paragraphs": [
+        "Decide which meeting types are recorded before the rollout. A clear policy prevents the awkward moment when someone discovers a call was captured.",
+        "Correct speaker names in the first week. Accurate labels make search and summaries far more useful over a long archive.",
+        "Review the CRM sync rules. Pushing every note into a CRM creates clutter, and a few well-mapped fields are more valuable than a full dump.",
+        "Prune old recordings on a schedule. Storage and privacy risk both grow with an archive nobody revisits."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free transcription credits are limited.",
+    "Transcript accuracy varies with audio quality and accents.",
+    "Recording laws differ by region; consent is the customer's responsibility.",
+    "We did not measure transcription accuracy for this review."
+  ],
+  "faq": [
+    {
+      "question": "How much does Fireflies.ai cost?",
+      "answer": "Plans start at $10 per seat per month. A free tier with limited credits is also available."
+    },
+    {
+      "question": "Does Fireflies join meetings automatically?",
+      "answer": "Yes. It connects to a calendar and joins scheduled meetings on major video platforms."
+    },
+    {
+      "question": "Can I search old calls?",
+      "answer": "Yes. AskFred and the meeting library support search across past conversations."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Fireflies offers a public GraphQL API for custom integrations."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fireflies.ai",
+      "url": "https://fireflies.ai/"
+    },
+    {
+      "name": "Fireflies.ai pricing",
+      "url": "https://fireflies.ai/pricing"
+    },
+    {
+      "name": "Fireflies.ai API documentation",
+      "url": "https://docs.fireflies.ai/"
+    }
+  ]
+}

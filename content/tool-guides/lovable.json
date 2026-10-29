@@ -1,0 +1,116 @@
+{
+  "slug": "lovable",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Lovable turns a written description into a full-stack web application. It generates the frontend, backend, database, authentication and integrations from a prompt.",
+    "The platform keeps editable code and can sync it to GitHub, GitLab or Bitbucket. A free tier includes daily credits, and paid plans start at $25 per month."
+  ],
+  "highlights": [
+    {
+      "feature": "Full-stack from a prompt",
+      "detail": "You describe the app and Lovable builds the screens, data model and auth. The first version arrives in minutes. It is a working draft rather than a mock-up."
+    },
+    {
+      "feature": "Code you can take with you",
+      "detail": "Projects keep editable source and can sync to a Git provider. Leaving the platform does not mean losing the work. That reduces lock-in for growing teams."
+    },
+    {
+      "feature": "Shared workspaces",
+      "detail": "Teams can share projects with roles and permissions. Reviewers see the app without editing it. That fits agencies and internal product groups."
+    },
+    {
+      "feature": "Connectors and MCP",
+      "detail": "Chat connectors and an MCP server link Lovable to other tools. You can pull context in and push work out. The integration layer is documented for developers."
+    },
+    {
+      "feature": "Credits, not seats alone",
+      "detail": "Plans are credit-based, and the free tier refreshes daily credits. Heavy iteration consumes credits quickly. Budget for revision cycles, not just the first build."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Lovable builds an app",
+      "paragraphs": [
+        "You start with a chat prompt such as a customer portal with login and a simple database. Lovable plans the structure and writes the code.",
+        "Each follow-up prompt edits the project. You can ask for a new page, a different layout or a database field. The preview updates as the code changes.",
+        "When the app is ready, you connect a Git provider and deploy. The generated stack is standard enough for a developer to continue by hand."
+      ]
+    },
+    {
+      "heading": "Plans and credits",
+      "paragraphs": [
+        "A free plan includes daily credits. Paid plans start at $25 per month and add credits and workspace features.",
+        "Check lovable.dev/pricing for the current allowance. Credit costs differ between small edits and full builds.",
+        "A serious project needs a budget for iteration. Most of the work happens after the first draft, when requirements become precise."
+      ]
+    },
+    {
+      "heading": "Who gets value fastest",
+      "paragraphs": [
+        "Founders use Lovable for prototypes they can click through with investors. A working app communicates more than a slide.",
+        "Internal teams build small tools for data entry and reporting. These apps rarely need a dedicated engineering squad.",
+        "Agencies produce client previews in hours. They then export the code and finish the build in their own stack."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "Complex business logic still needs an engineer. Auth edge cases, payments and data migrations are where generated code needs review.",
+        "Check the generated database rules before you store real user data. A permissive policy is easy to miss in a demo.",
+        "Plan the handover early. Ask for the repository and confirm that builds run outside the platform."
+      ]
+    },
+    {
+      "heading": "From demo to something real",
+      "paragraphs": [
+        "Treat the first build as a sketch. Ask for the data model and the main screens, then walk through the flow yourself before adding features.",
+        "Write prompts one change at a time. A prompt that asks for a redesign, a new table and an integration at once is hard to review and harder to undo.",
+        "Check authentication and database permissions before you invite users. Generated defaults are convenient, and convenience is not the same as security.",
+        "Connect the repository early and push a commit. Having a restore point outside the platform makes bold edits much less risky.",
+        "Ask for a data export before you depend on the platform. A project you can leave is worth more than one that saves a week.",
+        "Test on a slow connection and a small screen. Generated layouts often look right on a desktop preview and break on a phone.",
+        "Give every project a short written scope before the first prompt. A paragraph that names the users and the core flow keeps later revisions from drifting.",
+        "Decide what success looks like before the first prompt, such as a working signup flow or a dashboard with real data. A clear finish line stops the build from becoming an endless series of small changes."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credit-based plans can become expensive during heavy iteration.",
+    "Generated code needs a security review before production use.",
+    "Very complex backends may need manual engineering.",
+    "We did not test build quality across frameworks for this review.",
+    "Credit consumption rises with each revision, so plan the iteration budget before a deadline."
+  ],
+  "faq": [
+    {
+      "question": "What is Lovable?",
+      "answer": "Lovable is an AI platform that builds full-stack web apps from natural-language prompts, including frontend, backend, database and authentication."
+    },
+    {
+      "question": "Can I export the code?",
+      "answer": "Yes. Projects sync with GitHub, GitLab or Bitbucket and keep editable source."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. The free tier includes daily credits. Paid plans start at $25 per month."
+    },
+    {
+      "question": "Does Lovable support teams?",
+      "answer": "Yes. Shared workspaces include roles and permissions for collaborators."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lovable",
+      "url": "https://lovable.dev"
+    },
+    {
+      "name": "Lovable pricing",
+      "url": "https://lovable.dev/pricing"
+    },
+    {
+      "name": "Lovable documentation",
+      "url": "https://docs.lovable.dev/"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "google-jules",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Jules is an experimental coding agent from Google. It works asynchronously inside GitHub repositories to fix bugs, add documentation and build small features.",
+    "You give it a task and it plans the work, edits the code and reviews its own changes. Access comes through a free tier or the paid Google AI plans, which start at $19.99 per month."
+  ],
+  "highlights": [
+    {
+      "feature": "Asynchronous by design",
+      "detail": "Jules works in the background while you do something else. It clones the repository, makes changes and reports back. That suits tasks that do not need constant supervision."
+    },
+    {
+      "feature": "Reads AGENTS.md",
+      "detail": "The agent reads AGENTS.md files at the repository root. Those files tell it how to build, test and format code. Clear instructions produce more consistent results."
+    },
+    {
+      "feature": "Plans before it edits",
+      "detail": "Jules produces a plan and then reviews its own output. You can inspect the reasoning before accepting a change. The review step is part of the product rather than an add-on."
+    },
+    {
+      "feature": "Scheduled and suggested tasks",
+      "detail": "Recurring jobs such as dependency updates can be scheduled. The agent can also suggest work based on repository activity. Both features reduce manual triage."
+    },
+    {
+      "feature": "API and CLI access",
+      "detail": "A REST API, a command line tool and integrations are documented. Teams can wire Jules into existing automation. Individual access runs through the Jules web app."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How Jules works",
+      "paragraphs": [
+        "You connect a GitHub repository and describe a task in plain language. Jules works on the repository in its own environment and explores the code.",
+        "The agent writes a plan, applies changes and runs whatever checks the repository defines. A diff is presented for review before anything merges.",
+        "Because the work happens asynchronously, you can queue several tasks and review them later. That is closer to delegating to a colleague than to pair programming."
+      ]
+    },
+    {
+      "heading": "Plans and availability",
+      "paragraphs": [
+        "A free tier offers limited daily tasks. Paid access comes with Google AI Pro and Ultra plans, listed from $19.99 per month.",
+        "Jules is labelled experimental, so features and limits can change quickly. Availability also depends on region and account type.",
+        "Check the Google AI plans page for the current task limits. The numbers move more often than the product name."
+      ]
+    },
+    {
+      "heading": "Good first tasks",
+      "paragraphs": [
+        "Start with documentation fixes and small test additions. These tasks have clear success criteria and low risk.",
+        "Dependency bumps suit the agent because the steps are repetitive and verifiable. A green test suite is a strong signal that the update worked.",
+        "Small bug fixes with a reproducible case work well. Include the error message and the expected behaviour in the task description."
+      ]
+    },
+    {
+      "heading": "What to watch",
+      "paragraphs": [
+        "Keep the AGENTS.md file current and short. The agent follows it literally, so stale build commands cause avoidable failures.",
+        "Review every pull request. An experimental agent can produce a plausible change that breaks an edge case the tests do not cover.",
+        "Track task limits across the team. Shared quotas can disappear during a busy week.",
+        "Write task descriptions that include the failing behaviour and the expected result. The agent cannot ask clarifying questions once it starts, so ambiguity becomes wasted work.",
+        "Keep pull requests small by splitting large features into separate tasks. Smaller changes are easier to review, easier to revert and cheaper to retry when something goes wrong.",
+        "Watch the queue during busy periods. Asynchronous agents still consume capacity, and a long wait can make a simple task miss its deadline.",
+        "Record which repositories work well and which need manual prompts. That short list becomes the team's guide for what to delegate and what to keep in-house.",
+        "Ask for a narrower task when the first result misses. Rewriting one sentence in the brief costs less time than reviewing a large change that went the wrong way.",
+        "Keep the repository permissions narrow. An agent that can read every private repository in an organisation has more access than the task requires.",
+        "Write the acceptance test into the task when you can. A named test that must pass gives the agent a clear finish line and gives you an objective way to judge the result."
+      ]
+    }
+  ],
+  "limitations": [
+    "Jules is experimental, so behaviour and limits can change.",
+    "It works with GitHub repositories rather than other hosting providers.",
+    "Free-tier tasks are limited and may queue during peak demand.",
+    "We did not measure task success rates for this review."
+  ],
+  "faq": [
+    {
+      "question": "What is Google Jules?",
+      "answer": "Jules is an experimental coding agent that works asynchronously in GitHub repositories to fix bugs, add documentation and build features."
+    },
+    {
+      "question": "How much does Jules cost?",
+      "answer": "There is a free tier with limited tasks. Paid access comes with Google AI Pro and Ultra plans, listed from $19.99 per month."
+    },
+    {
+      "question": "Does Jules read project instructions?",
+      "answer": "Yes. It reads AGENTS.md files at the repository root for build and style guidance."
+    },
+    {
+      "question": "Can I use Jules with my own tools?",
+      "answer": "Google documents a REST API, a CLI and integrations for automated workflows."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Jules",
+      "url": "https://jules.google"
+    },
+    {
+      "name": "Google AI plans",
+      "url": "https://one.google.com/about/google-ai-plans/"
+    },
+    {
+      "name": "Jules documentation",
+      "url": "https://jules.google/docs"
+    }
+  ]
+}

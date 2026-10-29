@@ -1,0 +1,119 @@
+{
+  "slug": "surfer-seo",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Surfer is an AI visibility and SEO content platform. It pairs a content editor with tracking of brand mentions in AI answers.",
+    "The editor scores drafts against live search results as you write. AI Tracker monitors ChatGPT, Perplexity, Gemini and Google AI. Pricing is listed on the vendor site and changes with usage."
+  ],
+  "highlights": [
+    {
+      "feature": "Content editor with guidelines",
+      "detail": "The editor shows the terms and structure that top-ranking pages use. Writers see guidance while drafting rather than after publishing. That shortens the revision loop."
+    },
+    {
+      "feature": "Content Score",
+      "detail": "A score summarises how well a draft matches the target topic. It is a guide, not a grade. Chasing the number can hurt readability if you ignore the reader."
+    },
+    {
+      "feature": "Surfer AI",
+      "detail": "The platform can generate a full article draft from a keyword and outline. It is a starting point for editing. Published output still needs fact-checking and a human voice."
+    },
+    {
+      "feature": "AI Tracker",
+      "detail": "The tracker records whether a brand appears in AI answers across four systems. That covers a channel traditional rank tracking misses entirely."
+    },
+    {
+      "feature": "Research and linking tools",
+      "detail": "Keyword research, SERP analysis and topical maps support planning. Internal linking and auto-optimise tools help existing pages. The suite covers the work around the editor."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Surfer does",
+      "paragraphs": [
+        "Surfer started as an on-page optimisation tool and expanded into AI visibility. The core workflow is still research, draft, optimise and publish.",
+        "The content editor pulls data from the pages already ranking for a query. It turns that into a checklist of terms, headings and length.",
+        "AI Tracker adds a second view. It asks whether assistants mention the brand when a user poses a relevant question."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Surfer lists its plans on a pricing page and does not publish one starting figure that fits every use. We do not quote a price the page did not show us.",
+        "Check surfer.ai/pricing for the current tiers. Limits usually apply to articles, tracked queries and seats.",
+        "Teams that only need the editor can start smaller than teams that also want AI tracking and reporting."
+      ]
+    },
+    {
+      "heading": "A practical workflow",
+      "paragraphs": [
+        "Pick a query with commercial intent and check the pages that rank. If the top results are thin, a better page can win.",
+        "Draft with the guidelines open, then edit for clarity. The score is a proxy, and readers do not reward keyword density.",
+        "After publishing, track both the ranking and the AI mentions. The two channels move at different speeds."
+      ]
+    },
+    {
+      "heading": "What to verify",
+      "paragraphs": [
+        "Check whether the AI tracker covers the assistants your audience actually uses. Coverage is a sample, not a census.",
+        "Confirm how many articles and tracked prompts your plan includes. Those two limits decide most upgrades.",
+        "Test the generated drafts on a topic you know well. The gaps are easier to spot on familiar ground."
+      ]
+    },
+    {
+      "heading": "Who gets the most value",
+      "paragraphs": [
+        "Content teams publishing regularly benefit from a repeatable brief and score. Consistency across writers is the main gain.",
+        "Agencies use the reports to show progress to clients. A shared dashboard reduces the monthly explanation.",
+        "Small teams may find the suite larger than they need. A single writer can often work with a simpler editor and a rank tracker."
+      ]
+    },
+    {
+      "heading": "Using the score sensibly",
+      "paragraphs": [
+        "Treat Content Score as a checklist rather than a target. A page written for the number alone often reads like a keyword exercise and converts poorly.",
+        "Build one strong brief per topic and reuse the structure. Consistency across a cluster helps readers and makes updates faster.",
+        "Check AI visibility on a monthly cadence. Answers shift slowly, and daily checks produce noise rather than insight.",
+        "Compare the tracker against manual checks on a few prompts. Knowing the margin of error makes the dashboard easier to trust."
+      ]
+    }
+  ],
+  "limitations": [
+    "Surfer does not publish a single starting price we can quote; check the pricing page.",
+    "Content Score is a guide and can be gamed at the expense of readability.",
+    "AI tracking covers four systems, not every assistant.",
+    "We did not test ranking outcomes for this review."
+  ],
+  "faq": [
+    {
+      "question": "What is Surfer?",
+      "answer": "Surfer is an AI visibility and SEO content platform with a scored content editor and tracking of brand mentions in AI answers."
+    },
+    {
+      "question": "Which AI systems does Surfer track?",
+      "answer": "AI Tracker monitors ChatGPT, Perplexity, Gemini and Google AI."
+    },
+    {
+      "question": "How much does Surfer cost?",
+      "answer": "Pricing is listed on surfer.ai/pricing and depends on articles, tracked queries and seats. We do not quote a figure the page did not show."
+    },
+    {
+      "question": "Does Surfer write articles?",
+      "answer": "Yes. Surfer AI generates drafts from a keyword and outline, which still need editing and fact-checking."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Surfer",
+      "url": "https://surfer.ai/"
+    },
+    {
+      "name": "Surfer pricing",
+      "url": "https://surfer.ai/pricing"
+    },
+    {
+      "name": "Surfer documentation",
+      "url": "https://docs.surferseo.com/"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "together-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Together AI is an AI-native cloud for inference, fine-tuning and GPU clusters. It serves open-source models through an OpenAI-compatible API.",
+    "The platform covers chat, vision, image, audio and embedding models with per-token pricing. Dedicated endpoints and clusters are available for teams with steady demand."
+  ],
+  "highlights": [
+    {
+      "feature": "OpenAI-compatible API",
+      "detail": "Existing OpenAI client code often works with a base URL change. That lowers the cost of trying open models. Teams can switch without rewriting their integration."
+    },
+    {
+      "feature": "Serverless inference",
+      "detail": "Popular open models run without provisioning. You pay per token and scale with demand. That suits products with uneven traffic."
+    },
+    {
+      "feature": "Fine-tuning and post-training",
+      "detail": "Models can be tuned on your own data. The tuned version is served through the same API. That keeps a single integration across base and custom models."
+    },
+    {
+      "feature": "Dedicated GPUs",
+      "detail": "Dedicated endpoints and clusters provide consistent performance. Teams with predictable load use them to control latency. They cost more than serverless but remove shared-capacity variance."
+    },
+    {
+      "feature": "Batch pricing",
+      "detail": "A batch API processes large jobs at reduced rates. It suits evaluation and offline generation. Results arrive later, which is fine for non-interactive work."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Together AI provides",
+      "paragraphs": [
+        "Together is a cloud platform rather than a model vendor. It hosts open models and sells compute around them.",
+        "The API follows common chat completions conventions. Most SDKs work after a small configuration change.",
+        "Beyond inference, the platform offers fine-tuning and raw GPU capacity. That range covers prototyping and production."
+      ]
+    },
+    {
+      "heading": "Pricing and plans",
+      "paragraphs": [
+        "Pricing is per token for serverless inference, with different rates for chat, image and audio models.",
+        "Dedicated endpoints and clusters are billed by GPU time. Together does not publish one starting price that fits every model, so check the pricing page.",
+        "A batch API offers lower rates for offline jobs. Confirm the current discount before you plan around it."
+      ]
+    },
+    {
+      "heading": "Where teams use it",
+      "paragraphs": [
+        "Startups serve open models without managing GPUs. Serverless scales with early traffic.",
+        "Teams fine-tune a model for a narrow task and serve it through the same API. That avoids a second vendor.",
+        "Research groups use GPU clusters for training runs that do not fit a single machine."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Confirm which models are available in your region. Catalogues differ between providers.",
+        "Test latency under your expected load. Serverless performance varies with demand.",
+        "Review the licence of each open model. The platform does not change the model terms."
+      ]
+    },
+    {
+      "heading": "Before you commit",
+      "paragraphs": [
+        "Compare the cost of serverless tokens with a dedicated endpoint at your volume. The crossover point is often lower than expected.",
+        "Pin model versions for production. Open weights get updated, and behaviour can shift.",
+        "Keep an evaluation set for every model you serve. Quality changes with versions and quantisation."
+      ]
+    },
+    {
+      "heading": "Choosing the right serving mode",
+      "paragraphs": [
+        "Compare serverless and dedicated pricing at your expected volume. The crossover point often arrives sooner than teams expect once traffic is steady.",
+        "Check which quantisation each model uses. A smaller quantised version costs less and may lose quality on tasks that need precise reasoning.",
+        "Keep an evaluation set for every model you serve. Open weights change, and a version bump can shift tone or accuracy without any change on your side.",
+        "Test the batch API for offline jobs. Evaluation runs and bulk generation rarely need instant responses, and the lower rate is free money for that kind of work."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pricing varies by model, so there is no single headline rate.",
+    "Serverless latency can vary with shared demand.",
+    "Open model licences apply and must be checked.",
+    "We did not benchmark throughput or quality for this review."
+  ],
+  "faq": [
+    {
+      "question": "What is Together AI?",
+      "answer": "Together AI is a cloud platform for running open-source models, fine-tuning them and renting GPU capacity."
+    },
+    {
+      "question": "Is the API OpenAI-compatible?",
+      "answer": "Yes. Together provides an OpenAI-compatible chat completions API."
+    },
+    {
+      "question": "How much does it cost?",
+      "answer": "Serverless inference is priced per token by model. Dedicated GPUs are billed by time. Check the pricing page for rates."
+    },
+    {
+      "question": "Can I fine-tune a model?",
+      "answer": "Yes. Fine-tuning and post-training services are part of the platform."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Together AI",
+      "url": "https://www.together.ai"
+    },
+    {
+      "name": "Together AI pricing",
+      "url": "https://www.together.ai/pricing"
+    },
+    {
+      "name": "Together AI documentation",
+      "url": "https://docs.together.ai/"
+    }
+  ]
+}

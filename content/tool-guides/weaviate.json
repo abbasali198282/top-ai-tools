@@ -1,0 +1,120 @@
+{
+  "slug": "weaviate",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Weaviate is an open-source, AI-native vector database. It supports search, retrieval-augmented generation and memory for agents.",
+    "It offers built-in vectorisation, hybrid search and SDKs for Python, Go, TypeScript and JavaScript. You can use the managed cloud or self-host it, and cloud plans start at $45 per month."
+  ],
+  "highlights": [
+    {
+      "feature": "Open-source core",
+      "detail": "Weaviate can be self-hosted under an open-source licence. Teams that need full control can run it themselves. The managed cloud is optional rather than mandatory."
+    },
+    {
+      "feature": "Built-in vectorisation",
+      "detail": "Vectoriser modules call embedding providers for you. You can also supply your own vectors. That flexibility matters when you change models."
+    },
+    {
+      "feature": "Hybrid search",
+      "detail": "Keyword and vector search can be combined in one query. That helps when exact terms matter alongside meaning. Product codes and names are a common example."
+    },
+    {
+      "feature": "Query Agent",
+      "detail": "A natural-language query layer translates questions into database queries. Users can ask for data without learning a query language. Results still come from your own records."
+    },
+    {
+      "feature": "Agent memory",
+      "detail": "Engram provides memory for AI agents. Agents can recall prior context across sessions. That is useful for assistants that need continuity."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Weaviate is",
+      "paragraphs": [
+        "Weaviate stores objects and vectors together. Each record carries its data, metadata and embedding.",
+        "Queries can combine filters, keywords and vector similarity. That makes it suitable for both search and RAG.",
+        "The database is written to run at scale and can be deployed as a managed service, on your own servers or at the edge."
+      ]
+    },
+    {
+      "heading": "Plans and pricing",
+      "paragraphs": [
+        "Cloud plans start at $45 per month. Check the vendor page for any trial allowance.",
+        "Check weaviate.io/pricing for current tiers and limits. Self-hosting is free under the open-source licence, but you pay for infrastructure.",
+        "Enterprise support and dedicated deployments are quoted."
+      ]
+    },
+    {
+      "heading": "How teams build with it",
+      "paragraphs": [
+        "A typical project ingests documents, chunks them and stores embeddings with metadata. A query retrieves passages for a model prompt.",
+        "Teams that change embedding models re-vectorise the corpus. A staged migration keeps the old index serving traffic while the new one is built.",
+        "Agent builders use Weaviate as long-term memory. The agent writes summaries and retrieves them later."
+      ]
+    },
+    {
+      "heading": "What to check",
+      "paragraphs": [
+        "Confirm which vectoriser modules support your embedding provider. Built-in vectorisation saves code but adds a dependency.",
+        "Test hybrid search weights on your own data. The right balance between keyword and vector scoring is content-specific.",
+        "Plan backups and re-indexing before the corpus grows. Re-embedding a large dataset takes time."
+      ]
+    },
+    {
+      "heading": "Where it fits",
+      "paragraphs": [
+        "Teams that want an open-source database with commercial support choose Weaviate over a closed managed service.",
+        "Applications with mixed exact and semantic queries benefit from hybrid search in one engine.",
+        "Agent platforms use it for memory because objects and vectors live together."
+      ]
+    },
+    {
+      "heading": "Designing for change",
+      "paragraphs": [
+        "Pick the vectoriser deliberately. Built-in modules save code, while supplying your own vectors gives control over the embedding model and its upgrades.",
+        "Tune hybrid search weights on real queries. A product catalogue and a legal archive need different balances between exact terms and semantic similarity.",
+        "Keep backups and a re-index plan. Embedding updates are routine, and a corpus that cannot be rebuilt is a single point of failure.",
+        "Test the self-hosted path before you depend on it. Running the database yourself is a real operational commitment, not a licence checkbox.",
+        "Test upgrades in a staging copy before touching production. Schema and module changes occasionally need a migration step, and discovering that during an upgrade is expensive."
+      ]
+    }
+  ],
+  "limitations": [
+    "Self-hosting shifts operational work onto your team.",
+    "Built-in vectorisation depends on external embedding providers.",
+    "Cloud pricing scales with dimensions and data volume.",
+    "We did not benchmark query performance for this review."
+  ],
+  "faq": [
+    {
+      "question": "Is Weaviate open source?",
+      "answer": "Yes. Weaviate is open source, with a managed cloud option and enterprise support."
+    },
+    {
+      "question": "How much does Weaviate Cloud cost?",
+      "answer": "Cloud plans start at $45 per month. A free sandbox is available for testing."
+    },
+    {
+      "question": "Does Weaviate support hybrid search?",
+      "answer": "Yes. It combines vector search with keyword search in a single query."
+    },
+    {
+      "question": "Which SDKs are available?",
+      "answer": "Weaviate provides SDKs for Python, Go, TypeScript and JavaScript."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Weaviate",
+      "url": "https://weaviate.io/"
+    },
+    {
+      "name": "Weaviate pricing",
+      "url": "https://weaviate.io/pricing"
+    },
+    {
+      "name": "Weaviate documentation",
+      "url": "https://docs.weaviate.io/"
+    }
+  ]
+}

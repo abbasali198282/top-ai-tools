@@ -1,0 +1,110 @@
+{
+  "slug": "mistral-le-chat",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Mistral Vibe is Mistral AI's chat assistant and agent for work and code. It was formerly called Le Chat. You reach it at mistral.ai, and the same account covers chat, coding tasks and API keys.",
+    "The product combines a general chat window with an autonomous coding agent. Paid plans start at $14.99 per month according to Mistral's pricing page. This review reports what the vendor publishes and runs no private benchmarks."
+  ],
+  "highlights": [
+    {
+      "feature": "Coding agent across editors",
+      "detail": "The agent runs in the CLI, VS Code, JetBrains and Zed. It can read a repository, edit several files and run commands. That makes it a working partner rather than a chat tab beside your editor."
+    },
+    {
+      "feature": "Live progress and approvals",
+      "detail": "Long tasks are delegated step by step. You see progress while the agent works and approve risky actions before they run. The approval step keeps a human inside the loop on production code."
+    },
+    {
+      "feature": "Canvas for deliverables",
+      "detail": "A canvas holds documents, code, slides and reports. You and the model edit the same surface. Drafts stay structured, so you can export them without rebuilding the layout by hand."
+    },
+    {
+      "feature": "Connectors to workplace apps",
+      "detail": "Mistral lists connectors for Gmail, Drive, SharePoint and Slack. The assistant can read context from those tools and answer with your own material. Access follows the permissions of the connected account."
+    },
+    {
+      "feature": "Search, images and voice",
+      "detail": "Chat includes web search with citations and image generation. A voice mode handles spoken questions. These extras turn one assistant into a research, design and hands-free tool at once."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Mistral Vibe includes",
+      "paragraphs": [
+        "The main screen is a chat interface with model choices and attachments. You can paste text, upload a file or point the assistant at a connected app. Answers arrive with citations when web search is used.",
+        "The coding agent is the larger feature. It works on multi-step tasks and reports back as it goes. That suits refactors, test writing and small features that touch several files.",
+        "The canvas is a separate editing surface. It holds structured output such as a document outline or a slide deck. You can keep editing after the first draft lands."
+      ]
+    },
+    {
+      "heading": "Plans, pricing and API access",
+      "paragraphs": [
+        "There is a free plan. Paid plans start at $14.99 per month, as listed on the vendor pricing page. Higher tiers add usage and features, and the page is the only safe source for the current limits.",
+        "Developers reach the models through Mistral's API platform. Chat subscriptions and API billing are separate. A team can prototype in the app and then call the same model family from its own product.",
+        "Prices and plan names change. Check mistral.ai/pricing before you commit a budget. We quote only figures the vendor page showed when this review was written."
+      ]
+    },
+    {
+      "heading": "How teams use it day to day",
+      "paragraphs": [
+        "Engineers use the agent for scoped tickets. They describe the change, review the diff and approve commands. The editor integration keeps the work next to the codebase.",
+        "Analysts use chat with connectors for summaries. A question about a document in Drive can be answered with a citation instead of a guess. That is faster than copying text into a fresh thread.",
+        "Content teams use the canvas for outlines and reports. The first draft is editable, so the final voice still comes from a person."
+      ]
+    },
+    {
+      "heading": "What to check before you switch",
+      "paragraphs": [
+        "Confirm which connectors your plan includes. Some integrations depend on the tier and on administrator consent.",
+        "Check the data terms for your region. Enterprise buyers should confirm retention, training use and where processing happens.",
+        "Test the coding agent on a small repository first. Judge it on the diffs it produces, not on a demo video."
+      ]
+    },
+    {
+      "heading": "A realistic first week",
+      "paragraphs": [
+        "Start with one non-critical repository and one small ticket. Ask the agent to add a test and explain its plan before it edits anything. You will learn quickly where the approvals feel useful and where they slow you down.",
+        "On the chat side, connect one app and ask a question you already know the answer to. That checks whether citations point at the right source. Expand access only after that first test looks sound."
+      ]
+    }
+  ],
+  "limitations": [
+    "The product was renamed from Le Chat, so older guides and screenshots may describe the same app under a different name.",
+    "Connector availability depends on your plan and your organisation's admin settings.",
+    "Paid tiers and limits change; verify them on the vendor pricing page.",
+    "We ran no independent speed or accuracy tests for this review.",
+    "Agent quality depends on the model you select; smaller models may struggle with large repositories."
+  ],
+  "faq": [
+    {
+      "question": "Is Mistral Vibe the same as Le Chat?",
+      "answer": "Yes. Mistral renamed its chat assistant to Mistral Vibe. The older Le Chat name still appears in some documentation and third-party articles."
+    },
+    {
+      "question": "Does Mistral Vibe have a free plan?",
+      "answer": "Yes. A free plan is listed. Paid plans start at $14.99 per month and add usage and features."
+    },
+    {
+      "question": "Can I use Mistral models through an API?",
+      "answer": "Yes. Mistral offers API access through its developer platform. API usage is billed separately from chat plans."
+    },
+    {
+      "question": "Does the coding agent work in VS Code?",
+      "answer": "Yes. Mistral lists the agent for the CLI, VS Code, JetBrains and Zed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mistral AI",
+      "url": "https://mistral.ai"
+    },
+    {
+      "name": "Mistral pricing",
+      "url": "https://mistral.ai/pricing"
+    },
+    {
+      "name": "Mistral documentation",
+      "url": "https://docs.mistral.ai/"
+    }
+  ]
+}
