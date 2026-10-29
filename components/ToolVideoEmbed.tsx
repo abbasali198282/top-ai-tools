@@ -458,6 +458,14 @@ export default function ToolVideoEmbed({ toolName = 'AI Tool', slug = '' }: Tool
       { id: 'PJ27AqySjCk', title: '2. The AI Tool That Actually Helps My Business (Superhuman)' },
       { id: 'sPkDsSmfMEY', title: '3. Superhuman Go Tutorial: All-in-One AI Workflow' },
     ],
+    girlfriendgpt: [
+      { id: 'uP6ymqY734M', title: '1. GirlfriendGPT Review 2025: Better than Character AI? (BestAIGirlfriends)' },
+      { id: 'gW0J4V0WtkY', title: "2. I Tested Girlfriend GPT's AI Roleplay (OMG It's Derek)" },
+    ],
+    axiom: [
+      { id: '8Llq6EYiSuo', title: '1. Learn web scraping and data extraction with Axiom.ai and ChatGPT' },
+      { id: '-hx_i3akgLc', title: '2. How to get started extracting data with web scrapers made using Axiom.ai' },
+    ],
   };
 
   let videos = VIDEO_LIBRARY[currentSlug];

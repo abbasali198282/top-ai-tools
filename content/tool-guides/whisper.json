@@ -1,0 +1,115 @@
+{
+  "slug": "whisper",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Whisper (openai.com) is OpenAI's speech recognition model. It transcribes speech, translates it into English and identifies the spoken language from the same audio.",
+    "There are two ways to use it. The open-source version runs on your own hardware under an MIT licence, while the hosted API charges by the minute and removes the infrastructure work."
+  ],
+  "highlights": [
+    {
+      "feature": "Open weights",
+      "detail": "Whisper's code and model weights are released under the MIT licence. That permits commercial use and local deployment without a subscription."
+    },
+    {
+      "feature": "Multilingual recognition",
+      "detail": "The API guide lists 98 supported languages. The model can also detect the language and translate non-English speech into English."
+    },
+    {
+      "feature": "Model sizes",
+      "detail": "The family runs from tiny at 39 million parameters to large at 1.55 billion, with a 809 million parameter turbo model. Larger models need more memory."
+    },
+    {
+      "feature": "Timestamps",
+      "detail": "Word and segment timestamps are available through the API, but the documentation limits that feature to the whisper-1 model."
+    },
+    {
+      "feature": "English translation",
+      "detail": "Whisper can translate non-English speech into English in one step. The output is English text rather than a transcript in the source language."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Whisper cost?",
+      "paragraphs": [
+        "The hosted API lists Whisper transcription at $0.006 per minute. That works out to about $0.36 per hour of audio.",
+        "OpenAI also lists newer transcription models. GPT-4o transcribe is $0.006 per minute, the mini variant is $0.003, and the realtime Whisper model is $0.017 per minute.",
+        "Running the open model costs nothing in licence fees. You pay for hardware and electricity instead, which suits high volume or private audio."
+      ]
+    },
+    {
+      "heading": "Should you self-host or use the API?",
+      "paragraphs": [
+        "Self-hosting keeps audio on your own machines. That is the deciding factor for medical, legal or confidential recordings that should not leave your network.",
+        "The API is simpler. It accepts common formats such as mp3, wav, m4a and webm, and it avoids managing model weights or GPUs.",
+        "The trade-off is control. Local inference needs roughly 10 GB of VRAM for the large model and about 6 GB for turbo, so a capable machine is required."
+      ]
+    },
+    {
+      "heading": "What are Whisper's limits?",
+      "paragraphs": [
+        "API uploads are capped at 25 MB. Longer recordings must be compressed or split into chunks before transcription.",
+        "Long-form audio also needs segmentation for reliable output, even when self-hosting. The model works on windows of audio rather than an unlimited stream.",
+        "Timestamp output is restricted to whisper-1. If you need word-level timing from a newer model, check the current API documentation before building around it."
+      ]
+    },
+    {
+      "heading": "Where does Whisper fit in 2026?",
+      "paragraphs": [
+        "Whisper remains a strong default for batch transcription, subtitles and searchable archives. The open model is especially useful for teams that want no per-minute fee.",
+        "For live captions, a streaming service is a better fit. Whisper is designed around recorded audio, and real-time use needs additional engineering.",
+        "Compare total cost carefully. At scale, GPU hosting can cost more than the API, while at low volume the API is usually cheaper than buying hardware."
+      ]
+    },
+    {
+      "heading": "Which model size should you run?",
+      "paragraphs": [
+        "The family runs from tiny at 39 million parameters to large at 1.55 billion. Turbo sits at 809 million.",
+        "Larger models generally handle accents and noise better. They also need more memory and run slower on the same hardware.",
+        "OpenAI describes turbo as much faster than large with a small accuracy trade-off. That makes it the practical default for many batch jobs.",
+        "Memory is the constraint. Large needs roughly 10 GB of VRAM, while turbo needs about 6 GB. CPU-only runs are possible but slow.",
+        "Test on your own audio before choosing. A noisy interview and a clean studio recording do not need the same model.",
+        "For subtitles, check timestamp support first. The API documents word and segment timestamps for whisper-1 only.",
+        "Chunk long files at natural pauses. Splitting mid-sentence produces duplicated or dropped words at the join.",
+        "The MIT licence permits commercial use, but the model output still needs review before publication.",
+        "Export a sample before processing an archive. One bad model choice multiplied across thousands of files is expensive to undo."
+      ]
+    }
+  ],
+  "limitations": [
+    "Hosted uploads are limited to 25 MB, so long recordings need splitting or compression.",
+    "Word and segment timestamps are documented for whisper-1 only.",
+    "Local large-model inference needs around 10 GB of VRAM, and long audio must be chunked."
+  ],
+  "faq": [
+    {
+      "question": "Is Whisper free?",
+      "answer": "The open-source model is free under the MIT licence. The hosted API costs $0.006 per minute of audio."
+    },
+    {
+      "question": "How many languages does Whisper support?",
+      "answer": "The API guide lists 98 languages, and the model can detect the language automatically."
+    },
+    {
+      "question": "Can Whisper run offline?",
+      "answer": "Yes. The weights can be downloaded and run locally, subject to your hardware and the model size you choose."
+    },
+    {
+      "question": "What is the maximum upload size?",
+      "answer": "The hosted API accepts files up to 25 MB. Longer audio must be split into smaller pieces."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI speech-to-text guide",
+      "url": "https://developers.openai.com/api/docs/guides/speech-to-text"
+    },
+    {
+      "name": "OpenAI API pricing",
+      "url": "https://developers.openai.com/api/docs/pricing"
+    },
+    {
+      "name": "Whisper on GitHub",
+      "url": "https://github.com/openai/whisper"
+    }
+  ]
+}

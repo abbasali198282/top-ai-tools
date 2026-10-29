@@ -1,0 +1,122 @@
+{
+  "slug": "bluewillow",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "BlueWillow (bluewillow.ai) is a free AI image generator. In 2026 it runs on LimeWire, with a browser studio and a Discord community, rather than as the standalone Discord bot it started as.",
+    "Generation is free without a card. Paid LimeWire plans unlock more generations, higher resolution and commercial use, but BlueWillow does not publish its own price list."
+  ],
+  "highlights": [
+    {
+      "feature": "Browser studio",
+      "detail": "Images are generated in the browser without a Discord account. That removed the main barrier of the original bot workflow."
+    },
+    {
+      "feature": "Prompt styles",
+      "detail": "The tool is aimed at logos, brand marks, characters, photoreal images, backgrounds and textures."
+    },
+    {
+      "feature": "Aspect ratios",
+      "detail": "Square images are the default, with wider and taller framings available for banners and portraits."
+    },
+    {
+      "feature": "Upscaling",
+      "detail": "An upscaler prepares selected images for print resolution, which matters for merchandise and posters."
+    },
+    {
+      "feature": "Discord community",
+      "detail": "The Discord server remains available for sharing prompts and results alongside the browser studio."
+    },
+    {
+      "feature": "Print upscaling",
+      "detail": "Selected images can be upscaled for print resolution, which matters for posters and merchandise rather than screen-only work."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does BlueWillow cost?",
+      "paragraphs": [
+        "There is no BlueWillow price list. The site's pricing link points to LimeWire plans, and the old /pricing URL returns a 404.",
+        "Free generation is stated plainly: no payment and no credit card. The paid tiers belong to LimeWire and add volume, resolution and commercial rights.",
+        "Because no figures are published on BlueWillow's own site, treat any price you see on a third-party review as unverified. Check the LimeWire checkout."
+      ]
+    },
+    {
+      "heading": "What can you generate?",
+      "paragraphs": [
+        "BlueWillow focuses on visual assets: logos, characters, product-style images, backgrounds and textures. It is not a video tool.",
+        "The studio offers several models through LimeWire, so output style varies by selection. Try more than one before settling on a look.",
+        "Prompts work best in English according to the site. Other languages may still work, but the guidance is English-first."
+      ]
+    },
+    {
+      "heading": "Can you use images commercially?",
+      "paragraphs": [
+        "Commercial use is tied to paid plans. The free tier is for experimentation rather than client work.",
+        "LimeWire's terms govern the licence, so read them before publishing. BlueWillow's own site defers to those terms.",
+        "If a client requires indemnity or exclusivity, a free generator is unlikely to satisfy procurement. Confirm the terms in writing."
+      ]
+    },
+    {
+      "heading": "Who is BlueWillow for?",
+      "paragraphs": [
+        "It suits beginners and hobbyists who want quick concept images at no cost. The browser studio is simpler than installing a local model.",
+        "Designers may use it for mood boards before moving to a paid tool with stronger resolution control.",
+        "Teams needing predictable volume, API access or clear licensing should compare dedicated image platforms instead."
+      ]
+    },
+    {
+      "heading": "How does BlueWillow compare with a dedicated generator?",
+      "paragraphs": [
+        "BlueWillow is strongest for free concepting. It produces quick visual directions without a subscription or install.",
+        "Paid tools offer more control over resolution, seeds and licensing. That matters once an image moves from mood board to production.",
+        "The LimeWire dependency also means terms and pricing can change without notice on BlueWillow itself.",
+        "Use BlueWillow to explore, then move the chosen direction to a tool with a clear commercial licence before delivery."
+      ]
+    },
+    {
+      "heading": "How do you write a prompt for BlueWillow?",
+      "paragraphs": [
+        "Start with the subject and the use. A logo prompt needs different wording from a background texture, and naming the output keeps the result usable.",
+        "The site recommends English prompts. If your brief is in another language, translate the key nouns and keep the wording short.",
+        "Choose the aspect ratio before generating. Square suits avatars and icons, a wide frame fits banners, and a tall one fits phone wallpapers.",
+        "Generate several variations of the same idea. Volume is the cheapest way to find a direction, because the tool rewards options over precision.",
+        "Upscale only the shortlisted image. Upscaling is for print resolution and is wasted on a concept you will discard.",
+        "Keep your own record of prompts that worked. A good result is hard to reproduce from memory, especially across model updates."
+      ]
+    }
+  ],
+  "limitations": [
+    "No BlueWillow pricing is published; paid tiers are sold through LimeWire.",
+    "Commercial use requires a paid plan, and the licence follows LimeWire's terms.",
+    "Free-tier generation limits and output resolutions are not stated on the site.",
+    "The old /pricing URL returns a 404, so plan details have to be read at LimeWire."
+  ],
+  "faq": [
+    {
+      "question": "Is BlueWillow free?",
+      "answer": "Yes. The site says you can generate without paying or entering a credit card. Paid LimeWire plans add volume and commercial use."
+    },
+    {
+      "question": "How much does BlueWillow cost?",
+      "answer": "BlueWillow does not publish prices. Its pricing link goes to LimeWire plans, so cost depends on the LimeWire tier you choose."
+    },
+    {
+      "question": "Can I sell images made with BlueWillow?",
+      "answer": "Commercial use requires a paid plan and is governed by LimeWire's terms. Free output is best treated as experimental."
+    },
+    {
+      "question": "Do I need Discord?",
+      "answer": "No. The browser studio generates images directly, and a Discord account is not required."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BlueWillow",
+      "url": "https://www.bluewillow.ai/"
+    },
+    {
+      "name": "LimeWire pricing",
+      "url": "https://www.limewire.com/pricing"
+    }
+  ]
+}

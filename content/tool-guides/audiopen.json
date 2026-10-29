@@ -1,0 +1,107 @@
+{
+  "slug": "audiopen",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AudioPen (audiopen.ai) turns unscripted speech into written notes. You talk through an idea, and the app rewrites the transcript into structured text instead of a verbatim record.",
+    "There is no monthly subscription. Paid access is sold as fixed-term Prime passes, which suits people who use the tool in bursts rather than every day."
+  ],
+  "highlights": [
+    {
+      "feature": "Speech to structured notes",
+      "detail": "The output is cleaned up and organised. It reads like a written note rather than a transcription with every hesitation preserved."
+    },
+    {
+      "feature": "Rewrites",
+      "detail": "Prime includes unlimited rewrites. You can ask for a shorter version, a different tone or a set of bullet points from the same recording."
+    },
+    {
+      "feature": "SuperSummaries",
+      "detail": "Notes can be combined into a larger summary. That helps when several recordings relate to one project or meeting."
+    },
+    {
+      "feature": "Audio uploads",
+      "detail": "Prime accepts uploaded audio files up to 100 MB, so existing recordings can be processed as well as live voice notes."
+    },
+    {
+      "feature": "Voice typing",
+      "detail": "Besides recording notes, AudioPen can type dictated text into another field, which is useful for forms and short messages."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does AudioPen cost?",
+      "paragraphs": [
+        "The free plan costs nothing and limits recordings to three minutes. It includes limited voice typing and webhooks.",
+        "A three-month Prime pass costs $33. The yearly pass costs $99 and is badged with a 25% discount, while a two-year pass costs $159 with a 40% discount.",
+        "Every Prime pass includes unlimited recordings of up to 15 minutes each, 100 MB uploads, unlimited rewrites and SuperSummaries. No month-to-month option is listed."
+      ]
+    },
+    {
+      "heading": "What do you get on the free plan?",
+      "paragraphs": [
+        "Free is a genuine trial rather than a demo. You can record and rewrite short notes, which is enough to judge whether the output style suits you.",
+        "The three-minute cap is the main constraint. Most meeting recaps and idea dumps run longer, so free will feel tight quickly.",
+        "Uploads and SuperSummaries are Prime-only. If you already have audio files to process, free will not cover the job."
+      ]
+    },
+    {
+      "heading": "Why sell passes instead of a subscription?",
+      "paragraphs": [
+        "Passes remove recurring billing and let occasional users pay once for a project. A student or consultant may only need the tool during busy periods.",
+        "The trade-off is commitment. The shortest paid term is three months, so there is no single-month option for a quick trial beyond the free tier.",
+        "For daily users, the yearly pass is the best value per month. The two-year pass lowers the rate further but locks in a longer commitment."
+      ]
+    },
+    {
+      "heading": "Where does AudioPen fit?",
+      "paragraphs": [
+        "It suits writers, students and managers who think out loud and want a clean draft. It is not a meeting recorder with speaker labels.",
+        "The 15-minute recording ceiling on Prime keeps it focused on notes rather than long interviews. For hour-long calls, a transcription service is a better fit.",
+        "Language support and export formats are not stated on the pricing page. Check both before relying on it for translation or a specific document workflow."
+      ]
+    },
+    {
+      "heading": "How do you get better notes from AudioPen?",
+      "paragraphs": [
+        "Speak in complete thoughts and name the structure you want. Saying \"three points\" before you start gives the rewrite a shape to follow.",
+        "Review the cleaned note against the recording. The tool improves readability, but it can drop a caveat or mishear a name.",
+        "Keep the original audio for anything important. A rewritten note is easier to read, while the recording remains the evidence.",
+        "Use SuperSummaries at the end of a project, not after every note. Combining too early loses the detail you may need later."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free recordings are limited to three minutes, and Prime recordings to 15 minutes.",
+    "The shortest paid commitment is a three-month pass; there is no monthly plan.",
+    "Language support and export formats are not documented on the pricing page.",
+    "Free voice typing is limited, and the pricing page does not state which apps or sites support it."
+  ],
+  "faq": [
+    {
+      "question": "Is AudioPen free?",
+      "answer": "Yes, with recordings up to three minutes, limited voice typing and webhooks. Longer notes and uploads need Prime."
+    },
+    {
+      "question": "How much does AudioPen cost?",
+      "answer": "Prime costs $33 for three months, $99 per year or $159 for two years. There is no monthly plan."
+    },
+    {
+      "question": "How long can a Prime recording be?",
+      "answer": "Up to 15 minutes per recording, with unlimited recordings and uploads of up to 100 MB per file."
+    },
+    {
+      "question": "What is a SuperSummary?",
+      "answer": "It combines several notes into one summary, which is useful for pulling a project or meeting series together."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AudioPen",
+      "url": "https://audiopen.ai"
+    },
+    {
+      "name": "AudioPen pricing",
+      "url": "https://audiopen.ai/pricing"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "slug": "cast-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Cast AI (cast.ai) optimises Kubernetes spending. It monitors clusters, then applies automated changes such as rightsizing, node scaling and Spot instance management.",
+    "The company does not publish rates. Pricing is requested through a quote, with a free monitoring tier and paid automation tiers."
+  ],
+  "highlights": [
+    {
+      "feature": "Cost monitoring",
+      "detail": "Cast AI shows where cluster spend goes. The free plan includes monitoring, optimisation insights and security checks."
+    },
+    {
+      "feature": "Automated rightsizing",
+      "detail": "Paid plans rebalance workloads and resize nodes automatically, rather than only recommending changes."
+    },
+    {
+      "feature": "Spot management",
+      "detail": "The platform automates Spot instance use and handles interruptions, which is where much of the advertised saving comes from."
+    },
+    {
+      "feature": "GPU and storage",
+      "detail": "Optimisation extends beyond CPUs to GPUs through OMNI, plus database and storage tuning."
+    },
+    {
+      "feature": "Free audit",
+      "detail": "The Free plan covers monitoring, optimisation insights and security checks. That is enough to size the opportunity before a sales call."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Cast AI cost?",
+      "paragraphs": [
+        "There are no public prices. The pricing page is a request form for a custom quote.",
+        "The FAQ names four plans. Free covers monitoring, insights and security checks. Growth adds automation, unlimited clusters and up to 2,000 CPUs.",
+        "Growth PRO adds dedicated onboarding under the same 2,000-CPU ceiling. Enterprise removes the CPU and cluster limits and adds 24/7 support."
+      ]
+    },
+    {
+      "heading": "How is the quote structured?",
+      "paragraphs": [
+        "Cast AI says each plan includes a fixed base plus a clear rate per CPU. The actual amounts are only shared through sales.",
+        "That model means cost scales with cluster size. Two teams on the same plan can pay very different amounts.",
+        "Ask for the base fee, the per-CPU rate and the overage terms in writing. Those three numbers determine the real budget."
+      ]
+    },
+    {
+      "heading": "What savings does it claim?",
+      "paragraphs": [
+        "The site advertises 50% to 80% lower Kubernetes costs. That is a marketing claim, not a guarantee.",
+        "Savings depend on how much waste exists before adoption. A well-tuned cluster has less room for improvement than one running overprovisioned nodes.",
+        "Treat the claim as a hypothesis to test in a pilot. Measure the bill before and after, including any interruption caused by Spot nodes."
+      ]
+    },
+    {
+      "heading": "Who is Cast AI for?",
+      "paragraphs": [
+        "It fits platform teams running Kubernetes at scale, especially those with variable workloads and tolerance for Spot instances.",
+        "Small clusters may not justify a paid automation tier. Monitoring on Free is a sensible first step.",
+        "Teams in regulated environments should confirm data access and deployment options before connecting production clusters."
+      ]
+    },
+    {
+      "heading": "How should you run a Cast AI pilot?",
+      "paragraphs": [
+        "Start by recording the baseline: monthly cluster bill, node count, average CPU and memory use, and the share of Spot capacity.",
+        "Cast AI advertises 50% to 80% savings. Treat that as a range to test, not a forecast. Idle headroom is what automation can reclaim.",
+        "Connect one non-critical cluster first. Watch for evictions, latency and failed scheduling as nodes are consolidated or replaced with Spot.",
+        "Ask for the base fee, per-CPU rate and overage terms in writing. The quote structure decides whether savings survive at your size.",
+        "Growth and Growth PRO stop at 2,000 CPUs. A larger estate needs Enterprise, where the discount is negotiated separately.",
+        "Track the bill after two full billing cycles. Savings claims assume steady workloads, and a spiky service behaves differently.",
+        "Get security and platform teams involved early. Automation changes node lifecycle, and that affects incident response and capacity planning.",
+        "If the pilot shows no gain, the monitoring tier still has value as a cost report. Keep it and skip the automation tier.",
+        "The vendor FAQ orders the plans as Free, Growth, Growth PRO and Enterprise, so those are the four quotes to compare.",
+        "Savings are easiest to prove on clusters with variable demand. A steady, well-sized workload leaves little for automation to remove.",
+        "Ask how the per-CPU rate treats worker and control-plane nodes. The definition changes the effective discount at scale.",
+        "Negotiate a cap on the monthly fee for the first year. That keeps the bill predictable while the cluster is rebalanced."
+      ]
+    }
+  ],
+  "limitations": [
+    "No public prices; every paid plan requires a custom quote.",
+    "Growth and Growth PRO are capped at 2,000 CPUs.",
+    "The 50% to 80% savings figure is a vendor claim, not an audited result.",
+    "Two teams with similar clusters can receive different quotes because no rate card is published."
+  ],
+  "faq": [
+    {
+      "question": "Is Cast AI free?",
+      "answer": "There is a free plan with monitoring, optimisation insights and security checks. Automation requires a paid plan."
+    },
+    {
+      "question": "How much does Cast AI cost?",
+      "answer": "Pricing is quote-only. Cast AI says plans combine a fixed base with a per-CPU rate, but the amounts are not published."
+    },
+    {
+      "question": "What does Cast AI automate?",
+      "answer": "It rightsizes workloads, scales nodes, manages Spot instances and optimises GPU, database and storage usage."
+    },
+    {
+      "question": "How many CPUs are included?",
+      "answer": "Growth and Growth PRO support up to 2,000 CPUs. Enterprise removes the limit."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cast AI pricing",
+      "url": "https://cast.ai/pricing/"
+    },
+    {
+      "name": "Cast AI",
+      "url": "https://cast.ai/"
+    },
+    {
+      "name": "Cast AI documentation",
+      "url": "https://docs.cast.ai/"
+    }
+  ]
+}

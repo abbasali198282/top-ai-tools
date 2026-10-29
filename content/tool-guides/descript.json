@@ -1,0 +1,115 @@
+{
+  "slug": "descript",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Descript (descript.com) edits video and podcasts by editing a transcript. Delete a sentence in the text and the matching audio or video is removed from the timeline.",
+    "An AI co-editor called Underlord handles tasks such as filler-word removal, clip creation and voice work. Plans are priced per person, with media hours and AI credits as the main limits."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-based editing",
+      "detail": "The transcript is the editing surface. Cutting words removes the corresponding footage, which is faster than scrubbing a waveform."
+    },
+    {
+      "feature": "Studio Sound",
+      "detail": "Studio Sound cleans up room noise and evens out levels, bringing rough recordings closer to broadcast quality."
+    },
+    {
+      "feature": "Underlord",
+      "detail": "The AI assistant can remove filler words, generate clips and draft content. It runs against the plan's AI credit allowance."
+    },
+    {
+      "feature": "Dubbing and avatars",
+      "detail": "Descript offers translation and dubbing in more than 30 languages, plus AI avatars for presenter-led edits."
+    },
+    {
+      "feature": "Filler word removal",
+      "detail": "Underlord can strip filler words across a transcript in one pass. Each run spends AI credits from the monthly allowance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Descript cost?",
+      "paragraphs": [
+        "Free includes 60 media minutes a month, 100 one-time AI credits, 720p export and one seat. Stock search is limited to the first five results.",
+        "Hobbyist costs $16 per person monthly on annual billing, or $24 month to month, with 10 media hours and 400 credits. Creator costs $24 annually or $35 monthly with 30 hours and 800 credits.",
+        "Business costs $50 annually or $65 monthly with 40 hours and 1,500 credits. Enterprise is custom priced. Annual billing saves up to 35%."
+      ]
+    },
+    {
+      "heading": "What limits matter most?",
+      "paragraphs": [
+        "Media hours cap how much source material you can work with each month. A 40-hour plan sounds large until a weekly show and its raw footage are counted.",
+        "AI credits are separate and cover Underlord actions. Filler removal and clip generation consume them, so heavy AI use can exhaust the allowance before media hours.",
+        "Upload size and export resolution also change by tier. Hobbyist exports at 1080p, while Creator and Business add 4K."
+      ]
+    },
+    {
+      "heading": "How many people can collaborate?",
+      "paragraphs": [
+        "Free and Hobbyist list one seat, Creator also lists one, and Business allows three seats. Enterprise is the route for larger teams.",
+        "That makes Business the first plan suitable for a small production team sharing projects. Adding seats is not a simple per-seat top-up on lower tiers.",
+        "Storage rises from 5 GB on Free to 50 GB on Business, and upload caps rise from 1 GB to 50 GB."
+      ]
+    },
+    {
+      "heading": "Who is Descript for?",
+      "paragraphs": [
+        "It fits podcasters, course creators and marketing teams that publish talking-head video regularly. The transcript workflow saves the most time on spoken content.",
+        "Editors needing frame-accurate compositing or motion graphics will still use a traditional editor. Descript is strongest for cuts, captions and cleanup.",
+        "Teams working in many languages can use the transcription and dubbing features, but should check the output before publishing."
+      ]
+    },
+    {
+      "heading": "How does transcript editing change the job?",
+      "paragraphs": [
+        "In a normal editor you find the pause, cut it and close the gap. In Descript you delete the words, and the audio closes itself.",
+        "That makes rough cuts fast. It also means the transcript must be accurate, because a wrong word leads to the wrong cut.",
+        "Studio Sound handles room noise and uneven levels before export. It reduces the need for a separate cleanup pass on rough recordings.",
+        "Captions, clips and audiograms can be produced from the same project. That shortens the path from recording to social posts.",
+        "The limits still apply. A 10-hour Hobbyist plan covers far less raw footage than a weekly show records in a month.",
+        "Frame-accurate compositing remains outside the tool. Descript is strongest for spoken-word edits, cleanup and publishing.",
+        "Review the transcript before publishing, especially names and numbers. Automatic transcription is good, not perfect.",
+        "The workflow rewards clean recording. One speaker per track and consistent mic placement reduce the correction work later.",
+        "Teams that publish weekly often outgrow the media-hour caps. Count raw footage, not finished runtime, when comparing tiers."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free is limited to 60 media minutes, 720p export and one seat.",
+    "AI actions consume a separate credit allowance that can run out before media hours.",
+    "Business allows only three seats; larger teams need an Enterprise quote."
+  ],
+  "faq": [
+    {
+      "question": "How much does Descript cost?",
+      "answer": "Hobbyist is $16 per month annually or $24 monthly. Creator is $24 or $35, and Business is $50 or $65 per person."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes, with 60 media minutes a month, 100 one-time AI credits, 720p export and one seat."
+    },
+    {
+      "question": "What is Underlord?",
+      "answer": "It is Descript's AI co-editor for tasks such as removing filler words, creating clips and drafting content. It uses AI credits."
+    },
+    {
+      "question": "Does Descript support 4K?",
+      "answer": "Yes, Creator and Business include 4K export. Hobbyist is limited to 1080p."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Descript pricing",
+      "url": "https://www.descript.com/pricing"
+    },
+    {
+      "name": "Descript",
+      "url": "https://www.descript.com/"
+    },
+    {
+      "name": "Descript Underlord",
+      "url": "https://www.descript.com/underlord"
+    }
+  ]
+}

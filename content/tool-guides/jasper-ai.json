@@ -1,0 +1,110 @@
+{
+  "slug": "jasper-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Jasper (jasper.ai) is a marketing AI platform built around brand context rather than generic chat. Its 2026 product centres on Jasper IQ, which stores brand voice, product facts and audience rules, plus Canvas for drafting and Agents for repeatable marketing jobs.",
+    "Pricing is per seat and starts with Pro. Business is a sales-led tier that unlocks custom agents, the Grid workflow and API access. There is no free plan, only a seven-day trial of Pro."
+  ],
+  "highlights": [
+    {
+      "feature": "Brand IQ",
+      "detail": "Brand IQ holds voice, style and visual guidelines. Jasper applies those rules to drafts, so output starts closer to an approved tone instead of a blank generic voice."
+    },
+    {
+      "feature": "Product IQ and Knowledge",
+      "detail": "Product IQ stores facts about what you sell. Knowledge assets add reference material the model can use, which reduces the need to paste the same brief into every prompt."
+    },
+    {
+      "feature": "Jasper Agents",
+      "detail": "Agents are purpose-built assistants for marketing work such as research, translation and generative engine optimisation. Business customers can build custom agents for their own processes."
+    },
+    {
+      "feature": "Jasper Grid",
+      "detail": "Grid is the scaled execution layer on Business. It runs campaigns across many assets and locales, and Jasper cites localisation into 27 languages for that workflow."
+    },
+    {
+      "feature": "Canvas",
+      "detail": "Canvas is the drafting surface. It pulls from Brand IQ and Product IQ, so a blog draft or campaign brief starts with approved context."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Jasper cost?",
+      "paragraphs": [
+        "Pro costs $69 per month on monthly billing or $59 per month when billed yearly. The seat allowance is one, and the plan includes two Brand Voices, five Knowledge assets and three Audiences.",
+        "Business is custom priced through sales. It adds unlimited IQ customisation, the custom agent builder, Jasper Grid, API access, admin controls and Groups. A seven-day trial covers Pro only.",
+        "There is no permanent free tier. A solo marketer can start on Pro, but a team needing shared brand controls or more than one seat has to talk to sales."
+      ]
+    },
+    {
+      "heading": "What does Jasper IQ actually do?",
+      "paragraphs": [
+        "Jasper IQ is the context layer. Brand IQ keeps approved voice, style and visual guidance. Product IQ keeps facts about the catalogue. Both feed Canvas and Agents so drafts inherit that context.",
+        "The practical gain is consistency. A campaign brief can reference the same brand and product rules across formats, which is harder to enforce when writers copy prompts between tools.",
+        "The limits matter. Pro allows two Brand Voices and five Knowledge assets. Teams with several sub-brands will exhaust those caps quickly and need the Business tier."
+      ]
+    },
+    {
+      "heading": "What can Jasper Agents do?",
+      "paragraphs": [
+        "Jasper lists agents for research, translation and generative engine optimisation. Each agent targets a defined marketing job rather than open-ended conversation.",
+        "Business adds a custom agent builder. That lets a team encode its own workflow, such as localising a launch kit or drafting product comparisons from approved facts.",
+        "Agents still depend on the context you supply. Weak brand documentation produces weak output, so the setup work matters as much as the model."
+      ]
+    },
+    {
+      "heading": "Who should choose Jasper?",
+      "paragraphs": [
+        "Jasper fits marketing teams that already have brand guidelines and want them applied at scale. The value comes from governed output, not from raw text generation.",
+        "Solo creators may find Pro expensive against general assistants. The case is stronger when several formats and locales must follow one voice without repeated briefing.",
+        "Teams above one seat, or those needing API access and custom agents, should price Business before committing. The public page does not show that figure, so ask for a quote."
+      ]
+    },
+    {
+      "heading": "How should a team set up Jasper IQ?",
+      "paragraphs": [
+        "Setup is the real work. Load brand voice, product facts and audience rules before asking for drafts, or output will read like a generic assistant.",
+        "Pro allows two Brand Voices, five Knowledge assets and three Audiences. Fill those slots with the material used most often.",
+        "Business removes the IQ limits and adds custom agents. That is the tier for several sub-brands or a large product catalogue.",
+        "Assign an owner for the knowledge base. Stale product facts produce confident, wrong copy at scale."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free plan; the trial lasts seven days and covers Pro only.",
+    "Pro is limited to one seat, two Brand Voices, five Knowledge assets and three Audiences.",
+    "Custom agents, Grid, API access and admin controls are Business-only and quote-priced."
+  ],
+  "faq": [
+    {
+      "question": "Does Jasper have a free plan?",
+      "answer": "No. Jasper offers a seven-day free trial of Pro, then requires a paid subscription."
+    },
+    {
+      "question": "How much is Jasper Pro?",
+      "answer": "It costs $69 per month billed monthly, or $59 per month billed yearly, for one seat."
+    },
+    {
+      "question": "What is the difference between Pro and Business?",
+      "answer": "Business adds unlimited IQ customisation, custom agents, Jasper Grid, API access and admin controls. Its price is quoted by sales."
+    },
+    {
+      "question": "Does Jasper have an API?",
+      "answer": "Yes, but API access is listed as a Business feature rather than part of Pro."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Jasper pricing",
+      "url": "https://www.jasper.ai/pricing"
+    },
+    {
+      "name": "Jasper homepage",
+      "url": "https://www.jasper.ai/"
+    },
+    {
+      "name": "Jasper Agents",
+      "url": "https://www.jasper.ai/agents"
+    }
+  ]
+}

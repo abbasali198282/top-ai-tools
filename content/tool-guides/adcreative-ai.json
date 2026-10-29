@@ -1,0 +1,107 @@
+{
+  "slug": "adcreative-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AdCreative.ai (adcreative.ai) generates ad creatives rather than long copy. It produces banners, ad text, product photoshoots and video-style ads, then scores each variant for likely conversion.",
+    "Pricing moved off the old pricing URL in 2026. Plans now sit in a section of the homepage, and the tiers are built around monthly credits, brand slots and user seats."
+  ],
+  "highlights": [
+    {
+      "feature": "Creative Score",
+      "detail": "The platform grades generated assets with a predictive conversion score. Teams use the ranking to pick which variants to test first."
+    },
+    {
+      "feature": "Multi-format output",
+      "detail": "One brief produces creatives sized for social feeds, stories and display. That removes most manual resizing from a campaign build."
+    },
+    {
+      "feature": "Product photoshoots",
+      "detail": "Product images can be staged in generated scenes. This is aimed at e-commerce teams that lack a studio but need lifestyle visuals."
+    },
+    {
+      "feature": "Competitor insights",
+      "detail": "The platform includes competitor ad research, so a team can see which angles are already running before it builds a new set."
+    },
+    {
+      "feature": "Brand slots",
+      "detail": "Each tier includes a set number of brands. The entry plan covers one, the middle ten and the top twenty-five, which matters for agencies."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does AdCreative.ai cost?",
+      "paragraphs": [
+        "Monthly pricing has three Pro tiers. The entry tier costs $39 per month for 20 credits, one brand and one user. The middle tier costs $249 for 300 credits, ten brands and ten users.",
+        "The top tier costs $999 per month for 300 credits, 25 brands and 20 users. Credit top-ups are sold separately, with prices rising by pack size and tier.",
+        "Quarterly billing lists $29, $185 and $749 per month. Yearly billing lists $20, $125 and $500 per month under a promotional discount banner, so treat those as sale prices."
+      ]
+    },
+    {
+      "heading": "What counts as a credit?",
+      "paragraphs": [
+        "AdCreative.ai meters generation in credits. Each creative set, photoshoot or video job consumes from the monthly allowance, though the exact rate per asset is not published on the homepage.",
+        "The entry plan's 20 credits suit a small test. An agency running several brands will need the middle or top tier, because credits and brand slots rise together.",
+        "Top-ups exist but cost more per credit than a larger plan. Estimate monthly volume before choosing, or a busy week will force an unplanned purchase."
+      ]
+    },
+    {
+      "heading": "Who is AdCreative.ai for?",
+      "paragraphs": [
+        "The product fits performance marketers who need many ad variants quickly. It is strongest when a team already knows its offer and needs production volume.",
+        "E-commerce brands benefit from generated product scenes. Agencies benefit from multiple brand slots, though the top tier still caps brands at 25.",
+        "Teams needing API access or fine-tuned models must use the Enterprise route. Those capabilities are not part of the published Pro tiers."
+      ]
+    },
+    {
+      "heading": "How reliable is the conversion score?",
+      "paragraphs": [
+        "The score is a prediction, not a result. It ranks assets against patterns in ad data and cannot see your landing page, audience or bid strategy.",
+        "Use it to reduce the shortlist, then test the remaining variants with real spend. A high score is a reason to test, not a reason to skip testing.",
+        "The same caution applies to competitor insights. Seeing a rival's creative does not reveal its targeting or budget, so copy the angle carefully."
+      ]
+    },
+    {
+      "heading": "How should you test generated ads?",
+      "paragraphs": [
+        "Pick one offer and one audience before generating. A creative test with several variables cannot tell you which change made the difference.",
+        "Generate a small set, then run the top-scoring variants against a control. The score ranks likely winners, but only real spend shows whether a concept works.",
+        "Refresh in batches rather than one asset at a time. Ad platforms punish creative fatigue, and a steady flow of new variants keeps delivery stable.",
+        "Keep the winners in a shared library. That record is more useful than the score itself when the next campaign starts."
+      ]
+    }
+  ],
+  "limitations": [
+    "The published monthly tiers cap credits at 20, 300 and 300, with brand slots at 1, 10 and 25.",
+    "Quarterly and yearly prices shown are promotional, and some plan labels and limits conflict across billing tabs.",
+    "API access and fine-tuned models require an Enterprise quote.",
+    "Some plan labels and brand limits differ between the monthly, quarterly and yearly tabs."
+  ],
+  "faq": [
+    {
+      "question": "How much does AdCreative.ai cost?",
+      "answer": "Monthly Pro tiers list $39, $249 and $999. Quarterly and yearly tabs show lower promotional rates per month."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes, a seven-day trial with 20 credits is listed. There is no permanent free plan."
+    },
+    {
+      "question": "What does a credit generate?",
+      "answer": "Credits cover creative generation, including banners, product scenes and video jobs. The exact cost per asset is not published on the homepage."
+    },
+    {
+      "question": "Can I use my own brand assets?",
+      "answer": "Yes. Plans include brand slots for logos, colours and fonts, with the number of brands tied to the tier."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AdCreative.ai homepage and pricing",
+      "url": "https://www.adcreative.ai/"
+    },
+    {
+      "name": "AdCreative.ai Enterprise",
+      "url": "https://www.adcreative.ai/enterprise"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "assemblyai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AssemblyAI (assemblyai.com) sells speech AI as an API rather than an app. Developers send audio in and receive transcripts, speaker labels and structured speech understanding back.",
+    "The company now sells U3.5 Pro for pre-recorded audio and U3.6 Pro for streaming. Pricing is pay-as-you-go, with a credit-based free tier and no monthly subscription."
+  ],
+  "highlights": [
+    {
+      "feature": "Pre-recorded transcription",
+      "detail": "The batch API handles uploaded audio and returns transcripts with timestamps and speaker information. U3.5 Pro is priced at $0.21 per hour."
+    },
+    {
+      "feature": "Streaming transcription",
+      "detail": "U3.6 Pro transcribes live audio at $0.45 per hour. A lower-cost streaming option is listed at $0.15 per hour for other models."
+    },
+    {
+      "feature": "Speech understanding",
+      "detail": "Beyond raw text, the platform offers a speech understanding layer and a Voice Agent API. Those are aimed at applications rather than manual transcription."
+    },
+    {
+      "feature": "Text to speech",
+      "detail": "AssemblyAI also sells speech synthesis at $15 per million characters, so a voice product can use one vendor for listening and speaking."
+    },
+    {
+      "feature": "Voice Agent API",
+      "detail": "The platform includes a voice-agent API, which lets a product listen, reason and reply through one vendor."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does AssemblyAI cost?",
+      "paragraphs": [
+        "Pre-recorded transcription is $0.21 per hour on U3.5 Pro or $0.15 per hour on U2. Streaming is $0.45 per hour on U3.6 Pro, with other streaming models at $0.15 per hour.",
+        "Text to speech costs $15 per million characters. Add-on features are priced per hour or per character and stack on top of the base transcription rate.",
+        "New accounts receive $50 in free credits without a credit card. That is a credit allowance rather than a monthly free quota, so it runs out."
+      ]
+    },
+    {
+      "heading": "What does the free tier include?",
+      "paragraphs": [
+        "The free allowance is $50 of credits. There are no free monthly hours listed, so usage after the credits are spent is billed.",
+        "Concurrency is limited on the free tier to five streams per minute. Pay-as-you-go accounts can scale to 100 streams.",
+        "For a small prototype, the credits cover a useful amount of audio. A production workload should be budgeted at the per-hour rates from the start."
+      ]
+    },
+    {
+      "heading": "Which model should you choose?",
+      "paragraphs": [
+        "U3.5 Pro is the premium pre-recorded model at $0.21 per hour. Choose it when accuracy on difficult audio matters more than cost.",
+        "U2 at $0.15 per hour is the cheaper batch option. It suits clean recordings where the margin between models is small.",
+        "For live audio, U3.6 Pro costs $0.45 per hour. Other streaming models at $0.15 per hour may be enough for internal tools with forgiving audio."
+      ]
+    },
+    {
+      "heading": "Who is AssemblyAI for?",
+      "paragraphs": [
+        "The product is built for developers adding speech to an application. There is no consumer editor, so teams need engineering capacity to call the API.",
+        "It fits call analytics, meeting notes, captioning and voice agents. The same platform can transcribe and synthesise, which simplifies vendor management.",
+        "Buyers comparing vendors should test on their own audio. Hourly rates are easy to compare, but accuracy and add-on costs decide the real bill."
+      ]
+    },
+    {
+      "heading": "How do you estimate an AssemblyAI bill?",
+      "paragraphs": [
+        "Start with hours of audio per month and multiply by the model rate. A podcast archive of 100 hours costs $21 on U3.5 Pro.",
+        "Add the features you enable. Add-ons are billed per hour or character on top of transcription, so the base rate is not the final price.",
+        "Include retries and testing. Development runs consume the same credits as production, especially before the pipeline is stable.",
+        "Watch concurrency if you process in parallel. The free tier allows five streams a minute, and paid accounts scale to 100."
+      ]
+    }
+  ],
+  "limitations": [
+    "There are no monthly plans; every account is pay-as-you-go after the $50 credit allowance.",
+    "Free-tier concurrency is capped at five streams per minute.",
+    "Add-on features are billed on top of transcription, so the headline hourly rate is not the full cost.",
+    "Add-on pricing is not itemised publicly, so a full quote needs the features you plan to enable."
+  ],
+  "faq": [
+    {
+      "question": "How much does AssemblyAI cost?",
+      "answer": "Pre-recorded audio is $0.21 per hour on U3.5 Pro or $0.15 on U2. Streaming is $0.45 per hour on U3.6 Pro."
+    },
+    {
+      "question": "Is there a free tier?",
+      "answer": "Yes, new accounts get $50 in free credits with no credit card. There is no recurring free monthly allowance."
+    },
+    {
+      "question": "Does AssemblyAI offer text to speech?",
+      "answer": "Yes, at $15 per million characters, alongside transcription and speech understanding."
+    },
+    {
+      "question": "Can it transcribe live audio?",
+      "answer": "Yes. The streaming API uses U3.6 Pro or lower-cost models, with concurrency limits by plan."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AssemblyAI pricing",
+      "url": "https://www.assemblyai.com/pricing"
+    },
+    {
+      "name": "AssemblyAI homepage",
+      "url": "https://www.assemblyai.com/"
+    }
+  ]
+}

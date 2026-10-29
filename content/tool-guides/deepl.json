@@ -1,0 +1,113 @@
+{
+  "slug": "deepl",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "DeepL (deepl.com) is a machine translation service for text, documents and, increasingly, voice. It is widely used where translated copy has to read naturally rather than word for word.",
+    "In 2026 DeepL sells consumer plans as Free, Individual, Team, Business and Enterprise. Prices on the German storefront are quoted in euros with annual billing, so figures vary by country and currency."
+  ],
+  "highlights": [
+    {
+      "feature": "Document translation",
+      "detail": "DeepL translates Word, PowerPoint and PDF files while keeping layout and formatting. File size and count depend on the plan."
+    },
+    {
+      "feature": "Glossaries",
+      "detail": "Glossaries fix how names, products and jargon are translated. Entry limits rise from five per language pair on Free to unlimited on Business."
+    },
+    {
+      "feature": "Translation memory",
+      "detail": "Business adds translation memory, which reuses approved segments so repeated text stays consistent across projects."
+    },
+    {
+      "feature": "API access",
+      "detail": "The API has a free developer allowance of one million characters in total, plus a paid Growth tier with monthly character and speech hours."
+    },
+    {
+      "feature": "Voice minutes",
+      "detail": "DeepL Voice appears through Write Pro, which includes 30 minutes per user monthly, and through the Growth API, which lists 300 speech hours."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does DeepL cost?",
+      "paragraphs": [
+        "Free includes 50,000 characters per user per month, one document translation of up to 5 MB and one glossary with five entries per language pair.",
+        "Individual costs €7.49 per month billed annually. It raises the allowance to 300,000 characters, three documents of up to 30 MB and one glossary.",
+        "Team costs €24.99 per user per month billed annually, with one million characters, 20 documents, five glossaries and SSO. Business costs €49.99 per user monthly billed annually with unlimited characters."
+      ]
+    },
+    {
+      "heading": "What does Business add?",
+      "paragraphs": [
+        "Business removes the character cap and allows 100 documents of up to 100 MB each. It adds unlimited glossaries, translation memory and SCIM provisioning.",
+        "The Write Pro add-on costs €6.99 per user per month on annual billing and includes 30 minutes of DeepL Voice per user monthly.",
+        "Enterprise is custom priced. Monthly billing exists in the interface, but the rendered prices on the German storefront were annual, so check your local checkout."
+      ]
+    },
+    {
+      "heading": "How does the API work?",
+      "paragraphs": [
+        "The Developer API is free with one million characters in total. That allowance does not reset each month, so it is a trial rather than a production budget.",
+        "The Growth API combines a fixed monthly or yearly fee with overage. Its published monthly limits are 50 million characters and 300 speech-to-text hours.",
+        "Enterprise API pricing is negotiated. The per-million-character rate is not published on the API page, so model cost from the plan limits rather than a rate card."
+      ]
+    },
+    {
+      "heading": "Where does DeepL fit best?",
+      "paragraphs": [
+        "DeepL suits teams translating marketing, legal and support content where tone matters. Glossaries and translation memory make it practical for recurring material.",
+        "It is not a full localisation platform. There is no built-in review workflow for translators at the lower tiers, so large programmes still pair it with a TMS.",
+        "The free tier is enough to judge quality on your own documents. Move to Individual or Team once the character or file limits start blocking work."
+      ]
+    },
+    {
+      "heading": "What is DeepL Write Pro?",
+      "paragraphs": [
+        "Write Pro is an add-on that costs EUR 6.99 per user per month on annual billing. It includes 30 minutes of DeepL Voice per user each month.",
+        "The add-on is separate from the translation plan, so Team and Business customers can add it without changing tier.",
+        "Thirty minutes is small for meetings but workable for short calls. Heavy voice use needs the API, where Growth lists 300 speech-to-text hours.",
+        "The API allowance is monthly and shared, so check how speech hours and characters interact before budgeting.",
+        "For most teams, text and documents remain the core purchase. Voice is a useful extra rather than the reason to choose DeepL.",
+        "Write Pro does not replace a dedicated transcription service. It is aimed at polishing and translating spoken content inside one account.",
+        "Choose the tier by documents and characters, then add Write Pro only if voice calls are part of the workflow."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier is capped at 50,000 characters per month, one document and a five-entry glossary.",
+    "The free API's one million characters are a lifetime allowance, not a monthly reset.",
+    "Published prices on the German storefront are annual and in euros; local currency and monthly rates differ."
+  ],
+  "faq": [
+    {
+      "question": "Is DeepL free?",
+      "answer": "Yes, with 50,000 characters per user monthly, one document translation and a small glossary. Paid plans raise those limits."
+    },
+    {
+      "question": "How much is DeepL Individual?",
+      "answer": "It is €7.49 per month billed annually on the German storefront, with 300,000 characters and three documents."
+    },
+    {
+      "question": "Can DeepL translate whole documents?",
+      "answer": "Yes. It translates Word, PowerPoint and PDF files while preserving layout, subject to size limits by plan."
+    },
+    {
+      "question": "Does DeepL have an API?",
+      "answer": "Yes. The Developer API includes one million characters in total, and the Growth API adds monthly character and speech-hour limits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "DeepL Pro plans",
+      "url": "https://www.deepl.com/en/pro"
+    },
+    {
+      "name": "DeepL API plans",
+      "url": "https://www.deepl.com/en/pro-api"
+    },
+    {
+      "name": "DeepL API plan support article",
+      "url": "https://support.deepl.com/hc/en-us/articles/360021200939-DeepL-API-plans"
+    }
+  ]
+}

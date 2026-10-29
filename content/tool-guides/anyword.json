@@ -1,0 +1,107 @@
+{
+  "slug": "anyword",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Anyword (anyword.com) is a copywriting platform built around prediction rather than volume alone. It generates marketing copy, then scores variants for likely performance before a campaign runs.",
+    "Plans are priced by seats and by the number of predictions you need. Copy generation is unlimited on every published tier, which shifts the real limit to measurement and team size."
+  ],
+  "highlights": [
+    {
+      "feature": "Performance predictions",
+      "detail": "Anyword scores copy against its marketing data model. The score ranks variants, so a team can shortlist headlines before spending on traffic."
+    },
+    {
+      "feature": "Unlimited copy generation",
+      "detail": "Every tier lists unlimited words generated. The paid limits sit on predictions, data rows, seats and workspaces instead of on raw output."
+    },
+    {
+      "feature": "Brand voice",
+      "detail": "A brand voice profile keeps tone consistent. Starter includes one voice, while higher tiers add seats and more data for tuning."
+    },
+    {
+      "feature": "Channel templates",
+      "detail": "The library covers ads, email, landing pages and social copy, with a Blog Wizard that includes a plagiarism checker and a Chrome extension for writing in place."
+    },
+    {
+      "feature": "Blog Wizard",
+      "detail": "The long-form wizard includes a plagiarism checker, which adds a review step before a draft is published."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Anyword cost?",
+      "paragraphs": [
+        "Starter costs $49 per month with one seat, 50 predictions and 50 performance data rows. Data-Driven costs $99 per month with three seats, 100 predictions and real-time predictions for manual edits.",
+        "Yearly billing lists Starter at $39 per month and Data-Driven at $79 per month. The yearly tab shows different prediction allowances from the monthly tab, so confirm the figure at checkout.",
+        "Business and Enterprise are custom priced. They raise predictions to 250 and 500-plus, add data rows and include three seats. Extra seats cost $59 monthly or $49 yearly, capped at ten."
+      ]
+    },
+    {
+      "heading": "What is a performance prediction?",
+      "paragraphs": [
+        "A prediction is a scored evaluation of a piece of copy. Anyword compares wording against patterns in marketing data and returns a likelihood of performance.",
+        "The score is a ranking aid, not a guarantee. It helps choose between headlines, but it cannot account for offer quality, audience fit or landing page experience.",
+        "Because predictions are metered, heavy testing consumes the allowance quickly. Teams running many variants should size the plan by predictions first and seats second."
+      ]
+    },
+    {
+      "heading": "Which Anyword plan fits a team?",
+      "paragraphs": [
+        "A solo marketer can start on Starter for one brand voice and 50 predictions. It covers unlimited drafting and the core templates.",
+        "A small team needing shared workspaces and more scoring should compare Data-Driven. It adds seats and real-time predictions when someone edits copy by hand.",
+        "Agencies with several clients usually need Business or Enterprise. Those tiers raise data rows and predictions, and the public page only quotes them through sales."
+      ]
+    },
+    {
+      "heading": "Does Anyword replace a writer?",
+      "paragraphs": [
+        "No. It accelerates drafting and gives an evidence-based shortlist. A writer still sets strategy, checks claims and edits for accuracy.",
+        "The output is only as good as the brief. Brand voice and product facts must be supplied, or the copy reads generic even when it scores well.",
+        "The plagiarism checker helps with Blog Wizard drafts, but it is not a legal review. Regulated industries still need compliance checks before publishing."
+      ]
+    },
+    {
+      "heading": "How should you use performance scores?",
+      "paragraphs": [
+        "Use the score to cut a long list down to a few candidates. It is a ranking tool, not a forecast of revenue.",
+        "Then run a controlled test against your current control. The result tells you whether the prediction held for your audience.",
+        "Keep the losing variants. They show which angles failed, which is useful when the next brief is written.",
+        "Refresh the brand voice as the product changes. A prediction based on outdated positioning will rank the wrong message highly."
+      ]
+    }
+  ],
+  "limitations": [
+    "Prediction and data-row allowances are metered, and the monthly and yearly tabs list different prediction counts.",
+    "Starter is limited to one seat and one brand voice, and extra seats are capped at ten.",
+    "Business and Enterprise pricing is quote-only, so total cost is not public.",
+    "The yearly tab lists different prediction allowances from the monthly tab, so verify the quota at checkout."
+  ],
+  "faq": [
+    {
+      "question": "How much does Anyword cost?",
+      "answer": "Starter is $49 per month or $39 per month billed yearly. Data-Driven is $99 per month or $79 yearly. Higher tiers are custom priced."
+    },
+    {
+      "question": "Is copy generation limited?",
+      "answer": "No. Every tier lists unlimited words generated. The metered limits are predictions, data rows, seats and workspaces."
+    },
+    {
+      "question": "Does Anyword have a free trial?",
+      "answer": "Yes, a seven-day trial is listed. There is no permanent free plan on the pricing page."
+    },
+    {
+      "question": "What is Anyword's predictive score?",
+      "answer": "It is a model-based estimate of how copy may perform. Use it to rank variants, not as a guarantee of results."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anyword pricing",
+      "url": "https://www.anyword.com/pricing"
+    },
+    {
+      "name": "Anyword homepage",
+      "url": "https://www.anyword.com/"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "bardeen-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Bardeen (bardeen.ai) automates browser work without code. It scrapes pages, enriches contact data and runs multi-step playbooks that move information between apps.",
+    "The product is credit-based. Every plan includes a monthly credit allowance, and unused credits expire at the end of each billing period."
+  ],
+  "highlights": [
+    {
+      "feature": "Web scraper",
+      "detail": "The scraper extracts lists and page data into a structured table. It is aimed at lead lists, directories and competitor pages."
+    },
+    {
+      "feature": "Enrichment",
+      "detail": "Bardeen enriches records with verified contact details. That turns a raw list into something a sales team can use."
+    },
+    {
+      "feature": "AI agents",
+      "detail": "Agents can qualify leads and research accounts. They combine scraping with model calls inside one playbook."
+    },
+    {
+      "feature": "Scheduled runs",
+      "detail": "Playbooks can run on a schedule rather than only on demand, which supports recurring monitoring and list building."
+    },
+    {
+      "feature": "Web Search",
+      "detail": "Bardeen includes an AI research step that gathers information across pages before a playbook writes it to a table."
+    },
+    {
+      "feature": "Credit expiry",
+      "detail": "Unused credits expire at the end of each billing period on every plan, so a large scrape cannot be banked in advance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Bardeen cost?",
+      "paragraphs": [
+        "The free allowance is 100 credits. Bardeen says you always get those credits, and they expire at the end of each billing period.",
+        "Basic costs $10 per month and adds 100 credits each month. Premium costs $50 per month with 1,000 credits, or $480 per year with 12,000 credits.",
+        "Enterprise is custom priced and includes bulk credits, custom-built scrapers, maintenance and premium support."
+      ]
+    },
+    {
+      "heading": "What does a credit cover?",
+      "paragraphs": [
+        "Credits meter playbook actions such as scraping a page or running an enrichment step. A multi-step run consumes more than a simple extraction.",
+        "Because the allowance is small, a large scrape can use a month of credits quickly. Plan high-volume jobs around a Premium or Enterprise tier.",
+        "The site does not publish a per-action rate, so test a small batch and measure consumption before scaling."
+      ]
+    },
+    {
+      "heading": "What can you automate?",
+      "paragraphs": [
+        "The common jobs are lead generation, competitor research and data movement into spreadsheets or CRMs.",
+        "Bardeen integrates with spreadsheets and other apps, and playbooks can be scheduled. That covers recurring reports and list refreshes.",
+        "Agents add judgement steps such as qualifying a lead, but the output still needs review before it reaches a customer record."
+      ]
+    },
+    {
+      "heading": "Who is Bardeen for?",
+      "paragraphs": [
+        "It fits sales, recruiting and research teams that spend time copying data between websites and spreadsheets.",
+        "Teams needing a full server-side data pipeline may outgrow it. Bardeen is strongest for browser-centric tasks, not warehouse-scale extraction.",
+        "Seat counts and workspace limits are not published, so confirm them with sales before rolling it out to a department."
+      ]
+    },
+    {
+      "heading": "How do you keep credit use predictable?",
+      "paragraphs": [
+        "Count the pages in a scrape before running it. A list of 500 profiles consumes far more than a single directory page.",
+        "Run a small batch first and measure the credits used. That gives a real cost per record instead of a guess.",
+        "Enrich only the records that pass a filter. Enriching an entire list wastes credits on contacts that will never be contacted.",
+        "Review scheduled playbooks monthly. A recurring job that seemed cheap can quietly use the whole allowance."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free and Basic allowances are 100 credits a month, which is small for large scrapes.",
+    "Unused credits expire at the end of each billing period.",
+    "Seat counts are not published, and Enterprise pricing is custom.",
+    "There is no published per-action credit rate, so costs must be measured by running a sample."
+  ],
+  "faq": [
+    {
+      "question": "Is Bardeen free?",
+      "answer": "Yes, with 100 credits that expire at the end of each billing period. Basic adds another 100 credits for $10 a month."
+    },
+    {
+      "question": "How much does Bardeen Premium cost?",
+      "answer": "It costs $50 per month with 1,000 credits, or $480 per year with 12,000 credits."
+    },
+    {
+      "question": "What can Bardeen scrape?",
+      "answer": "It extracts lists and page data into structured tables, including lead lists, directories and competitor pages."
+    },
+    {
+      "question": "Does Bardeen support scheduling?",
+      "answer": "Yes. Playbooks can run on a schedule, which supports recurring monitoring and list refreshes."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bardeen pricing",
+      "url": "https://www.bardeen.ai/pricing"
+    },
+    {
+      "name": "Bardeen",
+      "url": "https://www.bardeen.ai/"
+    }
+  ]
+}

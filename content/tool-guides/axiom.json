@@ -1,0 +1,108 @@
+{
+  "slug": "axiom",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Axiom (axiom.ai) builds browser bots without code. You record or describe a routine, and the service repeats it in the cloud or on your own desktop.",
+    "Pricing is based on runtime hours rather than tasks. That model suits scrapers and scheduled form-filling, where the cost tracks how long a bot runs."
+  ],
+  "highlights": [
+    {
+      "feature": "Chrome extension builder",
+      "detail": "Bots are assembled step by step in the browser. A recorder captures clicks and typing without programming."
+    },
+    {
+      "feature": "AI-described bots",
+      "detail": "A natural-language description can generate a starting bot. It shortens setup for straightforward routines."
+    },
+    {
+      "feature": "Cloud and desktop runners",
+      "detail": "Cloud runs continue after you close the browser. Desktop runs have no time limit and unlimited concurrency."
+    },
+    {
+      "feature": "Integrations and APIs",
+      "detail": "Axiom exposes Chrome, Step and Orchestrate APIs plus an MCP server, and connects to Zapier, Make, Sheets and LLMs."
+    },
+    {
+      "feature": "Scheduling",
+      "detail": "Bots can run on a timetable without a person present, with results sent to Sheets or another connected app."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Axiom cost?",
+      "paragraphs": [
+        "New accounts get two free hours of runtime with no card. Starter costs $15 per month for five hours, and Pro costs $50 for 30 hours.",
+        "Pro Max costs $150 for 100 hours, and Ultimate costs $250 for 250 hours. All prices are monthly; no annual option is shown.",
+        "Runtime is the total time bots can run each month. Exceeding it stops scheduled work unless you move to a larger plan."
+      ]
+    },
+    {
+      "heading": "What are the concurrency limits?",
+      "paragraphs": [
+        "Cloud concurrency is one bot on Starter and Pro, two on Pro Max and 20 on Ultimate.",
+        "A single cloud run is capped at one hour on Starter, two on Pro, three on Pro Max and 12 on Ultimate. Long jobs need desktop execution.",
+        "Desktop runs have unlimited concurrency and no time limit. That makes the local runner useful for heavy one-off jobs."
+      ]
+    },
+    {
+      "heading": "What can you automate?",
+      "paragraphs": [
+        "Typical jobs are scraping lists, downloading reports, filling forms and checking sites for changes.",
+        "Axiom handles two-factor and TOTP logins, which many simple scrapers cannot. That widens the range of sites a bot can reach.",
+        "Scheduling and integrations let a bot run without a person present, with results sent to Sheets or another app."
+      ]
+    },
+    {
+      "heading": "Who is Axiom for?",
+      "paragraphs": [
+        "It fits operations and research teams that need browser automation without engineers. The visual builder is approachable for non-developers.",
+        "Developers wanting code-level control may prefer a scripting framework. Axiom's advantage is the managed runner and integrations.",
+        "Check the runtime and concurrency limits against your busiest workflow. A bot that waits on pages consumes hours quickly."
+      ]
+    },
+    {
+      "heading": "How do you design a reliable Axiom bot?",
+      "paragraphs": [
+        "Build on one representative page before scaling. Stable selectors and explicit waits prevent most failures.",
+        "Add a check after each critical step. If a login fails or a table is empty, the bot should stop rather than continue with bad data.",
+        "Test the schedule at low frequency. A bot that runs every five minutes can consume a month of runtime in a week.",
+        "Keep a desktop version for long jobs. Cloud runs are capped by plan, while local execution has no time limit.",
+        "Cloud runs are billed by runtime, so a bot waiting on a slow page costs more than the extraction itself suggests."
+      ]
+    }
+  ],
+  "limitations": [
+    "Cloud concurrency is one bot on Starter and Pro.",
+    "Single cloud runs are capped at one to 12 hours depending on plan.",
+    "Runtime is monthly only; no annual billing option is shown.",
+    "There is no published overage rate, so exceeding the monthly runtime requires a plan change or a pause."
+  ],
+  "faq": [
+    {
+      "question": "How much does Axiom cost?",
+      "answer": "Starter is $15 per month for five runtime hours, Pro $50 for 30, Pro Max $150 for 100 and Ultimate $250 for 250."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "New accounts get two free hours of runtime with no credit card."
+    },
+    {
+      "question": "Can Axiom run bots on my desktop?",
+      "answer": "Yes. Desktop runs have unlimited concurrency and no time limit, unlike cloud runs."
+    },
+    {
+      "question": "Does Axiom have an API?",
+      "answer": "Yes. It offers Chrome, Step and Orchestrate APIs, plus an MCP server."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Axiom pricing",
+      "url": "https://axiom.ai/pricing"
+    },
+    {
+      "name": "Axiom",
+      "url": "https://axiom.ai/"
+    }
+  ]
+}

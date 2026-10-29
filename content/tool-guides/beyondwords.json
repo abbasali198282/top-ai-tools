@@ -1,0 +1,111 @@
+{
+  "slug": "beyondwords",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "BeyondWords (beyondwords.io) turns written articles into narrated audio. Publishers add a player to each story, often automatically, so readers can listen without leaving the page.",
+    "The platform is aimed at newsrooms and content sites rather than individual podcasters. It sells through a demo, and usage is metered in credits rather than seats."
+  ],
+  "highlights": [
+    {
+      "feature": "Article to audio",
+      "detail": "Published articles become audio versions with a consistent voice. The workflow is built for repeat publishing rather than one-off recordings."
+    },
+    {
+      "feature": "Embeddable player",
+      "detail": "A customisable player sits on the page. Publishers control its appearance so it fits the site rather than looking like a third-party widget."
+    },
+    {
+      "feature": "Voice cloning",
+      "detail": "The service offers cloned voices, which lets a publication keep one recognisable narrator across its catalogue."
+    },
+    {
+      "feature": "Publishing integrations",
+      "detail": "BeyondWords connects to CMS platforms and offers an API. That supports automatic audio creation when a story is published."
+    },
+    {
+      "feature": "Enterprise references",
+      "detail": "BeyondWords names The Irish Times, Schibsted and La Nación as customers, which indicates newsroom-scale deployments."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does BeyondWords cost?",
+      "paragraphs": [
+        "No prices are published. The pricing page says pricing scales with usage and routes visitors to book a demo or talk to sales.",
+        "The sales form asks for company size and monthly publishing volume in articles. Those two inputs drive the quote.",
+        "Without a public rate card, you cannot estimate spend from the site alone. Ask for a sample quote based on your actual article count."
+      ]
+    },
+    {
+      "heading": "How is usage measured?",
+      "paragraphs": [
+        "Billing is documented in credits. One credit covers one character, which works out to roughly 1,000 credits per minute of audio.",
+        "Video narration is charged differently at 50 credits per second. That makes video a much heavier unit than article audio.",
+        "Long articles therefore consume more than short ones, and a daily publishing schedule compounds the total. Model your monthly character count before requesting a quote."
+      ]
+    },
+    {
+      "heading": "What do publishers get?",
+      "paragraphs": [
+        "The core is automated narration with a player, plus analytics that show how listeners engage with audio versions.",
+        "BeyondWords also lists CMS integrations and API access, which matter for a newsroom that publishes many stories a day.",
+        "The company cites The Irish Times, Schibsted and La Nación as enterprise references. Those are large publishers with high volume and custom terms."
+      ]
+    },
+    {
+      "heading": "Who should consider it?",
+      "paragraphs": [
+        "BeyondWords fits publishers with a steady article flow and an audience that values listening. It is less relevant for a single podcast or a small blog.",
+        "The main alternative is building narration with a speech API and a CMS plugin. That can be cheaper at low volume but takes engineering time.",
+        "Before signing, ask about voice licensing, how corrections are handled after publication and whether analytics can be exported."
+      ]
+    },
+    {
+      "heading": "What should you ask before a demo?",
+      "paragraphs": [
+        "Ask which languages and voices are available for your catalogue, and whether cloned voices carry extra licensing terms.",
+        "Ask how corrections work. A mispronounced name should be fixable without regenerating an entire article.",
+        "Ask whether analytics can be exported and how the player affects page speed. Both matter at newsroom volume.",
+        "Finally, ask for a sample quote at your real monthly article count. A pilot with ten stories will not reveal the cost at scale."
+      ]
+    }
+  ],
+  "limitations": [
+    "No prices or plan tiers are published; every quote goes through sales.",
+    "Usage is metered per character, so long articles and video narration consume credits quickly.",
+    "There is no self-serve signup or public free tier on the pricing page.",
+    "No trial or self-serve plan is published, so evaluation depends on a sales demo."
+  ],
+  "faq": [
+    {
+      "question": "How much does BeyondWords cost?",
+      "answer": "Pricing is quote-only. The site says it scales with usage and asks for company size and monthly article volume."
+    },
+    {
+      "question": "What is a BeyondWords credit?",
+      "answer": "One credit covers one character, roughly 1,000 credits per minute of audio. Video narration uses 50 credits per second."
+    },
+    {
+      "question": "Does it integrate with a CMS?",
+      "answer": "Yes. BeyondWords offers CMS integrations and an API so audio can be created automatically when an article is published."
+    },
+    {
+      "question": "Can it clone a presenter's voice?",
+      "answer": "Yes. Voice cloning is offered, subject to the licensing terms agreed with the vendor."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BeyondWords pricing",
+      "url": "https://beyondwords.io/pricing"
+    },
+    {
+      "name": "BeyondWords credits and billing",
+      "url": "https://docs.beyondwords.io/docs-and-guides/admin/credits-and-billing"
+    },
+    {
+      "name": "BeyondWords homepage",
+      "url": "https://beyondwords.io/"
+    }
+  ]
+}

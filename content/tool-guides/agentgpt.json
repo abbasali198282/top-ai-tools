@@ -1,0 +1,108 @@
+{
+  "slug": "agentgpt",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AgentGPT (agentgpt.reworkd.ai) is a browser-based autonomous agent demo. You give it a goal, and it breaks the goal into tasks that it attempts in sequence.",
+    "The product is no longer actively sold. Its parent company, Reworkd, announced a sunset for February 6, 2025, though the demo page still loads and accepts a limited number of runs."
+  ],
+  "highlights": [
+    {
+      "feature": "Goal-driven agent",
+      "detail": "The interface asks for a goal rather than a prompt. The agent then plans steps toward that outcome."
+    },
+    {
+      "feature": "Task loops",
+      "detail": "AgentGPT works through tasks in loops, using the model's output to decide the next action until it reaches a limit."
+    },
+    {
+      "feature": "Browser access",
+      "detail": "There is nothing to install. The agent runs in the browser, which made it a popular first look at autonomous agents."
+    },
+    {
+      "feature": "Saved agents",
+      "detail": "Signing in lets you keep agent configurations. Without an account, a run is a one-off experiment."
+    },
+    {
+      "feature": "Task decomposition",
+      "detail": "The agent turns one goal into a sequence of smaller tasks. That structure is the ancestor of modern planning agents."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Is AgentGPT still available?",
+      "paragraphs": [
+        "The demo still loads, but Reworkd states that it is sunsetting the product on February 6, 2025.",
+        "There is no support commitment or roadmap. Treat anything you build with it as experimental and disposable.",
+        "New sign-ups may not work reliably. The page and its free run counter are the only remaining public surface."
+      ]
+    },
+    {
+      "heading": "How much does AgentGPT cost?",
+      "paragraphs": [
+        "There is no pricing page and no paid tier. The free plan displays a limit of five runs.",
+        "Once the runs are used, the interface reports that you have exhausted the free loops. No upgrade path is offered.",
+        "Because the product is sunset, do not budget for a subscription or expect a commercial licence."
+      ]
+    },
+    {
+      "heading": "How does the agent work?",
+      "paragraphs": [
+        "AgentGPT decomposes a goal into a task list, then executes each task with a language model. It iterates until the goal is met or the loop limit is reached.",
+        "That design is fragile. A wrong early step compounds, and the agent has limited ability to verify whether a result is correct.",
+        "The demo uses OpenAI models, but the exact model version is not stated on the page."
+      ]
+    },
+    {
+      "heading": "What should you use instead?",
+      "paragraphs": [
+        "For serious agent work, choose a maintained platform with logging, tool permissions and cost controls.",
+        "The directory lists current agent and automation tools such as Replit Agent, Bardeen and Zapier. Each has a defined support and pricing model.",
+        "AgentGPT remains useful as a historical demo of goal-driven agents, not as a production tool."
+      ]
+    },
+    {
+      "heading": "Why did AgentGPT matter?",
+      "paragraphs": [
+        "AgentGPT popularised a simple pattern: give an agent a goal, let it write a task list, then execute the tasks in a loop.",
+        "That pattern is now standard in coding and research agents. The difference is that maintained products add permissions, logging and cost controls.",
+        "AgentGPT had none of those safeguards at scale. A loop could wander, and there was no dashboard to trace why a step failed.",
+        "It remains a useful reference for understanding the idea, but not a tool to build a business on.",
+        "Any workflow built on it should be treated as a prototype. A maintained agent platform costs more but keeps logs and permissions."
+      ]
+    }
+  ],
+  "limitations": [
+    "Reworkd announced a sunset for February 6, 2025; there is no current support or roadmap.",
+    "The free plan allows five runs and offers no upgrade path.",
+    "The demo uses OpenAI models without publishing which version or rate limits apply.",
+    "There is no export, audit log or permission model, because the demo was never built for production."
+  ],
+  "faq": [
+    {
+      "question": "Is AgentGPT free?",
+      "answer": "Yes, with a limit of five runs. There is no paid plan or pricing page."
+    },
+    {
+      "question": "Is AgentGPT discontinued?",
+      "answer": "Reworkd states it is sunsetting the product on February 6, 2025. The demo may still load, but it is not supported."
+    },
+    {
+      "question": "What does AgentGPT do?",
+      "answer": "It takes a goal, breaks it into tasks and works through them in loops using a language model."
+    },
+    {
+      "question": "Should I use it for production work?",
+      "answer": "No. Use a maintained agent platform with logging, permissions and cost controls instead."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AgentGPT",
+      "url": "https://agentgpt.reworkd.ai/"
+    },
+    {
+      "name": "Reworkd",
+      "url": "https://reworkd.ai/"
+    }
+  ]
+}

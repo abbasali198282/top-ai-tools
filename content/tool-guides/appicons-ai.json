@@ -1,0 +1,107 @@
+{
+  "slug": "appicons-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AppIcons AI (appicons.ai) generates app icons from text prompts and exports them as store-ready asset packs. It is aimed at indie developers who need a full icon set without a designer.",
+    "There is no subscription. Credits are sold in one-time packs, and the export includes the sizes required by Xcode and Android launchers."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt to icon",
+      "detail": "Describe the app and the tool produces icon concepts. A guided round returns three options for comparison."
+    },
+    {
+      "feature": "Store export packs",
+      "detail": "Export covers an Xcode AppIcon set with iOS 18 dark and tinted variants, Android adaptive and themed icons, and web favicons."
+    },
+    {
+      "feature": "Editing tools",
+      "detail": "AI edit and background removal let you adjust a chosen concept without regenerating from scratch."
+    },
+    {
+      "feature": "One-time credits",
+      "detail": "Credits do not expire on a monthly cycle because there is no subscription. Buy a pack when you need it."
+    },
+    {
+      "feature": "Prompt enhancer",
+      "detail": "A prompt helper expands a short description into a fuller icon brief, which helps users who are new to image prompts."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does AppIcons AI cost?",
+      "paragraphs": [
+        "Credit packs are priced in US dollars. Mini costs $5 for 40 credits, Standard costs $10 for 100, Plus costs $25 for 300 and Pro costs $45 for 600.",
+        "The price per credit falls with the larger packs, from $0.125 on Mini to $0.075 on Pro. There is no recurring charge.",
+        "There is no free tier. New accounts can earn preview-quality credits by sharing the site on a supported social network for 24 hours."
+      ]
+    },
+    {
+      "heading": "How many icons does a credit buy?",
+      "paragraphs": [
+        "A standard generation costs one credit, and the Premium model costs two. A guided round with three options costs three credits, or six on Premium.",
+        "A 40-credit pack therefore covers roughly 13 guided rounds on the standard model. That is enough for a small app's first icon.",
+        "Preview-quality credits from social sharing cannot be used for final exports. A paid pack unlocks standard or premium quality."
+      ]
+    },
+    {
+      "heading": "What files do you receive?",
+      "paragraphs": [
+        "The export pack is the strongest part of the offer. It includes the Xcode AppIcon set with iOS 18 dark and tinted icons, plus Android adaptive, round and themed launcher assets.",
+        "Web favicons are included as well, so one purchase covers the app, the store listing and the website.",
+        "Buyers should still inspect the artwork at small sizes. A concept that reads well at 1024 pixels can lose detail at 60 pixels."
+      ]
+    },
+    {
+      "heading": "Can you use the icons commercially?",
+      "paragraphs": [
+        "The site states that commercial use is permitted. That covers shipping the icon in an app and using it in store listings.",
+        "The company also advertises a 100% money-back guarantee. Confirm the claim's conditions before relying on it.",
+        "If a brand needs exclusive artwork, generated icons may resemble existing concepts. Check for similarity before publishing."
+      ]
+    },
+    {
+      "heading": "How do you brief an app icon prompt?",
+      "paragraphs": [
+        "Describe one idea, not a list of features. An icon has to read at 60 pixels, so a single strong shape works better than a scene.",
+        "Name the style and palette explicitly. Vague prompts produce generic gradients that look like every other app.",
+        "Avoid text in the prompt. Lettering rarely survives small sizes and usually needs a designer to fix.",
+        "Check the result in dark and tinted variants. iOS 18 changes icon appearance, and a design that only works on white will fail."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier; free credits require a social-media share and render at preview quality.",
+    "Guided rounds cost three credits, or six on the Premium model.",
+    "A generated icon still needs a human check at small sizes before release.",
+    "Guided rounds consume three credits, or six with the Premium model, so experiments add up quickly."
+  ],
+  "faq": [
+    {
+      "question": "Is AppIcons AI free?",
+      "answer": "No free tier is listed. New accounts can earn preview-quality credits by sharing the site, but final-quality exports require a paid pack."
+    },
+    {
+      "question": "How much does AppIcons AI cost?",
+      "answer": "Packs cost $5 for 40 credits, $10 for 100, $25 for 300 or $45 for 600. There is no subscription."
+    },
+    {
+      "question": "What is included in the export?",
+      "answer": "An Xcode AppIcon set with iOS 18 dark and tinted icons, Android adaptive and themed icons, and web favicons."
+    },
+    {
+      "question": "Can I use the icons in a commercial app?",
+      "answer": "Yes, the site permits commercial use and offers a money-back guarantee. Check the terms for any conditions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AppIcons AI pricing",
+      "url": "https://appicons.ai/pricing"
+    },
+    {
+      "name": "AppIcons AI",
+      "url": "https://appicons.ai/"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "audioshake",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AudioShake (audioshake.ai) separates recorded audio into individual stems. Producers send a finished mix and receive vocals, drums, bass and other parts as separate files.",
+    "The self-serve product is called AudioShake Indie. It sells monthly stem allowances, while larger catalogues and live use go through the company's enterprise and API services."
+  ],
+  "highlights": [
+    {
+      "feature": "Stem separation",
+      "detail": "The service splits a mix into isolated parts. That is useful for remixes, sync licensing and cleaning a track before editing."
+    },
+    {
+      "feature": "WAV and MP3 output",
+      "detail": "Both formats are offered. WAV is the practical choice for further production work, while MP3 is smaller for review."
+    },
+    {
+      "feature": "Bit-depth preservation",
+      "detail": "Output bit depth matches the input, including 24-bit and 32-bit files. The sample rate is fixed at 44.1 kHz."
+    },
+    {
+      "feature": "API access",
+      "detail": "Developers can integrate separation through the API, which is billed per minute of source audio and per target model."
+    },
+    {
+      "feature": "Indie self-serve",
+      "detail": "The Indie plans let artists and producers separate tracks without an enterprise contract or a sales call."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does AudioShake cost?",
+      "paragraphs": [
+        "Indie pricing starts at $20 per month for four stems, which works out to $5 per stem. The Standard plan costs $39 for ten stems, or $3.90 each.",
+        "Label and Pro costs $60 for twenty stems, or $3 per stem. All three plans list 44.1 kHz output, matched bit depth and 128 kbps encoding.",
+        "A monthly and yearly toggle appears on the page, but the annual figures were not rendered when checked. Treat annual pricing as unconfirmed until you see it at checkout."
+      ]
+    },
+    {
+      "heading": "What is a stem in this context?",
+      "paragraphs": [
+        "A stem is one separated part of a recording, such as vocals or drums. Each separation job produces a set of stems, and the plan allowance counts those outputs.",
+        "Because quotas are small, plan by project. Four stems may cover a single song, so a catalogue of tracks needs Standard or higher.",
+        "The API is metered differently. It charges per minute of source audio for each target model, rounded up to the nearest minute."
+      ]
+    },
+    {
+      "heading": "How good is the output quality?",
+      "paragraphs": [
+        "The service preserves the input bit depth and outputs at 44.1 kHz. That is suitable for editing and remix work.",
+        "The output bit rate is fixed at 128 kbps. For mastering-grade work, check whether a higher-rate export is available before relying on the service.",
+        "Separation quality depends on the source. Dense mixes with overlapping instruments are harder than a clean vocal over a simple backing."
+      ]
+    },
+    {
+      "heading": "Who is AudioShake for?",
+      "paragraphs": [
+        "It fits producers, labels and sync teams that need usable parts from a mixed master. It is also used to create instrumentals for licensing.",
+        "The Indie plans are small by design. High-volume catalogues should discuss enterprise terms rather than buying repeated top-ups.",
+        "Teams needing live separation should ask about AudioShake Live. That is a separate enterprise service, not part of the Indie subscription."
+      ]
+    },
+    {
+      "heading": "When is stem separation the right tool?",
+      "paragraphs": [
+        "Use it when you need a part from a mixed master: an instrumental for sync, a vocal for a remix or a drum loop for an edit.",
+        "It is not a replacement for multitrack files. If the original session exists, use the real stems, because separation always leaves artefacts.",
+        "Check the result in context. Phase issues and bleed show up when stems are summed back together, not when each is played alone.",
+        "For a release, have an engineer review the separated parts. The output is a working asset, not a mastered record."
+      ]
+    }
+  ],
+  "limitations": [
+    "Monthly quotas are small: four, ten or twenty stems depending on the plan.",
+    "Output is fixed at 44.1 kHz and 128 kbps, regardless of the input file.",
+    "Annual pricing is not displayed reliably, and the main-domain pricing URL no longer resolves.",
+    "Indie quotas are small, so a full album may need several months or an enterprise agreement."
+  ],
+  "faq": [
+    {
+      "question": "How much does AudioShake cost?",
+      "answer": "Indie plans cost $20 for four stems, $39 for ten or $60 for twenty per month. Enterprise and API pricing are separate."
+    },
+    {
+      "question": "What file formats does it output?",
+      "answer": "MP3 and WAV. Bit depth matches the input, the sample rate is 44.1 kHz and the bit rate is 128 kbps."
+    },
+    {
+      "question": "Can I use the API?",
+      "answer": "Yes. API billing is per minute of source audio for each target model, rounded up to the nearest minute."
+    },
+    {
+      "question": "Does it support live audio?",
+      "answer": "AudioShake Live is a separate enterprise service. The Indie plans cover file-based separation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AudioShake Indie pricing",
+      "url": "https://indie.audioshake.ai/pricing"
+    },
+    {
+      "name": "AudioShake API billing",
+      "url": "https://developer.audioshake.ai/billing"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "akkio",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Akkio (akkio.com) describes itself as an AI analytics platform for media agencies and retail media networks. It packages data preparation, forecasting and campaign analysis into agents rather than a blank notebook.",
+    "The product is sold as a single enterprise plan. No price, seat count or usage cap is published, so evaluating it means a sales conversation and, ideally, a pilot on your own data."
+  ],
+  "highlights": [
+    {
+      "feature": "Audience Agent",
+      "detail": "The Audience Agent works on audience building and segmentation. It is aimed at teams planning media against customer or prospect groups."
+    },
+    {
+      "feature": "Strategy Agent",
+      "detail": "The Strategy Agent supports campaign strategy work. Akkio positions it alongside propensity modelling, media mix modelling and performance measurement."
+    },
+    {
+      "feature": "Chat Explore",
+      "detail": "Chat Explore lets a user query data in natural language. It is meant to shorten the path from a question to a chart without writing SQL."
+    },
+    {
+      "feature": "Embedded analytics",
+      "detail": "Akkio can be deployed as SaaS or embedded in another product. That matters for retail media networks that want analytics inside their own portal."
+    },
+    {
+      "feature": "Chat Data Prep",
+      "detail": "The platform includes a conversational data-preparation step, aimed at cleaning campaign data before modelling."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does Akkio include?",
+      "paragraphs": [
+        "The public plan lists full access to all domain-specific agents, unlimited customisation and integration, premium support and enhanced security and compliance.",
+        "The feature set covers Chat Data Prep, forecasting, generative reports and Chat Explore. Together they address the routine work of cleaning data, predicting outcomes and explaining results.",
+        "Akkio also lists audience building, propensity modelling, media mix modelling and campaign measurement. Those are agency workflows rather than general business intelligence."
+      ]
+    },
+    {
+      "heading": "How much does Akkio cost?",
+      "paragraphs": [
+        "There is no public price. The pricing page shows one Enterprise AI Analytics Platform plan with custom pricing based on requirements.",
+        "That structure is normal for embedded and enterprise deployments, where contract value depends on data volume, users and support terms. It also means you cannot compare Akkio on list price alone.",
+        "Ask for the commercial model in writing: whether billing is a platform fee, usage-based or per seat, and what happens when data volume grows."
+      ]
+    },
+    {
+      "heading": "Who is Akkio built for?",
+      "paragraphs": [
+        "The site targets media agencies, retail media networks and teams that sell analytics as part of their service. The embedded option is central to that positioning.",
+        "A brand with a single analyst may find the enterprise framing heavy. The value is stronger when many clients or internal teams reuse the same agents and data pipelines.",
+        "Because deployment can be embedded, product teams should check how authentication, branding and data isolation work before committing."
+      ]
+    },
+    {
+      "heading": "How should you evaluate it?",
+      "paragraphs": [
+        "Run a pilot with one real dataset and one decision. A media mix or propensity model is a good test because it exposes data-prep quality and explainability.",
+        "Ask where data is stored, how models are governed and what export options exist. Those answers decide whether the platform fits a regulated client.",
+        "Finally, confirm the support terms. Premium 24/7 support is listed, but response times and named contacts should be written into the agreement."
+      ]
+    },
+    {
+      "heading": "What should an Akkio pilot measure?",
+      "paragraphs": [
+        "Choose one decision, such as which accounts to prioritise or how to allocate next quarter budget. A broad demo rarely proves value.",
+        "Establish a baseline before the pilot. Without a current number, any model output looks impressive.",
+        "Ask how the platform explains a prediction. Media teams need to defend a recommendation to clients, not just accept a score.",
+        "Agree on what happens to the model and data if the contract ends. Export rights should be part of the pilot terms."
+      ]
+    }
+  ],
+  "limitations": [
+    "No price, seat count or usage allowance is published; every tier is quote-only.",
+    "There is no self-serve free plan or public trial listed on the pricing page.",
+    "The offering is scoped to agencies and enterprises, so small teams may be a poor fit.",
+    "No seat counts or usage limits are published, so scaling costs are unknown until a contract is negotiated."
+  ],
+  "faq": [
+    {
+      "question": "How much does Akkio cost?",
+      "answer": "Pricing is custom and quote-only. Akkio publishes a single enterprise plan rather than list prices."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "No free trial is listed on the pricing page. A pilot would need to be agreed with sales."
+    },
+    {
+      "question": "What can Akkio do?",
+      "answer": "It covers data preparation, natural-language exploration, forecasting, generative reports, audience building and media measurement."
+    },
+    {
+      "question": "Can Akkio be embedded in another product?",
+      "answer": "Yes. The enterprise plan lists SaaS or embedded deployment as an option."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Akkio pricing",
+      "url": "https://www.akkio.com/pricing"
+    },
+    {
+      "name": "Akkio homepage",
+      "url": "https://www.akkio.com/"
+    }
+  ]
+}

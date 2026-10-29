@@ -1,0 +1,107 @@
+{
+  "slug": "beautiful-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Beautiful.ai (beautiful.ai) is presentation software where layouts adjust themselves. Its Smart Slides keep spacing, alignment and balance in place as text and images change, which removes most manual formatting.",
+    "AI generation builds a full deck from a prompt, file or link. Pricing is split between a single-seat Pro plan, a Teams plan for small groups and an Enterprise tier for governance."
+  ],
+  "highlights": [
+    {
+      "feature": "Smart Slides",
+      "detail": "Each slide type applies design rules automatically. Adding a bullet or image reflows the layout instead of pushing content out of alignment."
+    },
+    {
+      "feature": "AI deck generation",
+      "detail": "A brief, document or link becomes a structured draft. The tool chooses layouts and fills them, leaving editing rather than building from scratch."
+    },
+    {
+      "feature": "Layout library",
+      "detail": "The product lists more than 300 Smart Slide layouts, covering timelines, funnels, comparisons and data slides."
+    },
+    {
+      "feature": "PowerPoint exchange",
+      "detail": "Decks import from and export to PowerPoint. That keeps Beautiful.ai usable in organisations that still standardise on .pptx files."
+    },
+    {
+      "feature": "Live data linking",
+      "detail": "Teams can connect charts and tables to live data, which reduces stale figures in recurring reports."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Beautiful.ai cost?",
+      "paragraphs": [
+        "Pro costs $14.50 per month billed annually for one seat. The page does not offer Pro on monthly billing, so a year is the shortest Pro commitment shown.",
+        "Teams costs $50 per user per month on monthly billing or $40 per user monthly billed yearly. It includes three users and supports groups of two to twenty.",
+        "A monthly ad hoc option costs $45 for one-off projects and carries Pro features. Enterprise is custom priced and adds SSO, SCIM, audit logs and brand guardrails."
+      ]
+    },
+    {
+      "heading": "What does Pro include?",
+      "paragraphs": [
+        "Pro includes unlimited AI content generation, AI deck creation from files or links, the full layout library, PowerPoint import and export, AI image generation and a writing assistant.",
+        "It is a single-seat product. Collaboration, version control, analytics and shared libraries are held back for Teams, which matters if more than one person edits a deck.",
+        "A 14-day free trial is available. There is no permanent free plan on the pricing page."
+      ]
+    },
+    {
+      "heading": "When do you need Teams?",
+      "paragraphs": [
+        "Teams adds collaboration features and live data linking for charts and tables. It also covers presentations in more than 100 languages, which Pro does not list.",
+        "The plan is sized for two to twenty members at $40 per user monthly on annual billing. That is more than double the Pro rate per seat, so the collaboration features carry the premium.",
+        "Larger organisations move to Enterprise for identity controls and audit logs. Those are procurement features, not design features."
+      ]
+    },
+    {
+      "heading": "Is Beautiful.ai good for data slides?",
+      "paragraphs": [
+        "The layout engine handles charts and tables cleanly, and Teams can link them to live data. That reduces the stale-numbers problem in recurring reports.",
+        "The trade-off is control. Smart Slides constrain placement, so a designer wanting pixel-level layout may find the rules restrictive.",
+        "For standard business decks, the constraint is the point. It keeps a team's output consistent without a design review on every slide."
+      ]
+    },
+    {
+      "heading": "How do Smart Slides keep a deck consistent?",
+      "paragraphs": [
+        "The layout rules enforce spacing and alignment as content changes. That removes the most common cause of inconsistent slides.",
+        "Teams can apply shared brand settings so fonts, colours and logos stay correct. Those controls sit on Teams and Enterprise rather than Pro.",
+        "Templates help further. Starting from an approved deck is faster than rebuilding the same structure from a prompt.",
+        "Export still matters. Check that the PowerPoint file preserves the layout before sending it to a client who edits in Office."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pro is billed annually only and covers a single seat.",
+    "Collaboration, analytics and live data linking require Teams, which supports two to twenty users.",
+    "SSO, SCIM, audit logs and brand guardrails are Enterprise-only.",
+    "Pro is annual-only, so a short project should use the $45 ad hoc option instead."
+  ],
+  "faq": [
+    {
+      "question": "How much does Beautiful.ai cost?",
+      "answer": "Pro is $14.50 per month billed annually. Teams is $50 per user monthly, or $40 per user monthly on annual billing, with three users included."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "No permanent free plan is listed. Beautiful.ai offers a 14-day free trial."
+    },
+    {
+      "question": "Can I export to PowerPoint?",
+      "answer": "Yes. PowerPoint import and export are included, so decks can move between Beautiful.ai and .pptx workflows."
+    },
+    {
+      "question": "Does Pro support collaboration?",
+      "answer": "No. Shared libraries, collaboration and version control are part of Teams."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Beautiful.ai pricing",
+      "url": "https://www.beautiful.ai/pricing"
+    },
+    {
+      "name": "Beautiful.ai homepage",
+      "url": "https://www.beautiful.ai/"
+    }
+  ]
+}

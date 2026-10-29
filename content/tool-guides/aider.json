@@ -1,0 +1,111 @@
+{
+  "slug": "aider",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Aider (aider.chat) is an AI pair programmer that runs in the terminal. It edits files in a local Git repository, then commits each change with a generated message.",
+    "The software is open source under the Apache 2.0 licence. There is no Aider subscription; you connect it to a model provider and pay that provider for API usage."
+  ],
+  "highlights": [
+    {
+      "feature": "Git-native edits",
+      "detail": "Every accepted change becomes a commit with a sensible message. That gives a clean history and an easy rollback path when a change goes wrong."
+    },
+    {
+      "feature": "Repository map",
+      "detail": "Aider builds a map of the codebase so the model can see relevant files. It uses that map to decide which files to edit for a request."
+    },
+    {
+      "feature": "Multi-language support",
+      "detail": "The project lists support for more than 100 programming languages, so it is not tied to one stack."
+    },
+    {
+      "feature": "Test and lint loop",
+      "detail": "Aider can run tests and linters, then fix the failures it finds. That turns a one-shot edit into a checked change."
+    },
+    {
+      "feature": "Voice to code",
+      "detail": "Aider accepts spoken instructions, which is useful when your hands are busy or you want to describe a change quickly."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Aider cost?",
+      "paragraphs": [
+        "Aider itself is free. The code is Apache 2.0 licensed, and installation uses pip or the documented install script.",
+        "The real cost is model usage. You supply an API key for a provider such as Anthropic, OpenAI or DeepSeek and pay that provider directly.",
+        "That structure can be cheaper than a flat coding subscription for light use. Heavy use with a frontier model can cost more, so watch token spend."
+      ]
+    },
+    {
+      "heading": "How does the Git workflow work?",
+      "paragraphs": [
+        "Aider works inside an existing repository. It reads the files you add to the chat and proposes edits, then commits them once accepted.",
+        "Automatic commits make experiments reversible. If a change breaks the build, you can reset to the previous commit instead of untangling edits by hand.",
+        "The workflow assumes familiarity with Git. A developer who prefers a graphical IDE may find the terminal loop slower at first."
+      ]
+    },
+    {
+      "heading": "Which models can you use?",
+      "paragraphs": [
+        "Aider connects to many providers through API keys. The documentation names models from Anthropic, OpenAI, DeepSeek and Google, among others.",
+        "Model choice affects cost and quality. A strong reasoning model handles multi-file refactors better, while a smaller model is cheaper for small edits.",
+        "Because the tool is model-agnostic, you can switch providers without changing your workflow. That flexibility is the main advantage over a bundled assistant."
+      ]
+    },
+    {
+      "heading": "Who should use Aider?",
+      "paragraphs": [
+        "It fits developers comfortable in a terminal who want tight control over context and commits. It is especially good for refactors across several files.",
+        "Teams needing admin controls, audit logs or central billing will not find them here. Aider is a developer tool, not a managed platform.",
+        "The install docs list Python 3.8 to 3.13. Check that range against your environment before standardising on it."
+      ]
+    },
+    {
+      "heading": "How do you keep Aider costs down?",
+      "paragraphs": [
+        "Send only the files a task needs. Aider can read a repository map, but adding the whole codebase to a chat raises token use quickly.",
+        "Use a smaller model for routine edits and a stronger one for multi-file refactors. Switching models per task is cheaper than using the largest model everywhere.",
+        "Let the test loop catch errors before you ask for another rewrite. Each retry adds context and cost.",
+        "Review the generated commits. A clean history is easier to revert when a model makes a confident but wrong change."
+      ]
+    }
+  ],
+  "limitations": [
+    "Aider is terminal-based and has no hosted SLA, admin console or team billing.",
+    "You must supply and pay for a model provider API key separately.",
+    "Installation requires Python between versions 3.8 and 3.13.",
+    "There is no built-in spend cap, so token costs depend entirely on the provider account you connect."
+  ],
+  "faq": [
+    {
+      "question": "Is Aider free?",
+      "answer": "Yes. It is open source under Apache 2.0. You pay only your model provider for API usage."
+    },
+    {
+      "question": "Does Aider commit changes automatically?",
+      "answer": "Yes. It creates Git commits with generated messages, which makes each change easy to review or revert."
+    },
+    {
+      "question": "Which models does Aider support?",
+      "answer": "It works with many providers, including Anthropic, OpenAI, DeepSeek and Google, using your own API keys."
+    },
+    {
+      "question": "Can Aider run tests?",
+      "answer": "Yes. It can run tests and linters in the loop and attempt fixes when they fail."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Aider",
+      "url": "https://aider.chat/"
+    },
+    {
+      "name": "Aider install docs",
+      "url": "https://aider.chat/docs/install.html"
+    },
+    {
+      "name": "Aider LLM docs",
+      "url": "https://aider.chat/docs/llms.html"
+    }
+  ]
+}

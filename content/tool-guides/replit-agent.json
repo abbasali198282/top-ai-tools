@@ -1,0 +1,116 @@
+{
+  "slug": "replit-agent",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Replit Agent (replit.com) builds apps from a chat prompt inside the browser. It writes code, runs it, tests the result in a browser and deploys when the project is ready.",
+    "The agent is part of Replit's wider platform, which includes hosting, databases and collaboration. Plans are split into Core, Pro and Enterprise, with agent usage billed through credits."
+  ],
+  "highlights": [
+    {
+      "feature": "Chat to app",
+      "detail": "You describe the app and the agent creates the project. It can add pages, connect a database and configure deployment."
+    },
+    {
+      "feature": "Self-testing",
+      "detail": "The agent runs the app in a browser and checks behaviour. That catches obvious errors before you review the build."
+    },
+    {
+      "feature": "Instant deployment",
+      "detail": "Projects can be published from the workspace. There is no separate server setup for a simple web app."
+    },
+    {
+      "feature": "Databases and integrations",
+      "detail": "Replit provides databases and integrations as part of the platform, so the agent can wire storage into the app it builds."
+    },
+    {
+      "feature": "Free Mode planning",
+      "detail": "Core includes up to 30 hours of Free Mode chat a month. Planning on the cheaper model preserves the allowance for stronger build models."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Replit Agent cost?",
+      "paragraphs": [
+        "Core costs $20 per month, or $18 per month billed annually. It includes up to 30 hours of chat on Free Mode, up to 60 projects and $20 towards more powerful models.",
+        "Pro costs $100 per month, or $90 billed annually, with $100 towards the most powerful models. It adds premium support, up to 15 collaborators and database rollback for 28 days.",
+        "Enterprise is custom priced and adds SSO, SCIM, audit logs, single-tenant hosting and private networking."
+      ]
+    },
+    {
+      "heading": "How is agent usage billed?",
+      "paragraphs": [
+        "Agent effort is metered. The plan includes a credit balance, and more demanding models or longer tasks consume it faster.",
+        "When the balance runs out, agent usage stops until it is topped up or the next cycle begins. That protects against runaway spend but can interrupt a build.",
+        "Free Mode chat is a cheaper way to plan and ask questions. Save the stronger models for code generation and debugging."
+      ]
+    },
+    {
+      "heading": "Can you collaborate on a project?",
+      "paragraphs": [
+        "Pro supports up to 15 collaborators. Core does not list a team allowance, so shared work pushes a team toward Pro.",
+        "Database rollback for 28 days is useful when an agent change damages data. It is a Pro feature, not a Core one.",
+        "Larger organisations need Enterprise for identity controls and private networking."
+      ]
+    },
+    {
+      "heading": "Who is Replit Agent for?",
+      "paragraphs": [
+        "It suits founders and product teams that want a working prototype without setting up a local stack. The browser environment removes most setup work.",
+        "Developers may still prefer a local editor for complex codebases. The agent is strongest on small to medium web apps.",
+        "Self-hosting is not offered, so teams with data-residency rules should confirm Enterprise terms before committing."
+      ]
+    },
+    {
+      "heading": "What comes with the Replit workspace?",
+      "paragraphs": [
+        "A Replit project includes an editor, a runtime and a hosted URL. The agent can use all three, so a prototype can be shared the same day.",
+        "Hosting and databases are part of the platform. The agent can create a schema and connect it without a separate cloud account.",
+        "Deployment happens from the workspace. For a simple web app there is no server to provision or container to configure.",
+        "Collaboration is limited by plan. Pro allows up to 15 collaborators, and Enterprise adds SSO, SCIM and audit logs.",
+        "The trade-off is control. Complex codebases and custom infrastructure still fit a local editor and a dedicated cloud better.",
+        "Agent effort is metered, so a failed build still spends credits. Keep prompts scoped and review each change before the next one.",
+        "Database rollback covers 28 days on Pro. That is a safety net for agent mistakes, not a backup strategy.",
+        "Free Mode chat is capped at 30 hours a month on Core. That is generous for planning but not for continuous use.",
+        "Review the agent plan before it writes. A short spec with routes and data models reduces wasted credits."
+      ]
+    }
+  ],
+  "limitations": [
+    "Agent usage is credit-metered and stops when the balance runs out.",
+    "Core does not list a collaborator allowance; Pro caps collaborators at 15.",
+    "There is no self-hosting option on the published plans.",
+    "Enterprise controls such as SSO, SCIM and audit logs are not available on Core or Pro."
+  ],
+  "faq": [
+    {
+      "question": "How much does Replit Agent cost?",
+      "answer": "Core is $20 per month or $18 annually. Pro is $100 per month or $90 annually. Enterprise is custom priced."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "The pricing page no longer displays a standalone $0 card. Core includes Free Mode chat and a $20 model allowance."
+    },
+    {
+      "question": "Does Replit Agent deploy apps?",
+      "answer": "Yes. Projects can be deployed from the workspace once the agent has built and tested them."
+    },
+    {
+      "question": "Can I self-host Replit?",
+      "answer": "No. Self-hosting is not part of the published plans; Enterprise covers single-tenant and private networking."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Replit pricing",
+      "url": "https://replit.com/pricing"
+    },
+    {
+      "name": "Replit Agent",
+      "url": "https://replit.com/products/agent"
+    },
+    {
+      "name": "Replit documentation",
+      "url": "https://docs.replit.com/"
+    }
+  ]
+}

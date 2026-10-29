@@ -35,35 +35,35 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   let pageDesc = tool.tagline || tool.description;
 
   if (slug === 'beautiful-ai' || slug === 'beautiful') {
-    pageTitle = 'Beautiful.ai (beautiful.ai) Review, Smart Slides & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Beautiful.ai (beautiful.ai). Explore Smart Slide automatic formatting, DesignerBot presentation creation, Brand Kit controls, and presentation analytics.';
-  } else if (slug === 'bardeen') {
-    pageTitle = 'Bardeen (bardeen.ai) Review, Browser Automation & Scraping (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Bardeen (bardeen.ai). Explore in-browser no-code automation playbooks, point-and-click web scraping, Magic Box AI, and Google Sheets sync.';
+    pageTitle = 'Beautiful.ai (beautiful.ai) Review, Smart Slides & Pricing (2026) | Top AI Tools';
+    pageDesc = 'Beautiful.ai review with verified Pro and Teams prices, Smart Slides that reflow automatically, AI deck drafts, PowerPoint exchange and live data charts.';
+  } else if (slug === 'bardeen-ai' || slug === 'bardeen') {
+    pageTitle = 'Bardeen (bardeen.ai) Review, Browser Automation & Pricing (2026) | Top AI Tools';
+    pageDesc = 'Bardeen review with verified credit prices, browser scraping, lead enrichment, AI agents, scheduled playbooks and what each monthly allowance covers.';
   } else if (slug === 'browse-ai' || slug === 'browse') {
     pageTitle = 'Browse AI (browse.ai) Review, Web Scraping & Monitoring (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Browse AI (browse.ai). Explore 2-minute point-and-click robot training, scheduled website monitoring, pagination scraping, and live REST APIs.';
+    pageDesc = 'Browse AI review with verified credit and website limits, no-code robot training, scheduled change monitoring, prebuilt robots and API access.';
   } else if (slug === 'adobe-firefly' || slug === 'firefly') {
     pageTitle = 'Adobe Firefly (firefly.adobe.com) Review, Generative Fill & Specs (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Adobe Firefly (firefly.adobe.com). Explore commercially safe generative AI, Photoshop Generative Fill, vector generation, and Content Credentials.';
   } else if (slug === 'adcreative-ai' || slug === 'adcreative') {
-    pageTitle = 'AdCreative.ai (adcreative.ai) Review, Conversion Scores & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of AdCreative.ai (adcreative.ai). Explore automated performance ad banner generation, predictive conversion scoring, and Meta Ads sync.';
+    pageTitle = 'AdCreative.ai (adcreative.ai) Review, Pricing & Creative Scores (2026) | Top AI Tools';
+    pageDesc = 'AdCreative.ai review with verified Pro tier prices, credits and brand slots, generated ad variants, product scenes and how its conversion score should be used.';
   } else if (slug === 'article-forge' || slug === 'articleforge') {
-    pageTitle = 'Article Forge (articleforge.com) Review, Long-Form AI Content & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Article Forge (articleforge.com). Explore 1,500+ word automated research articles, WordPress auto-publishing, and SEO content tools.';
+    pageTitle = 'Article Forge (articleforge.com) Review, Pricing & Long-Form AI (2026) | Top AI Tools';
+    pageDesc = 'Article Forge review with verified Standard pricing, the 25,000-word monthly cap, scheduled publishing, bulk runs and the editing the output still needs.';
   } else if (slug === 'bertha-ai' || slug === 'bertha') {
-    pageTitle = 'Bertha AI (bertha.ai) Review, WordPress AI Assistant & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Bertha AI (bertha.ai). Explore native WordPress plugin copywriting, Elementor and Gutenberg integrations, and in-dashboard AI art.';
+    pageTitle = 'Bertha AI (bertha.ai) Review: Closed, Licences Rescinded (2026) | Top AI Tools';
+    pageDesc = 'Bertha AI is closed. The vendor says all licences, including the Chrome extension, have been rescinded, and the homepage now carries a refund letter instead of pricing.';
   } else if (slug === 'boomy') {
-    pageTitle = 'Boomy (boomy.com) Review, AI Music Generation & Streaming (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Boomy (boomy.com). Explore instant song generation, vocal recording, direct Spotify distribution, and automated streaming royalties.';
+    pageTitle = 'Boomy (boomy.com) Review, Pricing & AI Song Generation (2026) | Top AI Tools';
+    pageDesc = 'Boomy review with verified Free, Creator and Pro prices, save limits, basic versus advanced editing, and ownership terms that the pricing page does not publish.';
   } else if (slug === 'beyondwords') {
-    pageTitle = 'BeyondWords (beyondwords.io) Review, Audio Publishing & CMS (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of BeyondWords (beyondwords.io). Explore automated text-to-speech article conversion, WordPress plugins, custom voice cloning, and audio ads.';
+    pageTitle = 'BeyondWords (beyondwords.io) Review, Audio Publishing & Billing (2026) | Top AI Tools';
+    pageDesc = 'BeyondWords review: article-to-audio narration, embeddable players, voice cloning, CMS integrations and credit billing at one credit per character.';
   } else if (slug === 'anyword') {
-    pageTitle = 'Anyword (anyword.com) Review, Performance Copywriting & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Anyword (anyword.com). Explore Predictive Performance Scores, demographic audience modeling, and enterprise Brand Voice enforcement.';
+    pageTitle = 'Anyword (anyword.com) Review, Pricing & Predictive Copy (2026) | Top AI Tools';
+    pageDesc = 'Anyword review with verified Starter and Data-Driven prices, prediction allowances, unlimited copy generation and how far a performance score can be trusted.';
   } else if (slug === 'claude-3-5-sonnet' || slug === 'claude') {
     pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
@@ -71,8 +71,8 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
   } else if (slug === 'deepl' || slug === 'deepl-translator') {
-    pageTitle = 'DeepL Translator (deepl.com) Review, Accuracy & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of DeepL Translator (deepl.com). Explore neural machine translation accuracy, document translation formatting, custom glossaries, and API speed.';
+    pageTitle = 'DeepL Translator (deepl.com) Review, Pricing & API (2026) | Top AI Tools';
+    pageDesc = 'DeepL review with verified Free, Individual, Team and Business limits, document translation, glossaries, translation memory and API character allowances.';
   } else if (slug === 'hugging-face' || slug === 'huggingface') {
     pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open-source models, safetensors storage, inference endpoints, and spaces demo hosting.';
@@ -86,14 +86,14 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
   } else if (slug === 'audiopen') {
-    pageTitle = 'AudioPen (audiopen.ai) Review, Voice Notes & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of AudioPen (audiopen.ai). Explore voice note transcription, filler word removal, custom rewrite styles, and Whisper AI integration.';
+    pageTitle = 'AudioPen (audiopen.ai) Review, Pricing & Voice Notes (2026) | Top AI Tools';
+    pageDesc = 'AudioPen review with verified Prime pass prices, the three-minute free cap, 15-minute recordings, uploads, rewrites and SuperSummaries.';
   } else if (slug === 'beatoven' || slug === 'beatoven-ai') {
-    pageTitle = 'Beatoven.ai (beatoven.ai) Review, Royalty-Free AI Music & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Beatoven.ai (beatoven.ai). Explore adaptive background music generation, mood-based chapter editing, and commercial monetization.';
+    pageTitle = 'Beatoven.ai (beatoven.ai) Review, Pricing & Licensing (2026) | Top AI Tools';
+    pageDesc = 'Beatoven.ai review with verified minute-based plan prices, text-to-music and sound effects, and the non-exclusive licence that permits monetised video.';
   } else if (slug === 'audioshake') {
-    pageTitle = 'AudioShake (audioshake.ai) Review, AI Stem Separation & Specs (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of AudioShake (audioshake.ai). Explore studio-quality stem separation, clean acapellas, Dolby Atmos mixing, and sync licensing.';
+    pageTitle = 'AudioShake (audioshake.ai) Review, Pricing & Stem Separation (2026) | Top AI Tools';
+    pageDesc = 'AudioShake review with verified Indie stem prices, output formats and bit rate, API billing per minute and when separation beats original multitracks.';
   } else if (slug === 'bito' || slug === 'bito-ai') {
     pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bito AI (bito.ai). Explore automated pull request reviews, unit test generation, IDE integrations, and zero code retention security.';
@@ -104,11 +104,11 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Bolt.new by StackBlitz (bolt.new) Review, WebContainers & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bolt.new by StackBlitz (bolt.new). Explore in-browser WebContainer development, fullstack prompt execution, and Netlify deployment.';
   } else if (slug === 'agentgpt' || slug === 'agent-gpt') {
-    pageTitle = 'AgentGPT (agentgpt.reworkd.ai) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of AgentGPT (agentgpt.reworkd.ai). Explore browser-based AutoGPT execution, recursive goal decomposition, and BYOK model orchestration.';
+    pageTitle = 'AgentGPT (agentgpt.reworkd.ai) Review: Sunset in 2025 (2026) | Top AI Tools';
+    pageDesc = 'AgentGPT is discontinued. Reworkd announced a sunset for February 6, 2025; the demo may still load with five free runs but has no support or roadmap.';
   } else if (slug === 'whisper' || slug === 'openai-whisper') {
-    pageTitle = 'OpenAI Whisper (openai.com) Review, Speech-to-Text & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of OpenAI Whisper (openai.com). Explore Automatic Speech Recognition (ASR), word-level timestamps, offline Python setup, and WER benchmarks.';
+    pageTitle = 'OpenAI Whisper (openai.com) Review, Pricing & Speech-to-Text (2026) | Top AI Tools';
+    pageDesc = 'Whisper review with the verified API rate of $0.006 per minute, MIT-licensed open weights, model sizes, memory needs and the 25 MB upload cap.';
   } else if (slug === 'bing' || slug === 'bing-image-creator') {
     pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
@@ -166,6 +166,60 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug === 'runway-gen3') {
     pageTitle = 'Runway Gen-3 & Gen-4.5 (runway.com) Review, Pricing & Specs (2026) | Top AI Tools';
     pageDesc = 'Runway review with verified plan prices and credits, Gen-4.5 video costs, Gen-3 Alpha status, App Studio, Runway MCP and export limits.';
+  } else if (slug === 'topaz-labs') {
+    pageTitle = 'Topaz Labs (topazlabs.com) Review, Pricing & Upscaling Specs (2026) | Top AI Tools';
+    pageDesc = 'Topaz Labs review with verified Studio and Pro prices, Photo, Video and Gigapixel features, video credits, export caps and commercial terms.';
+  } else if (slug === 'arize') {
+    pageTitle = 'Arize AI (arize.com) Review, Pricing, AX & Phoenix (2026) | Top AI Tools';
+    pageDesc = 'Arize AI review with verified AX Free and Pro limits, span and retention caps, enterprise options and the open-source Phoenix alternative.';
+  } else if (slug === 'autodraw') {
+    pageTitle = 'AutoDraw (autodraw.com) Review, Free Google Sketch Tool (2026) | Top AI Tools';
+    pageDesc = 'AutoDraw review: how Google Creative Lab suggests artist-drawn replacements for rough sketches, what the free tool does and where it stops.';
+  } else if (slug === 'girlfriendgpt') {
+    pageTitle = 'GIRLFRIENDGPT (gptgirlfriend.online) Review, Features & Safety (2026) | Top AI Tools';
+    pageDesc = 'GIRLFRIENDGPT review for adults: character chat, custom personas, voice and images, free limits, subscription tiers and safety terms.';
+  } else if (slug === 'axiom') {
+    pageTitle = 'Axiom (axiom.ai) Review, Pricing & Browser Automation (2026) | Top AI Tools';
+    pageDesc = 'Axiom review with verified runtime prices, cloud concurrency and run caps, desktop execution, APIs and MCP for no-code browser bots.';
+  } else if (slug === 'appicons-ai') {
+    pageTitle = 'AppIcons AI (appicons.ai) Review, Pricing & Icon Exports (2026) | Top AI Tools';
+    pageDesc = 'AppIcons AI review with verified credit pack prices, per-generation credit costs and the iOS, Android and favicon export packs.';
+  } else if (slug === 'pika-labs') {
+    pageTitle = 'Pika (pika.art) Review, Pricing & Pika 2.5 Video Specs (2026) | Top AI Tools';
+    pageDesc = 'Pika review with verified plan credits and prices, Pika 2.5 and Pikaframes, third-party video models, credit expiry and commercial terms.';
+  } else if (slug === 'jasper-ai') {
+    pageTitle = 'Jasper AI (jasper.ai) Review, Pricing & Brand Agents (2026) | Top AI Tools';
+    pageDesc = 'Jasper AI review with verified Pro pricing and seat limits, Brand IQ and Product IQ context, marketing agents, Grid and Business terms.';
+  } else if (slug === 'descript') {
+    pageTitle = 'Descript (descript.com) Review, Pricing & Underlord Editing (2026) | Top AI Tools';
+    pageDesc = 'Descript review with verified plan prices, media hour and AI credit limits, text-based editing, Studio Sound, Underlord and export resolutions.';
+  } else if (slug === 'replit-agent') {
+    pageTitle = 'Replit Agent (replit.com) Review, Pricing & App Building (2026) | Top AI Tools';
+    pageDesc = 'Replit Agent review with verified Core and Pro prices, credit-metered agent usage, browser testing, deployment and collaboration limits.';
+  } else if (slug === 'akkio') {
+    pageTitle = 'Akkio (akkio.com) Review, AI Analytics & Deployment (2026) | Top AI Tools';
+    pageDesc = 'Akkio review: agents for audience, strategy and forecasting, natural-language data exploration, embedded analytics and quote-only pricing.';
+  } else if (slug === 'bluewillow') {
+    pageTitle = 'BlueWillow (bluewillow.ai) Review, Free AI Image Generator (2026) | Top AI Tools';
+    pageDesc = 'BlueWillow review: free browser image generation on LimeWire, the Discord community, upscaling, commercial-use terms and unverified pricing.';
+  } else if (slug === 'assemblyai') {
+    pageTitle = 'AssemblyAI (assemblyai.com) Review, Pricing & Speech API (2026) | Top AI Tools';
+    pageDesc = 'AssemblyAI review with verified per-hour speech-to-text rates, streaming and TTS prices, free credits and concurrency limits.';
+  } else if (slug === 'aleph-alpha') {
+    pageTitle = 'Aleph Alpha (aleph-alpha.com) Review, Kolibri & Sovereign AI (2026) | Top AI Tools';
+    pageDesc = 'Aleph Alpha review: the open Kolibri model, one-million-token context, on-premises and air-gapped deployment, and quote-only pricing.';
+  } else if (slug === 'bark') {
+    pageTitle = 'Bark TTS (github.com/suno-ai/bark) Review, Open-Source Audio (2026) | Top AI Tools';
+    pageDesc = 'Bark review: Suno open-source text-to-speech under the MIT licence, expressive cues, 13 languages, hardware needs and cloning limits.';
+  } else if (slug === 'cast-ai') {
+    pageTitle = 'Cast AI (cast.ai) Review, Kubernetes Cost Optimization (2026) | Top AI Tools';
+    pageDesc = 'Cast AI review: cluster cost monitoring, automated rightsizing, Spot and GPU optimization, free versus paid plans and quote-only pricing.';
+  } else if (slug === 'artflow-ai') {
+    pageTitle = 'Artflow AI (artflow.ai) Review, Pricing & Actor Characters (2026) | Top AI Tools';
+    pageDesc = 'Artflow review with verified plan prices and credits, reusable Actors, image and video tools, and licensing that changes by tier.';
+  } else if (slug === 'adobe-podcast') {
+    pageTitle = 'Adobe Podcast (podcast.adobe.com) Review, Pricing & Enhance Speech (2026) | Top AI Tools';
+    pageDesc = 'Adobe Podcast review with verified free and Firefly Pro limits, Enhance Speech, Studio remote recording, transcript editing and video support.';
   }
 
   return {
@@ -195,57 +249,57 @@ const BRAND_METADATA: Record<string, {
     domain: 'beautiful.ai',
     url: 'https://www.beautiful.ai',
     cleanName: 'Beautiful.ai (beautiful.ai)',
-    tagline: 'Generative presentation software with Smart Slides that design and format layouts automatically.',
-    tags: ['Smart Slides Engine', 'DesignerBot AI', 'Brand Kit Control', 'Dynamic Charts', 'Presentation Analytics'],
+    tagline: 'Presentation software where Smart Slides keep layouts in place as content changes.',
+    tags: ['Smart Slides', 'AI Deck Drafts', 'PowerPoint Exchange', 'Live Data Charts', 'Team Collaboration'],
     paragraphs: [
-      'Beautiful.ai (beautiful.ai) is an artificial intelligence presentation platform that eliminates manual formatting and alignment. Its Smart Slide engine applies graphic design principles in real time as you add text and images.',
-      'With DesignerBot, users generate full presentation drafts from simple text prompts or uploaded documents. The tool selects appropriate layouts, creates custom charts, and structures content without manual adjustments.',
-      'Enterprise teams enforce visual branding using centralized Brand Kit controls. All slides automatically adopt corporate color schemes, fonts, and logos, while interactive presentation analytics measure slide-by-slide viewer engagement.'
+      'Beautiful.ai (beautiful.ai) builds presentations on Smart Slides. Each layout applies design rules automatically, so adding text or an image reflows the slide instead of breaking alignment.',
+      'AI generation turns a prompt, document or link into a structured draft. The product lists more than 300 layouts, covering timelines, funnels, comparisons and data slides.',
+      'Pro is a single seat at $14.50 a month billed annually. Teams costs $40 per user monthly on annual billing and adds collaboration, live data linking and shared brand settings.'
     ],
     features: [
-      'Smart Slides engine that dynamically recalculates margins, font sizes, and layout spacing as you type',
-      'DesignerBot AI that turns text prompts and document outlines into editable multi-slide presentations',
-      'Centralized Brand Kit control locking approved brand colors, corporate typography, and logo watermarks',
-      'Interactive data charts that render clean bar graphs, timelines, and funnels from spreadsheet data',
-      'Viewer analytics dashboard reporting completion rates and total time spent on shared presentation links'
+      'Smart Slides that reflow spacing and alignment as content changes',
+      'AI deck drafts from a prompt, document or link',
+      'More than 300 layouts including timelines, funnels and data slides',
+      'PowerPoint import and export for .pptx workflows',
+      'Live data linking and shared brand settings on Teams'
     ],
   },
   'bardeen': {
     domain: 'bardeen.ai',
     url: 'https://www.bardeen.ai',
     cleanName: 'Bardeen (bardeen.ai)',
-    tagline: 'Browser-native workflow automation and web scraper running directly inside Google Chrome.',
-    tags: ['No-Code Automation', 'Browser Web Scraper', 'Magic Box AI', 'Google Sheets Sync', 'Lead Generation'],
+    tagline: 'Browser automation and scraping with credit-based pricing.',
+    tags: ['Browser Scraper', 'Lead Enrichment', 'AI Agents', 'Scheduled Playbooks', 'Credit Pricing'],
     paragraphs: [
-      'Bardeen (bardeen.ai) is a workflow automation platform that executes repetitive browser tasks with one-click playbooks. It runs locally inside Google Chrome, keeping credentials and sensitive session tokens secure.',
-      'The platform features a visual point-and-click web scraper that extracts tables, product catalogs, and social profiles. Data synchronizes directly to Google Sheets, Notion, Airtable, and CRM platforms without writing code.',
-      'Using Magic Box AI, users create complex multi-step automations by entering plain-English prompts. Bardeen connects with more than 100 web apps to automate meeting follow-ups, lead prospecting, and competitor research.'
+      'Bardeen (bardeen.ai) automates browser work without code. Playbooks scrape pages, enrich contact records and move data between apps.',
+      'The free allowance is 100 credits and it expires at the end of each billing period. Basic costs $10 a month for another 100 credits, and Premium costs $50 for 1,000.',
+      'Agents add judgement steps such as lead qualification, while scheduled playbooks handle recurring research and list refreshes. The site does not publish a per-action rate.'
     ],
     features: [
-      'Local in-browser automation executing tasks inside Google Chrome without sending session cookies to cloud servers',
-      'Point-and-click web scraper that handles pagination, dynamic tables, and profile extraction into Google Sheets',
-      'Magic Box AI workflow generator translating plain-English instructions into multi-step automation playbooks',
-      'Seamless direct integrations with Google Workspace, Notion, Airtable, HubSpot, and Slack',
-      'Pre-built template library containing hundreds of community playbooks for sales, recruiting, and research'
+      'Point-and-click web scraping into structured tables',
+      'Contact enrichment inside the same playbook',
+      'AI agents for lead qualification and account research',
+      'Scheduled runs for recurring monitoring',
+      'Credit-based plans from $10 to $50 a month'
     ],
   },
   'browse': {
     domain: 'browse.ai',
     url: 'https://www.browse.ai',
     cleanName: 'Browse AI (browse.ai)',
-    tagline: 'Point-and-click web scraper and cloud monitoring platform turning any website into structured APIs.',
-    tags: ['No-Code Web Scraping', 'Website Monitoring', 'Cloud Extraction Robots', 'Live REST APIs', 'Pagination Handling'],
+    tagline: 'Cloud robots that extract website data and monitor pages for changes.',
+    tags: ['No-Code Scraping', 'Change Monitoring', 'Prebuilt Robots', 'Spreadsheet Sync', 'API Access'],
     paragraphs: [
-      'Browse AI (browse.ai) is a cloud data extraction platform that converts any website into a live spreadsheet or REST API. Users train extraction robots in two minutes by clicking on items in their browser.',
-      'The cloud robots handle complex web technologies including multi-page pagination, infinite scrolls, location switching, and CAPTCHA solving. Extracted data updates automatically on custom schedules.',
-      'Businesses use Browse AI for competitor price tracking, real estate listing aggregation, and lead sourcing. Robots send instant webhook alerts when web content changes and sync data directly to Google Sheets and Zapier.'
+      'Browse AI (browse.ai) trains cloud robots to extract data from websites. You click the fields you want, and the job runs on a schedule without local code.',
+      'Credits meter each run, and website caps limit how many sources a plan can watch. Free covers 50 credits and two sites, Personal $19 a month annually, and Professional $69.',
+      'The platform also monitors pages for changes, which supports price tracking, listing alerts and competitor research. Premium starts at $500 a month for catalogue-scale work.'
     ],
     features: [
-      'Two-minute point-and-click robot training with zero programming or XPath configuration required',
-      'Automated pagination and infinite scroll extraction running reliably on headless cloud browser clusters',
-      'Scheduled website change monitoring alerting teams when prices, inventory, or listings change',
-      'Instant conversion of any website into a structured REST API endpoint returning clean JSON data',
-      'Direct synchronization with Google Sheets, Airtable, Zapier, and custom webhook destinations'
+      'Point-and-click robot training with no code',
+      'More than 200 prebuilt robots for common sites',
+      'Scheduled runs and change alerts',
+      'Data sync to spreadsheets plus API access',
+      'Plans from free to $500 a month Premium'
     ],
   },
   'firefly': {
@@ -271,115 +325,114 @@ const BRAND_METADATA: Record<string, {
     domain: 'adcreative.ai',
     url: 'https://www.adcreative.ai',
     cleanName: 'AdCreative.ai (adcreative.ai)',
-    tagline: 'AI performance creative platform generating conversion-optimized ad banners and scores in seconds.',
-    tags: ['Performance Ad Creatives', 'Conversion Scoring', 'Ad Banner Generator', 'Meta & Google Ads Sync', 'E-Commerce Marketing'],
+    tagline: 'Ad creative generation with predictive scoring across social and display formats.',
+    tags: ['Ad Creative Generator', 'Creative Score', 'Product Photoshoots', 'Brand Slots', 'Multi-Format Output'],
     paragraphs: [
-      'AdCreative.ai (adcreative.ai) is an artificial intelligence platform designed to generate high-converting ad visuals and banners in seconds. It allows performance marketers and e-commerce brands to produce hundreds of ad variations effortlessly.',
-      'The platform pairs machine learning layout engines with a database of top-performing ad creatives. Marketers upload product photos and copy to receive dozens of multi-ratio banners optimized for Instagram, Facebook, Google Display, and TikTok.',
-      'Using its Creative Conversion Score, the tool grades each layout based on historical conversion probabilities. It connects directly to Meta Ads and Google Ads to push top-ranked creative assets directly into active campaigns.'
+      'AdCreative.ai (adcreative.ai) generates banners, ad text, product scenes and video-style ads, then grades each variant with a predictive conversion score.',
+      'Monthly Pro tiers cost $39, $249 and $999. They include 20, 300 and 300 credits, with one, ten and 25 brand slots respectively.',
+      'The score is a ranking aid, not a guarantee. Quarterly and yearly tabs show lower promotional rates, so confirm the renewal price before subscribing.'
     ],
     features: [
-      'Generates hundreds of conversion-optimized ad creatives across all social and display formats',
-      'Creative Conversion Score predicts top-performing designs before spending marketing budget',
-      'Automated background removal and photorealistic lifestyle staging for e-commerce products',
-      'Seamless one-click integration to publish ad assets directly to Meta Ads, Google Ads, and TikTok',
-      'Custom brand kit enforcement applying corporate color palettes, fonts, and logo rules automatically'
+      'Creative Score ranking for generated variants',
+      'One brief producing social, story and display sizes',
+      'Generated product scenes for e-commerce',
+      'Competitor ad research',
+      'Brand slots rising from one to 25 by tier'
     ],
   },
   'articleforge': {
     domain: 'articleforge.com',
     url: 'https://www.articleforge.com',
     cleanName: 'Article Forge (articleforge.com)',
-    tagline: 'Deep research long-form AI content generator writing 1,500+ word SEO articles in one click.',
-    tags: ['Long-Form AI Writer', 'SEO Article Generator', 'Automated Research', 'WordPress Publishing', 'Content Automation'],
+    tagline: 'Automated long-form article writer with scheduling and WordPress publishing.',
+    tags: ['Long-Form Writer', 'Automatic Research', 'Scheduled Publishing', 'Bulk Generation', 'API Access'],
     paragraphs: [
-      'Article Forge (articleforge.com) is an AI content generation platform engineered to write comprehensive, SEO-optimized long-form blog posts. It researches, structures, and writes complete 1,500+ word articles with zero manual drafting.',
-      'The platform uses real-time search engine research pipelines to understand topical intent. It gathers current factual context across web sources, plans logical headings, and writes cohesive articles that satisfy search algorithms naturally.',
-      'Publishers automate blog workflows by connecting Article Forge directly to WordPress. The system embeds relevant royalty-free images, YouTube videos, and contextual links to increase dwell time and reduce bounce rates.'
+      'Article Forge (articleforge.com) writes long-form articles from a keyword or topic. It researches, outlines and drafts in one run, and can publish to a connected blog on a schedule.',
+      'Standard costs $27 a month, or $13 billed yearly, with 25,000 words and one user. At roughly 1,500 words an article, that is about 16 posts a month.',
+      'The output still needs a fact-check and an edit. Plagiarism screening is not verification, and thin automated pages are unlikely to rank for long.'
     ],
     features: [
-      'Generates fully researched, structured 1,500+ word long-form articles in a single automated click',
-      'Real-time web research pipeline ensuring factual accuracy, relevant headings, and current context',
-      'Native WordPress integration supporting completely automated scheduling and publishing calendars',
-      'Automatically sources and embeds royalty-free stock imagery, YouTube videos, and relevant links',
-      'Bulk article generation tool designed to scale content publishing across niche affiliate websites'
+      'Articles of about 1,500 words from a short prompt',
+      'Research step before drafting',
+      'Scheduled posting to a connected blog',
+      'Bulk runs from a keyword list',
+      'API access on the Standard tier'
     ],
   },
   'bertha': {
     domain: 'bertha.ai',
     url: 'https://bertha.ai',
     cleanName: 'Bertha AI (bertha.ai)',
-    tagline: 'Native WordPress AI writing assistant and image generator built for Elementor and Gutenberg.',
-    tags: ['WordPress AI Plugin', 'Elementor AI Copywriting', 'WooCommerce Product Copy', 'In-Dashboard AI Art', 'SEO Metadata'],
+    tagline: 'Discontinued WordPress and Chrome AI writing assistant.',
+    tags: ['Discontinued', 'WordPress Plugin', 'Chrome Extension', 'Licences Rescinded', 'Refund Notice'],
     paragraphs: [
-      'Bertha AI (bertha.ai) is an artificial intelligence writing assistant built specifically for WordPress website owners, agencies, and web designers. It operates directly inside your page builders without copying and pasting between tabs.',
-      'The plugin works natively with Gutenberg, Elementor, Divi, Beaver Builder, and WooCommerce. Designers can draft page headers, value propositions, product descriptions, and blog posts directly on the visual design canvas.',
-      'Bertha AI includes more than 30 specialized copywriting templates. These models are fine-tuned for high-converting website copy, helping creators write compelling value propositions, meta descriptions, and call-to-action buttons in seconds.',
-      'In addition to text writing, Bertha includes built-in AI image generation. Users can create custom blog post featured images, vector-style icons, and marketing graphics directly inside their WordPress Media Library.'
+      'Bertha AI (bertha.ai) is closed. The homepage now states that Bertha AI is no more and that all licences have been rescinded, including the Chrome extension.',
+      'There is no pricing table, checkout or renewal path left. The old pricing link redirects to the closure notice.',
+      'A founder letter on the page says paying customers will be contacted about pro rata refunds. Existing installs should be deactivated rather than treated as supported.'
     ],
     features: [
-      'Works natively inside WordPress with full support for Gutenberg, Elementor, and Divi page builders',
-      'Over 30 specialized copywriting models fine-tuned for high-converting website copy and value props',
-      'Dedicated WooCommerce integration for bulk-generating compelling e-commerce product descriptions',
-      'Built-in AI image generation creating featured images and graphics directly in the WordPress Media Library',
-      'Chrome browser extension providing AI writing assistance across external web forms and email apps'
+      'Product status: closed, with no current support',
+      'All licences rescinded according to the vendor',
+      'Former WordPress, Elementor and Gutenberg assistant',
+      'Chrome extension also withdrawn',
+      'Refund letter published on the homepage'
     ],
   },
   'boomy': {
     domain: 'boomy.com',
     url: 'https://boomy.com',
     cleanName: 'Boomy (boomy.com)',
-    tagline: 'AI music generator creating original songs in seconds with direct streaming distribution.',
-    tags: ['AI Song Generator', 'Spotify Distribution', 'Vocal Recording', 'Royalty Sharing', 'Music Automation'],
+    tagline: 'Browser-based song generator with tiered editing and save limits.',
+    tags: ['Prompt-Based Songs', 'Browser Editor', 'Free Tier', 'Monthly Plans', 'Save Library'],
     paragraphs: [
-      'Boomy (boomy.com) is an AI-powered music creation and distribution platform. It lets creators produce original songs in seconds without requiring music production equipment.',
-      'The platform uses generative composition algorithms to assemble drums, basslines, and melodies across multiple genres. Users can record vocal overdubs with built-in pitch correction and automatic mastering.',
-      'Boomy submits completed tracks directly to global streaming platforms including Spotify and Apple Music. The system collects streaming royalties and shares earnings directly with creators.'
+      'Boomy (boomy.com) creates songs in the browser from a style or short prompt. Tracks can be edited on the page without installing a DAW.',
+      'Free includes basic editing and up to 25 saved songs. Creator costs $9.99 a month with advanced editing and 500 saves, and Pro costs $29.99 with unlimited saves.',
+      'Ownership, royalty and distribution terms are not published on the pricing page. Get the licence in writing before releasing a track commercially.'
     ],
     features: [
-      'Generate full original songs across multiple genres in under 45 seconds',
-      'Direct distribution to major streaming services including Spotify, Apple Music, and TikTok',
-      'Built-in vocal recording tool with automated pitch correction and mastering',
-      'Automated royalty collection and payout system directly into user accounts',
-      'Custom track editing with control over tempo, instrumentation, and arrangements'
+      'Song generation from a style or idea',
+      'Basic editing on Free, advanced editing on paid plans',
+      'Save limits of 25, 500 or unlimited by tier',
+      'Browser-only workflow with nothing to install',
+      'Monthly pricing at $9.99 and $29.99'
     ],
   },
   'beyondwords': {
     domain: 'beyondwords.io',
     url: 'https://beyondwords.io',
     cleanName: 'BeyondWords (beyondwords.io)',
-    tagline: 'AI voice publishing platform converting written articles into engaging audio player embeds.',
-    tags: ['Audio Publishing', 'Text to Speech CMS', 'WordPress Audio Plugin', 'Voice Cloning', 'Audio Advertising'],
+    tagline: 'Automated article narration and audio players for publishers.',
+    tags: ['Article to Audio', 'Embeddable Player', 'Voice Cloning', 'CMS Integrations', 'Credit Billing'],
     paragraphs: [
-      'BeyondWords (beyondwords.io) is an AI text-to-speech platform built for newsrooms, publishers, and content creators. It converts written articles into professional audio broadcasts automatically.',
-      'The platform integrates with major CMSs including WordPress and Ghost. When you publish an article, BeyondWords automatically creates an audio version and embeds a customizable player.',
-      'Publishers can clone staff voices to create consistent audio branding across editorial content. The system also supports programmatic audio ad insertion to monetize content streams.'
+      'BeyondWords (beyondwords.io) turns published articles into narrated audio with an embeddable player. It is built for newsrooms and content sites rather than individual podcasters.',
+      'Usage is metered in credits. One credit covers one character, roughly 1,000 credits a minute, while video narration costs 50 credits a second.',
+      'Pricing is quote-only: the sales form asks for company size and monthly article volume. The company cites The Irish Times, Schibsted and La Nacion as customers.'
     ],
     features: [
-      'Automated article-to-audio conversion via native WordPress and Ghost CMS plugins',
-      'High-fidelity neural speech library fine-tuned for journalistic and editorial prose',
-      'Custom voice cloning to match the voices of staff journalists and podcast hosts',
-      'Programmatic audio ad insertion supporting VAST tags for monetization',
-      'Interactive embeddable audio player with playback speed and playlist controls'
+      'Automatic article-to-audio conversion',
+      'Customisable player embedded on the page',
+      'Cloned voices for a consistent narrator',
+      'CMS integrations and API access',
+      'Analytics on audio engagement'
     ],
   },
   'anyword': {
     domain: 'anyword.com',
     url: 'https://anyword.com',
     cleanName: 'Anyword (anyword.com)',
-    tagline: 'Performance copywriting platform scoring and generating copy using predictive analytics.',
-    tags: ['Performance Copywriting', 'Predictive Performance Score', 'Ad Copy Generator', 'Brand Voice Engine', 'Conversion Optimization'],
+    tagline: 'Copywriting platform that scores variants against marketing data.',
+    tags: ['Performance Predictions', 'Unlimited Copy', 'Brand Voice', 'Channel Templates', 'Blog Wizard'],
     paragraphs: [
-      'Anyword (anyword.com) is an AI copywriting platform designed specifically for performance marketers and growth teams. It generates copy backed by predictive conversion analytics.',
-      'The platform evaluates copy variations with its Predictive Performance Score. It analyzes headlines and calls to action against billions of marketing data points to predict conversion rates before launch.',
-      'Marketing teams use Anyword to enforce brand guidelines and generate high-converting ad copy. It integrates with Meta Ads and Google Ads to refresh fatigued campaigns in seconds.'
+      'Anyword (anyword.com) generates marketing copy and scores variants for likely performance. The prediction ranks options before a team spends on traffic.',
+      'Copy generation is unlimited on every published tier. The metered limits are predictions, data rows, seats and workspaces.',
+      'Starter costs $49 a month with one seat and 50 predictions. Data-Driven costs $99 with three seats and 100 predictions, and higher tiers are quote-only.'
     ],
     features: [
-      'Predictive Performance Score evaluating conversion probability before campaign launch',
-      'Generates high-converting ad copy tailored for Meta, Google, LinkedIn, and email',
-      'Brand Voice engine enforcing approved corporate vocabulary and messaging rules',
-      'Audience demographic modeling to tailor copy to specific buyer personas and pain points',
-      'Direct ad platform integrations for automated creative analysis and copy updates'
+      'Predictive performance score for copy variants',
+      'Unlimited words generated on every tier',
+      'Brand voice profiles',
+      'Templates for ads, email, landing pages and social',
+      'Blog Wizard with a plagiarism checker'
     ],
   },
   'claude': {
@@ -424,19 +477,19 @@ const BRAND_METADATA: Record<string, {
     domain: 'deepl.com',
     url: 'https://www.deepl.com',
     cleanName: 'DeepL Translator (deepl.com)',
-    tagline: 'World-leading neural machine translation with unmatched linguistic accuracy.',
-    tags: ['Neural Machine Translation', 'Document Translation', 'Custom Glossaries', 'Formality Adjustment', 'DeepL API'],
+    tagline: 'Neural machine translation for text, documents and voice.',
+    tags: ['Machine Translation', 'Document Translation', 'Glossaries', 'Translation Memory', 'DeepL API'],
     paragraphs: [
-      'DeepL Translator (deepl.com) is the premier linguistic artificial intelligence platform for neural machine translation. It captures subtle linguistic nuances, regional idioms, and natural phrasing far better than legacy translators.',
-      'The platform preserves original formatting when translating complete Word documents, PDFs, and PowerPoint decks. With custom glossaries and formality tone controls, business teams maintain consistent corporate terminology and brand voice across all international markets.',
-      'Developers integrate the DeepL API directly into websites, software apps, and customer service ticketing workflows. DeepL Pro provides enterprise GDPR compliance and guarantees that confidential text is never stored on disk.'
+      'DeepL (deepl.com) translates text, documents and speech. It is used where output has to read naturally rather than word for word.',
+      'Free allows 50,000 characters a month, one document and a five-entry glossary. Individual costs EUR 7.49 a month billed annually with 300,000 characters.',
+      'Team costs EUR 24.99 per user with one million characters, and Business EUR 49.99 for unlimited characters plus translation memory. Enterprise is quoted.'
     ],
     features: [
-      'High-precision neural machine translation with industry-leading BLEU accuracy scores',
-      'Full document translation preserving formatting, fonts, and layout on PDF, DOCX, and PPTX',
-      'Custom glossary rules to enforce brand names and technical jargon across all languages',
-      'Instant formality adjustment toggling between formal and casual speech on demand',
-      'Enterprise REST API with sub-100ms response times and GDPR data privacy standards'
+      'Text and document translation that preserves layout',
+      'Glossaries for names, products and jargon',
+      'Translation memory on Business',
+      'Write Pro add-on with DeepL Voice minutes',
+      'API with a one-million-character developer allowance'
     ],
   },
   'huggingface': {
@@ -519,57 +572,57 @@ const BRAND_METADATA: Record<string, {
     domain: 'audiopen.ai',
     url: 'https://audiopen.ai',
     cleanName: 'AudioPen (audiopen.ai)',
-    tagline: 'AI-powered voice note assistant turning rambling thoughts into clear, organized text.',
-    tags: ['Voice Note Summarizer', 'Filler Word Removal', 'Custom Style Presets', 'Speech-to-Text', 'Writing Workflow'],
+    tagline: 'Voice notes rewritten into structured text, sold as fixed-term passes.',
+    tags: ['Voice Notes', 'Rewrite Presets', 'SuperSummaries', 'Audio Uploads', 'Prime Passes'],
     paragraphs: [
-      'AudioPen (audiopen.ai) is an AI-powered voice note platform that converts spoken thoughts into structured, well-written prose. It strips out verbal filler, pauses, and rambling sentences automatically.',
-      'Powered by OpenAI Whisper and advanced language models, AudioPen analyzes your raw voice recordings. It organizes ideas into logical paragraphs, key takeaways, or polished emails based on your custom style presets.',
-      'Creators, founders, and students use AudioPen to draft essays, summarize meetings, and clear mental clutter without typing. It supports more than 50 languages with multi-device cloud synchronization.'
+      'AudioPen (audiopen.ai) turns unscripted speech into written notes. It rewrites the transcript into structured text instead of preserving every hesitation.',
+      'There is no monthly subscription. Prime passes cost $33 for three months, $99 a year or $159 for two years, with unlimited recordings of up to 15 minutes.',
+      'Free recordings stop at three minutes and exclude uploads and SuperSummaries. The paid passes add 100 MB uploads and unlimited rewrites.'
     ],
     features: [
-      'Converts unstructured, rambling voice memos into clear, publication-ready text drafts',
-      'Automatic removal of filler words, repeated phrases, and conversational verbal tics',
-      'Custom style presets allowing you to choose tone, structure, and output length',
-      'Multi-language transcription and translation across over 50 global languages',
-      'Works seamlessly on mobile browsers, tablets, and desktop workstations with zero install'
+      'Speech converted into organised written notes',
+      'Unlimited rewrites on Prime',
+      'SuperSummaries that combine several notes',
+      'Audio uploads up to 100 MB',
+      'Voice typing into other fields'
     ],
   },
   'beatoven': {
     domain: 'beatoven.ai',
     url: 'https://www.beatoven.ai',
     cleanName: 'Beatoven.ai (beatoven.ai)',
-    tagline: 'AI music generator creating custom royalty-free background tracks tailored to your video mood.',
-    tags: ['Royalty-Free Music', 'Mood-Based Composition', 'Stem Track Control', 'Video Soundtrack Sync', 'Commercial Licensing'],
+    tagline: 'Royalty-free background music and sound effects generated from text.',
+    tags: ['Text to Music', 'Text to SFX', 'Music Search', 'Non-Exclusive Licence', 'Minute-Based Plans'],
     paragraphs: [
-      'Beatoven.ai (beatoven.ai) is an AI-driven music composition platform that creates original, royalty-free background soundtracks for content creators, game developers, and video producers.',
-      'The platform uses advanced music theory models to generate tracks tailored to the mood of each scene. Creators can add chapter cuts across their video timeline to shift musical tempo, energy, and instrumentation dynamically.',
-      'With full multi-instrument stem control, creators can mute drums or basslines during dialogue scenes. Every generated track includes commercial monetization rights, protecting videos from copyright strikes.'
+      'Beatoven.ai (beatoven.ai) composes royalty-free background music from a description of mood, genre and length. It targets video editors and podcasters rather than full song production.',
+      'Plans are sold in download minutes: $6 for 15 minutes, $10 for 30 and $20 for 60. The free plan allows five generations.',
+      'The licence is non-exclusive and perpetual for video or audio content, and it permits monetising that content. It does not grant exclusive ownership.'
     ],
     features: [
-      'Composes original royalty-free background music that adapts to video scene changes',
-      'Cut-based mood editing allowing variable tempo, genre, and emotional transitions',
-      'Multi-instrument stem controls to mute percussion or synths under vocal dialogue',
-      'Perpetual commercial monetization license with 100% protection from copyright claims',
-      'Web-based timeline editor designed specifically for video editors and podcasters'
+      'Music generated from mood and genre prompts',
+      'Text-to-SFX generation',
+      'AI music search for existing tracks',
+      'Non-exclusive perpetual licence with monetisation',
+      'Plans metered in download minutes'
     ],
   },
   'audioshake': {
     domain: 'audioshake.ai',
     url: 'https://audioshake.ai',
     cleanName: 'AudioShake (audioshake.ai)',
-    tagline: 'Industry-standard AI stem separation isolating vocals and instruments with broadcast purity.',
-    tags: ['AI Stem Separation', 'Vocal Acapella Isolation', 'Instrumental Extraction', 'Sync Licensing', 'Dolby Atmos Stems'],
+    tagline: 'Stem separation for producers, labels and sync teams.',
+    tags: ['Stem Separation', 'Vocal Isolation', 'WAV Output', 'API Access', 'Indie Plans'],
     paragraphs: [
-      'AudioShake (audioshake.ai) is an AI audio separation platform trusted by major record labels, publishers, and producers. It splits mixed stereo audio files into clean, independent stems.',
-      'Using deep acoustic neural networks, AudioShake extracts vocals, drums, bass, and instruments with virtually zero bleed. It enables music supervisors to create instrumental versions of classic songs for film and TV placements.',
-      'Audio engineers and producers use AudioShake to isolate acapellas for official remixes and prepare tracks for Dolby Atmos spatial audio mixing. Its high-throughput REST API allows enterprise labels to process thousands of tracks automatically.'
+      'AudioShake (audioshake.ai) separates a finished mix into individual stems. Producers send a track and receive vocals, drums, bass and other parts as separate files.',
+      'Indie plans cost $20 for four stems, $39 for ten and $60 for twenty a month. Output is 44.1 kHz at 128 kbps, with bit depth matched to the input.',
+      'The API bills per minute of source audio for each target model. High-volume catalogues and live use go through enterprise terms.'
     ],
     features: [
-      'Broadcast-grade AI stem separation isolating vocals, drums, bass, and guitar tracks',
-      'Pristine instrumental extraction from legacy stereo masters for sync and commercial licensing',
-      'Deconstructs stereo audio mixes into separate stems ready for Dolby Atmos spatial mixing',
-      'Supports high-resolution uncompressed 24-bit WAV and FLAC file processing without loss',
-      'Enterprise REST API integration for automated batch stem separation across large catalogs'
+      'Mix separation into vocals, drums, bass and more',
+      'WAV and MP3 output',
+      'Input bit depth preserved at 44.1 kHz',
+      'Per-minute API billing',
+      'Self-serve Indie plans from $20 a month'
     ],
   },
   'bito': {
@@ -633,38 +686,38 @@ const BRAND_METADATA: Record<string, {
     domain: 'reworkd.ai',
     url: 'https://agentgpt.reworkd.ai',
     cleanName: 'AgentGPT (agentgpt.reworkd.ai)',
-    tagline: 'Autonomous AI agent platform configuring and executing multi-step goals directly in your browser.',
-    tags: ['Autonomous AI Agent', 'Browser AutoGPT', 'Task Decomposition', 'BYOK API Key Support', 'Workflow Automation'],
+    tagline: 'Discontinued browser demo of goal-driven autonomous agents.',
+    tags: ['Discontinued', 'Autonomous Agent', 'Goal Decomposition', 'Browser Demo', 'Sunset 2025'],
     paragraphs: [
-      'AgentGPT (agentgpt.reworkd.ai) is an autonomous artificial intelligence platform that deploys goal-driven AI agents in your browser. It allows operators to configure autonomous research assistants with zero local code installation.',
-      'The platform breaks complex business objectives into iterative sub-tasks. It continuously executes tasks, reviews outputs, and reprioritizes subsequent actions until the primary goal is achieved.',
-      'Teams bring their own API keys (BYOK) for customized token limits and private data control. It provides exportable PDF, CSV, and markdown transcripts for reporting and team collaboration.'
+      'AgentGPT (agentgpt.reworkd.ai) is a browser demo that breaks a goal into tasks and attempts them in sequence. Reworkd announced a sunset for February 6, 2025.',
+      'There is no pricing page or paid tier. The free interface shows a limit of five runs and offers no upgrade path.',
+      'The demo may still load, but it has no support commitment or roadmap. Treat it as a historical example rather than a production tool.'
     ],
     features: [
-      'Browser-based autonomous agent execution requiring zero command line configuration',
-      'Recursive task planning and decomposition that breaks complex goals into sequential sub-tasks',
-      'Bring Your Own Key (BYOK) architecture for customized model quotas and enterprise security',
-      'Real-time graphical visual task tree displaying active thought chains and execution logs',
-      'Instant export capabilities generating comprehensive markdown, PDF, and CSV reports'
+      'Product status: sunset announced for February 6, 2025',
+      'Goal-to-task decomposition in the browser',
+      'Five free runs with no upgrade path',
+      'No export, audit log or permission model',
+      'No pricing or commercial licence'
     ],
   },
   'whisper': {
     domain: 'openai.com',
     url: 'https://openai.com/research/whisper',
     cleanName: 'OpenAI Whisper (openai.com)',
-    tagline: 'Robust speech recognition and translation model trained on 680,000 hours of multilingual audio.',
-    tags: ['Automatic Speech Recognition (ASR)', 'Word-Level Timestamps', 'Multilingual Translation', 'Encoder-Decoder Transformer', 'Offline Python Setup'],
+    tagline: 'Open speech recognition model with a paid hosted API.',
+    tags: ['Speech Recognition', 'Open Weights', 'Multilingual', 'Timestamps', 'Hosted API'],
     paragraphs: [
-      'OpenAI Whisper (openai.com) is the premier open-source speech-to-text recognition model. Trained on 680,000 hours of diverse audio, it delivers exceptional transcription accuracy across multiple languages and heavy background noise.',
-      'The architecture converts audio into log-Mel spectrograms before processing tokens through an encoder-decoder transformer. It outputs clean transcriptions, translates foreign speech to English, and generates millisecond-accurate word-level timestamps.',
-      'Developers deploy Whisper via OpenAI managed cloud APIs or run checkpoints locally using Python and faster-whisper. Running locally ensures complete audio privacy with zero compute subscription fees.'
+      'Whisper (openai.com) transcribes speech, translates it into English and detects the spoken language. The code and weights are released under the MIT licence.',
+      'The hosted API costs $0.006 per minute, about $0.36 an hour. GPT-4o transcribe is also $0.006 a minute, the mini variant $0.003 and realtime Whisper $0.017.',
+      'Self-hosting removes per-minute fees but needs hardware. Large needs roughly 10 GB of VRAM and turbo about 6 GB, and API uploads are capped at 25 MB.'
     ],
     features: [
-      'Automatic Speech Recognition (ASR) trained on 680,000 hours of multilingual and multitask audio data',
-      'Word-level timestamps for precise subtitle synchronization, video captions, and audio search indexing',
-      'Direct multilingual speech translation to English in a single autoregressive decoding step',
-      'Flexible open-weights family ranging from Tiny (39M) to Large-v3 (1.5B parameters)',
-      'Full offline capability running on local GPUs and Apple Silicon with zero external API fees'
+      'Open weights under the MIT licence',
+      '98 languages listed in the API guide',
+      'Translation of non-English speech into English',
+      'Model sizes from 39 million to 1.55 billion parameters',
+      'Hosted transcription at $0.006 per minute'
     ],
   },
   'bing': {
@@ -804,19 +857,19 @@ const BRAND_METADATA: Record<string, {
     domain: 'aider.chat',
     url: 'https://aider.chat',
     cleanName: 'Aider AI (aider.chat)',
-    tagline: 'Terminal pair programming agent editing code directly in your local git repository.',
-    tags: ['Terminal Pair Programming', 'Git Integration', 'Repo Map', 'Multi-File Editing', 'AST Code Search'],
+    tagline: 'Open-source terminal pair programmer that edits and commits your repository.',
+    tags: ['Terminal Agent', 'Git Commits', 'Repo Map', 'Multi-File Edits', 'Apache 2.0'],
     paragraphs: [
-      'Aider AI (aider.chat) is an open-source command line tool that pairs with you to write code in your local repository. It edits files directly on your disk rather than requiring you to copy code snippets manually.',
-      'The engine builds a specialized tree-sitter repo map to understand classes, method signatures, and project dependencies. It automatically creates git commits with clear semantic messages after each edit, allowing you to review or revert changes effortlessly.',
-      'Developers connect Aider to frontier reasoning models like Claude 3.5 Sonnet, OpenAI o1, or local models via Ollama. It automatically tests your code, fixes compiler errors, and refactors complex multi-file features directly inside your terminal.'
+      'Aider (aider.chat) is an open-source pair programmer that runs in the terminal. It edits files in a local Git repository and commits each change with a generated message.',
+      'The software is Apache 2.0 licensed and has no subscription. You connect a model provider and pay that provider for API usage.',
+      'A repository map gives the model the codebase context it needs, and a test loop can run linters and fix failures. It supports more than 100 languages.'
     ],
     features: [
-      'Terminal pair programming that applies multi-file code diffs directly to your local workspace',
-      'Tree-sitter repo map providing deep codebase context while strictly conserving token usage',
-      'Automatic atomic git commits with descriptive messages created for every completed task',
-      'Automated test runner loops that inspect error logs and fix failing unit tests autonomously',
-      'Compatible with leading AI models including Claude 3.5 Sonnet, OpenAI o1, DeepSeek, and Ollama'
+      'Edits applied directly inside a local Git repository',
+      'Automatic commits with descriptive messages',
+      'Repository map for codebase context',
+      'Test and lint loop that fixes failures',
+      'Free under Apache 2.0; you pay only for model usage'
     ],
   },
   'groq': {
@@ -1028,6 +1081,348 @@ const BRAND_METADATA: Record<string, {
       'Writing assistance carried over from Grammarly'
     ],
   },
+  'topaz-labs': {
+    domain: 'topazlabs.com',
+    url: 'https://www.topazlabs.com',
+    cleanName: 'Topaz Labs (topazlabs.com)',
+    tagline: 'Image and video enhancement suite with local rendering and optional cloud processing.',
+    tags: ['Photo Denoise', 'Video Upscaling', 'Gigapixel 16x', 'Cloud Credits', 'Local Rendering'],
+    paragraphs: [
+      'Topaz Labs (topazlabs.com) makes enhancement software for photos and video. Topaz Photo handles denoise, sharpening and upscaling, while Topaz Video restores and enlarges footage.',
+      'The 2026 lineup is sold as Topaz Studio, which bundles Photo, Video and Gigapixel. Desktop apps render locally without a cap, and cloud rendering uses monthly video credits.',
+      'Subscriptions run from $149 to $799 per year depending on the app or bundle. Cloud exports are capped by resolution, and commercial rights differ between tiers.'
+    ],
+    features: [
+      'Topaz Photo tools for denoise, sharpen, upscale, face recovery, object removal and text preservation',
+      'Topaz Video models including Starlight, Proteus, Rhea and Iris for upscaling and restoration',
+      'Frame interpolation, stabilisation and SDR-to-HDR conversion for video workflows',
+      'Gigapixel upscaling listed at up to 16 times the original pixel count',
+      'Unlimited local rendering on Mac and PC, with cloud credits on Studio plans'
+    ],
+  },
+  'arize': {
+    domain: 'arize.com',
+    url: 'https://arize.com',
+    cleanName: 'Arize AI (arize.com)',
+    tagline: 'AI observability and evaluation platform for language models and agents, plus open-source Phoenix.',
+    tags: ['LLM Tracing', 'Agent Evaluation', 'OpenTelemetry', 'Cost Tracking', 'Arize Phoenix'],
+    paragraphs: [
+      'Arize AI (arize.com) is an observability platform for AI applications. It records traces from model and tool calls, then supports evaluation and failure analysis.',
+      'Arize AX is the commercial product. Arize Phoenix is a separate open-source option for local tracing and evaluation, licensed under ELv2.',
+      'AX Free includes 25,000 spans and 1 GB of ingestion a month with 15-day retention. AX Pro costs $50 per month with higher caps, and Enterprise adds self-hosting.'
+    ],
+    features: [
+      'OpenTelemetry-compatible tracing for agents, tools and model calls',
+      'Token, latency and cost tracking for each request and step',
+      'Evaluations, experiments and human annotation queues',
+      'Signal issue detection with the Alyx investigation agent',
+      'Open-source Phoenix option for local or Docker-based tracing'
+    ],
+  },
+  'autodraw': {
+    domain: 'autodraw.com',
+    url: 'https://www.autodraw.com',
+    cleanName: 'AutoDraw (autodraw.com)',
+    tagline: 'Free Google drawing tool that replaces rough sketches with artist-made illustrations.',
+    tags: ['Free Drawing Tool', 'Sketch Recognition', 'Google Creative Lab', 'No Install', 'Browser Only'],
+    paragraphs: [
+      'AutoDraw (autodraw.com) is a free drawing tool from Google Creative Lab. It guesses what you are sketching and offers a cleaner illustration to replace the outline.',
+      'The tool uses the same recognition technology as QuickDraw. It can suggest hundreds of drawings, covering common objects and icons rather than specialised art.',
+      'There is no account, install or payment. Everything runs in the browser, and the official page does not publish export formats or commercial-use terms.'
+    ],
+    features: [
+      'Sketch recognition that suggests matching illustrations as you draw',
+      'Artist-drawn replacements for rough outlines and shapes',
+      'Works on phone, tablet, laptop and desktop in a browser',
+      'No download, sign-in or payment required',
+      'Simple canvas for quick diagrams, worksheets and slide icons'
+    ],
+  },
+  'girlfriendgpt': {
+    domain: 'gptgirlfriend.online',
+    url: 'https://www.gptgirlfriend.online/',
+    cleanName: 'GIRLFRIENDGPT (gptgirlfriend.online)',
+    tagline: 'Adults-only AI companion platform for character chat, custom personas, voice and images.',
+    tags: ['AI Companion', '18+ Only', 'Custom Characters', 'Voice Chat', 'AI Images'],
+    paragraphs: [
+      'GIRLFRIENDGPT (gptgirlfriend.online) is an 18+ AI companion service operated by NextDay AI Incorporated. Users chat with characters, create their own and add voice or images.',
+      'Pricing is not published. Subscription tiers named Premium, Deluxe and Elite appear after login, and the Terms describe 5,000 to 20,000 monthly credits depending on tier.',
+      'Free accounts are capped at two or three characters and roughly 10 to 20 messages. The platform is strictly for adults and prohibits content involving minors.'
+    ],
+    features: [
+      'Text roleplay with a library of community characters',
+      'Custom character creation for personal personas',
+      'Voice chat and in-chat calls on paid tiers',
+      'AI image and selfie generation',
+      'Mobile apps alongside the browser version'
+    ],
+  },
+  'axiom': {
+    domain: 'axiom.ai',
+    url: 'https://axiom.ai',
+    cleanName: 'Axiom (axiom.ai)',
+    tagline: 'No-code browser automation with cloud runners, desktop execution and runtime pricing.',
+    tags: ['Browser Automation', 'No-Code Scraping', 'Cloud Runners', 'MCP Server', 'Scheduled Bots'],
+    paragraphs: [
+      'Axiom (axiom.ai) builds browser bots without code. You record or describe a routine, and the service repeats it in the cloud or on a local desktop.',
+      'Plans are priced by runtime hours. Starter costs $15 a month for five hours, and the top Ultimate tier costs $250 for 250 hours.',
+      'Cloud concurrency and single-run time limits rise with the plan. Desktop runs have unlimited concurrency and no time limit, which suits heavy one-off jobs.'
+    ],
+    features: [
+      'Chrome extension builder for click-and-type bot recording',
+      'Bots generated from a natural-language description',
+      'Cloud and desktop execution with scheduling',
+      'Chrome, Step and Orchestrate APIs plus an MCP server',
+      'Two-factor and TOTP login handling for restricted sites'
+    ],
+  },
+  'appicons-ai': {
+    domain: 'appicons.ai',
+    url: 'https://appicons.ai',
+    cleanName: 'AppIcons AI (appicons.ai)',
+    tagline: 'Prompt-to-icon generator with one-time credits and store-ready export packs.',
+    tags: ['App Icon Generator', 'One-Time Credits', 'Xcode Assets', 'Android Icons', 'Favicons'],
+    paragraphs: [
+      'AppIcons AI (appicons.ai) generates app icons from text prompts. It is aimed at indie developers who need a full icon set without commissioning a designer.',
+      'Credits are sold in one-time packs rather than a subscription. Prices run from $5 for 40 credits to $45 for 600.',
+      'Exports include an Xcode AppIcon set with iOS 18 dark and tinted variants, Android adaptive and themed icons, and web favicons. Commercial use is permitted.'
+    ],
+    features: [
+      'Prompt-based icon generation with a three-option guided round',
+      'AI edit and background removal for refining a concept',
+      'Xcode AppIcon set with iOS 18 dark and tinted icons',
+      'Android adaptive, round and themed launcher assets',
+      'Web favicon pack included with the store exports'
+    ],
+  },
+  'pika-labs': {
+    domain: 'pika.art',
+    url: 'https://pika.art',
+    cleanName: 'Pika (pika.art)',
+    tagline: 'Browser video studio with Pika 2.5, Pikaframes and hosted third-party video models.',
+    tags: ['AI Video', 'Pika 2.5', 'Pikaframes', 'Motion Transfer', 'Credit Packs'],
+    paragraphs: [
+      'Pika (pika.art) is a browser studio for AI video. It generates clips from text or images, extends them, transfers motion and swaps objects.',
+      'The first-party model is Pika 2.5, with Pikaframes for frame-based motion. The studio also hosts third-party models such as Seedance 2.5, Wan 3.0 and MiniMax H3.',
+      'Plans start at $10 a month for 900 credits and rise to $95 for 8,550. Free accounts get no monthly credits or commercial licence, and plan credits do not roll over.'
+    ],
+    features: [
+      'Text-to-video and image-to-video generation with Pika 2.5',
+      'Pikaframes for motion built around supplied frames',
+      'Extend Video, Motion Transfer, Swap Anything and Product Ad tools',
+      'Access to third-party models including Seedance, Wan and MiniMax',
+      'Image, music, speech and sound-effect studios in the same account'
+    ],
+  },
+  'jasper-ai': {
+    domain: 'jasper.ai',
+    url: 'https://www.jasper.ai',
+    cleanName: 'Jasper AI (jasper.ai)',
+    tagline: 'Marketing AI platform built on brand and product context, Canvas and purpose-built agents.',
+    tags: ['Brand IQ', 'Product IQ', 'Jasper Agents', 'Jasper Grid', 'Marketing Copy'],
+    paragraphs: [
+      'Jasper AI (jasper.ai) is a marketing platform rather than a general chatbot. Jasper IQ stores brand voice, product facts and audience rules for reuse across drafts.',
+      'Canvas is the writing surface, and Agents handle repeatable marketing jobs such as research, translation and generative engine optimisation.',
+      'Pro costs $69 a month, or $59 on yearly billing, with one seat, two Brand Voices, five Knowledge assets and three Audiences. Business is custom priced.'
+    ],
+    features: [
+      'Brand IQ for voice, style and visual guidelines',
+      'Product IQ and Knowledge assets for approved facts',
+      'Canvas for on-brand long-form and campaign drafts',
+      'Purpose-built marketing agents, with custom agents on Business',
+      'Jasper Grid for scaled campaigns across locales, listed at 27 languages'
+    ],
+  },
+  'descript': {
+    domain: 'descript.com',
+    url: 'https://www.descript.com',
+    cleanName: 'Descript (descript.com)',
+    tagline: 'Text-based video and podcast editor with the Underlord AI co-editor.',
+    tags: ['Transcript Editing', 'Underlord AI', 'Studio Sound', 'Filler Word Removal', 'AI Dubbing'],
+    paragraphs: [
+      'Descript (descript.com) edits video and podcasts by editing a transcript. Deleting a sentence removes the matching audio or video from the timeline.',
+      'Underlord is the AI co-editor. It removes filler words, creates clips and drafts content, drawing on the AI credit allowance for the plan.',
+      'Hobbyist costs $16 per person monthly on annual billing with 10 media hours, Creator $24 with 30 hours, and Business $50 with 40 hours. Free is capped at 60 minutes.'
+    ],
+    features: [
+      'Transcript-based editing that cuts footage when text is deleted',
+      'Studio Sound cleanup for room noise and uneven levels',
+      'Underlord AI for filler removal, clips and drafting',
+      'Transcription in 25 languages and dubbing in more than 30',
+      'AI avatars, captions and audiograms for publishing'
+    ],
+  },
+  'replit-agent': {
+    domain: 'replit.com',
+    url: 'https://replit.com',
+    cleanName: 'Replit Agent (replit.com)',
+    tagline: 'Browser-based agent that builds, tests and deploys apps from a chat prompt.',
+    tags: ['Chat-to-App', 'Browser Testing', 'Instant Deployment', 'Databases', 'Collaboration'],
+    paragraphs: [
+      'Replit Agent (replit.com) builds apps from a chat prompt inside the browser. It writes code, runs it, tests the result and can deploy the finished project.',
+      'The agent sits inside a wider platform that adds hosting, databases and collaboration. Agent effort is metered through a credit balance.',
+      'Core costs $20 a month, or $18 billed yearly, with $20 towards stronger models. Pro costs $100, or $90 yearly, with $100 of model credit and up to 15 collaborators.'
+    ],
+    features: [
+      'Natural-language app creation inside the browser',
+      'Agent testing that runs the app and checks behaviour',
+      'Instant deployment from the workspace',
+      'Databases and integrations managed in the platform',
+      'Database rollback for 28 days on the Pro plan'
+    ],
+  },
+  'akkio': {
+    domain: 'akkio.com',
+    url: 'https://www.akkio.com',
+    cleanName: 'Akkio (akkio.com)',
+    tagline: 'Enterprise AI analytics for media agencies and retail media networks.',
+    tags: ['Media Analytics', 'Audience Agent', 'Strategy Agent', 'Forecasting', 'Embedded Analytics'],
+    paragraphs: [
+      'Akkio (akkio.com) is an AI analytics platform for media agencies and retail media networks. It packages data preparation, forecasting and campaign analysis into agents.',
+      'The product includes Audience and Strategy agents, Chat Explore for natural-language queries, generative reports and Chat Data Prep.',
+      'Akkio sells a single enterprise plan with custom pricing. It can be deployed as SaaS or embedded in another product, and no public price or usage cap is listed.'
+    ],
+    features: [
+      'Audience Agent for segmentation and audience building',
+      'Strategy Agent for campaign planning and measurement',
+      'Chat Explore for natural-language data queries',
+      'Forecasting, generative reports and Chat Data Prep',
+      'SaaS or embedded deployment with premium support'
+    ],
+  },
+  'bluewillow': {
+    domain: 'bluewillow.ai',
+    url: 'https://www.bluewillow.ai',
+    cleanName: 'BlueWillow (bluewillow.ai)',
+    tagline: 'Free AI image generator with a browser studio, now running on LimeWire.',
+    tags: ['Free Image Generator', 'LimeWire', 'Browser Studio', 'Discord Community', 'Upscaling'],
+    paragraphs: [
+      'BlueWillow (bluewillow.ai) is a free AI image generator that now runs on LimeWire. It offers a browser studio and a Discord community instead of a standalone bot.',
+      'The tool targets logos, characters, photoreal images, backgrounds and textures, with square output by default and wider or taller framings available.',
+      'Generation is free without a card. Paid LimeWire plans add more generations, higher resolution and commercial use, but BlueWillow publishes no prices of its own.'
+    ],
+    features: [
+      'Prompt-to-image generation in the browser without Discord',
+      'Styles for logos, brand marks, characters and textures',
+      'Square, wider and taller aspect ratios',
+      'Upscaler for print-resolution output',
+      'Multiple models available through the LimeWire studio'
+    ],
+  },
+  'assemblyai': {
+    domain: 'assemblyai.com',
+    url: 'https://www.assemblyai.com',
+    cleanName: 'AssemblyAI (assemblyai.com)',
+    tagline: 'Speech AI API for batch and streaming transcription, understanding and text to speech.',
+    tags: ['Speech-to-Text API', 'Streaming ASR', 'Speech Understanding', 'Voice Agent API', 'Text to Speech'],
+    paragraphs: [
+      'AssemblyAI (assemblyai.com) sells speech AI as an API. Developers send audio in and receive transcripts, speaker information and structured speech understanding.',
+      'Pre-recorded transcription costs $0.21 an hour on U3.5 Pro or $0.15 on U2. Streaming is $0.45 an hour on U3.6 Pro, with other models at $0.15.',
+      'New accounts get $50 in free credits without a card. There are no monthly plans, so usage after the credits is billed pay-as-you-go.'
+    ],
+    features: [
+      'Batch speech-to-text with speaker and timestamp data',
+      'Real-time streaming transcription for live audio',
+      'Speech understanding and a Voice Agent API',
+      'Text to speech at $15 per million characters',
+      'Concurrency from five streams a minute on free up to 100 on paid'
+    ],
+  },
+  'aleph-alpha': {
+    domain: 'aleph-alpha.com',
+    url: 'https://aleph-alpha.com',
+    cleanName: 'Aleph Alpha (aleph-alpha.com)',
+    tagline: 'German sovereign AI provider with the open Kolibri model and Adaptive Platform.',
+    tags: ['Sovereign AI', 'Kolibri Model', 'On-Premises', 'Air-Gapped', 'Apache 2.0'],
+    paragraphs: [
+      'Aleph Alpha (aleph-alpha.com) is a German AI company focused on sovereign deployments. Its models and platform can run inside a customer environment rather than only in a public cloud.',
+      'Kolibri is a 78 billion parameter mixture-of-experts model with 3 billion active parameters, a 1,048,576 token context and German and English support.',
+      'The commercial Adaptive Platform supports on-premises, air-gapped and sovereign SaaS deployment. Pricing is quote-only, and Kolibri is published under Apache 2.0.'
+    ],
+    features: [
+      'Kolibri mixture-of-experts model with 3 billion active parameters',
+      'Context window of 1,048,576 tokens for large documents',
+      'German and English language focus',
+      'On-premises, air-gapped and sovereign SaaS deployment',
+      'Open weights under the Apache 2.0 licence'
+    ],
+  },
+  'bark': {
+    domain: 'github.com',
+    url: 'https://github.com/suno-ai/bark',
+    cleanName: 'Bark TTS (github.com/suno-ai/bark)',
+    tagline: 'Open-source expressive text-to-speech from Suno, licensed MIT for commercial use.',
+    tags: ['Open-Source TTS', 'MIT Licence', 'Expressive Audio', '13 Languages', 'Local Inference'],
+    paragraphs: [
+      'Bark (github.com/suno-ai/bark) is an open-source text-to-speech model from Suno. It generates speech, laughter and music cues from a text prompt.',
+      'The code and weights are MIT licensed, including for commercial use. There is no hosted tier, so you run it on your own hardware.',
+      'Bark supports 13 languages and more than 100 speaker presets, but it does not support custom voice cloning. The repository has not been updated since August 2024.'
+    ],
+    features: [
+      'Expressive prompts such as laughter, music and lyric markers',
+      'More than 100 speaker presets plus random voices',
+      '13 supported languages with automatic detection',
+      'MIT licence that permits commercial use',
+      'Runs locally, needing about 12 GB of VRAM for the full model'
+    ],
+  },
+  'cast-ai': {
+    domain: 'cast.ai',
+    url: 'https://cast.ai',
+    cleanName: 'Cast AI (cast.ai)',
+    tagline: 'Kubernetes cost optimisation with automated rightsizing, Spot and GPU management.',
+    tags: ['Kubernetes Cost', 'Spot Automation', 'Rightsizing', 'GPU Optimisation', 'Cluster Security'],
+    paragraphs: [
+      'Cast AI (cast.ai) optimises Kubernetes spending. It monitors clusters, then applies changes such as rightsizing, node scaling and Spot instance management.',
+      'A free plan covers monitoring, optimisation insights and security checks. Growth and Growth PRO add automation, up to 2,000 CPUs, and Enterprise removes the limit.',
+      'Prices are quote-only. Cast AI says each plan combines a fixed base with a per-CPU rate, but the amounts are not published.'
+    ],
+    features: [
+      'Real-time Kubernetes cost monitoring and insights',
+      'Automated workload rebalancing and node autoscaling',
+      'Spot instance automation with interruption handling',
+      'GPU optimisation through OMNI, plus database and storage tuning',
+      'Security checks and insights on the free plan'
+    ],
+  },
+  'artflow-ai': {
+    domain: 'artflow.ai',
+    url: 'https://artflow.ai',
+    cleanName: 'Artflow AI (artflow.ai)',
+    tagline: 'Image and video studio built around reusable Actor characters.',
+    tags: ['Reusable Actors', 'AI Images', 'Video Generation', 'Background Removal', 'Upscaling'],
+    paragraphs: [
+      'Artflow AI (artflow.ai) is an image and video studio built around reusable characters called Actors. A character can be placed in new scenes without rewriting the prompt each time.',
+      'Plans run from $7.50 a month for 150 credits to $99 for 5,000. Actors are a separate monthly add-on, and extra credits are discounted on higher tiers.',
+      'Licensing changes by plan. Basic output is non-commercial, a middle licence requires attribution, and Pro grants commercial use without attribution.'
+    ],
+    features: [
+      'Reusable Actors for consistent characters across images',
+      'Text-to-image generation with video model access on paid plans',
+      'Background removal and upscaling',
+      'Bulk download and a poster/design tool',
+      'Unlimited Spark Gen on Pro and Ultra'
+    ],
+  },
+  'adobe-podcast': {
+    domain: 'podcast.adobe.com',
+    url: 'https://podcast.adobe.com',
+    cleanName: 'Adobe Podcast (podcast.adobe.com)',
+    tagline: 'Browser audio studio with Enhance Speech, remote recording and transcript editing.',
+    tags: ['Enhance Speech', 'Remote Recording', 'Transcript Editing', 'Audiograms', 'Noise Removal'],
+    paragraphs: [
+      'Adobe Podcast (podcast.adobe.com) is a browser audio studio. Enhance Speech removes room echo and background noise, and Studio records remote guests in separate tracks.',
+      'The free plan limits enhancement to 30 minutes and 500 MB per file, one hour a day and audio only. Studio downloads are capped at two a day.',
+      'Firefly Pro costs $19.99 a month with up to 4,000 generative credits. It raises enhancement to four hours a day, two-hour files and 1 GB uploads, and adds video support.'
+    ],
+    features: [
+      'Enhance Speech cleanup for dialogue and video audio',
+      'Studio remote recording with separate guest tracks',
+      'Transcript-based editing and captions',
+      'Audiograms for social sharing, with custom styling on Pro',
+      'Music removal from audio or video'
+    ],
+  },
 };
 
 function resolveToolData(tool: any) {
@@ -1078,6 +1473,25 @@ function resolveToolData(tool: any) {
   if (slug === 'zapier') return BRAND_METADATA['zapier'];
   if (slug === 'make' || slug === 'integromat') return BRAND_METADATA['make'];
   if (slug === 'runway-gen3' || slug === 'runway') return BRAND_METADATA['runway'];
+  if (slug === 'bardeen-ai') return BRAND_METADATA['bardeen'];
+  if (slug === 'topaz-labs' || slug === 'topaz') return BRAND_METADATA['topaz-labs'];
+  if (slug === 'arize' || slug === 'arize-ai') return BRAND_METADATA['arize'];
+  if (slug === 'autodraw') return BRAND_METADATA['autodraw'];
+  if (slug === 'girlfriendgpt') return BRAND_METADATA['girlfriendgpt'];
+  if (slug === 'axiom' || slug === 'axiom-ai') return BRAND_METADATA['axiom'];
+  if (slug === 'appicons-ai' || slug === 'appicons') return BRAND_METADATA['appicons-ai'];
+  if (slug === 'pika-labs' || slug === 'pika') return BRAND_METADATA['pika-labs'];
+  if (slug === 'jasper-ai' || slug === 'jasper') return BRAND_METADATA['jasper-ai'];
+  if (slug === 'descript') return BRAND_METADATA['descript'];
+  if (slug === 'replit-agent' || slug === 'replit') return BRAND_METADATA['replit-agent'];
+  if (slug === 'akkio') return BRAND_METADATA['akkio'];
+  if (slug === 'bluewillow') return BRAND_METADATA['bluewillow'];
+  if (slug === 'assemblyai') return BRAND_METADATA['assemblyai'];
+  if (slug === 'aleph-alpha') return BRAND_METADATA['aleph-alpha'];
+  if (slug === 'bark') return BRAND_METADATA['bark'];
+  if (slug === 'cast-ai' || slug === 'cast') return BRAND_METADATA['cast-ai'];
+  if (slug === 'artflow-ai' || slug === 'artflow') return BRAND_METADATA['artflow-ai'];
+  if (slug === 'adobe-podcast') return BRAND_METADATA['adobe-podcast'];
 
   if (BRAND_METADATA[slug]) {
     return BRAND_METADATA[slug];

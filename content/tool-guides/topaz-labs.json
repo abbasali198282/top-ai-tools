@@ -1,0 +1,120 @@
+{
+  "slug": "topaz-labs",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Topaz Labs (topazlabs.com) makes image and video enhancement software. Its tools denoise, sharpen, upscale and restore footage, and they run locally on Mac or PC as well as in the cloud.",
+    "The 2026 lineup is sold as Topaz Studio, which bundles Topaz Photo, Topaz Video and Topaz Gigapixel. Single apps and web-only plans are available for narrower needs."
+  ],
+  "highlights": [
+    {
+      "feature": "Topaz Photo",
+      "detail": "Photo handles denoise, sharpening and upscaling, with tools for face recovery, object removal, text preservation and super focus."
+    },
+    {
+      "feature": "Topaz Video",
+      "detail": "Video upscales and restores footage using models such as Starlight, Proteus, Rhea and Iris. It also offers frame interpolation and stabilisation."
+    },
+    {
+      "feature": "Gigapixel",
+      "detail": "Gigapixel focuses on still-image enlargement and lists upscaling up to 16 times the original pixel count."
+    },
+    {
+      "feature": "Local and cloud rendering",
+      "detail": "Local rendering is unlimited on Mac and PC. Cloud rendering uses monthly video credits and has export size caps by plan."
+    },
+    {
+      "feature": "Face recovery",
+      "detail": "Photo and Gigapixel can rebuild faces in low-resolution images. Results improve when the source face is sharp enough to guide the model."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Topaz Labs cost?",
+      "paragraphs": [
+        "Topaz Studio costs $399 per year, $45 per month on an annual commitment or $69 month to month. It includes 300 video credits each month.",
+        "Studio Pro costs $799 per year or $79 per month on an annual commitment, with 600 video credits. Single apps are cheaper but narrower.",
+        "Topaz Photo is $199 per year, currently discounted to $99.50 for the first year, or $39 per month. Gigapixel is $149 per year or $29 per month, and Video is $299 per year or $59 per month."
+      ]
+    },
+    {
+      "heading": "Is there a one-time licence?",
+      "paragraphs": [
+        "No. The pricing page sells subscriptions only, and no perpetual licence is shown.",
+        "That is a change from the older Topaz model, where you bought an app and paid for upgrades. Budget for an ongoing subscription rather than a single purchase.",
+        "Web-only plans start at $109 per year for images and $199 for video. They suit users who do not want to install desktop software."
+      ]
+    },
+    {
+      "heading": "What limits the cloud plans?",
+      "paragraphs": [
+        "Video credits are monthly and do not roll over. Unused credits are lost at the end of the billing period.",
+        "Cloud exports are capped by resolution. Studio and Web Image allow 32 megapixels, Studio Pro allows 100, and Web Pro allows 256.",
+        "Local rendering avoids those caps, so a desktop licence is better for very large prints or long video jobs."
+      ]
+    },
+    {
+      "heading": "Can you use the output commercially?",
+      "paragraphs": [
+        "Commercial rights vary by plan. The pricing page distinguishes limited commercial use from full commercial use and mentions a $1M annual revenue threshold.",
+        "Check the comparison table for the plan you intend to buy. A freelancer and an agency may not receive the same rights.",
+        "If you work for a larger organisation, confirm the terms in writing before delivering enhanced footage to a client."
+      ]
+    },
+    {
+      "heading": "How do the three apps divide the work?",
+      "paragraphs": [
+        "Photo handles stills that need denoise, sharpening or object removal. Gigapixel specialises in enlargement, listing up to 16 times the pixel count.",
+        "Video covers restoration, upscaling and frame interpolation. Models such as Starlight, Proteus, Rhea and Iris target different source problems.",
+        "Studio bundles all three, which is why it costs more than a single app. Buyers who only retouch photos can start with Photo.",
+        "Local rendering is unlimited on Mac and PC. Cloud rendering adds credits and resolution caps, so it suits occasional heavy jobs.",
+        "The apps share a model-based approach rather than manual filters. Choose the model that matches the footage, then compare exports.",
+        "Batch work benefits from a desktop licence. A folder of product shots can run overnight without spending cloud credits.",
+        "First-year discounts lower the entry cost, but renewal is at the standard price. Budget for the full rate from year two.",
+        "Trial exports before a client delivery. Enhancement can sharpen artifacts as well as detail.",
+        "Check system requirements before buying. The desktop apps depend on the GPU, and the supported hardware list changes over time."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no perpetual licence; every plan is a subscription.",
+    "Monthly video credits expire and cloud exports are capped at 32, 100 or 256 megapixels by plan.",
+    "Commercial rights differ between tiers and include a revenue threshold.",
+    "The discounted first year renews at the standard annual price."
+  ],
+  "faq": [
+    {
+      "question": "How much does Topaz Labs cost?",
+      "answer": "Topaz Studio is $399 per year or $69 month to month. Single apps range from $149 to $299 per year."
+    },
+    {
+      "question": "What is included in Topaz Studio?",
+      "answer": "Studio bundles Topaz Photo, Topaz Video and Topaz Gigapixel, with 300 video credits a month. Studio Pro raises that to 600 credits."
+    },
+    {
+      "question": "Does Topaz run offline?",
+      "answer": "Yes. Desktop apps render locally, and local rendering is unlimited. Cloud rendering is optional and uses credits."
+    },
+    {
+      "question": "What is the cloud export limit?",
+      "answer": "It depends on the plan: 32 megapixels for Studio, 100 for Studio Pro and 256 for Web Pro."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Topaz Labs pricing",
+      "url": "https://www.topazlabs.com/pricing"
+    },
+    {
+      "name": "Topaz Photo",
+      "url": "https://www.topazlabs.com/topaz-photo"
+    },
+    {
+      "name": "Topaz Gigapixel",
+      "url": "https://www.topazlabs.com/topaz-gigapixel"
+    },
+    {
+      "name": "Topaz Video",
+      "url": "https://www.topazlabs.com/topaz-video"
+    }
+  ]
+}

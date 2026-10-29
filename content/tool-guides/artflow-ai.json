@@ -1,0 +1,107 @@
+{
+  "slug": "artflow-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Artflow (artflow.ai) is an AI image and video studio built around reusable characters called Actors. You design or upload a character, then place it in new scenes without starting from a blank prompt each time.",
+    "The product bundles still-image generation, background removal, upscaling and a poster tool. Plans are monthly and credit-based, with licensing that changes by tier."
+  ],
+  "highlights": [
+    {
+      "feature": "Reusable Actors",
+      "detail": "An Actor keeps a character consistent across images. That is the main difference from a plain prompt-to-image generator."
+    },
+    {
+      "feature": "Video model access",
+      "detail": "Paid plans include access to video generation alongside still images, so a storyboard can become a short clip in the same studio."
+    },
+    {
+      "feature": "Production tools",
+      "detail": "Background removal, upscaling, bulk download and a poster/design tool cover the routine steps between generation and delivery."
+    },
+    {
+      "feature": "Unlimited Spark Gen",
+      "detail": "Pro and Ultra list unlimited Spark generation. Lower tiers rely on the monthly credit allowance."
+    },
+    {
+      "feature": "Bulk download",
+      "detail": "Paid plans support bulk download, which speeds up handing a full image set to a client or editor."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Artflow cost?",
+      "paragraphs": [
+        "Basic costs $7.50 per month for 150 credits. Creator costs $15 for 500 credits, Pro costs $35 for 1,500 and Ultra costs $99 for 5,000.",
+        "Every plan renews monthly; the pricing page shows no annual toggle. That keeps commitment low but removes an annual discount.",
+        "Actors are an add-on. The monthly rate falls as the plan rises, from $5.99 on Basic to $2.99 on Ultra for a single Actor pack."
+      ]
+    },
+    {
+      "heading": "What does an Actor include?",
+      "paragraphs": [
+        "An Actor is a reusable character asset. You build it once, then generate new images with that character in different settings.",
+        "The add-on price covers a pack, with a cheaper rate for ten packs. Teams with a cast of characters should price the add-ons alongside the base plan.",
+        "Consistency is still not perfect. Check faces and hands across a batch before using the output in a commercial campaign."
+      ]
+    },
+    {
+      "heading": "Can you use Artflow images commercially?",
+      "paragraphs": [
+        "Licensing depends on the plan. The FAQ ties Basic output to a non-commercial Creative Commons licence and Pro to commercial use without attribution.",
+        "A middle licence with attribution is also described, though the FAQ still uses a plan name that the current cards no longer show.",
+        "Confirm the licence for your exact tier before publishing. A plan change can change the rights attached to new output."
+      ]
+    },
+    {
+      "heading": "Who is Artflow for?",
+      "paragraphs": [
+        "It fits illustrators, small studios and social teams that need recurring characters across a series of images.",
+        "The higher tiers add concurrency and looser moderation, which matters for volume work. Free accounts run one job at a time and face stricter filters.",
+        "Extra credits are discounted by tier, up to 25% on Ultra. Heavy users should compare the top plan against repeated top-ups."
+      ]
+    },
+    {
+      "heading": "How do you keep Actors consistent?",
+      "paragraphs": [
+        "Build the Actor from clear reference images and a written description. Ambiguous references produce a character that drifts between scenes.",
+        "Reuse the same style settings across a series. Changing model or prompt style mid-project breaks the visual continuity Actors are meant to provide.",
+        "Review faces and hands at full size. Those are the most common failure points in generated character work.",
+        "Confirm the licence before publishing a series. A plan change can alter the rights attached to new images."
+      ]
+    }
+  ],
+  "limitations": [
+    "All plans renew monthly; no annual billing option is shown.",
+    "Commercial licensing differs by tier, and Basic output is non-commercial.",
+    "Actors are a paid add-on, and the FAQ's plan names do not fully match the current cards.",
+    "Moderation is stricter on Free than on paid plans, which can block some concepts during testing."
+  ],
+  "faq": [
+    {
+      "question": "How much does Artflow cost?",
+      "answer": "Basic is $7.50 per month, Creator $15, Pro $35 and Ultra $99, with 150 to 5,000 credits respectively."
+    },
+    {
+      "question": "What is an Actor?",
+      "answer": "A reusable character asset that keeps a face and style consistent across new images. Actors are sold as a monthly add-on."
+    },
+    {
+      "question": "Can I use Artflow commercially?",
+      "answer": "It depends on the plan. Basic is non-commercial, while higher tiers grant commercial rights, with attribution required on one licence."
+    },
+    {
+      "question": "Does Artflow make video?",
+      "answer": "Yes. Paid plans include access to video generation alongside image tools."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Artflow pricing",
+      "url": "https://artflow.ai/pricing"
+    },
+    {
+      "name": "Artflow app pricing",
+      "url": "https://app.artflow.ai/pricing"
+    }
+  ]
+}

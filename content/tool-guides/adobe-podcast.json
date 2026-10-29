@@ -1,0 +1,107 @@
+{
+  "slug": "adobe-podcast",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Adobe Podcast (podcast.adobe.com) is a browser-based audio studio. Its headline tool, Enhance Speech, removes room echo and background noise so a recording sounds close to a treated room.",
+    "The product also records remote interviews, transcribes them and cuts audio or video from the transcript. A limited free plan sits alongside a paid Firefly Pro plan."
+  ],
+  "highlights": [
+    {
+      "feature": "Enhance Speech",
+      "detail": "The enhancement model cleans dialogue and can also process the audio track of a video. The free plan is restricted to audio only."
+    },
+    {
+      "feature": "Studio recording",
+      "detail": "Studio records remote guests in separate tracks through the browser. Each speaker can be edited independently after the session."
+    },
+    {
+      "feature": "Transcript editing",
+      "detail": "Editing the text removes the matching audio, which makes cutting ums and false starts faster than waveform surgery."
+    },
+    {
+      "feature": "Audiograms and captions",
+      "detail": "The studio exports shareable audiograms and captions. Paid plans add custom audiogram styling and unlimited downloads."
+    },
+    {
+      "feature": "Remove music",
+      "detail": "Adobe lists a tool to remove music from audio or video, which helps when only the dialogue can be reused."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Adobe Podcast cost?",
+      "paragraphs": [
+        "The free plan costs nothing. It limits Enhance Speech to 30 minutes and 500 MB per file, one file at a time, and one hour of processing per day.",
+        "Free also caps Studio downloads at two per day, with projects up to 30 minutes. Original recordings cannot be downloaded on this tier.",
+        "Firefly Pro costs $19.99 per month and includes up to 4,000 generative credits. It raises enhancement to four hours a day, two-hour files and 1 GB uploads."
+      ]
+    },
+    {
+      "heading": "What does Firefly Pro add?",
+      "paragraphs": [
+        "Pro unlocks video enhancement for formats such as MP4 and MOV. The free plan processes audio only.",
+        "It adds bulk upload, unlimited Studio downloads, speaker-separated original recordings and custom audiograms. Those features matter for weekly shows.",
+        "The plan uses generative credits, so heavy use may hit the monthly allowance. Check the credit cost of each job before planning a production schedule."
+      ]
+    },
+    {
+      "heading": "Is the free plan enough?",
+      "paragraphs": [
+        "For a short interview or a single voice track, free is a fair test. The 30-minute file cap covers most podcast segments.",
+        "It will not carry a weekly video show. The daily one-hour processing limit and the audio-only rule block regular video workflows.",
+        "The two-download limit is the other constraint. A producer who needs masters and backups will outgrow free quickly."
+      ]
+    },
+    {
+      "heading": "Where does it fit in a podcast workflow?",
+      "paragraphs": [
+        "The strongest use is repair. Record on modest equipment, then let Enhance Speech fix room sound before editing in a full DAW.",
+        "Studio is convenient for remote guests because each track arrives separately. That is easier than asking a guest to record locally.",
+        "The tool is not a full production suite. Music mixing, loudness standards and detailed restoration still belong in dedicated audio software."
+      ]
+    },
+    {
+      "heading": "How does Enhance Speech fit a normal edit?",
+      "paragraphs": [
+        "Use it as a repair step, not the whole edit. Clean the dialogue first, then move the files into a DAW for music, levels and final loudness.",
+        "The enhancement can change tone and room feel. A/B the processed track against the original before committing, especially on a familiar voice.",
+        "For video, process the audio track and keep the original. The paid plan supports video files, but a separate master protects you if the cleanup sounds wrong.",
+        "A browser tool is convenient for a quick fix. It is not a substitute for monitoring on proper speakers or headphones."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps enhancement at 30 minutes and 500 MB per file, one hour per day.",
+    "Video enhancement, bulk upload and unlimited Studio downloads require Firefly Pro.",
+    "Everything runs in the browser, so large projects depend on a stable connection.",
+    "There is no stated annual price, so the monthly $19.99 figure is the only published rate."
+  ],
+  "faq": [
+    {
+      "question": "Is Adobe Podcast free?",
+      "answer": "Yes, with limits: 30-minute, 500 MB files, one hour of enhancement per day and two Studio downloads daily."
+    },
+    {
+      "question": "How much is Adobe Podcast Pro?",
+      "answer": "Firefly Pro costs $19.99 per month and includes up to 4,000 generative credits, video support and unlimited Studio downloads."
+    },
+    {
+      "question": "Can it clean up video audio?",
+      "answer": "Yes on Firefly Pro, which supports formats such as MP4 and MOV. The free plan is audio only."
+    },
+    {
+      "question": "Does it record remote interviews?",
+      "answer": "Yes. Studio records guests in separate tracks through the browser for independent editing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Adobe Podcast plans",
+      "url": "https://podcast.adobe.com/en/plans"
+    },
+    {
+      "name": "Adobe Podcast",
+      "url": "https://podcast.adobe.com"
+    }
+  ]
+}

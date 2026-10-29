@@ -1,0 +1,111 @@
+{
+  "slug": "arize",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Arize AI (arize.com) is an observability platform for AI applications. It records traces from agents and language models, then helps teams evaluate quality and spot failures.",
+    "Two products share the name. Arize AX is the commercial platform, while Arize Phoenix is an open-source option for local or self-managed tracing."
+  ],
+  "highlights": [
+    {
+      "feature": "OpenTelemetry tracing",
+      "detail": "AX ingests traces in the OpenTelemetry standard. That lets teams keep existing instrumentation rather than adopting a proprietary SDK."
+    },
+    {
+      "feature": "Cost and latency tracking",
+      "detail": "The platform tracks tokens, latency and cost per request. Those metrics expose expensive prompts and slow steps."
+    },
+    {
+      "feature": "Evaluations and experiments",
+      "detail": "Teams can run evals, compare experiments and collect human annotations through labelling queues."
+    },
+    {
+      "feature": "Signal detection",
+      "detail": "Signal issues flag problematic patterns automatically. The Alyx agent assists with investigating and fixing them."
+    },
+    {
+      "feature": "Annotation queues",
+      "detail": "Human labelling queues let reviewers score responses and feed those judgements back into evaluation sets."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Arize cost?",
+      "paragraphs": [
+        "AX Free costs nothing and includes 25,000 trace spans a month, 1 GB of ingestion, 15-day retention and 10 Signal issues. Users and evals are unlimited.",
+        "AX Pro costs $50 per month with 50,000 spans, 10 GB of ingestion, 30-day retention and 25 Signal issues.",
+        "AX Enterprise is custom priced with unlimited Signal, custom spans and retention, and SaaS or self-hosted deployment. Startup pricing is available."
+      ]
+    },
+    {
+      "heading": "What is Arize Phoenix?",
+      "paragraphs": [
+        "Phoenix is the open-source tracing and evaluation tool. It is licensed under ELv2 and can be started locally or with Docker.",
+        "ELv2 is not a traditional copyleft licence, so check the terms before embedding Phoenix in a commercial product.",
+        "Phoenix suits teams that want to experiment without a SaaS contract. AX adds managed retention, support and enterprise controls."
+      ]
+    },
+    {
+      "heading": "What limits apply on Free?",
+      "paragraphs": [
+        "The Free plan caps spans at 25,000 a month and ingestion at 1 GB. A busy agent can exceed that in days.",
+        "Retention is 15 days, which is short for trend analysis. Pro doubles it to 30 days and raises spans to 50,000.",
+        "Signal issues are capped at 10 on Free and 25 on Pro. Those limits decide how much automated detection a team can run."
+      ]
+    },
+    {
+      "heading": "Who is Arize for?",
+      "paragraphs": [
+        "It fits teams running LLM features in production that need to trace failures and measure quality over time.",
+        "A prototype with a handful of requests can start on Free or Phoenix. Production traffic quickly pushes past the span limits.",
+        "Buyers should confirm overage rates and annual pricing, because the public page does not publish either."
+      ]
+    },
+    {
+      "heading": "How do you instrument an agent?",
+      "paragraphs": [
+        "Start with one trace per request and a span for each model or tool call. That shows where time and tokens are spent.",
+        "Log inputs and outputs carefully. Prompts often contain personal data, so redact before sending traces to any hosted service.",
+        "Sample evaluations rather than scoring every response. A representative sample catches regressions without doubling inference cost.",
+        "Set retention to match your review cycle. Fifteen days is enough for debugging, but not for quarterly trend analysis."
+      ]
+    }
+  ],
+  "limitations": [
+    "AX Free is capped at 25,000 spans and 1 GB of ingestion per month with 15-day retention.",
+    "Self-hosted AX is available only on Enterprise; Phoenix is ELv2 licensed.",
+    "Overage rates and annual pricing are not published.",
+    "Ingestion is capped at 1 GB on Free and 10 GB on Pro, which production agents can exceed quickly."
+  ],
+  "faq": [
+    {
+      "question": "Is Arize free?",
+      "answer": "AX Free includes 25,000 spans a month, 1 GB ingestion, 15-day retention and 10 Signal issues. Phoenix is open source under ELv2."
+    },
+    {
+      "question": "How much is Arize AX Pro?",
+      "answer": "It costs $50 per month with 50,000 spans, 10 GB ingestion, 30-day retention and 25 Signal issues."
+    },
+    {
+      "question": "What is the difference between AX and Phoenix?",
+      "answer": "AX is the managed commercial platform. Phoenix is the open-source tracing and evaluation tool that can run locally."
+    },
+    {
+      "question": "Can Arize be self-hosted?",
+      "answer": "AX self-hosting is an Enterprise option. Phoenix can be run locally or with Docker under its open-source licence."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Arize pricing",
+      "url": "https://arize.com/pricing/"
+    },
+    {
+      "name": "Arize Phoenix",
+      "url": "https://arize.com/phoenix"
+    },
+    {
+      "name": "Arize AX",
+      "url": "https://arize.com/arize-ax/"
+    }
+  ]
+}

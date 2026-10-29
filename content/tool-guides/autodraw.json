@@ -1,0 +1,107 @@
+{
+  "slug": "autodraw",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "AutoDraw (autodraw.com) is a free drawing tool from Google Creative Lab. It guesses what you are sketching and offers a clean illustration to replace the rough shape.",
+    "The point is speed, not artistry. You draw a rough outline, pick a suggestion, and get a presentable icon or object without tracing it by hand."
+  ],
+  "highlights": [
+    {
+      "feature": "Drawing suggestions",
+      "detail": "A machine-learning model compares your sketch with a library of drawings and offers matches at the top of the canvas."
+    },
+    {
+      "feature": "Artist-made replacements",
+      "detail": "Selecting a suggestion swaps the rough sketch for a cleaner illustration, which raises the visual quality without extra work."
+    },
+    {
+      "feature": "No install or account",
+      "detail": "The tool runs in a browser on phone, tablet, laptop or desktop. There is no download, sign-in or payment."
+    },
+    {
+      "feature": "Simple canvas",
+      "detail": "Basic drawing tools cover lines, shapes, colour and text. The interface is deliberately minimal for quick visuals."
+    },
+    {
+      "feature": "No account needed",
+      "detail": "The canvas opens directly in the browser. There is no sign-in, profile or saved library to manage."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does AutoDraw cost?",
+      "paragraphs": [
+        "AutoDraw is free. Google's page states there is nothing to download and nothing to pay for.",
+        "There are no tiers, credits or subscriptions. The tool does not require an account, so there is no billing relationship at all.",
+        "That also means there is no support contract or service-level agreement. It is an experiment, not a commercial product."
+      ]
+    },
+    {
+      "heading": "How does the suggestion system work?",
+      "paragraphs": [
+        "AutoDraw uses the same technology as QuickDraw, Google's earlier drawing game. A model classifies the sketch and returns likely objects.",
+        "The suggestion library covers hundreds of drawings. It is broad enough for common icons but not for specialised illustration.",
+        "The model only suggests what it has been trained on. If your subject is unusual, the tool will not invent it, and you keep the freehand drawing."
+      ]
+    },
+    {
+      "heading": "What are the limits?",
+      "paragraphs": [
+        "The library is the main constraint. With hundreds of options, niche objects and detailed scenes fall outside its range.",
+        "The canvas is built for simple graphics rather than layered design work. There are no advanced typography or vector-editing controls.",
+        "Export formats and commercial-use terms are not published on the official page. That matters before using an image in a client project."
+      ]
+    },
+    {
+      "heading": "Who is AutoDraw for?",
+      "paragraphs": [
+        "It suits teachers, students and anyone making a quick diagram, worksheet or slide icon. The zero setup is the appeal.",
+        "It is not a replacement for a design suite. Professional work still needs precise control over paths, colour and output size.",
+        "For a fast visual where polish is secondary, AutoDraw removes the friction of opening a full editor."
+      ]
+    },
+    {
+      "heading": "Where does AutoDraw stop?",
+      "paragraphs": [
+        "It stops at simple graphics. The suggestion library covers common objects and icons, not detailed scenes or custom illustration.",
+        "There are no layers, grids or precise vector controls. For a polished layout, the result is a starting asset rather than a finished file.",
+        "The official page does not publish export formats or commercial terms. Check both before using a drawing in paid work.",
+        "For classrooms and quick worksheets, those limits rarely matter. The tool is fastest when the goal is a clear symbol, not a design system."
+      ]
+    }
+  ],
+  "limitations": [
+    "The suggestion library covers hundreds of drawings, so niche subjects are not supported.",
+    "Export formats and commercial-use terms are not documented on the official page.",
+    "It is a browser-only experiment with no account, support or service guarantee.",
+    "Drawings are not stored in an account, so work should be exported before closing the tab."
+  ],
+  "faq": [
+    {
+      "question": "Is AutoDraw free?",
+      "answer": "Yes. Google states there is nothing to download and nothing to pay for. No account is required."
+    },
+    {
+      "question": "Does AutoDraw work offline?",
+      "answer": "No. It runs in a browser and needs JavaScript, so an internet connection is required."
+    },
+    {
+      "question": "How many drawings can it recognise?",
+      "answer": "The tool can guess hundreds of drawings. It is strongest on common objects and icons."
+    },
+    {
+      "question": "Can I use AutoDraw images commercially?",
+      "answer": "Commercial terms are not published on the official page. Confirm before using an image in paid work."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AutoDraw",
+      "url": "https://www.autodraw.com/"
+    },
+    {
+      "name": "AutoDraw by Google Creative Lab",
+      "url": "https://experiments.withgoogle.com/autodraw"
+    }
+  ]
+}

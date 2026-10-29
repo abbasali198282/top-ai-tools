@@ -1,0 +1,107 @@
+{
+  "slug": "bertha-ai",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Bertha AI (bertha.ai) is no longer available. The vendor's homepage now carries the headline \"Bertha AI is no more\" and states that all licences have been rescinded, including the Chrome extension.",
+    "This page records the shutdown rather than pretending the product is still on sale. Bertha was a WordPress and Chrome writing assistant, often described by its own site as a ChatGPT alternative for those platforms."
+  ],
+  "highlights": [
+    {
+      "feature": "Status: closed",
+      "detail": "The site title reads \"Bertha AI Co Pilot is now closed\". No plans, checkout or licence activation remain on the homepage."
+    },
+    {
+      "feature": "Licences rescinded",
+      "detail": "The notice says all licences have been rescinded, including the Chrome extension. Existing installs should not be treated as supported."
+    },
+    {
+      "feature": "Refund letter",
+      "detail": "A founder's letter on the page says paying customers will be contacted about pro rata refunds. It refers to 13 paid users and 15,000 free users."
+    },
+    {
+      "feature": "Legacy scope",
+      "detail": "Bertha's own meta description called it a ChatGPT alternative for WordPress and Chrome. It focused on in-editor copywriting rather than a standalone chat app."
+    },
+    {
+      "feature": "Closure notice",
+      "detail": "The homepage now documents the shutdown and refund letter instead of product features or pricing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What happened to Bertha AI?",
+      "paragraphs": [
+        "The vendor has shut the product down. The homepage is now a closure notice rather than a sales page, and the old pricing and FAQ links redirect to that notice.",
+        "The notice does not display a shutdown date. It does state that all licences are rescinded, which means there is no supported route to keep using the plugin under its former terms.",
+        "Bertha operated as a WordPress writing assistant with a Chrome extension. That made it convenient for site owners who wanted AI copy inside their page builder."
+      ]
+    },
+    {
+      "heading": "Can you still buy or renew Bertha?",
+      "paragraphs": [
+        "No. There is no pricing table, no checkout and no renewal path on the site. The pricing URL redirects to the closure notice.",
+        "If you hold a recent licence, follow the instructions in the founder's letter and contact the company about the pro rata refund it describes.",
+        "Do not buy a second-hand licence or an unverified plugin bundle that claims to include Bertha. The vendor says licences have been rescinded, so such an offer is unlikely to be honoured."
+      ]
+    },
+    {
+      "heading": "What should existing users do?",
+      "paragraphs": [
+        "Export any content you generated through the plugin. Once a service closes, dashboards and stored drafts can disappear without notice.",
+        "Deactivate the plugin and remove the Chrome extension from active browsers. An unmaintained integration is a security and compatibility risk, especially after WordPress updates.",
+        "Rebuild the workflow with a maintained tool. If the appeal was writing inside WordPress, look for a current plugin with an active release history and a clear data policy."
+      ]
+    },
+    {
+      "heading": "How do you vet a WordPress AI plugin now?",
+      "paragraphs": [
+        "Check the plugin directory for the last updated date, the tested WordPress version and recent support threads. A long gap is a warning sign.",
+        "Read how the plugin handles API keys and content. Some send drafts to a third-party service, which may conflict with client confidentiality or privacy rules.",
+        "Prefer tools that state their pricing and refund terms plainly. Bertha's closure is a reminder that a cheap lifetime deal is only as durable as the company behind it."
+      ]
+    },
+    {
+      "heading": "What can replace Bertha in WordPress?",
+      "paragraphs": [
+        "Start with a plugin that has a recent release and a tested WordPress version. An active support forum is a better signal than a large feature list.",
+        "Check where drafts are processed. Many tools send content to a cloud API, which may not suit client work or regulated content.",
+        "Test in staging before installing on a live site. AI plugins can add admin menus, scripts and database tables that are hard to remove cleanly.",
+        "Keep the workflow simple. A writing tool that fits the editor you already use is less disruptive than a new dashboard."
+      ]
+    }
+  ],
+  "limitations": [
+    "The product is closed, so there is no current pricing, support or roadmap.",
+    "All licences, including the Chrome extension, have been rescinded according to the vendor.",
+    "The closure notice does not state a shutdown date or a support contact beyond the refund letter.",
+    "There is no migration tool or export path offered by the vendor, so content must be copied manually."
+  ],
+  "faq": [
+    {
+      "question": "Is Bertha AI shut down?",
+      "answer": "Yes. The homepage states that Bertha AI is no more and that all licences have been rescinded."
+    },
+    {
+      "question": "Can I still subscribe to Bertha AI?",
+      "answer": "No. There is no checkout or pricing page left; the old pricing link redirects to the closure notice."
+    },
+    {
+      "question": "What about refunds?",
+      "answer": "The founder's letter says paying customers will be contacted about pro rata refunds. Contact the company directly to confirm your case."
+    },
+    {
+      "question": "Does the WordPress plugin still work?",
+      "answer": "The vendor has rescinded licences, so it should not be treated as supported. Deactivate it and move to a maintained tool."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bertha AI closure notice",
+      "url": "https://bertha.ai/"
+    },
+    {
+      "name": "Bertha AI pricing (redirects to notice)",
+      "url": "https://bertha.ai/pricing"
+    }
+  ]
+}

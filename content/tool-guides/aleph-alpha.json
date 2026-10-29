@@ -1,0 +1,111 @@
+{
+  "slug": "aleph-alpha",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Aleph Alpha (aleph-alpha.com) is a German AI company focused on sovereign deployments. It sells models and a platform that can run inside a customer's own environment rather than only in a public cloud.",
+    "Its current flagship model is Kolibri, a 78 billion parameter mixture-of-experts model with 3 billion active parameters and a very long context window. The commercial platform is now called Adaptive Platform."
+  ],
+  "highlights": [
+    {
+      "feature": "Kolibri model",
+      "detail": "Kolibri has 78 billion total parameters and activates 3 billion per token. It is designed for German and English use in sensitive environments."
+    },
+    {
+      "feature": "Long context",
+      "detail": "The model lists a context window of 1,048,576 tokens, which allows very large documents to be processed in one request."
+    },
+    {
+      "feature": "Sovereign deployment",
+      "detail": "Adaptive Platform can run on-premises, air-gapped or as sovereign SaaS. That is the core difference from US-hosted model APIs."
+    },
+    {
+      "feature": "Open licence",
+      "detail": "Kolibri is published under Apache 2.0. Organisations can inspect the licence and, subject to its terms, self-host the weights."
+    },
+    {
+      "feature": "German and English",
+      "detail": "Kolibri is built for German and English use, which suits public-sector and industrial documents in those languages."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Aleph Alpha cost?",
+      "paragraphs": [
+        "No prices are published. The site offers API signup but does not list rates, credits, free tiers or rate limits.",
+        "Platform and enterprise pricing is sales-led through a contact form. Buyers should expect a procurement process rather than a self-serve checkout.",
+        "Because the model is Apache 2.0, self-hosting removes licence fees. The cost then shifts to GPUs, operations and support."
+      ]
+    },
+    {
+      "heading": "What is the Adaptive Platform?",
+      "paragraphs": [
+        "Adaptive Platform is the commercial layer around Aleph Alpha's models. It supports deployment on-premises, in an air-gapped network or as sovereign SaaS.",
+        "That appeals to public-sector and regulated buyers who cannot send data to a foreign cloud. Data residency is the product, not an add-on.",
+        "The older PhariaAI name no longer appears in the main navigation, so procurement documents should use the current platform name."
+      ]
+    },
+    {
+      "heading": "How capable is Kolibri?",
+      "paragraphs": [
+        "The model is a mixture of experts, so only a fraction of its parameters run for each token. That keeps inference cheaper than a dense 78B model.",
+        "A context window of more than one million tokens suits long contracts, filings and archives. It does not guarantee accuracy on every retrieval task.",
+        "Published benchmarks were not verified for this review. Test on your own German and English documents before standardising."
+      ]
+    },
+    {
+      "heading": "Who is Aleph Alpha for?",
+      "paragraphs": [
+        "It fits European public-sector bodies and regulated companies that need local control over model weights and data.",
+        "Teams wanting a cheap general-purpose API will find the sales-led model slow and likely expensive. A hosted US provider is simpler for that case.",
+        "Organisations with existing GPU capacity can evaluate the open weights directly. Those without infrastructure should price the managed platform."
+      ]
+    },
+    {
+      "heading": "Why does sovereign AI matter?",
+      "paragraphs": [
+        "Sovereignty is about where data and model weights live, and who can operate them. Regulated buyers often cannot send records to a foreign cloud.",
+        "Aleph Alpha addresses that with on-premises, air-gapped and sovereign SaaS options. The trade-off is that the buyer carries more operational work.",
+        "Open weights under Apache 2.0 let an organisation inspect and host the model itself. That is rare among frontier-scale vendors.",
+        "The cost moves from licence fees to GPUs and staff. Budget for both before choosing self-hosting over the managed platform."
+      ]
+    }
+  ],
+  "limitations": [
+    "No public pricing, free tier or rate limits are published.",
+    "The commercial platform is sales-led, so evaluation requires a procurement conversation.",
+    "Benchmark performance was not independently verified for this review.",
+    "No API quotas, latency figures or service-level terms are published on the public site."
+  ],
+  "faq": [
+    {
+      "question": "How much does Aleph Alpha cost?",
+      "answer": "Pricing is quote-only. The site does not publish API rates or platform fees; enterprise terms go through sales."
+    },
+    {
+      "question": "What is Kolibri?",
+      "answer": "A 78 billion parameter mixture-of-experts model with 3 billion active parameters, a 1,048,576 token context and German and English support."
+    },
+    {
+      "question": "Is Kolibri open source?",
+      "answer": "It is published under the Apache 2.0 licence, so organisations can review the terms and self-host the weights."
+    },
+    {
+      "question": "Can Aleph Alpha run on-premises?",
+      "answer": "Yes. Adaptive Platform supports on-premises, air-gapped and sovereign SaaS deployments."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Aleph Alpha",
+      "url": "https://aleph-alpha.com/en/"
+    },
+    {
+      "name": "Kolibri",
+      "url": "https://aleph-alpha.com/en/kolibri/"
+    },
+    {
+      "name": "Adaptive Platform",
+      "url": "https://aleph-alpha.com/en/platform/"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "pika-labs",
+  "updatedAt": "2026-10-29T00:00:00Z",
+  "intro": [
+    "Pika (pika.art) is a browser studio for AI video. It generates clips from text or images, extends them, transfers motion and swaps objects, and it now hosts third-party video models alongside its own.",
+    "The subscription is credit-based. Free accounts can only buy credit packs, while paid plans include a monthly allowance that does not roll over."
+  ],
+  "highlights": [
+    {
+      "feature": "Pika 2.5",
+      "detail": "Pika's own video model handles text-to-video and image-to-video. Pikaframes adds a way to build motion around supplied frames."
+    },
+    {
+      "feature": "Third-party models",
+      "detail": "The studio also hosts models such as Seedance 2.5, Wan 3.0, MiniMax H3 and Gemini Omni Flash, so one account can reach several engines."
+    },
+    {
+      "feature": "Editing tools",
+      "detail": "Beyond generation, Pika offers Extend Video, Motion Transfer, Swap Anything and a Product Ad workflow for commercial clips."
+    },
+    {
+      "feature": "Media studios",
+      "detail": "Image, music, speech and sound-effect studios sit beside video, which reduces the number of tools needed for a short edit."
+    },
+    {
+      "feature": "Pikaframes",
+      "detail": "Pikaframes builds motion between supplied frames. That gives more control than a single text prompt when the shot has to follow a storyboard."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Pika cost?",
+      "paragraphs": [
+        "Starter costs $10 per month for 900 credits. Creator costs $35 for 3,150 credits, and Fancy costs $95 for 8,550 credits.",
+        "Annual billing saves 20%, listing $8, $28 and $76 per month. The Fancy tier scales up to $880 per month for larger credit volumes.",
+        "Free accounts receive no monthly credits; they can only buy packs. Packs range from $25 for 1,500 credits to $1,000 for 66,000, at 60 credits per dollar."
+      ]
+    },
+    {
+      "heading": "What does a video cost in credits?",
+      "paragraphs": [
+        "Cost depends on model, resolution and length. Pika's own example prices a 720p, five-second Seedance 2.5 clip at 122 credits.",
+        "At the Starter allowance, that is roughly seven clips a month before top-ups. Longer or higher-resolution renders consume more.",
+        "Because each model has its own rate, check the credit estimate in the studio before committing a batch. A cheap test can become expensive at scale."
+      ]
+    },
+    {
+      "heading": "Do credits roll over?",
+      "paragraphs": [
+        "No. Plan credits refresh each month and unused credits are lost. That rewards steady use rather than occasional bursts.",
+        "Top-up packs behave differently: they expire 365 days after purchase. They also cannot be used with the API, the iOS app or the old Pika site.",
+        "If you plan a project with a fixed deadline, buy top-ups close to the work rather than stockpiling them."
+      ]
+    },
+    {
+      "heading": "Can you use Pika commercially?",
+      "paragraphs": [
+        "Free accounts do not include a commercial licence. Paid plans are the route to commercial use, subject to Pika's terms.",
+        "Parallel generation is another difference. Free and Starter run two jobs at once, Creator runs eight, and Fancy lists unlimited parallel generations.",
+        "Teams needing API access or custom terms should use the Enterprise route. The public page does not publish those rates."
+      ]
+    },
+    {
+      "heading": "Which Pika tools matter for a short ad?",
+      "paragraphs": [
+        "A product ad usually needs a clean shot, a variation and a caption-safe crop. The Product Ad workflow and Swap Anything target that loop.",
+        "Motion Transfer copies movement from a reference clip. That helps when a still product shot needs believable camera motion.",
+        "Extend Video lengthens a clip that ended too soon. Each extension costs credits, so plan the shot length before generating.",
+        "The media studios add images, music, speech and sound effects in the same account. A short ad can be assembled without leaving the browser.",
+        "Resolution and length drive cost more than the model name. Test at 720p, then re-render the approved shot at the final size.",
+        "Parallel generation matters on a deadline. Creator runs eight jobs at once, while Starter runs two.",
+        "Keep the credit estimate visible before each batch. A 122-credit clip is cheap once, but twenty variations change the maths.",
+        "Save the approved prompt with the project. Rebuilding a look from memory wastes credits and time.",
+        "The annual discount is worth taking only if the monthly allowance matches steady output. Unused credits are lost either way."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free accounts get no monthly credits and no commercial licence.",
+    "Plan credits do not roll over, and top-up packs expire after 365 days.",
+    "Top-up credits cannot be used with the API, iOS app or old Pika site.",
+    "Enterprise pricing is not published, so API access and custom terms need a quote."
+  ],
+  "faq": [
+    {
+      "question": "How much does Pika cost?",
+      "answer": "Starter is $10 per month, Creator $35 and Fancy $95. Annual billing saves 20%, and credit packs start at $25."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "There is a free account, but it includes no monthly credits or commercial licence. You can only buy credit packs."
+    },
+    {
+      "question": "How long is a generated clip?",
+      "answer": "Pika prices a 720p, five-second Seedance 2.5 clip at 122 credits. Length and resolution change the cost."
+    },
+    {
+      "question": "Do Pika credits expire?",
+      "answer": "Monthly plan credits reset and do not roll over. Purchased top-up packs expire 365 days after purchase."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pika pricing",
+      "url": "https://pika.art/pricing"
+    },
+    {
+      "name": "Pika studio",
+      "url": "https://pika.art/"
+    },
+    {
+      "name": "Pika FAQ",
+      "url": "https://pika.art/faq"
+    }
+  ]
+}
