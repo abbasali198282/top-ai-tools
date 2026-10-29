@@ -2,6 +2,8 @@ import { notFound } from 'next/navigation';
 import { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
+import AlternativesEditorial from '@/components/AlternativesEditorial';
+import { getAlternativesEntry } from '@/lib/alternatives-content';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -14,6 +16,22 @@ interface Props {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
+
+  const curated = getAlternativesEntry(slug);
+  if (curated) {
+    return {
+      title: { absolute: curated.metaTitle },
+      description: curated.metaDescription,
+      alternates: { canonical: `https://www.topai-tools.org/alternatives/${curated.slug}` },
+      openGraph: {
+        title: curated.metaTitle,
+        description: curated.metaDescription,
+        url: `https://www.topai-tools.org/alternatives/${curated.slug}`,
+        type: 'article',
+      },
+    };
+  }
+
   const { data: tool } = await supabase
     .from('tools')
     .select('name, category')
@@ -23,13 +41,18 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!tool) return {};
 
   return {
-    title: `Best ${tool.name} Alternatives & Competitors (2026) | Top AI Tools`,
+    title: { absolute: `Best ${tool.name} Alternatives & Competitors (2026) | Top AI Tools` },
     description: `Looking for tools like ${tool.name}? Explore the top-rated ${tool.category} competitors, feature benchmarks, and pricing breakdowns.`,
   };
 }
 
 export default async function AlternativesPage({ params }: Props) {
   const { slug } = await params;
+
+  const curated = getAlternativesEntry(slug);
+  if (curated) {
+    return <AlternativesEditorial entry={curated} />;
+  }
 
   // 1. Fetch current target tool
   const { data: currentTool } = await supabase

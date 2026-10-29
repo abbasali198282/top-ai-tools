@@ -4,7 +4,7 @@ import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
   title: 'Brave Search API: Independent Web Index, Pricing, 50 QPS & Technical Specs (2026)',
-  description: 'A 2,500-word empirical review of Brave Search API. Independent indexing architecture, privacy guarantees, $5/1k flat pricing, rate limits, and JSON SERP schemas.',
+  description: 'Brave Search API review: the independent index, no Google or Bing fallback, $5 per 1,000 requests, 50 queries per second and the JSON result schema.',
   alternates: {
     canonical: 'https://www.topai-tools.org/guides/brave-search-api',
   },
@@ -32,7 +32,7 @@ export default function BraveDetailPage() {
             <span>•</span>
             <span>Published: October 2026</span>
             <span>•</span>
-            <span>Word Count: 2,400+ Words</span>
+            <span>Pricing checked: 29 October 2026</span>
           </div>
         </header>
 

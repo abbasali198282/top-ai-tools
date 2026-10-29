@@ -2,6 +2,7 @@
 import { createClient } from '@supabase/supabase-js';
 import { fetchLiveNewsFeed } from '@/lib/news-engine';
 import { getAllArticles } from '@/lib/article-store';
+import { getAlternativesSlugs } from '@/lib/alternatives-content';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
@@ -86,5 +87,13 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.75,
   }));
 
-  return [...staticRoutes, ...toolRoutes, ...articleRoutes, ...newsRoutes];
+  // 5. Sourced alternatives comparisons written from vendor pricing pages.
+  const alternativeRoutes: MetadataRoute.Sitemap = getAlternativesSlugs().map((slug) => ({
+    url: `${BASE_URL}/alternatives/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }));
+
+  return [...staticRoutes, ...toolRoutes, ...articleRoutes, ...alternativeRoutes, ...newsRoutes];
 }

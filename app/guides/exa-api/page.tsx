@@ -4,7 +4,7 @@ import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
   title: 'Exa.ai (Formerly Metaphor) Search API: Full History, Neural Embeddings & Pricing Review (2026)',
-  description: 'An empirical 2,500-word architectural breakdown of Exa 3.0. Neural search embeddings, link similarity graphs, pricing plans, and RAG knowledge retrieval benchmarked.',
+  description: 'Exa search API review: neural retrieval, the Contents endpoint, per-endpoint pricing from $4 per 1,000 requests, and what changes for RAG pipelines.',
   alternates: {
     canonical: 'https://www.topai-tools.org/guides/exa-api',
   },
@@ -32,7 +32,7 @@ export default function ExaDetailPage() {
             <span>•</span>
             <span>Published: October 2026</span>
             <span>•</span>
-            <span>Word Count: 2,400+ Words</span>
+            <span>Pricing checked: 29 October 2026</span>
           </div>
         </header>
 
