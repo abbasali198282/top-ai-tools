@@ -28,6 +28,28 @@ interface HomePageProps {
   searchParams?: Promise<{ page?: string; q?: string; category?: string }> | { page?: string; q?: string; category?: string };
 }
 
+// Category chips map to the raw category values stored in Supabase,
+// grouped exactly like the Compare page (plus Analytics).
+const CATEGORY_GROUPS: Record<string, string[]> = {
+  'Writing, Marketing & SEO': ['Writing', 'Marketing & Copywriting', 'Marketing', 'SEO'],
+  'Coding Agents': ['Coding Agents'],
+  'LLMs & Chat Assistant': ['LLMs & Reasoning', 'LLMs', 'Entertainment & Chat'],
+  'Image & Design': ['Image Generation', 'Design'],
+  'Video Generation': ['Video Generation', 'Video', 'Photo & Video'],
+  'Audio & Voice': ['Audio & Voice', 'Audio'],
+  'Agents & Automations': ['Agents', 'Workflow Automation', 'Automation'],
+  'Search & Data': ['Search', 'Data Extraction', 'Vector Databases'],
+  'Productivity': ['Productivity', 'Presentations'],
+  'Infrastructure': ['LLM Infrastructure', 'Cloud', 'MLOps', 'LLM Frameworks'],
+  'Analytics': ['Analytics'],
+};
+
+const CATEGORY_CHIPS = [
+  'All Tools',
+  'Top 50',
+  ...Object.keys(CATEGORY_GROUPS),
+];
+
 export default async function HomePage(props: HomePageProps) {
   const resolvedParams = await Promise.resolve(props.searchParams);
   const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
@@ -42,7 +64,13 @@ export default async function HomePage(props: HomePageProps) {
   if (searchQuery) {
     query = query.ilike('name', `%${searchQuery}%`);
   } else if (activeCategory && activeCategory !== 'All Tools' && activeCategory !== 'Top 50') {
-    query = query.ilike('category', `%${activeCategory}%`);
+    const members = CATEGORY_GROUPS[activeCategory];
+    if (members) {
+      query = query.in('category', members);
+    } else {
+      // Backwards compat for old URLs like ?category=LLMs & Reasoning
+      query = query.ilike('category', `%${activeCategory}%`);
+    }
   }
 
   const FETCH_LIMIT = 250; 
@@ -92,7 +120,7 @@ export default async function HomePage(props: HomePageProps) {
     visiblePages.push(i);
   }
 
-  const categories = ['All Tools', 'Top 50', 'Coding Agents', 'LLMs & Reasoning', 'Image Generation', 'Audio & Voice'];
+  const categories = CATEGORY_CHIPS;
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
