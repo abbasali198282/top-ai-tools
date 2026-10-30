@@ -368,21 +368,21 @@ export default function ComparisonBuilder({ tools }: Props) {
                   className={
                     'group relative flex items-start gap-3 rounded-2xl border p-3.5 text-left transition ' +
                     (active
-                      ? 'border-cyan-500/60 bg-cyan-500/[0.08] shadow-lg shadow-cyan-500/10'
+                      ? 'border-cyan-500 bg-cyan-50 shadow-lg shadow-cyan-500/10'
                       : blocked
-                        ? 'border-slate-800 bg-[#0a0e16] opacity-45 cursor-not-allowed'
-                        : 'border-slate-800 bg-[#0b0f16] hover:border-slate-600 hover:bg-[#0d121c]')
+                        ? 'border-slate-200 bg-white opacity-40 cursor-not-allowed'
+                        : 'border-slate-200 bg-white hover:border-slate-400 hover:bg-slate-50')
                   }
                 >
                   <ToolMark name={t.name} url={t.website_url} size={34} />
                   <span className="min-w-0 flex-1">
                     <span
-                      className="block text-sm font-bold leading-snug text-white line-clamp-2"
+                      className="block text-sm font-bold leading-snug text-slate-900 line-clamp-2"
                       title={t.name}
                     >
                       {t.name}
                     </span>
-                    <span className="mt-0.5 block truncate text-[11px] text-slate-400">
+                    <span className="mt-0.5 block truncate text-[11px] text-slate-500">
                       {t.category || 'Uncategorised'}
                     </span>
                     <span className="mt-1 block truncate text-[11px] text-slate-500">{priceLabel(t)}</span>
@@ -391,8 +391,8 @@ export default function ComparisonBuilder({ tools }: Props) {
                     className={
                       'mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-md border text-[11px] font-black ' +
                       (active
-                        ? 'border-cyan-400 bg-cyan-400 text-slate-950'
-                        : 'border-slate-600 text-transparent group-hover:border-slate-400')
+                        ? 'border-cyan-500 bg-cyan-500 text-white'
+                        : 'border-slate-300 text-transparent group-hover:border-slate-400')
                     }
                     aria-hidden
                   >
