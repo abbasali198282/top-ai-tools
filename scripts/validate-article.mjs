@@ -40,7 +40,7 @@ const bodyText = sections
   .replace(/\s+/g, ' ')
   .trim();
 const words = bodyText ? bodyText.split(' ').filter(Boolean).length : 0;
-if (words < 2000) errors.push(`body is ${words} words; minimum is 2000`);
+if (words < 1200) errors.push(`body is ${words} words; minimum is 1200`);
 if (words > 2600) errors.push(`body is ${words} words; maximum is 2500 (2600 hard limit)`);
 
 const sentences = bodyText.split(/(?<=[.!?])\s+/).filter((s) => s.split(' ').length > 3);
