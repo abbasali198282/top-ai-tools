@@ -47,6 +47,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.85,
     },
     {
+      url: `${BASE_URL}/free-ai-tools`,
+      lastModified: new Date('2026-10-31'),
+      changeFrequency: 'weekly',
+      priority: 0.85,
+    },
+    {
       url: `${BASE_URL}/guides/tavily-api`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
