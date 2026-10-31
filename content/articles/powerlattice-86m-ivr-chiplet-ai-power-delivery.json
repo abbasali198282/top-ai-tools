@@ -1,0 +1,216 @@
+{
+  "slug": "powerlattice-86m-ivr-chiplet-ai-power-delivery",
+  "title": "Powerlattice raises $86M to move AI chip power delivery inside the package",
+  "metaTitle": "Powerlattice raises $86M for AI power delivery chiplet",
+  "metaDescription": "Powerlattice raised $86M of a $111M round to build in-package voltage regulator chiplets for AI chips. Here is what the SEC filing and its 26 October demo show.",
+  "category": "New Technology",
+  "keyword": "Powerlattice power delivery chiplet",
+  "summary": "Powerlattice raised $86 million of a planned $111 million round, an SEC filing shows, to build voltage-regulator chiplets it says can cut AI compute power needs by more than half. Independent tests are still pending.",
+  "publishedAt": "2026-10-31T09:45:00Z",
+  "heroImage": "https://cdn.geekwire.com/wp-content/uploads/2026/10/powerlattice.jpg",
+  "heroImageCredit": "Powerlattice / Walden Kirsch, via GeekWire",
+  "heroImageSourceUrl": "https://www.geekwire.com/2026/filing-chip-startup-powerlattice-raises-86m-to-ease-ais-power-crunch/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2047,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Amount sold in the round",
+      "value": "$86,009,965",
+      "source": "SEC Form D"
+    },
+    {
+      "label": "Planned round size",
+      "value": "$111,010,000, leaving $25,000,035 unsold",
+      "source": "SEC Form D"
+    },
+    {
+      "label": "Investors so far",
+      "value": "18",
+      "source": "SEC Form D"
+    },
+    {
+      "label": "Earlier funding",
+      "value": "$31 million, including a $25 million Series A in November 2025",
+      "source": "Powerlattice"
+    },
+    {
+      "label": "Claimed reduction in compute power needs",
+      "value": "More than 50%",
+      "source": "Powerlattice"
+    },
+    {
+      "label": "Data centre electricity use, 2024",
+      "value": "About 415 TWh, or 1.5% of global electricity",
+      "source": "International Energy Agency"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Powerlattice raised $86 million. What does the filing show?",
+      "paragraphs": [
+        "Powerlattice Technologies Inc, a semiconductor startup based in Vancouver, Washington, sold $86,009,965 of equity in a round capped at $111,010,000. The figures come from a Form D filed with the US Securities and Exchange Commission on 30 October 2026.",
+        "A Form D is the notice a company files when it sells securities without registering them. This one records 18 investors and a first sale on 15 October. It lists no sales commissions and no non-accredited buyers, and it leaves $25,000,035 unsold.",
+        "Powerlattice did not announce the round. The company declined to comment when GeekWire asked about the filing, and the document names neither the investors nor a valuation. That silence is ordinary for a Form D, which is a disclosure of an exempt offering rather than a press release.",
+        "The form also leaves out the terms that matter most to investors. It reports amounts sold and an investor count, but not price per share, liquidation preference or post-money valuation. Those details stay private unless the company or its backers choose to disclose them.",
+        "The filing is the second public funding marker for the company. It emerged from stealth in November 2025 with a $25 million Series A led jointly by Playground Global and Celesta Capital. At the time it said it had raised $31 million in total.",
+        "Its board includes people with long chip industry records. Former Intel chief executive Pat Gelsinger, now a general partner at Playground, and Celesta partner Steve Fu sit on it. GeekWire reported that the new filing also lists Wen Hsieh of Matter Venture Partners as a director, and described the raise as nearly triple the earlier total."
+      ]
+    },
+    {
+      "heading": "Why is power delivery a bottleneck for AI chips?",
+      "paragraphs": [
+        "Every processor needs a voltage far lower than the one a data centre supplies. A regulator steps the rack supply down to about one volt, and it must hold that level while current swings by hundreds of amps within microseconds.",
+        "In a conventional design the regulator sits on the motherboard. Current then crosses board traces, a socket and the package before it reaches the transistors. That path has resistance, so part of the energy becomes heat before any computation happens.",
+        "The size of the load makes those losses matter. The International Energy Agency put data centre electricity use at about 415 terawatt-hours in 2024, roughly 1.5% of the world total. The United States accounted for 45% of that demand, ahead of China at 25% and Europe at 15%.",
+        "The agency projects consumption will more than double to about 945 terawatt-hours by 2030, slightly above Japan's current total. It also reports that data centre electricity use has grown about 12% a year since 2017, more than four times faster than overall electricity demand.",
+        "In the United States, the IEA expects data centres to account for nearly half of electricity demand growth through 2030. By then, it projects the country will use more electricity for data centres than for aluminium, steel, cement, chemicals and all other energy-intensive goods combined.",
+        "The agency also compares a typical AI-focused data centre with 100,000 households. It says the largest facilities under construction will draw 20 times as much.",
+        "Investment has followed the load. Global spending on data centres nearly doubled from 2022 and reached about $500 billion in 2024, according to the IEA. Powerlattice says accelerators are already pushing past 2 kilowatts per chip, which concentrates that demand at the socket.",
+        "Power also constrains where AI can be built. A site needs an interconnection agreement, transformers and cooling before accelerators can run, and those take years to arrange. Efficiency gains at the chip level therefore free capacity at existing sites without waiting for new grid infrastructure.",
+        "The startup argues the fix is to move regulation inside the package. Its chiplet delivers power vertically to the processor, shortening the path and reducing the inductance and resistance that cause voltage droop when a chip suddenly demands more current."
+      ]
+    },
+    {
+      "heading": "What did Powerlattice demonstrate on 26 October?",
+      "paragraphs": [
+        "Four days before the filing, Powerlattice published a demonstration of what it calls the industry's first monolithic integrated voltage regulator chiplet. Monolithic means the controller, the power transistors and the inductors sit on one piece of silicon.",
+        "That combination is the company's central technical claim. Its PowerMagix design puts miniature magnetic-film inductors on the chiplet. A control scheme called Programmable Power Array lets several chiplets synchronise and behave as one larger regulator.",
+        "In the test, the chiplet powered a silicon device that Powerlattice built to imitate the fast load changes of a next-generation AI accelerator. The release says the demonstration shows the chiplet responding to rapid shifts in current demand.",
+        "The company says the approach cuts total compute power needs by more than 50%, which it describes as effectively doubling performance. Its website goes further, saying that under a fixed data-centre power budget the design can translate into 2x or more raw performance uplift.",
+        "Peng Zou, co-founder and chief executive, framed the work as an architectural change. \"Breaking through the AI power wall requires us to rethink how power reaches the processor,\" he said in the release.",
+        "The company said in November 2025 that it had silicon in hand and was preparing engineering samples for GPUs, CPUs and accelerators rated above 1 kilowatt. Zou, Gang Ren and Sujith Dermal founded the company in 2023, and GeekWire reports that their backgrounds span Qualcomm, Intel and NUVIA, the chip startup Qualcomm acquired in 2021.",
+        "Powerlattice lists offices in Chandler, Arizona; San Jose, California; and Hsinchu, Taiwan. For a fabless company, the Hsinchu office keeps staff close to Taiwan's foundry and packaging industry.",
+        "The evidence behind those numbers is the company's own. The release includes no efficiency curves, no transient-response measurements and no comparison with a named conventional regulator. The test load was an emulation device, not a shipping GPU, and no outside laboratory has reported results."
+      ]
+    },
+    {
+      "heading": "Why is it hard to regulate power inside a chip package?",
+      "paragraphs": [
+        "A regulator is a control loop. It senses the output voltage, compares it with a target and adjusts a switch that connects an inductor to the input supply. When a processor's current demand jumps, the loop needs time to react, and the output voltage sags in the meantime.",
+        "The inductance between the regulator and the transistors sets how fast the current can change. A board-level design has more of that inductance, so engineers add capacitors near the socket to hold the voltage steady. Those capacitors take space, add cost and occupy part of the board.",
+        "Putting the regulator inside the package shortens the loop. The controller can sense and respond closer to the load, which reduces the size of the voltage dip. It also lets designers split a processor into more voltage domains, each tuned to the work it performs.",
+        "The catch is that every element now sits in a crowded and hot space. Inductors must be small enough to fit and efficient enough not to add heat, and the control loop must stay stable across a wide range of loads. Those are the engineering problems Powerlattice says it has solved, without publishing the supporting data."
+      ]
+    },
+    {
+      "heading": "Do the 50% savings add up?",
+      "paragraphs": [
+        "The claim deserves careful reading because it mixes several measurements. A power delivery system does not consume the energy it delivers. It loses a fraction of that energy while converting one voltage to another.",
+        "Intel's experience is a useful reference. Its fourth-generation Core processors, introduced in 2013, were the first large-scale deployment of high-current switching regulators integrated into a processor die and package, according to a 2014 IEEE paper by Intel engineers.",
+        "That design used 140 MHz multiphase buck regulators, between 8 and 31 per product depending on the model. It reached efficiency in the 90% range for typical high-power workloads, and its inductors sat on package traces rather than on the die.",
+        "Integration is not new, but it has been hard to make efficient. The same paper reviews earlier attempts. One multi-chip design reached a current density of 1.3 amps per square millimetre, another reached 8 amps per square millimetre at 76% efficiency, and an on-die design on a 45-nanometre process reached 1.7 amps per square millimetre at 83%.",
+        "Current density matters because AI chips draw enormous current at low voltage. A regulator that needs too much silicon area to supply that current becomes too costly to build into a product. Inductors are the awkward part, because they store energy in a magnetic field and have been difficult to shrink onto a die.",
+        "Intel's answer was to keep the inductors on the package and put the switches and control logic on the 22-nanometre die. Powerlattice's claim is that magnetic-film inductors can now sit on the chiplet itself, next to the controller and the transistors.",
+        "If a regulator converts power at about 90% efficiency, conversion losses are roughly a tenth of the power delivered. Removing every one of those losses would improve system efficiency by around 10%, not 50%. A 50% cut in total compute power therefore has to mean something else.",
+        "The most plausible reading is compute per watt of total facility power. Faster voltage response reduces throttling, so a chip can run closer to its power ceiling for longer. Avoiding the cooling load for wasted heat helps too. Powerlattice's own wording, which moves between compute power needs, energy use and performance, supports that interpretation.",
+        "None of this makes the claim false. It makes it undefined until the company publishes a baseline, a workload and a measurement method that outsiders can repeat."
+      ]
+    },
+    {
+      "heading": "Who is affected, and what are the limits?",
+      "paragraphs": [
+        "The direct customers would be chip designers and server makers. A regulator that fits inside a package changes how much board space a system needs and how much current each socket can draw.",
+        "Selling into that market takes more than a working chip. Designers need models, reference designs and integration support, because a regulator changes the electrical and thermal behaviour of the whole package.",
+        "Data centre operators have the clearest interest. Power and cooling cap how many accelerators a site can run, so any gain in compute per watt converts into more capacity without a new substation. Utilities and grid planners see the same effect at a larger scale.",
+        "The limits are as important as the promise. Powerlattice is fabless, so it depends on foundry and packaging partners it has not named. Magnetic inductors on silicon are difficult to manufacture at high current, and its releases include no yield or reliability data.",
+        "Heat is another trade-off. Moving regulators into the package shortens the electrical path but places conversion losses next to silicon that is already hard to cool. The net benefit depends on the full thermal design, which the demonstration does not describe.",
+        "The financial risk follows the same split. If the technology works, the savings accrue first to the companies paying for power and cooling. If it does not scale, the risk sits with the company's backers and the 18 investors listed in the filing.",
+        "Adoption also takes time. Chip designers plan years ahead, and a new component must clear qualification, reliability testing and supply commitments before it appears in a product."
+      ]
+    },
+    {
+      "heading": "What should readers watch next?",
+      "paragraphs": [
+        "The first test is independent measurement. A paper, a conference presentation or a customer benchmark that compares the chiplet with a conventional regulator on the same workload would settle the central question.",
+        "A convincing comparison would hold the workload and the power budget constant. It would report useful work per watt for identical accelerator silicon with and without the chiplet, rather than a single efficiency figure.",
+        "Reliability belongs in that test as well. Accelerators run for months at high utilisation, and a component inside the package is hard to replace. Stress data and failure rates would matter as much as a peak number.",
+        "The next test is commercial traction. A named foundry partner, a packaging partner or a design win with an accelerator vendor would show that the technology can be manufactured at volume.",
+        "The round itself is another signal. The filing leaves $25 million unsold, and the company has not said when it expects to close. A completed round at the stated size would lift total funding well above the $31 million reported in 2025.",
+        "Published data would help too. Efficiency curves at different load points, together with thermal measurements, would let engineers compare the chiplet with parts they already qualify.",
+        "Finally, watch the incumbents. Intel and AMD control their own power delivery roadmaps, and the large power semiconductor vendors sell regulators for AI systems. Competition will decide whether package-level regulation becomes standard or stays a niche."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Chip War: The Fight for the World's Most Critical Technology",
+      "author": "Chris Miller",
+      "year": "2022",
+      "link": "https://openlibrary.org/books/OL38059317M",
+      "note": "Explains why semiconductor manufacturing and packaging capacity are strategic assets, which frames the supply questions around a fabless startup."
+    },
+    {
+      "title": "Fundamentals of Power Electronics",
+      "author": "Robert W. Erickson and Dragan Maksimovic",
+      "year": "2007",
+      "link": "https://openlibrary.org/books/OL34412273M/Fundamentals_of_Power_Electronics",
+      "note": "A standard reference for buck converters and conversion losses, the physics behind claims about regulator efficiency."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SEC EDGAR - Powerlattice Technologies Inc, Form D filed 30 October 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2069744/000206974426000002/primary_doc.xml"
+    },
+    {
+      "name": "GeekWire - Filing: Chip startup Powerlattice raises $86M to ease AI's power crunch",
+      "url": "https://www.geekwire.com/2026/filing-chip-startup-powerlattice-raises-86m-to-ease-ais-power-crunch/"
+    },
+    {
+      "name": "Silicon Report - Powerlattice raises $86 million for AI power delivery chips",
+      "url": "https://www.siliconreport.com/powerlattice-raises-86-million-for-ai-power-delivery-chips"
+    },
+    {
+      "name": "Powerlattice - Powerlattice Demonstrates Industry's First Monolithic IVR Chiplet",
+      "url": "https://www.powerlatticeinc.com/news/powerlattice-demonstrates-industrys-first-monolithic-ivr-chiplet"
+    },
+    {
+      "name": "Powerlattice - Powerlattice Raises $25 Million to Break the AI Power Wall",
+      "url": "https://www.powerlatticeinc.com/news/powerlattice-raises-25-million-to-break-the-ai-power-wall"
+    },
+    {
+      "name": "International Energy Agency - Energy and AI, executive summary",
+      "url": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+    },
+    {
+      "name": "IEEE Xplore - FIVR: Fully Integrated Voltage Regulators on 4th Generation Intel Core SoCs",
+      "url": "https://ieeexplore.ieee.org/document/6803344"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much did Powerlattice raise?",
+      "answer": "An SEC Form D filed on 30 October 2026 shows $86,009,965 of equity sold in a round of up to $111,010,000. That leaves about $25 million unsold."
+    },
+    {
+      "question": "Who are Powerlattice's investors?",
+      "answer": "Its 2025 Series A was led jointly by Playground Global and Celesta Capital. The new filing does not name investors, but GeekWire reports the board includes Pat Gelsinger, Steve Fu and Wen Hsieh."
+    },
+    {
+      "question": "What is an IVR chiplet?",
+      "answer": "It is a voltage regulator built as a small chip inside a processor package. It converts power close to the transistors instead of on the motherboard."
+    },
+    {
+      "question": "Has the 50% power reduction been independently verified?",
+      "answer": "No. The figure comes from Powerlattice and rests on a company-run demonstration using an emulation device. No independent benchmark has been published."
+    },
+    {
+      "question": "Is Powerlattice's chip in any shipping products?",
+      "answer": "Not that the company has disclosed. Its October release names no customer, foundry or packaging partner."
+    },
+    {
+      "question": "What is Powerlattice worth?",
+      "answer": "The filing does not disclose a valuation, and the company has not commented on the round."
+    }
+  ],
+  "tags": [
+    "Semiconductors",
+    "AI infrastructure",
+    "Power delivery",
+    "Data centers",
+    "Venture capital"
+  ]
+}
