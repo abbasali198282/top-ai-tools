@@ -1,0 +1,114 @@
+{
+  "slug": "apify",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Apify is a cloud platform for web scraping and browser automation. Its building blocks are Actors: small serverless programs that accept JSON input and return structured output. You can run a ready-made one from the Store or write your own with the JavaScript or Python SDK.",
+    "The platform supplies proxies, headless browsers, storage and scheduling, so a scraper does not need its own servers. Pricing mixes a monthly subscription with metered usage. That suits teams running occasional jobs and teams running thousands of runs per day, though the metered costs need close watching."
+  ],
+  "highlights": [
+    {
+      "feature": "Actors as reusable automation",
+      "detail": "An Actor packages code, a Dockerfile and input and output schemas. It can scrape a site, fill a form or transform a file. Public Actors run from the Store, while private ones stay inside your account."
+    },
+    {
+      "feature": "Pay-per-result Store pricing",
+      "detail": "Many Store Actors charge per 1,000 results or per event instead of per compute hour. The listing states the model before you run it. A paid subscription adds a Store discount on top."
+    },
+    {
+      "feature": "Managed proxies and browsers",
+      "detail": "Runs can use datacenter or residential proxies and a headless Chrome instance. Apify rotates IPs and handles browser sessions. Blocked requests become less of a maintenance problem for the team."
+    },
+    {
+      "feature": "Built-in storage",
+      "detail": "Each run writes to datasets, key-value stores and request queues. Datasets export as JSON, CSV or Excel. Queues let a crawler resume after a failure without repeating finished pages."
+    },
+    {
+      "feature": "Scheduling, API and MCP access",
+      "detail": "Actors can run on a schedule, through the REST API, the CLI or an MCP server. Webhooks fire when a run finishes. That connects scraping jobs to agents and internal tools."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Apify costs",
+      "paragraphs": [
+        "The Free plan includes $5 of prepaid usage each month and allows 5 concurrent runs with 16 GB of Actor memory. Starter costs $19 per month plus pay-as-you-go usage, with 64 GB of memory and 32 concurrent runs. Scale costs $199 and Business $999, each adding memory and concurrency. Enterprise is quoted on request with custom limits.",
+        "Compute is billed in units, where one unit is 1 GB of memory for one hour. The rate is $0.20 on Free and Starter, $0.16 on Scale and $0.13 on Business. Residential proxies cost $8 per GB on the lower plans and fall to $7 on Business.",
+        "Storage and data transfer are metered separately. Dataset storage costs $1 per 1,000 GB-hours on Free and Starter, and external data transfer costs $0.20 per GB. A large crawl can therefore cost more in storage and bandwidth than in compute."
+      ]
+    },
+    {
+      "heading": "What an Actor is and how runs work",
+      "paragraphs": [
+        "An Actor is a Dockerised program with a defined input schema and an optional output schema. It receives JSON, performs its task and writes results to storage. Apify builds the image, starts the container and runs it in the cloud on demand.",
+        "Runs start from the console, the REST API, the CLI or a schedule. Each run gets its own memory limit, timeout and log. The log streams while the run is active, which makes a failed selector or a blocked request easy to spot.",
+        "Actors can call other Actors, so a pipeline can chain a crawler, a parser and a notifier. Public Actors are listed in the Store and can be free or paid. Private Actors remain visible only to their owner and invited collaborators."
+      ]
+    },
+    {
+      "heading": "The Store and ready-made scrapers",
+      "paragraphs": [
+        "The Store lists more than 104,000 Actors for sites and tasks, including Google Maps, Instagram, LinkedIn and e-commerce catalogs. Each listing shows the input fields, a sample output and the pricing model. Many can be tested on a small sample before a full run.",
+        "Pricing inside the Store follows a few patterns. Some Actors charge per 1,000 results, some per event and some per compute unit. A paid plan for heavier users adds a Bronze, Silver or Gold discount that lowers those Store prices.",
+        "Quality varies because most Actors are published by outside developers. Check the last update, the run success rate, the issue tracker and recent reviews before trusting one in production. A popular Actor for a major site is usually maintained more actively."
+      ]
+    },
+    {
+      "heading": "Building a custom scraper",
+      "paragraphs": [
+        "The Apify SDK is available for JavaScript and Python, and both wrap the same storage and request-queue primitives. Crawlee, the open-source crawling library, adds concurrency, retries and session handling, and it works outside Apify too. A developer can run the same code locally and in the cloud.",
+        "A typical project defines an input schema, a request handler and a dataset. The handler receives each page, extracts the fields it needs and pushes records into the dataset. The queue tracks pending URLs, so a restart continues where the previous run stopped.",
+        "Headless Chrome is available inside a run, which covers JavaScript-heavy sites. For simpler pages, plain HTTP requests are cheaper and faster. Mixing both in one Actor is common when a product catalog has a few dynamic pages among many static ones."
+      ]
+    },
+    {
+      "heading": "AI agents, integrations and operations",
+      "paragraphs": [
+        "Apify runs an MCP server at mcp.apify.com that exposes Actors as tools for AI assistants and agent frameworks. An agent can search the Store, start a run and read the dataset. This turns a scraper into a callable capability inside a chat or workflow.",
+        "Webhooks notify an external service when a run succeeds, fails or reaches a status, and they can pass the dataset ID. Integrations connect runs to Slack, Google Sheets, Zapier and similar tools. The REST API covers everything the console does, including building and updating Actors.",
+        "Cost control matters once schedules multiply. Set a monthly usage limit, keep run timeouts short and avoid residential proxies on sites that do not need them. A dashboard in the console breaks spending down by Actor, which shows where the budget goes."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pay-as-you-go billing is hard to predict. Compute, proxies, storage and data transfer are metered separately, so a runaway crawl can produce a surprising invoice.",
+    "Most Store Actors come from third parties. A publisher can stop updating one, and a site change may break it without warning.",
+    "The platform assumes technical comfort. Writing an Actor requires JavaScript or Python, Docker basics and an understanding of request queues and schemas.",
+    "Residential proxies are billed per gigabyte. Media-heavy scraping or long browser sessions consume bandwidth quickly, and the cost can exceed compute."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. The Free plan includes $5 of prepaid usage each month, 16 GB of Actor memory and 5 concurrent runs. It is not time-limited, but usage beyond the credit requires an upgrade."
+    },
+    {
+      "question": "Can I scrape without writing code?",
+      "answer": "Often, yes. The Store has ready-made Actors with form-based inputs for common sites and tasks. Custom logic or an unusual site usually means writing an Actor."
+    },
+    {
+      "question": "Does Apify include proxies?",
+      "answer": "Yes. Datacenter proxies are included in limited numbers, and residential proxies are billed per gigabyte. Google SERP and unblocker proxies carry their own per-request rates."
+    },
+    {
+      "question": "Can I self-host Actors?",
+      "answer": "The SDK and Crawlee are open source, so code can run on your own infrastructure. The managed platform adds scheduling, storage, proxies and monitoring that you would otherwise build."
+    },
+    {
+      "question": "Is scraping with Apify legal?",
+      "answer": "Apify provides the tooling, not legal cover. Customers must follow each site's terms, robots rules and applicable privacy law. Public data still carries obligations in some jurisdictions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Apify pricing",
+      "url": "https://apify.com/pricing"
+    },
+    {
+      "name": "Apify Actors documentation",
+      "url": "https://docs.apify.com/platform/actors"
+    },
+    {
+      "name": "Apify Store",
+      "url": "https://apify.com/store"
+    }
+  ]
+}

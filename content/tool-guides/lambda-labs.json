@@ -1,0 +1,120 @@
+{
+  "slug": "lambda-labs",
+  "updatedAt": "2026-11-01T00:00:00Z",
+  "intro": [
+    "Lambda runs an NVIDIA GPU cloud aimed at training and inference. On-demand instances cover B200, H100, A100, GH200 and older cards, with one to eight GPUs per machine.",
+    "Beyond single instances, the company sells 1-Click Clusters from 16 to 2,000 or more GPUs. Private cloud and managed Kubernetes or Slurm deployments are sold separately.",
+    "Prices are quoted per GPU-hour, and the pricing page covers instances, clusters and reservations. Rates are listed per card and per GPU count. The same chip can therefore carry two prices depending on the node size you choose."
+  ],
+  "highlights": [
+    {
+      "feature": "On-demand instances",
+      "detail": "Instances launch in minutes with self-serve, first-come access and no contract. You choose a GPU type and a count from one to eight, and pay per GPU-hour while the machine runs."
+    },
+    {
+      "feature": "1-Click Clusters",
+      "detail": "Clusters run from 16 to over 2,000 B200 or H100 GPUs on two-week to one-year terms. The per-GPU rate falls as the cluster grows, which makes large runs cheaper per card."
+    },
+    {
+      "feature": "Published per-GPU rates",
+      "detail": "Every configuration lists a price per GPU-hour, so a team can compare cards directly. A Quadro RTX 6000 is $0.69 per hour, and a B200 SXM6 is $6.69 on an eight-GPU node."
+    },
+    {
+      "feature": "Lambda Stack",
+      "detail": "Lambda Stack bundles CUDA, PyTorch, TensorFlow and other frameworks into a maintained image. That removes most of the driver and version work that eats the first day of a GPU rental."
+    },
+    {
+      "feature": "Cloud API and filesystems",
+      "detail": "Instances can be launched and managed through the Cloud API as well as the console. Persistent filesystems and an S3 adapter are documented for data that must outlive an instance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Lambda GPU rates by card",
+      "paragraphs": [
+        "Rates differ by card and by how many GPUs sit in the machine. On a single-GPU node, a Quadro RTX 6000 with 24 GB is $0.69 per hour. An A6000 with 48 GB is $1.09, and an A10 with 24 GB is $1.29.",
+        "The A100 line starts at $1.99 per GPU-hour for a 40 GB card. An 80 GB SXM card on an eight-GPU node reaches $2.79. A GH200 with 96 GB is $2.29 on a single-GPU configuration, and a V100 with 16 GB is $0.79.",
+        "H100 pricing depends on the form factor. An H100 PCIe with 80 GB is $3.29 per hour on a single-GPU node. H100 SXM runs from $3.99 on an eight-GPU node to $4.29 on a single card. The lone card therefore carries the highest rate.",
+        "B200 SXM6 with 180 GB sits at the top of the table. The rate is $6.69 per GPU-hour on an eight-GPU node and $6.79 on a four-GPU node. Two cards cost $6.89 each, and a single card is $6.99. Choose the node size that matches the job, since the per-card rate moves with it."
+      ]
+    },
+    {
+      "heading": "1-Click Clusters and reservations",
+      "paragraphs": [
+        "Clusters are sold on fixed terms rather than by the hour. B200 clusters run from $9.86 per GPU-hour at 16 GPUs down to $8.87 at 256 or more. H100 clusters run from $6.16 down to $5.54. Each card has a range rather than one cluster price, so the term and node count both matter.",
+        "The minimum term is two weeks, and one year or longer is priced by the sales team. That structure suits a training run with a known schedule, not a short experiment or a spiky inference service. A reserved cluster is held for the term, which matters when a training run cannot pause.",
+        "Private cloud, managed Kubernetes and managed Slurm are also offered for organisations that need dedicated capacity or orchestration. Those are quoted rather than listed on the public price table. Expect a sales conversation before any figure appears, so they do not fit a self-serve evaluation."
+      ]
+    },
+    {
+      "heading": "Who Lambda is for",
+      "paragraphs": [
+        "The core buyer is a machine learning team with a training or fine-tuning job. Eight-GPU nodes with high-bandwidth interconnect are the unit of purchase, and clusters extend that to dozens of nodes. A single card is available for smaller experiments.",
+        "Researchers and startups use on-demand instances because there is no contract. The trade-off is availability: capacity is first-come, and popular cards can sell out. A reserved cluster avoids that risk at a higher commitment. Book capacity early when a deadline is fixed.",
+        "Inference teams also use Lambda, particularly for models that need a full GPU rather than a slice. The absence of per-token billing means cost tracks GPU time instead of traffic. An idle instance therefore costs the same as a busy one."
+      ]
+    },
+    {
+      "heading": "A Lambda workflow, step by step",
+      "paragraphs": [
+        "Create an account and add an SSH key, then choose a GPU type and count in the console. The instance boots with Lambda Stack preinstalled, so a PyTorch job can start without driver work. That removes a common first-day delay.",
+        "Attach a persistent filesystem if the dataset must survive termination. Otherwise copy data to local SSD, which is included and fast, and accept that it disappears with the instance. Both options are configured at launch, so decide where the data lives before you click create.",
+        "Launch through the console for a one-off job, or through the Cloud API when instances are part of an automated pipeline. The API covers creation, listing and termination of instances. A script can therefore start and stop machines on a schedule.",
+        "Terminate rather than idle. Billing runs while the instance exists, and a forgotten eight-GPU B200 node costs about $53.52 per hour at the published rate. That is roughly $1,285 a day, so set a reminder to check running instances before a long break."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Lambda",
+      "paragraphs": [
+        "Check capacity for the card you need before you plan a deadline. On-demand access is first-come, so a launch day can fail on availability rather than on budget. Have a second card in mind, and test that it runs your workload.",
+        "Confirm the software you need is in Lambda Stack, or budget time to install it. The image covers common frameworks, but a niche library or CUDA version may need manual setup. Test the stack on the card you intend to rent before a paid multi-hour run.",
+        "Add tax to the published figures. Rates exclude sales tax, VAT or GST, which changes the effective hourly cost for many buyers. A 20% addition on eight B200 cards is another $10.70 per hour, so quote gross rather than net when comparing providers.",
+        "There is no free tier. Budget for storage and data transfer as well. A training run that reads a large dataset repeatedly can add cost beyond GPU hours. A short pilot on your own data gives a better estimate than a list price."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier, and GPU hours are billed from the moment an instance launches.",
+    "On-demand capacity is first-come, so the card you want may be unavailable when a deadline arrives.",
+    "Cluster rates require a two-week minimum term, which rules out short experiments on multi-node hardware.",
+    "Private cloud, managed Kubernetes and managed Slurm are quote-only, with no public rates.",
+    "Published prices exclude sales tax, VAT or GST, so the final hourly cost is higher for many buyers.",
+    "Reserved clusters hold capacity for a fixed term, which reduces flexibility when a plan changes."
+  ],
+  "faq": [
+    {
+      "question": "Does Lambda offer free GPU credits?",
+      "answer": "No free tier is published on the pricing page. Instances and clusters are billed per GPU-hour from launch, so budget for the full run before starting."
+    },
+    {
+      "question": "How much is an H100 per hour?",
+      "answer": "H100 SXM ranges from $3.99 per GPU-hour on an eight-GPU node to $4.29 on a single card. An H100 PCIe with 80 GB is $3.29 per hour."
+    },
+    {
+      "question": "Can I rent a single GPU?",
+      "answer": "Yes. Single-GPU configurations are listed for B200, H100, GH200, A100, A10, A6000 and Quadro RTX 6000 cards. Each carries its own hourly rate on the pricing page."
+    },
+    {
+      "question": "What is a 1-Click Cluster?",
+      "answer": "It is a pre-configured cluster of 16 to 2,000 or more B200 or H100 GPUs. You launch it on a fixed term without building the network yourself."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Lambda documents a Cloud API for creating, listing and terminating instances, alongside the web console used for manual launches. Automation is therefore possible for repeatable jobs."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Lambda GPU cloud pricing",
+      "url": "https://lambda.ai/pricing"
+    },
+    {
+      "name": "Lambda cloud instances",
+      "url": "https://lambda.ai/instances"
+    },
+    {
+      "name": "Lambda documentation",
+      "url": "https://docs.lambda.ai/"
+    }
+  ]
+}

@@ -1,0 +1,116 @@
+{
+  "slug": "trae",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Trae is ByteDance's AI coding environment, now built around two modes. Agent Mode carries a task from brief to delivered code, while IDE Mode keeps a familiar editor for detailed work. The same workspace runs on desktop, web, and mobile. A task can start on one device and continue on another.",
+    "A free plan covers limited use. Paid plans add a monthly usage balance, unlimited autocomplete, and more concurrent cloud tasks. This guide covers what each plan includes, how the agent loop works, and the details worth checking before you commit."
+  ],
+  "highlights": [
+    {
+      "feature": "Agent and IDE modes",
+      "detail": "Agent Mode plans and executes a task across files and terminal commands. IDE Mode keeps the editor, debugger, and file tree for precise work. You can switch modes inside the same task instead of restarting."
+    },
+    {
+      "feature": "SOLO coding agent",
+      "detail": "SOLO is the product's most autonomous agent. It takes a described outcome, chooses tools, writes code, and reports progress. The vendor positions it for larger builds rather than single-line edits."
+    },
+    {
+      "feature": "Multi-agent work",
+      "detail": "Trae can run several agents on different parts of a project. Agents can act as sub-agents for a parent task, and custom agents can be configured for repeatable jobs."
+    },
+    {
+      "feature": "Monthly usage balance",
+      "detail": "Paid plans include a dollar-denominated usage balance that AI requests consume. Pro includes $20, Pro+ includes $60, and Ultra includes $200. The balance refreshes at the start of each paid period."
+    },
+    {
+      "feature": "Cross-device workspace",
+      "detail": "Projects, tasks, and deliverables stay in one workspace across desktop, web, and mobile. You can check progress or add follow-up instructions from a phone, then return to the desktop."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Trae cost?",
+      "paragraphs": [
+        "The Free plan costs $0 and allows Auto mode only, with limited usage and limited autocomplete. Trae describes the free allowance as a one-time amount. It does not reset on a monthly cycle like a paid balance. That makes the free tier an evaluation rather than a long-term plan.",
+        "Pro costs $20 per month and includes $20 of usage and unlimited autocomplete. It also allows up to 10 concurrent cloud tasks, which matters when several agent jobs run at once. Pro+ costs $60 per month with $60 of usage and 15 concurrent tasks.",
+        "Ultra costs $200 per month and includes $200 of usage with up to 20 concurrent tasks. It adds early access to models. The vendor also points larger organisations to BytePlus for enterprise arrangements. Those terms are separate from the consumer plans listed on the page."
+      ]
+    },
+    {
+      "heading": "What does Trae's agent mode actually do?",
+      "paragraphs": [
+        "Agent Mode reads the workspace, plans a sequence of steps, and edits multiple files. It can run terminal commands, which lets it install dependencies and run tests. Build output is part of the loop, so the agent can react to a failure.",
+        "Trae supports MCP tools, so an agent can call external services that you connect. The product also supports custom agents and sub-agents. That helps when a job splits into research, implementation, and checking. Each agent can be given a narrower set of tools and a clear role.",
+        "Automation handles repeatable routines such as builds and checks. A marketplace lets you discover community-built agents. Automation, Marketplace, and artifacts all share the same task pipeline. That keeps a routine and an ad hoc task in one place. It also avoids mixing personal and team routines."
+      ]
+    },
+    {
+      "heading": "Who is Trae for?",
+      "paragraphs": [
+        "Trae suits individual developers who want an agent-first editor without a large upfront commitment. The free plan is enough to test whether the agent loop matches how you work. A paid upgrade then adds capacity rather than a different product.",
+        "Beginners can lean on Agent Mode and describe an outcome in plain language. Experienced developers can stay in IDE Mode and use the agent for scoped changes, tests, or refactors. Both groups share the same workspace and history. The mode switch does not create a separate project.",
+        "Teams with procurement, SSO, or data-residency requirements should look at the BytePlus enterprise route. The consumer plans are built around individual usage. They do not advertise central administration or audit controls. Confirm those gaps before standardising on the consumer product."
+      ]
+    },
+    {
+      "heading": "A Trae workflow from brief to review",
+      "paragraphs": [
+        "Start by opening a project in the desktop app and choosing Agent Mode. Describe the outcome and point the agent at relevant folders. Let it produce a plan before it edits anything. Correct the plan if it misunderstands the scope. A short plan is usually enough.",
+        "Watch the tool calls as the agent works. Terminal output, file changes, and test results appear in the task. You can stop a wrong direction early rather than after a large diff. The task view keeps the sequence visible. The log is the record you share when asking for a second opinion.",
+        "When the work needs precision, switch to IDE Mode and review the changed files yourself. Run the test suite and fix small issues by hand. Keep the agent available for follow-up changes in the same task. The two modes share the working tree.",
+        "For a longer job, move it to a cloud task and check progress from the web or mobile app. The paid plans control how many cloud tasks can run at once. Plan around that concurrency limit rather than assuming unlimited parallelism."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Trae",
+      "paragraphs": [
+        "Confirm which models your plan can reach. The Free plan is limited to Auto mode, while paid plans advertise access to all models. Ultra adds early access to new ones. Check the model list against the stack your team actually uses.",
+        "Watch the usage balance rather than the number of requests. A dollar balance is consumed by model calls. A long agent run with a frontier model can use far more than a short chat. Set a habit of checking the balance after large tasks.",
+        "Check how the free allowance behaves. Trae says the free usage is a one-time amount. It will not refill on a monthly cycle. That makes the free plan a trial rather than a recurring tier. That check takes a moment and prevents surprises.",
+        "Ask about data handling and retention if your code is sensitive. The vendor's enterprise terms and deployment options are the right place to confirm that. The pricing page does not answer those questions. A security review should come before a team rollout."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan is limited to Auto mode and a one-time usage allowance that does not reset monthly.",
+    "Paid usage is a dollar balance, so heavy agent runs can exhaust a plan before the month ends.",
+    "Concurrent cloud tasks are capped by plan, from 10 on Pro to 20 on Ultra.",
+    "There is no public self-hosted or on-premises option for the consumer product."
+  ],
+  "faq": [
+    {
+      "question": "Is Trae free?",
+      "answer": "Yes, there is a Free plan with limited usage and limited autocomplete. It uses Auto mode only, and the vendor says the free allowance is one-time rather than monthly."
+    },
+    {
+      "question": "How much do Trae's paid plans cost?",
+      "answer": "Pro is $20 per month, Pro+ is $60 per month, and Ultra is $200 per month. Each includes a usage balance equal to the plan price and more concurrent cloud tasks."
+    },
+    {
+      "question": "What is the difference between Agent Mode and IDE Mode?",
+      "answer": "Agent Mode plans and executes a task across files and commands. IDE Mode keeps a full editor for manual editing and debugging. You can switch between them within a task."
+    },
+    {
+      "question": "Does Trae work on mobile?",
+      "answer": "Yes. The workspace runs on desktop, web, and mobile. A task can start on one device and continue on another. The mobile view is useful for checking progress."
+    },
+    {
+      "question": "Can teams buy Trae directly?",
+      "answer": "The listed plans are individual subscriptions. The vendor directs organisations with enterprise needs to BytePlus, where terms and deployment are handled separately. Those arrangements are not listed on the consumer pricing page."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Trae pricing",
+      "url": "https://www.trae.ai/pricing"
+    },
+    {
+      "name": "Trae product page",
+      "url": "https://www.trae.ai/"
+    },
+    {
+      "name": "Trae documentation",
+      "url": "https://docs.trae.ai/"
+    }
+  ]
+}

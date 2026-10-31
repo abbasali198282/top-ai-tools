@@ -1,0 +1,114 @@
+{
+  "slug": "stack-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Stack AI is an enterprise platform for building agents and AI applications on private data. Teams assemble workflows from prebuilt components, connect documents and business systems, and deploy the result with access controls.",
+    "The offer is aimed at IT and operations groups rather than individual developers. This guide covers the free evaluation plan, the features reserved for Enterprise, and what a first agent looks like in practice. The platform is aimed at teams that need governance as much as speed. A free plan covers a small evaluation, while paid use goes through a sales conversation."
+  ],
+  "highlights": [
+    {
+      "feature": "Visual agent builder",
+      "detail": "The platform uses drag-and-drop components for agents, flows, inputs, outputs, and logic. Teams can assemble an application without writing a full backend. The canvas is the main workspace."
+    },
+    {
+      "feature": "Private knowledge bases",
+      "detail": "Knowledge bases ingest files, web pages, Google Drive, and Notion. Document readers cover PDF, Word, and PowerPoint, so an agent can answer from internal material."
+    },
+    {
+      "feature": "Deployment options",
+      "detail": "Stack AI runs in its cloud, a customer VPC, or on-premises. Enterprise adds SSO, access control, and a business associate agreement for regulated work. The deployment choice affects the contract."
+    },
+    {
+      "feature": "Multiple interfaces",
+      "detail": "Applications can be published through an API, a Slack bot, or a Chrome extension. The same agent can serve a chat interface and an automated back-office process."
+    },
+    {
+      "feature": "Free evaluation plan",
+      "detail": "The Free plan costs $0 and includes 500 runs per month, one team member, and two projects. It is enough to test the builder before an enterprise conversation."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Stack AI cost?",
+      "paragraphs": [
+        "The Free plan costs $0 and includes 500 runs per month, one team member, and two projects. It exposes the builder and enough modules to evaluate the product. The free tier is meant for evaluation, not for a production workload.",
+        "Enterprise is the only paid tier on the pricing page, and its price is custom. Everything beyond the free limits, including more runs, seats, and projects, is negotiated with sales. Ask what a run includes before comparing quotes from different vendors.",
+        "There is no published mid-tier or per-seat rate. Buyers cannot calculate a monthly cost from the site. Budgeting requires a quote and a clear definition of what counts as a run. Define whether a run means one message, one workflow, or one API call.",
+        "The enterprise plan adds SSO, on-premises and VPC deployment, access control, a BAA, priority support, and custom domain and analytics options. A security review should confirm each item in the contract. Those controls are the reason the paid tier exists."
+      ]
+    },
+    {
+      "heading": "What does Stack AI build?",
+      "paragraphs": [
+        "An application can be an agent, a flow, or a chat interface. Components cover model calls, prompts, knowledge retrieval, code steps in Python or JavaScript, and text, image, or audio outputs. The builder is meant to hide the backend work behind visual steps.",
+        "Knowledge bases are the main way to ground answers in private data. You load documents or web content, and the agent retrieves relevant passages when it responds. Retrieval quality depends on how the documents are split. A clean set of documents is more useful than a large messy set.",
+        "The platform supports multimodal inputs and outputs, including vision, speech to text, and text to speech. That makes it suitable for document review and voice-facing assistants. Voice output needs a clear use case before it earns a place in a workflow.",
+        "Deployment channels include an API, a Slack bot, and a Chrome extension. A custom domain and analytics are available for customer-facing applications. Analytics show which channel gets used. That keeps behaviour consistent across interfaces. A single application can serve several channels at once."
+      ]
+    },
+    {
+      "heading": "Who is Stack AI for?",
+      "paragraphs": [
+        "It fits enterprise IT teams that need to ship internal assistants with governance. Regulated industries value the VPC, on-premises, and BAA options because data cannot leave controlled environments. The free plan lets a security team review the builder before a purchase.",
+        "Operations groups can automate document-heavy processes without building a custom service. The visual builder lets a small team assemble and test an application quickly. The output can feed a database or a ticketing system. Start with one process that has a clear owner and a measurable output.",
+        "Individual developers and startups may find the jump from Free to Enterprise too wide. There is no published self-serve paid plan for a small team that outgrows 500 runs. A small team that outgrows the free limits has no published upgrade path."
+      ]
+    },
+    {
+      "heading": "A Stack AI workflow for a private-data agent",
+      "paragraphs": [
+        "Start from a template or a blank project in the Free plan. Choose an agent or flow, then add the model and the prompt that defines the task. A blank project is better when the template does not match the task.",
+        "Connect a knowledge base and upload the documents the agent should use. Test with questions that have known answers, and check whether retrieval returns the right passages. That set becomes a regression test for the agent. Write down the expected answer beside each test question.",
+        "Add logic or code steps if the task needs calculations or branching. Keep the flow small at first, because each added component makes failures harder to trace. Name each step so the run log is readable. Remove a step if the output does not improve.",
+        "Publish to the API, Slack, or a web interface, then review runs and access. On Enterprise, put the app behind SSO and role-based access before wider rollout. Collect the questions people ask most often. Access should be reviewed before the app reaches more people."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Stack AI",
+      "paragraphs": [
+        "Confirm how runs are counted. The Free plan includes 500 per month. The enterprise contract should define whether retries, tool calls, or background jobs add to that number. Ask whether a failed run still consumes a run from the quota.",
+        "Ask which features are enterprise-only. SSO, VPC, on-premises deployment, the BAA, and dedicated support are not part of the Free plan. That avoids a surprise when the pilot ends. The free plan is a demo, not a small production tier.",
+        "Check the data path for each connector. Knowledge bases can pull from Google Drive and Notion, and your security team will want to know where that content is stored. A data processing agreement should cover that storage. That agreement should name the storage location and retention period.",
+        "Get a written quote with seats, projects, and support included. The site publishes no enterprise price, so the contract is the only reliable budget figure. Include staff time for maintenance in that comparison. The comparison should cover three years, not one."
+      ]
+    }
+  ],
+  "limitations": [
+    "Enterprise pricing is quote-only, with no published per-seat or usage rate.",
+    "The Free plan is limited to one member, two projects, and 500 runs per month.",
+    "SSO, VPC, on-premises deployment, and a BAA require an enterprise contract.",
+    "There is no published mid-tier plan for a small team that outgrows the free limits."
+  ],
+  "faq": [
+    {
+      "question": "Is Stack AI free?",
+      "answer": "There is a Free plan with 500 runs per month, one team member, and two projects. Production use requires a custom Enterprise contract. Production use needs a contract."
+    },
+    {
+      "question": "How much does Stack AI cost?",
+      "answer": "The vendor does not publish enterprise pricing. You request a quote, and the cost depends on runs, seats, deployment, and support requirements. Runs, seats, deployment, and support all affect the quote."
+    },
+    {
+      "question": "Can Stack AI run on-premises?",
+      "answer": "Yes, on the Enterprise plan. Deployment options include the Stack AI cloud, a customer VPC, and on-premises infrastructure. The vendor lists all three as enterprise options."
+    },
+    {
+      "question": "What data sources can Stack AI use?",
+      "answer": "Knowledge bases can load files, web pages, Google Drive, and Notion. Document readers cover PDF, Word, and PowerPoint. Other formats may need conversion first. Ask the vendor which formats need preprocessing."
+    },
+    {
+      "question": "Does Stack AI offer an API?",
+      "answer": "Yes. Applications can be published through an API, and the platform also offers a Slack bot and a Chrome extension as interfaces. The Slack bot and extension are listed on the product page."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Stack AI pricing",
+      "url": "https://www.stackai.com/pricing"
+    },
+    {
+      "name": "Stack AI product page",
+      "url": "https://www.stackai.com/"
+    }
+  ]
+}

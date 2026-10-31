@@ -1,0 +1,114 @@
+{
+  "slug": "linkup",
+  "updatedAt": "2026-11-01T00:00:00Z",
+  "intro": [
+    "Linkup sells a web search API built for AI agents rather than for people. A request sends a natural language question and receives ranked sources, a cited answer or a JSON object that you define yourself.",
+    "The company runs its own retrieval stack, so results arrive as JSON without a scraping step on your side. Three endpoints cover search, single page fetch and longer asynchronous research jobs that run in the background.",
+    "Pricing is per request rather than per seat, and new accounts start with 4,000 free queries before the first invoice arrives. That allowance is large enough to test a prototype against real traffic."
+  ],
+  "highlights": [
+    {
+      "feature": "Four search depths",
+      "detail": "Requests pick flash, fast, standard or deep. Flash returns ranked sources in a few hundred milliseconds. Deep runs several search iterations for coverage on multi-hop questions that one pass would miss."
+    },
+    {
+      "feature": "Sourced answers",
+      "detail": "The sourcedAnswer output type returns a written answer plus the sources behind it. Inline citations can be switched on, which helps when the answer is shown directly to an end user."
+    },
+    {
+      "feature": "Structured JSON output",
+      "detail": "Choosing the structured output type lets you attach a JSON schema. Responses arrive in that exact shape, with optional source links, so downstream code skips a parsing layer entirely."
+    },
+    {
+      "feature": "Fetch and Research endpoints",
+      "detail": "A separate fetch endpoint pulls the content of one URL. The research endpoint runs longer asynchronous jobs and is priced far higher, from $0.25 to $2.50 per request."
+    },
+    {
+      "feature": "Domain and date filters",
+      "detail": "Queries can include up to 100 domains or exclude domains entirely. A date range narrows results to fresh pages, which matters for pricing, policy and news questions."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Linkup costs",
+      "paragraphs": [
+        "Linkup publishes three price bands rather than one flat rate. Fetch costs $0.001 to $0.006 per request, and search costs $0.005 to $0.006 per request. Research jobs run from $0.25 to $2.50 each, so the endpoint you call matters more than the volume you buy.",
+        "The spread inside each band reflects the work requested, meaning a flash search and a deep search do not cost the same. At the top of the search band, 100,000 requests would cost $600. One research job at $2.50 costs less than 500 searches, but it replaces many of them.",
+        "There is no monthly subscription on the public pricing page, and no per-seat licence. New accounts get 4,000 free queries, and larger buyers move to custom enterprise pricing. A $5,000 credit programme is advertised separately for eligible startups, so ask sales whether you qualify."
+      ]
+    },
+    {
+      "heading": "How Linkup's search depths work",
+      "paragraphs": [
+        "Depth is the main control over latency and cost. Flash is the lowest latency option and returns ranked sources with snippets. It suits autocomplete-style calls where speed matters more than completeness, and where a short list of links is enough.",
+        "Fast runs one retrieval pass in about a second and is documented as the recommended default for agent workloads. Standard adds a single agentic pass for questions that span several topics or sources. Both sit between flash and deep on price and time.",
+        "Deep runs several search iterations. It costs more and takes longer, but it is the option for multi-hop questions where a single pass misses evidence. Pick a depth per route rather than applying one setting to every call in a product."
+      ]
+    },
+    {
+      "heading": "Who Linkup is for",
+      "paragraphs": [
+        "The product targets teams building agents that need current facts. A support agent, a research assistant or a sales tool can call search instead. That avoids shipping its own crawler, index and ranking stack. It removes a large piece of infrastructure from the roadmap.",
+        "Citation-heavy work is the second fit. Legal, financial and analyst tools need an answer plus the pages behind it. The sourcedAnswer output provides both in a single response. Inline citations make that easier to show inside a chat interface or report.",
+        "Larger organisations get a private environment, a dedicated index refresh rate and IP allowlisting on the enterprise plan. Zero data retention is listed there too, alongside SOC 2 Type II. That certification is available on all plans according to the pricing page."
+      ]
+    },
+    {
+      "heading": "A Linkup workflow, step by step",
+      "paragraphs": [
+        "Start by creating a key in the Linkup dashboard. Calls go to the search endpoint with a bearer token and a JSON body. The required fields are the question, the depth and the output type, and everything else has a default.",
+        "Add filters before you tune anything else. includeDomains accepts up to 100 domains, excludeDomains removes noise, and fromDate and toDate restrict the publication window. maxResults caps the list length, which keeps prompts short and predictable. These fields are set per request in the JSON body.",
+        "Then choose the response shape. Ranked results give you pages to sort yourself. A sourced answer gives a draft with citations, and structured output returns your own schema. Each shape changes the parsing code, so pick one per feature rather than mixing them.",
+        "When a snippet is not enough, send the URL to the fetch endpoint and get page content back. For long investigations, post to the research endpoint and poll it by id instead of holding a connection open for several minutes."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Linkup",
+      "paragraphs": [
+        "Test answer quality on your own questions first. Search latency is published at one to three seconds, and fetch at under two seconds. Relevance still depends on your domain and query style, so a sample of fifty real questions beats any generic demo.",
+        "Confirm how the free allowance behaves after sign-up. The pricing page advertises 4,000 free queries without stating a renewal period. Ask support before you build a free tier on top of an allowance that may be one-time rather than monthly.",
+        "Check data handling against your own policy. Zero data retention sits on the enterprise plan, while SOC 2 Type II is listed for every plan. Both matter if you handle regulated content or customer records that cannot leave a jurisdiction.",
+        "Finally, model the cost per answered question rather than the cost per call. One deep search plus two fetches can cost several times a single flash query. Agent loops multiply that difference quickly, so cap retries and cache repeated questions."
+      ]
+    }
+  ],
+  "limitations": [
+    "Search returns snippets and source records rather than full page text, so full content needs the fetch endpoint or your own crawler.",
+    "Research requests cost $0.25 to $2.50 each, which is far above a search call and needs its own budget line before launch.",
+    "Zero data retention is limited to the enterprise plan according to the pricing page, so smaller teams cannot opt in.",
+    "Published search latency of one to three seconds rules out some real-time interfaces, voice loops and autocomplete boxes.",
+    "The pricing page gives ranges per endpoint rather than a rate per depth. Exact costs therefore require a test run on real queries."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free plan?",
+      "answer": "New accounts include 4,000 free queries. The pricing page does not describe a recurring monthly free tier. Treat the allowance as a trial, and confirm renewal with the vendor before launch."
+    },
+    {
+      "question": "How much does one search cost?",
+      "answer": "Search requests are listed at $0.005 to $0.006 each. The exact rate depends on depth and options, so measure a sample of real queries before committing to volume."
+    },
+    {
+      "question": "Can Linkup return full page content?",
+      "answer": "Yes. The fetch endpoint returns page content for a single URL and is priced from $0.001 to $0.006 per request. Search results themselves carry snippets rather than full text."
+    },
+    {
+      "question": "Which depth should I use by default?",
+      "answer": "The documentation recommends fast as the default for agent applications. Move to standard or deep when a question spans several sources, and use flash when latency is the priority."
+    },
+    {
+      "question": "Does Linkup support structured output?",
+      "answer": "Yes. Set the output type to structured and pass a JSON schema. The response follows that schema and can include the supporting sources when you enable them."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Linkup pricing",
+      "url": "https://www.linkup.so/pricing"
+    },
+    {
+      "name": "Linkup search API reference",
+      "url": "https://docs.linkup.so/pages/documentation/endpoints/search/reference"
+    }
+  ]
+}

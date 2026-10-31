@@ -1,0 +1,118 @@
+{
+  "slug": "crewai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "CrewAI is an open-source Python framework for orchestrating teams of AI agents. Each agent has a role, a goal, and tools, and a crew coordinates their work on a set of tasks.",
+    "Around the framework, the company sells an enterprise platform with a visual editor, hosting, governance, and observability. This guide separates the free library from the paid runtime and explains where the 50-execution limit applies. That split matters when you compare a free library with a paid runtime. The licence does not include hosting or governance, and the platform is the part with a contract."
+  ],
+  "highlights": [
+    {
+      "feature": "Role-based crews",
+      "detail": "Agents are defined with a role, goal, and backstory, then assigned tasks. A crew decides how those agents collaborate on a sequential or hierarchical process."
+    },
+    {
+      "feature": "Flows",
+      "detail": "Flows add event-driven orchestration on top of crews. They support start, listen, and router steps, plus state that can persist and resume long-running work. State makes a flow resumable after a failure."
+    },
+    {
+      "feature": "Studio editor",
+      "detail": "CrewAI Studio is a visual editor with an AI copilot and GitHub integration. It is available on the free Basic plan as well as Enterprise."
+    },
+    {
+      "feature": "Guardrails and memory",
+      "detail": "The framework includes task guardrails, memory, knowledge sources, and human-in-the-loop triggers. These are code-level features rather than add-ons. They are configured in Python rather than a dashboard."
+    },
+    {
+      "feature": "Free Basic plan",
+      "detail": "Basic costs nothing and includes 50 workflow executions per month, two automations, and a maximum of 50 executions. It requires no credit card. The cap applies to workflow runs."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does CrewAI cost?",
+      "paragraphs": [
+        "The open-source framework is free under the MIT licence. You install it in Python, connect a model provider, and pay that provider for inference. The framework has no seat count and no execution cap. Your provider bill is the main variable cost.",
+        "The hosted Basic plan is also free. It includes the Studio editor, an AI copilot, GitHub integration, 50 workflow executions per month, and two automations. The Studio editor is included rather than sold separately. Two automations is a small allowance for a team.",
+        "Enterprise is custom. It adds SSO, role-based access control, workload identity, PII redaction, policies, and deployment on CrewAI cloud, a VPC, or your own infrastructure. Those controls are aimed at regulated buyers. A buyer can compare the controls against a security questionnaire.",
+        "There is no published mid-tier price. A team that outgrows 50 executions per month must move to Enterprise. The free plan is an evaluation rather than a production tier. Ask for a quote before the trial ends. Write those limits into the evaluation plan."
+      ]
+    },
+    {
+      "heading": "What is a CrewAI crew?",
+      "paragraphs": [
+        "A crew is a group of agents with assigned tasks and a process. In a sequential process, tasks run in order. In a hierarchical process, a manager agent delegates and checks the work. The process choice changes how work is reviewed.",
+        "Each agent can use tools, memory, and knowledge. A researcher agent might search documents, while a writer agent turns the findings into a draft with a different set of tools. Tools are declared in code, so each agent has a clear scope.",
+        "Flows sit above crews for event-driven work. They can branch, wait for events, keep state, and resume, which is useful when a workflow spans hours or external systems. A flow can pause for a human without losing its place. That matters for approvals that take days.",
+        "Guardrails validate task output before it passes on. Human-in-the-loop triggers let a person approve a step when the workflow reaches a sensitive point. A guardrail can reject output that misses a required format. Approval steps should be logged for audit."
+      ]
+    },
+    {
+      "heading": "Who is CrewAI for?",
+      "paragraphs": [
+        "It fits Python teams that want a structured way to build multi-agent systems. The role-and-task model maps well to research, content, analysis, and back-office processes. The structure is easy to explain to non-developers. That clarity helps when scoping a first project.",
+        "Enterprises that need governance can use the paid platform for SSO, policies, and deployment inside their own network. The framework remains available underneath. The framework stays available if the contract ends. That reduces lock-in at the code level. Deployment still depends on the paid platform.",
+        "Business users who want a purely visual tool can start in Studio, but deeper customisation still leads back to Python. CrewAI is not a no-code product at its core. Studio shortens the first build but not the last mile. Custom tools still need Python work."
+      ]
+    },
+    {
+      "heading": "A CrewAI workflow: a small research crew",
+      "paragraphs": [
+        "Install the framework and configure a model provider. Define a researcher agent with a clear goal and a writer agent that turns notes into a structured brief. Write the goal as a concrete deliverable, not a vague topic. Give each agent only the tools it needs.",
+        "Create one task for gathering sources and another for drafting. Assign each task to the right agent, then run the crew with a sequential process. A sequential process is easier to debug than a hierarchical one. Start there before adding a manager agent.",
+        "Inspect the output and add tools or knowledge only where the result is weak. A larger crew is not automatically better, and each extra agent adds model calls. Measure output against the task description, not a feeling. Remove an agent if it adds cost without value.",
+        "Move the working pattern into a flow if it needs branching or resumption. Then deploy it on the platform or keep it in your own Python service. A flow is the better home for retries and long waits. Keep the crew small inside each step."
+      ]
+    },
+    {
+      "heading": "What to check before committing to CrewAI",
+      "paragraphs": [
+        "Count executions, not agents. The free Basic plan allows 50 workflow executions per month, and that cap applies to runs rather than to individual model calls. A failed run still counts as an execution if it started. Check the definition before planning volume.",
+        "List the Enterprise features you need. SSO, RBAC, PII redaction, VPC deployment, and dedicated support are not on the free plan. Those features are contract items, not add-ons. Ask which deployment model the quote covers. A VPC deployment changes the support scope.",
+        "Decide whether you want a framework or a platform. The library is free, but hosting, observability, and governance are the parts the paid product adds. A framework is cheaper to start and dearer to operate. The platform trades that work for a contract.",
+        "Budget for inference separately. A multi-agent crew can make many model calls per task, so provider costs can exceed the platform fee. A long crew run can call a model dozens of times. Set a token budget per task. Review the first week's provider bill."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free Basic plan is capped at 50 workflow executions per month.",
+    "SSO, RBAC, PII redaction, and VPC deployment require Enterprise.",
+    "Customising agents and flows requires Python development.",
+    "Model inference is billed separately by your provider."
+  ],
+  "faq": [
+    {
+      "question": "Is CrewAI free?",
+      "answer": "The Python framework is MIT licensed and free. The hosted Basic plan is also free with 50 workflow executions per month and two automations. The library has no usage cap."
+    },
+    {
+      "question": "What happens after 50 executions?",
+      "answer": "The Basic plan caps usage at 50 executions per month. Beyond that, teams need an Enterprise contract, since no paid mid-tier is published. No paid self-serve tier is listed."
+    },
+    {
+      "question": "What is the difference between crews and flows?",
+      "answer": "Crews coordinate role-based agents on tasks. Flows add event-driven steps, branching, state, and resumption for longer workflows. A flow can call a crew as one step."
+    },
+    {
+      "question": "Does CrewAI have a visual editor?",
+      "answer": "Yes. CrewAI Studio provides a visual editor with an AI copilot and GitHub integration, and it is included on the free Basic plan. The editor is part of the hosted plan."
+    },
+    {
+      "question": "Can CrewAI run in our own cloud?",
+      "answer": "Yes, on Enterprise. Deployment options include CrewAI cloud, a dedicated VPC, or customer infrastructure. VPC and on-premises options are quoted. The framework itself can run anywhere."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CrewAI pricing",
+      "url": "https://www.crewai.com/pricing"
+    },
+    {
+      "name": "CrewAI documentation",
+      "url": "https://docs.crewai.com/"
+    },
+    {
+      "name": "CrewAI crews concept",
+      "url": "https://docs.crewai.com/concepts/crews"
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "slug": "warp",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Warp is a terminal rebuilt around blocks, AI help and agents. Each command and its output form a unit you can copy, share or revisit.",
+    "It runs on macOS, Windows and Linux, with a free plan and usage-based paid tiers. The company now describes it as an agentic development environment rather than only a terminal.",
+    "The pitch is speed and structure, not just AI. Blocks and workflows matter even when you never open an agent. That is why the terminal still feels like a terminal. The AI sits on top of a real workflow."
+  ],
+  "highlights": [
+    {
+      "feature": "Blocks for commands and output",
+      "detail": "Every command and its result become a block. You can select, copy or share a block without hunting through scrollback. The structure makes long terminal sessions easier to read."
+    },
+    {
+      "feature": "Warp AI",
+      "detail": "Warp AI generates commands, explains errors and answers questions about output. It turns an error message into a suggested fix. You still approve what runs."
+    },
+    {
+      "feature": "Agent mode",
+      "detail": "Agent mode can carry out multi-step terminal tasks. It plans commands and executes them under supervision. This is useful for setup, debugging and repetitive operations."
+    },
+    {
+      "feature": "Workflows and command search",
+      "detail": "Workflows save parameterised commands for reuse. Command search helps you find a previous invocation. Together they replace a pile of shell aliases and notes. Both save typing."
+    },
+    {
+      "feature": "Free and usage-based plans",
+      "detail": "The free plan costs nothing and includes no agent usage. Build costs $20 per month and includes $20 of usage. Max and Business add larger allowances and team features."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Warp cost?",
+      "paragraphs": [
+        "The free plan costs $0 and includes no agent usage. Extra usage is charged at pay-as-you-go rates. It is enough to try the terminal and AI commands. Build is $20 per month, or $18 with annual billing, and includes $20 of agent usage each month at API rates. Max is $200 per month, or $180 annually, with $200 of usage.",
+        "Business costs $50 per user per month, or $45 annually, and includes $20 of usage per seat. Larger organisations should model overage, since agent runs can exceed the allowance. The annual rate is shown per month, not as a single yearly charge.",
+        "Usage is measured at API rates. A long agent run can consume the included amount in one session. Check the overage rate before enabling agents for the team. Set a monthly cap if the plan allows, and review the first bill closely. The pricing page lists the overage rules."
+      ]
+    },
+    {
+      "heading": "What Warp's terminal does",
+      "paragraphs": [
+        "Blocks are the foundation. Output stays attached to the command that produced it, which makes copying and sharing predictable. A long build log no longer blurs into the next command. AI features sit on top of that structure. You can ask for a command in plain English or request an explanation of an error. The agent can then run a sequence of steps.",
+        "Warp also offers an Agent CLI and Warp Factories. Those extend automation beyond the interactive window. The product is moving toward a broader development environment. Command search covers your own history. That is often faster than asking a model. The AI layer helps most when an error is unfamiliar. Use the cheaper tool for the routine case and save agents for multi-step work. That keeps costs predictable."
+      ]
+    },
+    {
+      "heading": "Who Warp is for",
+      "paragraphs": [
+        "Developers who spend the day in a terminal are the core user. The block model and command search reduce friction in routine work. AI help shortens the loop on unfamiliar errors. Platform and DevOps teams can share workflows for common operations. A parameterised command is easier to hand over than a wiki page. The team plan adds administrative controls.",
+        "People who rarely open a terminal will not get much value. The product asks you to change a daily habit. That switch is worthwhile only if the terminal is already central to your work. Try the free plan for a week before moving your dotfiles.",
+        "Data engineers who run long CLI jobs benefit from block history. A failed step stays attached to its output. Sharing that block is clearer than pasting a log. The agent can then retry the step with the same context. That makes handovers faster."
+      ]
+    },
+    {
+      "heading": "A Warp workflow for a failing deployment",
+      "paragraphs": [
+        "Run the failing command and keep the output as a block. Ask Warp AI to explain the error in plain language. Check the suggested cause against the actual log. If the fix needs several steps, hand the task to agent mode. Watch each command before it runs and stop if it touches production. Approve only the actions you understand.",
+        "Save the successful sequence as a workflow with parameters. Share the block with a teammate so they see the same output. Next time, the recovery path starts from a known command. Reproduce the problem before asking for help. Keep the failing block and read the error. Ask for an explanation, then a fix. Approve commands one at a time and stop if the agent reaches for a production system."
+      ]
+    },
+    {
+      "heading": "What to check before switching to Warp",
+      "paragraphs": [
+        "Confirm that your shell setup works. Aliases, prompts and plugins may behave differently in a new terminal. Test on a secondary machine before changing your main environment. Estimate agent usage against the included allowance. Build includes $20 of usage, which can disappear on long tasks. Turn on budget alerts if the plan offers them.",
+        "Check the team migration path. Shared workflows and admin controls only help if everyone joins. A mixed terminal fleet creates two sets of habits. Roll it out to one team first and collect their shell edge cases. Keep the shared workflow list short at first.",
+        "Check shell compatibility before switching. Zsh, Bash and Fish users may see different behaviour. Test aliases and prompt customisation. A terminal is personal, so a rough edge matters more than a missing feature. Try it for a week before moving the whole team. Check the release notes before upgrading."
+      ]
+    }
+  ],
+  "limitations": [
+    "Agent usage beyond the included amount is billed separately.",
+    "The free plan includes no agent usage at all.",
+    "Switching terminals disrupts existing shell customisations.",
+    "Team features require every member to adopt the same app."
+  ],
+  "faq": [
+    {
+      "question": "How much does Warp cost?",
+      "answer": "The free plan costs $0. Build is $20 per month with $20 of usage, and Max is $200 with $200 of usage. Business costs $50 per user per month."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Warp offers a free plan with no agent usage included. Additional usage is charged at pay-as-you-go rates. It is a useful way to test the terminal before paying."
+    },
+    {
+      "question": "Which operating systems does Warp support?",
+      "answer": "Warp runs on macOS, Windows and Linux. The desktop app is the only way to use it. Check the download page for the latest platform requirements."
+    },
+    {
+      "question": "What is agent mode in Warp?",
+      "answer": "Agent mode carries out multi-step terminal tasks under supervision. It plans and runs commands, and you approve the actions you want to allow. It is not fully autonomous."
+    },
+    {
+      "question": "Can I share terminal output with Warp?",
+      "answer": "Yes. Blocks group a command with its output, so you can copy or share one unit instead of a long scrollback buffer. That makes handovers much easier."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Warp pricing",
+      "url": "https://www.warp.dev/pricing"
+    },
+    {
+      "name": "Warp",
+      "url": "https://www.warp.dev"
+    },
+    {
+      "name": "Warp documentation",
+      "url": "https://docs.warp.dev"
+    }
+  ]
+}

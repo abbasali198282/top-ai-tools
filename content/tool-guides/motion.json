@@ -1,0 +1,113 @@
+{
+  "slug": "motion",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Motion is a productivity app built around an AI calendar. You add tasks, projects and deadlines, and Motion builds a daily plan around existing meetings. When something moves, the plan is rebuilt.",
+    "The product also includes project management, meeting notes, docs and an AI assistant. It is aimed at people who want the calendar to decide what to work on next. Maintaining a task list by hand is optional. Plans start at $29 per seat per month, and a free trial is available. There is no free plan, and annual billing costs less per seat."
+  ],
+  "highlights": [
+    {
+      "feature": "AI-generated daily task schedules",
+      "detail": "Tasks are placed on the calendar based on deadline, priority and estimated duration. The plan respects existing meetings and working hours. Each morning starts with a schedule rather than a list."
+    },
+    {
+      "feature": "Automatic reprioritization",
+      "detail": "When a meeting runs long or a deadline moves, Motion recalculates the day and the week. Lower-priority work shifts instead of disappearing. The aim is to keep the most important task protected."
+    },
+    {
+      "feature": "Task and project management",
+      "detail": "Tasks can belong to projects with deadlines, dependencies and assignees. The Business plan adds Gantt charts, capacity planning and dashboards. That moves Motion closer to a project tool, not just a calendar."
+    },
+    {
+      "feature": "Meeting notes and AI chat",
+      "detail": "Motion includes an AI meeting notetaker, documents and a chat assistant. Notes and docs sit beside the work they relate to. The assistant can answer questions using that workspace context."
+    },
+    {
+      "feature": "Google Calendar and Outlook sync",
+      "detail": "Motion connects to Google Calendar and Outlook, with desktop, iOS and Android apps. Integrations bring tasks from other tools into the planner. Unlimited storage is included on both paid plans."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Motion costs",
+      "paragraphs": [
+        "Motion has two plans and no free tier. Pro AI costs $29 per seat per month on monthly billing, or $19 per seat per month billed annually. A free trial lets a team test the planner before paying, and the trial is time-limited.",
+        "Pro AI includes 7,500 AI credits per seat each month. Extra credits cost 25 cents per 100. Business AI costs $49 monthly, or $29 billed annually, and raises the allowance to 15,000 credits per seat each month. Extra credits are charged at the listed overage rate.",
+        "Business adds team capacity planning, advanced dashboards, timeline and Gantt views, time tracking and permissions. Central billing and priority support are included. Annual billing is roughly a third cheaper than monthly, based on the listed prices. That gap matters at team scale."
+      ]
+    },
+    {
+      "heading": "Motion's key features in practice",
+      "paragraphs": [
+        "The AI calendar is the core. It takes tasks with durations and deadlines and finds space for them around meetings. It also warns when the plan asks for more hours than the week contains. That warning is more useful than a colour-coded list.",
+        "Tasks and projects share the same data. A project can have milestones, dependencies and assignees, and its tasks appear in the daily plan. Business users get Gantt charts and capacity views across the team. Pro users see the schedule without the portfolio layer.",
+        "The AI assistant spans tasks, notes and documents. A meeting notetaker captures calls, and AI chat can answer questions from the workspace. AI writer and editor tools are included, with usage drawn from the credit balance. Credits are the limit to watch.",
+        "Integrations and apps extend the planner. Motion runs on desktop, iOS and Android, and syncs with Google Calendar and Outlook. Unlimited storage is listed on both plans, so file volume is not the constraint. Calendar sync quality is the constraint instead."
+      ]
+    },
+    {
+      "heading": "Who Motion is for",
+      "paragraphs": [
+        "Motion fits individuals who lose time deciding what to do next. Consultants, founders and operators with packed calendars get the most from automatic planning. The product makes the decision and shows the cost of a new commitment. That is a real behaviour change.",
+        "Small teams use it for shared projects and capacity. Managers can see who is overbooked before a deadline slips. The Business plan's dashboards and time tracking support that view, but the price per seat is higher. Budget for Business if capacity matters.",
+        "It is a poor fit for teams that need a public API or deep customisation. Motion does not advertise an API, and its workflow assumes the calendar is the source of truth. Teams with complex ticketing may prefer a dedicated project tool. Calendar-first is the whole design."
+      ]
+    },
+    {
+      "heading": "A workflow teardown: planning a week in Motion",
+      "paragraphs": [
+        "Start by connecting Google Calendar or Outlook. Import tasks or create them with a duration, deadline and priority. Motion then places them on the calendar and reserves time for the highest-priority work. The first schedule often shows how little free time exists.",
+        "During the week, add new tasks as they arrive. The planner reshuffles the schedule instead of stacking work at the end of the day. Accept the new plan or pin a task to a fixed slot. Pinning protects a commitment from being moved.",
+        "Use the daily view as the working list. Complete a task and the next one moves up. If a meeting overruns, the schedule recalculates, so the plan stays honest about capacity. It also exposes overcommitment before a deadline breaks. A realistic plan is better than an optimistic one.",
+        "At the end of the week, review what slipped. If the same project keeps moving, the estimate or the deadline is wrong. Adjust durations rather than adding more hours, and the next plan improves. The tool reflects the inputs you give it."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Motion",
+      "paragraphs": [
+        "Confirm the credit allowance against your usage. Every AI action draws on 7,500 credits on Pro, and heavy chat or note use can exhaust that. Overage costs 25 cents per 100 credits, so track the balance. Business raises the allowance but not the habit.",
+        "Test the calendar sync before trusting the plan. Duplicate events or blocked hours make the schedule useless. Run it for a week with your real calendar and check that meetings and focus blocks survive edits. Sync errors are the main rollout risk.",
+        "Decide whether you need project views or just a planner. Gantt charts, capacity planning and time tracking sit on Business. A solo user may pay for features they never open, so choose the tier by workflow. Do not buy Business for the credits alone.",
+        "Check the trial terms and cancellation path. Motion advertises a risk-free trial but does not publish a free plan. Also confirm how the team will handle tasks that arrive after the daily plan is built. A written rule prevents silent overcommitment."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free plan, only a time-limited trial.",
+    "Pro includes 7,500 AI credits per seat each month, with paid overage.",
+    "No public API is advertised for custom integrations.",
+    "Auto-scheduling works best only when tasks have realistic durations."
+  ],
+  "faq": [
+    {
+      "question": "How much does Motion cost?",
+      "answer": "Pro AI costs $29 per seat per month, or $19 billed annually. Business AI costs $49 monthly, or $29 billed annually. A free trial is available."
+    },
+    {
+      "question": "Does Motion have a free plan?",
+      "answer": "No. Motion offers a free trial rather than a permanent free plan. After the trial, you choose Pro AI or Business AI and can cancel during the trial."
+    },
+    {
+      "question": "Does Motion work with Google Calendar and Outlook?",
+      "answer": "Yes. Motion syncs with Google Calendar and Outlook and runs on desktop, iOS and Android. It schedules tasks around existing meetings. Check duplicate events after the first sync."
+    },
+    {
+      "question": "Is there a Motion API?",
+      "answer": "Motion does not advertise a public API. Integrations are provided through its supported connectors, and webhooks are not listed on the pricing page. Confirm your use case with support."
+    },
+    {
+      "question": "What are Motion AI credits?",
+      "answer": "Pro includes 7,500 credits per seat each month; Business includes 15,000. Extra credits cost 25 cents or 19 cents per 100, depending on the plan."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Motion pricing",
+      "url": "https://www.usemotion.com/pricing"
+    },
+    {
+      "name": "Motion AI Calendar",
+      "url": "https://www.usemotion.com/features/ai-calendar"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "serpapi",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "SerpAPI returns parsed search engine results as JSON. A request goes to Google, Bing, Baidu, DuckDuckGo, Yahoo or another supported engine, and the response arrives structured. Developers do not have to parse HTML or manage proxies.",
+    "The service handles proxy rotation, browser rendering and CAPTCHA solving. It supports localisation by country, language and location, which matters for rank tracking and market research. Plans are month-to-month. The free tier allows 250 searches per month, and paid plans start at $25 per month for 1,000 searches. It is a data utility, not a search interface."
+  ],
+  "highlights": [
+    {
+      "feature": "Parsed JSON for Google Search, Maps, Shopping, Images and News",
+      "detail": "A search request returns organic results, ads, knowledge panels and related questions in structured fields. Google verticals include Maps, Shopping, News, Images, Scholar, Trends, Flights and Hotels. Each vertical has its own response schema."
+    },
+    {
+      "feature": "Supports Bing, Yahoo, Baidu and other engines",
+      "detail": "The same API covers Bing, Baidu, DuckDuckGo, Yahoo, Yandex, Apple Maps and Naver. That helps teams compare markets or diversify data sources. Coverage and fields vary by engine."
+    },
+    {
+      "feature": "Automatic proxy rotation and CAPTCHA handling",
+      "detail": "SerpAPI routes requests through proxies near the target location and runs each one in a browser. It solves CAPTCHAs and absorbs layout changes on the search side. Customers do not operate that infrastructure themselves."
+    },
+    {
+      "feature": "Localisation by country, language and location",
+      "detail": "Requests can specify country, language and a precise location. Results reflect the search engine's view from that place, not a generic global view. Rank trackers depend on this for accurate local reports."
+    },
+    {
+      "feature": "Client libraries for major languages",
+      "detail": "Official libraries cover Python, JavaScript, Ruby, PHP, Java, Go, Rust, C# and Swift. A REST endpoint and Google Sheets integration cover everything else. That lowers the cost of a first integration."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What SerpAPI costs",
+      "paragraphs": [
+        "The free plan costs $0 and allows 250 searches per month at 50 per hour. Starter costs $25 per month for 1,000 searches and 200 per hour. Developer costs $75 for 5,000 searches, and Production costs $150 for 15,000. Every paid tier raises the hourly throughput as well as the monthly count.",
+        "Higher tiers scale with volume. Big Data costs $275 for 30,000 searches, Searcher costs $725 for 100,000 and Volume costs $1,475 for 250,000. Infrastructure costs $2,750 for 500,000 searches, and all plans are month-to-month. Enterprise pricing is quoted separately, and annual commitments are not listed on the page.",
+        "Cloud tiers start at $3,750 per month for one million searches and reach $28,850 for 14 million. Those tiers are aimed at large-scale data collection, not a single application. Check the throughput column as well as the search count. Throughput often limits a project before volume does."
+      ]
+    },
+    {
+      "heading": "SerpAPI's search coverage and features",
+      "paragraphs": [
+        "Google coverage is the deepest. The API exposes Search, Maps, Shopping, News, Images, Scholar, Trends, Flights, Hotels, Jobs and Autocomplete. Each vertical returns fields specific to that result type, such as prices or review counts. That saves custom parsing, but schemas differ across endpoints.",
+        "Other engines broaden the picture. Bing, Baidu, DuckDuckGo, Yahoo, Yandex, Apple Maps and Naver are all listed. A team tracking brands in several markets can use one integration instead of several scrapers. Field coverage is not identical, so test the engine you need.",
+        "Infrastructure is the hidden feature. SerpAPI runs requests through a browser cluster, rotates proxies and solves CAPTCHAs. It also offers a locations endpoint for targeting. The value is in not maintaining that stack yourself, because search layouts change often and the vendor absorbs that work."
+      ]
+    },
+    {
+      "heading": "Who SerpAPI is for",
+      "paragraphs": [
+        "SerpAPI fits SEO and rank-tracking products. Agencies need daily positions for many keywords and locations, and a parsed response is easier to store than HTML. The free tier supports a prototype, while paid tiers cover production volume. Local SEO teams are the core audience.",
+        "It also fits market and pricing research. Teams scrape Shopping, Hotels or Flights results to compare offers over time. Structured fields make the data easier to chart than raw pages. Check the terms for the data you collect, because not every use case is permitted.",
+        "AI and data teams use it to give models fresh search context. A retrieval pipeline can call SerpAPI for links and snippets, then fetch pages separately. Teams that need page text should pair it with a crawler or extraction API. It returns results, not full articles."
+      ]
+    },
+    {
+      "heading": "A workflow teardown: a local rank tracker with SerpAPI",
+      "paragraphs": [
+        "Start with the free plan and a single Google query. Inspect the JSON for organic results, knowledge graph and related questions. Decide which fields your product actually needs before designing a schema. The response is larger than most teams expect.",
+        "Add location and language parameters for each market you track. Run the same keyword from several locations and compare the result sets. Store the location used with every record, or the data becomes hard to interpret. That metadata is essential for reports.",
+        "Schedule daily or weekly runs rather than querying on every page view. Cache results and respect the search engine's terms. A rank tracker that queries live for every dashboard load burns searches and adds latency. Batch jobs are cheaper, more stable and easier to chart.",
+        "Watch the search count and throughput in the dashboard. If a job hits the hourly cap, split it across the day instead of upgrading immediately. Re-check your query volume after the first month, when the real pattern is visible. Most teams overestimate their daily needs."
+      ]
+    },
+    {
+      "heading": "What to check before committing to SerpAPI",
+      "paragraphs": [
+        "Confirm which engines and verticals you need. Google coverage is broad, but a project that depends on Bing Shopping or Baidu Maps needs a specific test. Do not assume every endpoint returns the same fields. Document the fields you will store.",
+        "Check the legal position for your use case. Scraping search results can conflict with an engine's terms, and SerpAPI's U.S. Legal Shield is listed as a plan feature. Ask the vendor how it applies to your jurisdiction and product. That conversation is worth having early.",
+        "Estimate searches per day, not per month. A dashboard that refreshes often can multiply usage quickly. Compare the hourly throughput limit with your peak load, then choose the smallest tier that covers both. A higher tier is easier to justify with real numbers.",
+        "Test result stability across runs. Search results change, and a rank tracker needs a consistent location and device setting. Record those parameters, then check a few keywords by hand before trusting the trend line. Manual checks catch configuration errors and personalisation effects."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan allows only 250 searches per month.",
+    "Google results remain subject to Google's terms and layout changes.",
+    "Pricing is per search, so frequent dashboard refreshes add up.",
+    "Response fields differ by engine and vertical, which complicates schemas."
+  ],
+  "faq": [
+    {
+      "question": "How much does SerpAPI cost?",
+      "answer": "Starter costs $25 per month for 1,000 searches. Developer is $75 for 5,000, Production is $150 for 15,000, and larger tiers scale to millions. A free plan allows 250 searches."
+    },
+    {
+      "question": "Is there a free SerpAPI plan?",
+      "answer": "Yes. The free plan includes 250 searches per month at 50 per hour. It is enough for a prototype but not for daily production tracking. Paid plans are month-to-month."
+    },
+    {
+      "question": "Which search engines does SerpAPI support?",
+      "answer": "SerpAPI covers Google, Bing, Baidu, DuckDuckGo, Yahoo, Yandex, Apple Maps and Naver, plus many Google verticals such as Maps, Shopping and News. Coverage differs by engine."
+    },
+    {
+      "question": "Does SerpAPI handle CAPTCHAs and proxies?",
+      "answer": "Yes. SerpAPI handles proxy rotation, browser rendering and CAPTCHA solving as part of the request. Customers do not run that infrastructure themselves. That is a large part of the price."
+    },
+    {
+      "question": "How do I connect to SerpAPI?",
+      "answer": "Access is through a REST API, with official libraries for Python, JavaScript, Ruby, PHP, Java, Go, Rust, C# and Swift. A Google Sheets integration is also listed."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SerpAPI pricing",
+      "url": "https://serpapi.com/pricing"
+    },
+    {
+      "name": "SerpAPI",
+      "url": "https://serpapi.com"
+    }
+  ]
+}

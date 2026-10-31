@@ -1,0 +1,111 @@
+{
+  "slug": "fotor",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Fotor began as a browser photo editor and now bundles a wide set of AI models behind one subscription. The pricing page folds image generation, video generation, headshots and batch retouching into a single credit system.",
+    "That breadth is both the appeal and the catch. You get many tools in one place, and one bill covers all of them. Plans are still built around credits rather than fixed feature lists, so the monthly cost depends on how much you actually generate.",
+    "This guide covers what Fotor publishes today, what each tier includes and where the limits bite. It also flags the prices that the page makes hard to read."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to image and video",
+      "detail": "Prompts can be routed to third-party models including Flux, Seedream and Veo. The same credit balance pays for stills and short clips, so one subscription covers both formats without a second account."
+    },
+    {
+      "feature": "AI headshot packs",
+      "detail": "Headshots are sold as one-time packs rather than subscriptions. The pricing page lists 20 images for $26.99, 40 for $37.99 and 80 for $50.99, each with one free redo."
+    },
+    {
+      "feature": "Batch background editing",
+      "detail": "Paid tiers include batch background removal and replacement. That suits sellers working through a catalogue of product photos. It is the clearest reason to upgrade."
+    },
+    {
+      "feature": "Multiple brand kits",
+      "detail": "Every paid tier lists multiple brand kits. These hold logos, colours and fonts so generated designs stay close to a house style. That helps when several people work on the same campaign."
+    },
+    {
+      "feature": "Credit rollover",
+      "detail": "Unused credits roll over while a subscription stays active, up to five months of accumulation. That softens the cost of a quiet month and rewards steady annual billing rather than month-to-month buying."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Fotor cost?",
+      "paragraphs": [
+        "Fotor publishes three subscription tiers. The pricing page opens on annual billing. It shows Pro at $47.99 per year, Pro+ at $69.99 and Max at $167.92. A per-month figure appears beside each annual total, but the two numbers do not always agree.",
+        "Pro+ lists $8.33 monthly and Max lists $19.99 monthly, while Pro hides its monthly rate entirely. Treat the yearly totals as the firm numbers. At checkout, confirm which billing cycle the quoted price assumes before you enter card details.",
+        "Credits scale with the price. Pro includes 100 a month, Pro+ 300 and Max 1,000. Storage runs from 2GB to 500GB, and concurrent generations rise from 10 to 50. Credit packs are separate, from $69.99 a year for 420 credits up to $1,999.99 for 6,800."
+      ]
+    },
+    {
+      "heading": "What can Fotor generate?",
+      "paragraphs": [
+        "The core is prompt-based image work. You describe a scene, pick a model and receive several variations. AI Replace and AI Expand handle edits to an existing photo instead of starting from a blank canvas. Video is metered per clip, at roughly 50 credits for five seconds of Seedance.",
+        "Editing tools cover the practical basics. Background removal, object removal, upscaling, batch processing, collages and avatars are all listed in the product tour. Most of these run without touching the credit balance, which makes routine retouching cheap.",
+        "Headshots are the most packaged product. You upload photos, choose a style and receive studio-style portraits, with one redo included in every pack. That redo matters, because likeness generation often needs a second attempt before the result looks natural."
+      ]
+    },
+    {
+      "heading": "Who is Fotor for?",
+      "paragraphs": [
+        "Fotor suits people who need one subscription for mixed visual work. A small business producing social posts, product cutouts and the occasional clip fits the credit model well. Unused credits carry forward, which helps when output varies from month to month.",
+        "It also works for teams that already edit in a browser and do not want another desktop install. The batch background tools are the strongest reason to pay, since they replace a repetitive manual step across a whole catalogue.",
+        "It fits less well for heavy video producers. A 1,000 credit Max plan covers around 28 Seedance clips a year at the listed rate. Professional retouchers will also notice missing depth, since adjustment layers and CMYK workflows are absent from the published feature set."
+      ]
+    },
+    {
+      "heading": "A Fotor workflow from upload to export",
+      "paragraphs": [
+        "Start by deciding whether the job is editing or generation. Existing photos go straight into the editor, where background removal and AI Replace handle touch-ups without spending credits on a new image. For new imagery, write a prompt and generate a small batch first.",
+        "Judge results at full size before spending more credits on variations, because a weak composition rarely improves with another pass. Pick the strongest frame, then move into the editor for cropping, text and collage layout.",
+        "Export at the resolution your plan allows. Queue batch background work only after individual edits are settled, since reprocessing a folder burns credits quickly and produces inconsistent edges. Keep the originals, because a better model may handle the same photo next year."
+      ]
+    },
+    {
+      "heading": "What to check before buying Fotor",
+      "paragraphs": [
+        "Confirm the monthly price for your tier at checkout. The public page emphasises annual billing, and the promotional monthly figures are hard to reconcile with the totals shown beside them. Also check whether the models you rely on are included in your tier.",
+        "Estimate credit use before committing to Pro. A single video clip can consume half a month, so anyone producing motion needs Pro+ or Max. Test export resolution too, since entry tiers have historically capped output size for print work.",
+        "Read the rollover rule carefully. Credits accumulate for up to five months, which rewards an annual plan. It also encourages buying more capacity than a quiet quarter needs. Match the tier to your busiest month, not your average one."
+      ]
+    }
+  ],
+  "limitations": [
+    "The pricing page hides the Pro monthly figure and shows per-month numbers that do not match the annual totals.",
+    "Headshot packs, credit top-ups and video generations sit outside the base plan, so the entry price is not the full monthly cost.",
+    "Most generative models are third-party, so output and speed depend on model availability and queue load.",
+    "Fotor publishes no public API, which rules out automated pipelines built around its editor."
+  ],
+  "faq": [
+    {
+      "question": "How much does Fotor cost?",
+      "answer": "Annual billing lists Pro at $47.99, Pro+ at $69.99 and Max at $167.92 per year. Pro+ also shows $8.33 per month and Max $19.99 per month, though those figures do not match the annual totals."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Fotor has a free tier for basic editing. The paid plans add monthly credits, batch background tools, larger cloud storage, multiple brand kits and watermark-free exports."
+    },
+    {
+      "question": "What does a credit buy?",
+      "answer": "Credits cover AI images, video clips and agent tasks, with costs varying by model. A five second Seedance clip is quoted at roughly 50 credits on the pricing page."
+    },
+    {
+      "question": "Do unused credits expire?",
+      "answer": "Not while you stay subscribed. Fotor says unused credits roll over for up to five months of accumulation, then stop carrying forward even if the subscription continues."
+    },
+    {
+      "question": "Can I buy headshots without a subscription?",
+      "answer": "Yes. Headshot packs are one-time purchases priced at $26.99 for 20 images, $37.99 for 40 and $50.99 for 80, and each pack includes one free redo."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fotor pricing",
+      "url": "https://www.fotor.com/pricing/"
+    },
+    {
+      "name": "Fotor homepage",
+      "url": "https://www.fotor.com/"
+    }
+  ]
+}

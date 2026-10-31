@@ -1,0 +1,115 @@
+{
+  "slug": "auphonic",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Auphonic (auphonic.com) is automatic post-production for spoken audio. You upload a recording and it levels the volume. It also reduces noise and reverb, then exports a file that meets a broadcast loudness standard.",
+    "The service is built for speech rather than music. It can also split a multitrack recording, cut silences and filler words, and generate shownotes and chapters from a transcript. That makes it useful for interviews and lectures as well as podcasts.",
+    "This guide covers the credit system, which features are free, and how the processing pipeline fits a weekly podcast."
+  ],
+  "highlights": [
+    {
+      "feature": "Intelligent Leveler",
+      "detail": "The leveler evens out volume across a recording and between speakers. It is the core of Auphonic's cleanup, and it runs on the free tier. You can edit the resulting gain curve on paid plans."
+    },
+    {
+      "feature": "Loudness normalization",
+      "detail": "Productions can be normalized to broadcast standards such as EBU R128 or podcast targets. That prevents an episode from arriving quieter or louder than the rest of your feed. The target is selected per production."
+    },
+    {
+      "feature": "Noise and reverb reduction",
+      "detail": "The denoiser removes steady background noise and reduces room reverb. It works best on consistent hums and hiss, not on intermittent clatter. Heavy settings can make speech sound hollow."
+    },
+    {
+      "feature": "Multitrack processing",
+      "detail": "Separate tracks are levelled and mixed in one production. Free users are limited to multitrack files under 20 minutes, while paid plans remove that cap. This is the feature that replaces a manual mix."
+    },
+    {
+      "feature": "Automatic publishing and API",
+      "detail": "Finished audio can be sent to podcast hosts, FTP, S3 or other services. A public API, CLI and watch folders allow batch automation. The API is available even on the free plan."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Auphonic cost?",
+      "paragraphs": [
+        "Auphonic is free for two hours of processed audio each month. Free productions carry an Auphonic jingle, and unused free hours do not accumulate. That is enough to test the algorithms on a short episode. You can run several test productions without paying.",
+        "Recurring plans are sold by hours. The S plan gives nine hours for $13 per month, or $11 per month when billed yearly. M gives 21 hours for $30, L gives 45 hours for $64, and XL gives 100 hours for $136.",
+        "The XXL plan gives 250 hours for $290 monthly. Annual pricing is lower across the range: $25, $52, $113 and $245 respectively. Plans above 1,000 hours a month are sold through sales. Yearly billing is cheaper on every recurring tier.",
+        "One-time credits suit occasional projects and never expire. Five hours cost $12, 10 hours cost $23, and 25 hours cost $55. A 100-hour block costs $171, and 1,000 hours cost $1,045. Billing is by the millisecond with a three-minute minimum."
+      ]
+    },
+    {
+      "heading": "What does Auphonic process?",
+      "paragraphs": [
+        "The pipeline runs several algorithms in order. It can filter low-end rumble, reduce noise and reverb, level the signal, and normalize loudness. Each step is optional and can be saved as a preset. A preset stores the whole chain, so a weekly show needs one click.",
+        "Speech recognition is a paid feature. It produces a transcript, automatic shownotes and chapter markers. Free users do not get this, which is the biggest functional gap between free and paid. That transcript can also be downloaded as a subtitle file.",
+        "Encoding and metadata are handled at export. You can produce MP3, AAC and other formats with tags, cover art and chapters. Video files and audiograms are supported as well. Most podcasts need only an MP3 export with tags. A loudness report comes with the finished file, which helps with delivery specs.",
+        "Automation is a strong point. The API, command-line tool and watch folders let you process files without opening the browser. A recent update added a Zoom integration and an n8n node. That makes it easy to slot into an existing production pipeline."
+      ]
+    },
+    {
+      "heading": "Who is Auphonic for?",
+      "paragraphs": [
+        "Podcasters are the main audience. A two-person interview recorded on separate tracks is exactly the input Auphonic handles well. It removes the manual levelling step that eats time before publishing. It also handles a single-track recording from a USB microphone.",
+        "Radio producers and educators use it for consistent loudness. When several people submit audio to one feed, normalization prevents jarring volume jumps. The broadcast presets make compliance straightforward. Community radio stations use the same presets for consistency. A weekly show with rotating guests benefits from one fixed preset.",
+        "Audiobook and video producers use it as a cleanup pass. It is not a music mastering tool, and it will not fix a badly clipped recording. It is designed for speech that is already intelligible but uneven. Test a short clip before committing a full episode."
+      ]
+    },
+    {
+      "heading": "An Auphonic workflow, step by step",
+      "paragraphs": [
+        "Create a production and upload your files. If you recorded separate tracks, add them to one multitrack production rather than processing each file alone. Keep the original files until you are happy with the result. The upload page accepts files from your computer or a URL.",
+        "Choose a preset. A podcast preset sets loudness, format and metadata in one step. Custom presets let you save your own denoise and level settings for a recurring show. Start from a built-in preset and adjust one setting at a time.",
+        "Run the production and listen to the result. Check the start, the middle and the end, because leveling can behave differently across a long recording. Compare a noisy section before and after. The waveform view shows where the leveler made large changes.",
+        "Export or publish. If you use a host integration, the file can be delivered automatically. Otherwise download the master and upload it yourself. One-time credits are spent only on successful productions. Keep the production ID in your show notes for later reference."
+      ]
+    },
+    {
+      "heading": "What to check before buying Auphonic",
+      "paragraphs": [
+        "Decide whether you need speech recognition. It is the clearest reason to pay, because shownotes and chapters are not available on the free tier. If you already transcribe elsewhere, the free algorithms may be enough. Transcription quality varies by language and recording quality.",
+        "Check the multitrack limit. Free productions are capped at 20 minutes for multitrack files, which rules out most full episodes. A paid plan removes that restriction. A 90-minute episode will not fit the free multitrack cap. Single-track files are not capped the same way.",
+        "Understand how credits are consumed. Re-running a production with the same input files is free, but changing an input file charges again. Editing settings inside the same production does not cost extra. The help centre explains billing with worked examples.",
+        "Compare recurring and one-time credits. Recurring credits are cheaper per hour but reset monthly. One-time credits never expire and cost more per hour, which suits archive projects and irregular publishing. Buy the smallest block that covers your normal month. A small monthly block is easier to justify than an unused annual plan."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free processing adds an Auphonic jingle and caps multitrack productions at 20 minutes.",
+    "Speech recognition, shownotes and chapters are unavailable on the free tier.",
+    "Recurring credits do not roll over, so unused hours are lost at the end of the month.",
+    "Auphonic is a speech processor, not a music mastering or multitrack editing suite."
+  ],
+  "faq": [
+    {
+      "question": "How much does Auphonic cost?",
+      "answer": "The S plan is $13 per month, or $11 per month billed yearly, for nine hours. Larger plans run from 21 to 250 hours, and one-time credit blocks start at $12 for five hours."
+    },
+    {
+      "question": "Is Auphonic really free?",
+      "answer": "Yes, for two hours of processed audio per month. Free productions include a jingle, exclude speech recognition, and limit multitrack files to under 20 minutes."
+    },
+    {
+      "question": "Does Auphonic work with video?",
+      "answer": "Yes. It accepts video files and can produce audiograms, subtitles and chapters. The processing focus is still the speech track rather than the picture. Audio is extracted and treated like any other spoken recording."
+    },
+    {
+      "question": "Can I automate Auphonic?",
+      "answer": "Yes. A public API, command-line tool and watch folders are available. The API is included on the free plan, and a Zoom integration and n8n node were added recently."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Auphonic pricing",
+      "url": "https://auphonic.com/pricing"
+    },
+    {
+      "name": "Auphonic features",
+      "url": "https://auphonic.com/features"
+    },
+    {
+      "name": "Auphonic workflows and API",
+      "url": "https://auphonic.com/workflows-api"
+    }
+  ]
+}

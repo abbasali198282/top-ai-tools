@@ -1,0 +1,113 @@
+{
+  "slug": "fellow",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Fellow is a meeting workspace that covers the time before, during and after a call. Teams write a shared agenda, capture notes and track action items in one place. The product has moved upmarket, with governance features aimed at regulated organizations.",
+    "An AI notetaker joins Zoom, Google Meet and Microsoft Teams calls, or records desktop audio for in-person sessions. It produces a transcript, a summary and a list of action items. The same workspace holds agendas, notes and recordings, so a recurring meeting has a history. That history is easy to search later."
+  ],
+  "highlights": [
+    {
+      "feature": "Collaborative meeting agendas",
+      "detail": "Every meeting can start with a shared agenda that participants edit before the call. Items carry owners and time boxes, so the discussion follows a plan. The agenda stays attached to the notes afterwards."
+    },
+    {
+      "feature": "AI transcription and summaries",
+      "detail": "The assistant joins scheduled calls or records desktop audio for in-person meetings. It returns a transcript in more than 100 languages, a summary and suggested action items. Recordings land in a searchable library."
+    },
+    {
+      "feature": "Action items that travel",
+      "detail": "Action items can be assigned, dated and pushed to project tools such as Asana, Jira, Linear or Monday. That keeps follow-up in the system a team already checks. It avoids a second list that nobody reviews."
+    },
+    {
+      "feature": "Feedback in meetings",
+      "detail": "Fellow includes meeting feedback tools, so participants can rate a session or leave private comments. Managers can review recurring meetings and see whether decisions turn into work. The aim is accountability rather than another archive."
+    },
+    {
+      "feature": "Governance for regulated teams",
+      "detail": "Business and Enterprise plans add CRM field updates, keyword tracking, transcript redaction and org-wide analytics. Enterprise adds domain control, provisioning and advanced recording permissions. A compliance portal and Super Admin API support audit work."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Fellow costs",
+      "paragraphs": [
+        "Fellow lists four plans, and the free tier is a real one. It costs $0 and caps a workspace at five seats. Each user gets five AI notes and five recordings for the lifetime of the account, not each month.",
+        "Team costs $7 per user per month billed annually, or $11 billed monthly. The seat cap rises to 20, and each user receives ten AI notes per month. API access and project management integrations start here, which makes this the practical entry tier.",
+        "Business costs $15 per user per month annually, or $23 monthly, with a 50-seat cap. AI notes and recordings become unlimited, and Salesforce or HubSpot integrations are added. Enterprise costs $25 per user per month annually and starts at ten users."
+      ]
+    },
+    {
+      "heading": "Fellow's key features in practice",
+      "paragraphs": [
+        "The notetaker sits at the centre of the product. It joins Zoom, Google Meet and Microsoft Teams calls, or captures desktop audio when a meeting happens in a room. Transcripts cover more than 100 languages, and that flexibility matters for hybrid teams.",
+        "Agendas are the other half of the workspace. A template can prefill a recurring meeting, and participants add items before the call. Notes, decisions and action items stay linked to that agenda afterwards, rather than living in a document nobody opens.",
+        "Ask Fellow works as a chatbot over the meeting library. A manager can ask what was decided about a launch date and get an answer with a source link. Search covers past notes as well as recordings, though answers are only as good as the transcript.",
+        "Integrations push work outward. Action items can become tasks in Asana, Jira, Linear, ClickUp, Trello or GitHub. Slack, Notion and Confluence connections keep notes close to the work, and CRM sync appears on the Business tier and above. Fellow lists these connectors as part of the meeting workflow."
+      ]
+    },
+    {
+      "heading": "Who Fellow is for",
+      "paragraphs": [
+        "Fellow suits teams that run the same meetings every week. Leadership standups, client reviews and project checkpoints all benefit from an agenda that survives the call. The value grows with meeting volume, not with the number of seats alone. A team with two recurring meetings may not need it.",
+        "It also fits regulated organizations. Private equity, hedge funds and financial services teams need records that can be supervised. Fellow's retention controls, redaction and audit trail are aimed at that requirement, though the compliance portal is an Enterprise feature. Check the plan before promising it to auditors.",
+        "Solo users can stay on the free plan, but the limits are tight. Someone who records several calls a week will exhaust five lifetime AI notes quickly. Teams of six or more need a paid tier because the free plan stops at five seats."
+      ]
+    },
+    {
+      "heading": "A workflow teardown: one weekly meeting in Fellow",
+      "paragraphs": [
+        "Start by creating a recurring meeting from a template. Add the standing agenda, invite attendees and let them add items before the call. The notetaker joins automatically from the calendar, so nobody has to press record and notes stop going missing.",
+        "During the call, people take private or shared notes beside the agenda. At the end, the assistant posts a summary with decisions and action items. The chair edits names and owners before sharing the recap, because five minutes of editing saves an hour of confusion.",
+        "Action items are pushed to the project tool, where they become assigned tasks. The next week's agenda opens with last week's open items. That loop is the real product, not the transcript itself, and it is what makes the meeting repeatable.",
+        "After a month, review the workspace analytics. Look for meetings without agendas and action items that never closed. Those two signals show whether the rollout changed behaviour or just added software, so bring the findings to a team review. Then adjust templates and defaults."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Fellow",
+      "paragraphs": [
+        "Confirm how many AI notes your team actually needs. Team allows ten per user each month, which fits a weekly meeting but not daily calls. Heavy recorders should compare Business before signing an annual contract, because the price gap per seat is small.",
+        "Test transcription with your own accents, product names and call audio. Accuracy varies with recording quality, and a wrong name in a summary travels fast. Run real calls before a company-wide rollout and ask the team to correct speaker labels in week one.",
+        "Agree a recording policy before the first call. Consent rules differ by country, and a bot in the room is visible to everyone. Tell guests what is captured, where it is stored and who can export it, then write the rule down.",
+        "Check retention settings and default access. Fellow holds sensitive material, and open access is rarely right for a whole company. Enterprise adds redaction and retention controls, so compare that tier if compliance is a requirement. Decide who owns deletion before storage grows."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan allows five AI notes per user for the lifetime of the account.",
+    "Team includes ten AI notes per user each month, which is thin for daily calls.",
+    "Enterprise pricing starts at ten users and is quoted with annual billing.",
+    "Summary accuracy depends on audio quality, accents and product vocabulary."
+  ],
+  "faq": [
+    {
+      "question": "How much does Fellow cost?",
+      "answer": "Fellow has a free plan and three paid tiers. Team costs $7 per user per month billed annually, Business costs $15 and Enterprise costs $25. Monthly billing costs more on Team and Business."
+    },
+    {
+      "question": "Does Fellow work with Zoom, Google Meet and Teams?",
+      "answer": "Yes. The notetaker joins all three, and desktop audio capture covers in-person meetings and other conferencing tools. Recordings and transcripts all land in one searchable library."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. API access is listed on Team, Business and Enterprise plans. Enterprise also mentions a Super Admin API for compliance, audit, retention and reporting tasks."
+    },
+    {
+      "question": "Can I try Fellow without a credit card?",
+      "answer": "Yes. The free plan requires no payment details and supports up to five seats. It includes five AI notes and five recordings for each user."
+    },
+    {
+      "question": "What happens to recordings after a meeting?",
+      "answer": "They stay in the recording library until someone deletes them. Enterprise plans add zero-day retention, transcript redaction and custom retention policies for compliance teams. That matters for audit reviews."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fellow pricing",
+      "url": "https://fellow.ai/pricing"
+    },
+    {
+      "name": "Fellow",
+      "url": "https://fellow.ai"
+    }
+  ]
+}

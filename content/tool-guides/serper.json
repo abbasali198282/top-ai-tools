@@ -1,0 +1,110 @@
+{
+  "slug": "serper",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Serper is a Google Search API that returns results as JSON. A query can target web search, images, news, maps, places, videos, shopping, scholar, patents or autocomplete. The service is aimed at developers who need fresh search data without building and maintaining a scraper in production.",
+    "Pricing works through prepaid credits rather than a monthly subscription. You buy a block of queries, spend them over six months and top up when they run out. A free allowance of 2,500 queries lets a team test latency and output before paying anything at all."
+  ],
+  "highlights": [
+    {
+      "feature": "Structured Google results",
+      "detail": "Responses are JSON, with named fields for organic results, a knowledge graph, people also ask and related searches. No HTML parsing or browser rendering sits between the query and the data."
+    },
+    {
+      "feature": "Ten search verticals",
+      "detail": "Web, images, news, maps, places, videos, shopping, scholar, patents and autocomplete share one account. Each vertical has its own response shape and its own use case."
+    },
+    {
+      "feature": "Prepaid credits",
+      "detail": "There is no subscription. Packs run from $50 for 50,000 queries to $3,750 for 12.5 million, and credits stay valid for six months after purchase."
+    },
+    {
+      "feature": "Free starting allowance",
+      "detail": "A new account includes 2,500 free queries and no credit card is required. That is enough to test latency, response fields and location handling on real queries."
+    },
+    {
+      "feature": "Tiered throughput",
+      "detail": "Queries per second rise with the pack size: 50 on Starter, 100 on Standard, 200 on Scale and 300 on Ultimate. Batch jobs need to respect that cap."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Serper costs",
+      "paragraphs": [
+        "Serper sells four top-up packs. Starter costs $50 for 50,000 credits, which works out at $1.00 per 1,000 queries. Standard costs $375 for 500,000 credits at $0.75 per 1,000, and Scale costs $1,250 for 2.5 million at $0.50 per 1,000.",
+        "Ultimate costs $3,750 for 12.5 million credits, or $0.30 per 1,000 queries. That is the lowest rate on the page, but it needs the largest upfront payment. Credits remain valid for six months from the date of purchase. The discount therefore depends on buying enough volume to use inside that window.",
+        "There is no monthly subscription and no automatic renewal. A new account gets 2,500 free queries without a credit card. After that, every query is drawn from a purchased balance, and any unused credits expire at the end of the window."
+      ]
+    },
+    {
+      "heading": "Search types and response fields",
+      "paragraphs": [
+        "The API covers nine verticals beyond standard web search: images, news, maps, places, videos, shopping, scholar, patents and autocomplete. Each vertical returns its own JSON shape, so the parsing code differs by endpoint and by result type. A single client can still share authentication and retry logic across all of them.",
+        "A web response includes organic results, a knowledge graph, people also ask questions and related searches. Ads, sitelinks and answer boxes appear when Google returns them. Fields are named rather than positional, which keeps parsing stable across queries. A response can be mapped to a fixed model without re-checking field order.",
+        "Location and language can be set per request according to the vendor. That matters for local rank checks and for markets that use a different language. Results reflect Google's view from the requested location, not a generic global view. The same query can return different results in two countries, which is the point."
+      ]
+    },
+    {
+      "heading": "Credits and throughput",
+      "paragraphs": [
+        "Each pack carries a queries-per-second limit. Starter allows 50 queries per second, Standard 100, Scale 200 and Ultimate 300. A batch job that ignores the limit will hit errors, so concurrency should stay below the cap for the account. Queue workers should back off when the API returns a rate error.",
+        "Credits are consumed per query, not per result. A search that returns ten organic results still costs one credit. Images, maps and the other verticals are billed as queries too, so a mixed workload stays simple to estimate. A query that returns no organic results still consumes a credit.",
+        "Because credits last six months, a team can buy for a launch and draw the balance down later. The trade-off is that budget is committed upfront. Estimate monthly query volume times six before choosing a pack size. The expiry makes that horizon part of the plan, not an afterthought."
+      ]
+    },
+    {
+      "heading": "Using the API in a product",
+      "paragraphs": [
+        "The API speaks HTTP and returns JSON, so it works from any language with a request library. Keys are issued per account and managed from the signed-in area. Keep the key out of client-side code. Most teams wrap calls in a small client that adds retries, logging and a timeout.",
+        "Response time is advertised at one to two seconds per query. That is quick enough for interactive tools but slow enough that caching helps. Store results for repeated questions instead of querying the same term twice in a session. Caching also cuts spend on high-traffic pages.",
+        "For rank tracking, run the same query daily at the same hour with a fixed location and language. For research, the scholar and news verticals return different fields from web search. Parse each endpoint separately rather than forcing every response into one schema."
+      ]
+    },
+    {
+      "heading": "Where Serper fits",
+      "paragraphs": [
+        "Serper suits products that need Google results inside an app: SEO dashboards, lead enrichment, price checks and AI agents. It does not fetch or render the linked pages, so a separate scraper is still needed for page content or full-text search.",
+        "The prepaid model favors teams with known query volume and a limited time window. That keeps spend tied to a launch or a research sprint. A subscription with monthly credits suits steadier, long-running workloads better. Neither model is wrong, but they fit different cash-flow patterns.",
+        "Compare the effective price per 1,000 queries rather than the pack price. At the entry tier Serper costs $1.00 per 1,000, and the $0.30 rate applies only to the 12.5 million credit pack. That distinction matters for small projects. Small teams should start with Starter and measure actual usage."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits expire six months after purchase. A team that underestimates usage loses the balance, and a team that overbuys ties up cash.",
+    "The service covers Google only. Products that need Bing, Baidu or several engines must add another provider to the stack.",
+    "It returns search results, not page content. Scraping and rendering the linked pages remains the customer's job and cost.",
+    "Throughput is capped by pack. Large parallel jobs need the higher tiers, which require a much larger upfront payment."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. A new account includes 2,500 free queries and does not require a credit card. It is a one-time allowance rather than a monthly free tier."
+    },
+    {
+      "question": "Do credits expire?",
+      "answer": "Yes. Credits are valid for six months from purchase on every pack listed. Unused credits are not refunded, so buy close to the expected usage window."
+    },
+    {
+      "question": "Is there a monthly subscription?",
+      "answer": "No. Serper sells prepaid top-up packs with no automatic renewal. You buy credits when needed and the balance is drawn down as queries run."
+    },
+    {
+      "question": "How much does one search cost?",
+      "answer": "One query uses one credit regardless of how many results come back. The price per 1,000 queries falls from $1.00 on Starter to $0.30 on Ultimate."
+    },
+    {
+      "question": "Does Serper scrape the result pages?",
+      "answer": "No. It returns Google's search results as JSON. If a product needs the article text or product page content, it must fetch those pages separately."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Serper homepage and pricing",
+      "url": "https://serper.dev/"
+    },
+    {
+      "name": "Serper sign-up",
+      "url": "https://serper.dev/signup"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "slug": "anyscale",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Anyscale is the company behind Ray, the open-source framework for distributed Python. Its paid product is a managed platform for running Ray workloads without building the cluster layer yourself.",
+    "You get hosted compute for training, tuning, data processing and serving, billed by the hour in Anyscale Credits. New accounts receive $100 in credits. The platform is aimed at teams that already use Ray or plan to.",
+    "It is a managed control plane rather than a new programming model. That matters most for workloads that already need more than one machine. A single-GPU script will find less value here."
+  ],
+  "highlights": [
+    {
+      "feature": "Managed Ray",
+      "detail": "Anyscale runs Ray clusters for you, including the dashboard and job scheduling. You describe the workload and the resources it needs. The platform handles the nodes underneath."
+    },
+    {
+      "feature": "$100 in starter credits",
+      "detail": "New sign-ups receive $100 in Anyscale Credits according to the pricing page. Credits are spent on hosted compute. They are a trial allowance, not a permanent free tier."
+    },
+    {
+      "feature": "Hourly compute rates",
+      "detail": "Hosted CPU capacity is listed at AC 0.0135 per hour. A T4 machine is AC 0.5682 per hour. An L4 is AC 0.9542, an A10G is AC 1.3635 and an A100 is AC 4.9591."
+    },
+    {
+      "feature": "No monthly platform fee",
+      "detail": "Anyscale says it charges only for what you use, with no fixed monthly fee. Discounts unlock as usage grows. That makes small projects cheaper to start than a seat-based platform."
+    },
+    {
+      "feature": "Hosted or bring your own cloud",
+      "detail": "The platform runs on Anyscale's hosted cloud or inside your own cloud account. The second option, called BYOC, is aimed at teams with network or data-residency requirements."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Anyscale pricing: credits and hourly compute",
+      "paragraphs": [
+        "Anyscale bills hosted compute in Anyscale Credits, or AC. The pricing page lists CPU-only capacity at AC 0.0135 per hour. A T4 instance is AC 0.5682 per hour. An L4 is AC 0.9542, an A10G is AC 1.3635 and an A100 is AC 4.9591.",
+        "The A100 rate is the highest published GPU price. The H, B and GB GPU families are priced on request rather than published. That means the largest workloads cannot be budgeted from the page alone.",
+        "The page does not show a dollar conversion for one credit. Treat AC as a billing unit and confirm the rate that applies to your account. Your invoice, not the AC figure, is the number finance will ask about.",
+        "There is no monthly platform fee on the hosted plan. Usage-based discounts apply as spend grows, and BYOC is quoted separately. New accounts get $100 in credits to test the workflow."
+      ]
+    },
+    {
+      "heading": "Ray without running the cluster",
+      "paragraphs": [
+        "Ray lets Python code spread across many machines. It handles task scheduling, actors and data movement. Running it well still requires a cluster, networking and a way to observe jobs.",
+        "Anyscale supplies that layer. You launch a workspace or job, choose compute, and the platform starts the Ray cluster. Libraries such as Ray Train and Ray Data run on top of the same managed environment.",
+        "The benefit grows with workload complexity. A single script does not need a managed Ray platform. A pipeline with many parallel tasks and a serving step is a better candidate."
+      ]
+    },
+    {
+      "heading": "Who Anyscale is for",
+      "paragraphs": [
+        "The platform suits ML teams with distributed workloads. Examples include hyperparameter sweeps, batch inference over large datasets and training jobs that need several nodes. Teams already writing Ray code can move without a rewrite.",
+        "It also fits organisations that want Ray's model without hiring a platform team. The managed console and job history replace a pile of Kubernetes configuration. That is valuable when the data team is small.",
+        "It is a poor fit for a single notebook or a small fine-tune on one GPU. The learning curve and cluster model add work that a plain VM does not. Start with the simplest tool that runs the job.",
+        "The pricing model also favours bursty work. A team that runs a large sweep once a month pays for that sweep and nothing between. A team with steady small jobs may find a fixed cluster easier to reason about."
+    ]
+    },
+    {
+      "heading": "An Anyscale workflow teardown",
+      "paragraphs": [
+        "Sign up and confirm the $100 credit appears in the account. Create a workspace, choose a compute config and install your dependencies. Keep the environment definition in version control.",
+        "Develop on a small dataset, then submit a job with the full input. Watch the Ray dashboard for stragglers and failed tasks. A single slow partition can dominate the run and hide behind the hourly rate.",
+        "Shut down the cluster when the job ends. Review credit consumption against the wall-clock time. If the pattern repeats, save the config as a reusable template for the next run.",
+        "Compare one managed run with the same job on raw instances. The difference should show up in setup time, failed tasks and idle capacity. If the managed run is not cheaper end to end, the platform is not earning its layer."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Anyscale",
+      "paragraphs": [
+        "Ask for the credit-to-dollar rate before you plan a budget. The pricing page lists hourly AC figures, not a currency conversion. Without that rate, a forecast is guesswork.",
+        "Confirm which GPU families are available in your region. The largest families are quote-only, and availability can differ between hosted and BYOC deployments.",
+        "Check the support and compliance terms for your use case. Anyscale offers both hosted and in-account deployment, but the details are part of the sales conversation, not the public pricing page."
+      ]
+    }
+  ],
+  "limitations": [
+    "Prices are listed in Anyscale Credits, with no public dollar conversion on the page.",
+    "The largest GPU families, including H, B and GB, are quote-only.",
+    "The platform assumes Ray knowledge, which adds a learning curve for new teams.",
+    "BYOC and enterprise terms are arranged through sales rather than self-service."
+  ],
+  "faq": [
+    {
+      "question": "How much does Anyscale cost?",
+      "answer": "Hosted compute is billed hourly in Anyscale Credits. CPU starts at AC 0.0135 per hour and an A100 is AC 4.9591. The credit-to-dollar rate is confirmed with your account."
+    },
+    {
+      "question": "Does Anyscale have free credits?",
+      "answer": "Yes. New sign-ups receive $100 in Anyscale Credits, according to the pricing page. The credits are spent on hosted compute and are not a recurring free tier."
+    },
+    {
+      "question": "Do I need to know Ray to use Anyscale?",
+      "answer": "The platform is built around Ray, so its libraries and job model assume some familiarity. Python developers can learn it, but a simple single-machine job may not justify the overhead."
+    },
+    {
+      "question": "Can Anyscale run in my own cloud?",
+      "answer": "Yes. Anyscale offers a hosted option and a bring-your-own-cloud option. BYOC is aimed at teams with network, data or procurement requirements that rule out shared infrastructure."
+    },
+    {
+      "question": "Is there a monthly platform fee?",
+      "answer": "The hosted pricing page says there are no monthly fixed fees. You pay for compute usage, with discounts that unlock as usage grows. That makes small, bursty projects cheaper to start."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anyscale pricing",
+      "url": "https://www.anyscale.com/pricing"
+    },
+    {
+      "name": "Anyscale",
+      "url": "https://www.anyscale.com"
+    }
+  ]
+}

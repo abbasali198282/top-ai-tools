@@ -1,0 +1,112 @@
+{
+  "slug": "sora",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Sora was OpenAI's text-to-video product, launched as a standalone app with remixing, blending and storyboard tools. It is no longer available.",
+    "The web and app experiences were discontinued on 26 April 2026, and the API followed on 24 September 2026. Visiting sora.com now returns a page telling users to export their data.",
+    "This guide records what Sora did and what happened to it. It also covers what existing users should do with remaining content and credits. The product is gone, but the export window and deletion rules still matter. There is no direct OpenAI replacement for the product."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to video",
+      "detail": "Prompts produced short video clips, with image input also accepted as a starting frame. The app handled generation and playback in one place."
+    },
+    {
+      "feature": "Storyboard",
+      "detail": "Storyboard let a creator sequence several shots and describe action over time. It turned a single prompt into a short multi-scene structure."
+    },
+    {
+      "feature": "Remix and Blend",
+      "detail": "Remix reworked an existing clip with a new instruction, while Blend combined elements from separate generations. Both encouraged iteration instead of fresh prompts."
+    },
+    {
+      "feature": "Loop",
+      "detail": "Loop produced clips designed to repeat cleanly, which suited backgrounds and social posts that play without a visible cut."
+    },
+    {
+      "feature": "Cameo",
+      "detail": "Cameo inserted a likeness from user-supplied images into generated scenes. It made recurring on-screen characters possible without a filmed performance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What was Sora?",
+      "paragraphs": [
+        "Sora generated video from text prompts and still images. Clips were short, aimed at concept work and social content rather than finished productions. The app added editing ideas that a plain generator lacks. Storyboard sequenced shots, Remix reworked a clip and Loop prepared seamless repeats. Cameo was the most distinctive feature. It let a user place a consistent likeness into new scenes, which made the tool feel closer to a character studio.",
+        "Everything ran in a web app tied to a ChatGPT account. There was no separate Sora subscription to buy. Sora 2 improved realism and added synchronized audio while the app was live. The core workflow stayed the same: prompt, review, then remix or extend. The shutdown removed the tool, not the demand for short generated clips."
+      ]
+    },
+    {
+      "heading": "Why did Sora shut down?",
+      "paragraphs": [
+        "OpenAI discontinued the Sora web and app experiences on 26 April 2026. The API was retired later, on 24 September 2026. The help centre article frames this as a discontinuation rather than a pause. It covers content exports, data deletion, refunds and credits. OpenAI states that data associated with Sora use will be permanently deleted after the discontinuation and any final export window.",
+        "Current ChatGPT plan comparisons do not list video generation. The consumer video product has not been replaced by an equivalent feature in the plan table. OpenAI framed the move as a discontinuation rather than a pause. The help centre covers exports, data deletion, refunds and remaining credits. Existing content is available through a single export route."
+      ]
+    },
+    {
+      "heading": "What Sora cost while it ran",
+      "paragraphs": [
+        "Sora had no standalone price. Access came with ChatGPT plans, so the effective cost depended on the subscription already in place. Sora never had a separate subscription. Access came through ChatGPT, so the cost depended on the plan already in place. Current ChatGPT pricing starts with a free tier and rises through Go, Plus and Pro.",
+        "Credits were tied to the subscriber's plan while the product ran. Higher tiers received more generation headroom and better output options. None of that allowance survives the shutdown. ChatGPT plans currently list Free at $0 and Go at $8 per month. Plus costs $20 per month, and Pro starts at $100 per month. Those prices cover text, images and tooling rather than video.",
+        "Generation was metered, and the allowance differed by plan tier. Higher tiers received more headroom and better output options while the product was live. Anyone still holding credits should treat them as expired. The product page offers no route to spend or convert them now."
+      ]
+    },
+    {
+      "heading": "How to export your Sora videos",
+      "paragraphs": [
+        "Go to sora.chatgpt.com/sunset and select the export option. The page is the only official route left for retrieving your content. The export page is the only official route left. Sign in with the same OpenAI account used for Sora, then choose Export. OpenAI sends an email when the archive is ready, so do not close the tab early.",
+        "Download the archive to local storage and keep a second copy elsewhere. Check that the files play before deleting anything from your own devices. Exports may include prompts and metadata alongside the video. Wait for the confirmation email before closing the tab. Exports are prepared asynchronously, and the notification tells you when the archive is ready.",
+        "Download the archive to local storage rather than a single cloud drive. Deletion is permanent once the export window closes, and a second copy is cheap insurance. Check what the archive contains before deleting anything from your own devices. Exports often include prompts and metadata alongside the video files."
+      ]
+    },
+    {
+      "heading": "What to use instead of Sora",
+      "paragraphs": [
+        "Google Flow is the closest replacement for storyboard-style work. It offers scene building, ingredient references and clip extension around the Veo models. Hailuo AI covers short clips with strong reference handling. Its Omni Reference keeps a subject consistent, which maps onto the Cameo use case. Freepik and Magnific bundle several video models, including Kling and Seedance, behind one credit balance. That suits teams that want model choice in a single account.",
+        "Pixlr also offers text-to-video and image-to-video inside its editor. It is the least disruptive switch for anyone already editing stills there. Test a replacement on one real project before migrating a library. Model behaviour differs most on faces, hands and fast motion. A short trial exposes those weaknesses without wasting a production budget."
+      ]
+    }
+  ],
+  "limitations": [
+    "Sora is discontinued, so there is no way to generate new video with it.",
+    "The API was retired on 24 September 2026, which breaks any integration built on it.",
+    "Stored content will be permanently deleted after the export window closes.",
+    "Any remaining credits have no route to be spent or converted."
+  ],
+  "faq": [
+    {
+      "question": "Is Sora still available?",
+      "answer": "No. The web and app experiences were discontinued on 26 April 2026, and the API was discontinued on 24 September 2026."
+    },
+    {
+      "question": "How do I get my Sora videos back?",
+      "answer": "Visit sora.chatgpt.com/sunset and choose the export option. You will receive an email when the archive is ready to download."
+    },
+    {
+      "question": "Will my Sora data be deleted?",
+      "answer": "Yes. OpenAI says data associated with Sora use will be permanently deleted after the discontinuation and any final export window."
+    },
+    {
+      "question": "Does ChatGPT still generate video?",
+      "answer": "The current ChatGPT plan comparison does not list video generation. Plans cover text, images, research and tooling instead."
+    },
+    {
+      "question": "What replaced Sora?",
+      "answer": "There is no direct OpenAI replacement listed. Google Flow and Hailuo AI are the closest alternatives for short, reference-driven video work."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI Sora discontinuation notice",
+      "url": "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation"
+    },
+    {
+      "name": "Sora export page",
+      "url": "https://sora.com"
+    },
+    {
+      "name": "ChatGPT plans and pricing",
+      "url": "https://chatgpt.com/pricing"
+    }
+  ]
+}

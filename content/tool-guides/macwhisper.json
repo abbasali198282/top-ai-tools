@@ -1,0 +1,115 @@
+{
+  "slug": "macwhisper",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "MacWhisper (macwhisper.com) is a macOS app for transcribing audio and video on the machine itself. It runs local Whisper models, so recordings stay on your Mac instead of going to a server.",
+    "The app handles files, meetings, dictation and YouTube links. It can label speakers, export subtitles and translate a transcript. A Pro licence adds batch tools, AI prompts and extra export formats.",
+    "This guide covers the one-time pricing, what the free version includes, and where local processing stops being practical. It also explains which tasks still need a paid licence."
+  ],
+  "highlights": [
+    {
+      "feature": "On-device transcription",
+      "detail": "Audio is processed with local models rather than sent to a server. That suits confidential interviews, legal recordings and medical notes. The trade-off is that speed depends on your Mac."
+    },
+    {
+      "feature": "Speaker recognition",
+      "detail": "MacWhisper can separate and label speakers in a recording. Podcasts and interviews become readable dialogues instead of one block of text. Labels still need a quick check for accuracy."
+    },
+    {
+      "feature": "Subtitle export",
+      "detail": "Transcripts can be exported as SRT or VTT subtitles with timestamps. Pro adds text, Markdown, PDF, HTML and Word formats. That covers most publishing and accessibility needs."
+    },
+    {
+      "feature": "Meeting recording",
+      "detail": "The app detects calls in Zoom, Teams, Webex, Skype, Chime and Discord. It can start and stop recording automatically. No bot joins the meeting, which keeps the call private."
+    },
+    {
+      "feature": "Batch and automation",
+      "detail": "Pro can transcribe many files at once and watch folders for new audio. It can also send results to Notion, Obsidian, Zapier, n8n or a webhook. A CLI supports scripted workflows."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does MacWhisper cost?",
+      "paragraphs": [
+        "The free version costs nothing and the developer describes it as free forever. It covers transcription, dictation and meeting recording with local models. Subtitle export and the basic text formats are included, and no account is required. That makes it a real trial rather than a time-limited demo.",
+        "Pro is a one-time purchase of €64 per licence, with lifetime updates included. The Gumroad checkout showed €65 for a personal licence when we checked. There is no subscription, so the cost does not recur each year. VAT may be added at checkout depending on your country.",
+        "The site lists volume packs for teams. Five licences cost €269, ten cost €490, 20 cost €899 and 50 cost €2,199. Those prices appear on the Gumroad product page and reduce the cost per seat. Each licence covers one user, so shared Macs need a clear allocation."
+      ]
+    },
+    {
+      "heading": "What can MacWhisper transcribe?",
+      "paragraphs": [
+        "Files are the core input. The app accepts MP3, WAV, M4A, OGG, Opus, MOV and MP4, and you can drag them onto the window. It also accepts YouTube and media URLs, and can capture audio from any app on the Mac. That covers most podcast, interview and video sources without a converter.",
+        "Meetings are detected automatically. The app recognises calls in Zoom, Teams, Webex, Skype, Chime and Discord and can record them in the background. No bot appears in the participant list, which keeps the call closer to normal. Recording can start and stop with the call if you enable that option.",
+        "Dictation works system-wide. You speak and the text is inserted into the active app, with optional grammar improvement. Pro adds AI prompts and app-specific prompts for different writing contexts, such as email or meeting notes. That turns the app into a general writing input, not just a transcription tool.",
+        "Translation and subtitles are built in. You can translate a transcript and export timed subtitles for video. An inline player lets you check subtitles against the picture before publishing. For simple projects, that removes the need for a separate subtitle editor."
+      ]
+    },
+    {
+      "heading": "Who is MacWhisper for?",
+      "paragraphs": [
+        "Journalists and researchers are the natural users. Interview recordings stay on the laptop, which simplifies source protection. Speaker labels and subtitle export cover both written articles and short video. A local transcript also works on a train or in a meeting room without reliable Wi-Fi.",
+        "Podcasters use it to produce transcripts and show notes. The app can create one file per speaker and remove filler words. Batch processing helps when a series has a backlog, and a watched folder can pick up new episodes automatically. That saves a repetitive weekly chore.",
+        "Legal, medical and financial professionals value the local processing. They can transcribe sensitive material without sending it to a cloud vendor. They should still confirm their own compliance rules before relying on any tool for client data. Local processing reduces exposure but does not remove the duty of care.",
+        "Windows and mobile users are out of luck. MacWhisper is macOS only, and there is no web version. Teams that mix operating systems need a cross-platform alternative, or a separate tool for the non-Mac half. Intel Macs run the app, but larger models feel slow on older hardware."
+      ]
+    },
+    {
+      "heading": "A MacWhisper transcription workflow",
+      "paragraphs": [
+        "Download the app and choose a model. Larger models are more accurate but slower, and they need more memory. Start with a medium model and move up only if the results disappoint. Each model is downloaded once and then runs offline.",
+        "Drag in the file or start a meeting recording. Let the transcription finish before editing. On a long recording this can take a while on older hardware. Run it when the Mac is not needed for other heavy work. A batch queue helps with several files.",
+        "Check speaker labels and names. Correct anything the model misheard, especially people and organisations. Then remove filler words and add punctuation where needed. These small edits matter more than they look once a transcript is published. A quick pass also catches homophones that change the meaning of a quote.",
+        "Export the format you need. Choose subtitles for video, or a document format for publishing. If you use automation, set up a watched folder or webhook instead of exporting by hand each time. The CLI covers scripted jobs on a schedule."
+      ]
+    },
+    {
+      "heading": "What to check before buying MacWhisper",
+      "paragraphs": [
+        "Confirm your Mac can run the model you want. Local transcription depends on memory and chip generation. Apple Silicon machines handle larger models far better than older Intel laptops, so test on your own hardware first. The free version is the cheapest way to benchmark speed.",
+        "Decide whether the free version is enough. Batch processing, translation, AI prompts and additional export formats are Pro features. A single-file workflow may never need them, while a weekly podcast almost certainly will. List the features you would actually use before paying.",
+        "Check the licence terms for your team. Licences are sold in packs, and each one covers a user. Shared Macs in an office need a clear allocation so nobody is locked out during a busy week. Volume packs only save money if the seats are genuinely used.",
+        "Test the formats you actually record. A phone memo, a Zoom call and a camera file behave differently. Run one of each through the free version before paying, and compare the output against your own accuracy standard. A clean demo file can hide problems on real audio."
+      ]
+    }
+  ],
+  "limitations": [
+    "MacWhisper is macOS only, with no Windows, web or mobile version.",
+    "Local model speed and accuracy depend on your Mac's chip and memory.",
+    "Batch processing, translation and extra export formats require the Pro licence.",
+    "The licence is per user, so shared office Macs need a clear allocation."
+  ],
+  "faq": [
+    {
+      "question": "How much does MacWhisper cost?",
+      "answer": "The app is free, and Pro is a one-time €64 licence with lifetime updates. The Gumroad checkout showed €65 for a personal licence when we checked."
+    },
+    {
+      "question": "Does MacWhisper upload my audio?",
+      "answer": "No, by default it uses local models and processes audio on your Mac. Cloud AI features are optional and require your own API keys. Local processing is the default, so a normal transcription never leaves the machine."
+    },
+    {
+      "question": "Can MacWhisper transcribe meetings?",
+      "answer": "Yes. It detects calls in Zoom, Teams, Webex, Skype, Chime and Discord and records them without a bot joining the meeting. The recording is transcribed and saved locally."
+    },
+    {
+      "question": "Does MacWhisper work on Windows?",
+      "answer": "No. It is a macOS-only application. Windows users need a different transcription tool, even if they only want Whisper models. There is no web version to fall back on."
+    }
+  ],
+  "sources": [
+    {
+      "name": "MacWhisper",
+      "url": "https://macwhisper.com/"
+    },
+    {
+      "name": "MacWhisper Pro on Gumroad",
+      "url": "https://goodsnooze.gumroad.com/l/macwhisper"
+    },
+    {
+      "name": "MacWhisper support",
+      "url": "https://macwhisper.helpscoutdocs.com/"
+    }
+  ]
+}

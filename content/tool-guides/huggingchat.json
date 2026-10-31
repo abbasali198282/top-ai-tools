@@ -1,0 +1,110 @@
+{
+  "slug": "huggingchat",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "HuggingChat is Hugging Face's free chat app for open-source models. It sits on top of the Hub and lets you talk to a rotating catalogue of open-weight models.",
+    "An automatic router called Omni picks a model for each message. You can also choose one yourself from the current list. The app is free, but it requires a Hugging Face account.",
+    "The interface is deliberately plain. There is no persona library or workflow builder, just a model picker and a chat box. That simplicity is the point. It also makes the app fast to open."
+  ],
+  "highlights": [
+    {
+      "feature": "Omni automatic routing",
+      "detail": "Omni chooses a model based on the request you send. The aim is to give a good answer without making you study the model list. You can override the choice at any time."
+    },
+    {
+      "feature": "138 models in the picker",
+      "detail": "The model menu listed 138 options during our check. They cover chat, reasoning, vision and tool use. The exact list changes as new open models arrive."
+    },
+    {
+      "feature": "Multimodal and tool support",
+      "detail": "Many listed models accept images and support tool calling. Some expose a reasoning mode or generate artifacts. Capability labels in the picker show what each model can do."
+    },
+    {
+      "feature": "Free with a Hugging Face account",
+      "detail": "HuggingChat does not charge for chat. You sign in with a Hugging Face account and start a conversation. There is no separate chat subscription to cancel."
+    },
+    {
+      "feature": "Open-source application code",
+      "detail": "The chat app's code is open, so developers can inspect or self-host it. That makes the interface a reference for building on open models. It is not a managed enterprise service."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does HuggingChat cost?",
+      "paragraphs": [
+        "HuggingChat is free. We found no paid chat tier on the app or its about page. A Hugging Face account is required to sign in. The free price comes with the usual trade-offs of a community service. There is no contract, no uptime guarantee and no support line. Capacity can vary with demand.",
+        "If you need a supported deployment, the open codebase is the route. You can host the app yourself and connect it to models you control. That turns a free tool into an engineering project. Budget time for that work before you promise an internal deployment.",
+        "Free does not mean unlimited in practice. Shared capacity can slow responses at peak times, and there is no paid queue to jump. Test at the hours your team actually works. If latency matters, keep a second provider ready and switch when a deadline is close."
+      ]
+    },
+    {
+      "heading": "What HuggingChat offers",
+      "paragraphs": [
+        "The main draw is breadth. One account gives access to many open-weight models without separate API keys. Omni hides the choice, while the picker exposes it. Capability labels help you choose. A model marked for vision can read an uploaded image, and one with tools can call functions. Artifacts support lets some models produce structured output.",
+        "The app is also a useful reality check. It shows how open models handle your prompts next to the frontier models you already use. That comparison is more honest than a leaderboard. Use the same prompt across models to keep the test fair.",
+        "Model pages show context length and capability tags. That helps you avoid sending an image to a text-only model. The picker also reveals how often the catalogue changes. Bookmark the models you trust and note their exact names. Names change more often than capabilities."
+      ]
+    },
+    {
+      "heading": "Who should use HuggingChat?",
+      "paragraphs": [
+        "Cost-sensitive users get the clearest benefit. Students, hobbyists and small teams can chat without a subscription. The account requirement is the only barrier. Developers evaluating open models should keep it bookmarked. Switching models on the same prompt takes seconds. It is a quick way to shortlist candidates before paying for API access.",
+        "Companies with compliance requirements should not treat it as production infrastructure. There is no service-level agreement and no administrative console. Use it for exploration, not regulated workloads. A free app is fine for drafts, not for customer data. Keep those drafts out of shared spaces.",
+        "Open-source advocates use the app to support the ecosystem. Every chat is a small signal that open models are useful. The lack of a paywall makes it easy to recommend. It is also a gentle introduction to model names and trade-offs. No payment details are involved."
+      ]
+    },
+    {
+      "heading": "A HuggingChat workflow for comparing models",
+      "paragraphs": [
+        "Write a prompt that represents real work, not a riddle. Send it through Omni first and note the answer quality. Then open the picker and try two models with very different sizes. Keep the prompt identical across runs. Change one variable at a time, such as the model or the reasoning toggle. Otherwise the comparison tells you nothing useful.",
+        "For an image task, upload the same picture to a vision-capable model. For a coding task, ask for an artifact and inspect the output. Record which model handled your case best. Repeat the test after the catalogue changes. Model names can change without warning.",
+        "Try a task with the default router first. Then repeat it with a small model and a large one. Compare accuracy, speed and verbosity. Keep the prompt identical so the comparison means something. The cheapest model that passes your test is the right default."
+      ]
+    },
+    {
+      "heading": "What to check before relying on HuggingChat",
+      "paragraphs": [
+        "Check that your preferred model is still listed. Community catalogues rotate as providers add and retire models. A workflow built on one name can break overnight. Read the data policy for the app and for the model you choose. Open weights do not automatically mean private hosting. Requests still travel to someone else's servers.",
+        "Try your prompts during busy periods. Free services can slow down or queue requests. If the delay matters, plan a self-hosted fallback. Check whether the model you like is hosted by Hugging Face or a third party. The route affects latency and data handling. Read the model card for licence terms. Some weights restrict commercial use or require attribution. That is the main hidden cost of a free app."
+      ]
+    }
+  ],
+  "limitations": [
+    "A Hugging Face account is required to use the app.",
+    "The model catalogue changes, so saved workflows can break.",
+    "There is no uptime guarantee or support contract.",
+    "The app is a chat interface, not a managed API product."
+  ],
+  "faq": [
+    {
+      "question": "Is HuggingChat free?",
+      "answer": "Yes. HuggingChat is free to use with a Hugging Face account. We found no paid chat subscription on the app or its about page. No payment step appears."
+    },
+    {
+      "question": "Do I need an account for HuggingChat?",
+      "answer": "Yes. The login page asks you to sign in with a Hugging Face account before you can chat. There is no guest option on the current app."
+    },
+    {
+      "question": "How many models are available?",
+      "answer": "The picker listed 138 models during our check. Many support images, tool calling, reasoning modes or artifacts. The list changes as open models are released."
+    },
+    {
+      "question": "What is Omni in HuggingChat?",
+      "answer": "Omni is the automatic router. It selects a model for each request to produce a good answer without manual choice. You can still pick a model yourself."
+    },
+    {
+      "question": "Can I self-host HuggingChat?",
+      "answer": "Yes. The application code is open source, so you can run your own instance. You would then manage the models, hosting and updates yourself. Plan for maintenance time."
+    }
+  ],
+  "sources": [
+    {
+      "name": "HuggingChat",
+      "url": "https://huggingface.co/chat"
+    },
+    {
+      "name": "HuggingChat about page",
+      "url": "https://huggingface.co/chat/about"
+    }
+  ]
+}

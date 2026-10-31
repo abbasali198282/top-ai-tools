@@ -1,0 +1,111 @@
+{
+  "slug": "async",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Async (async.com) is the rebranded Podcastle. The old podcast studio now sells itself as an AI video editor that works through chat commands. Podcast editing is still part of the product.",
+    "Instead of dragging clips on a timeline, you ask for changes. Typical requests include removing pauses, cleaning audio, cutting to the beat or generating B-roll. The AI decides which tools to use.",
+    "This guide covers what Async includes in 2026. It explains why plan prices are hard to quote, and how credits change project costs. The free plan is a test drive, not a production tier."
+  ],
+  "highlights": [
+    {
+      "feature": "Bumblebee chat editing",
+      "detail": "Bumblebee is the assistant behind the chat interface. You describe an edit in plain language and it applies the change. Complex requests may take several turns to get right."
+    },
+    {
+      "feature": "AI clips and reframing",
+      "detail": "Async can pull short clips from a long recording and reframe them for vertical video. Subtitles and thumbnails are generated in the same pass. Each output still needs a review."
+    },
+    {
+      "feature": "Generated media",
+      "detail": "The platform can generate video, images, avatars, music and sound effects. Each generation consumes credits at a published rate. Availability varies by model and plan."
+    },
+    {
+      "feature": "Text-to-speech voices",
+      "detail": "More than 1,000 AI voices cover 15 or more languages. Free users get a small lifetime character allowance. Paid plans raise it to hours of generated speech."
+    },
+    {
+      "feature": "Multitrack timeline",
+      "detail": "A conventional timeline sits under the chat layer for manual fixes. You can trim, fade, pan and adjust EQ. It is a safety net for edits the assistant misunderstands."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Async cost?",
+      "paragraphs": [
+        "Async shows plan names but not prices. The pricing page lists Free, Essentials, Pro, Teams and Business, with a dash where the monthly figure should be. You have to start a checkout to see the number.  That opacity is unusual for a self-serve product. Ask support for a quote if the checkout is unclear.",
+        "Free costs $0 and includes one hour of media upload to AI chat for the lifetime of the account. It gives 10 AI credits, 2 GB of storage and a watermark. MP3 export is capped at 160 kbps.  That is enough to test the editor, not to produce a series.",
+        "Essentials includes 450 credits per month, 10 hours of transcription and 2 hours of multitrack recording. Pro raises that to 1,200 credits, 25 hours and unlimited multitrack. Teams includes 3,000 credits, 100 hours and 1 TB of storage.  The gap between Essentials and Pro is mostly credits and recording hours.",
+        "Business is custom priced. Yearly billing is advertised at up to 40% off, and credits arrive monthly rather than all at once. Top-up packs are available when a project runs past the allowance.  Annual buyers should still confirm the monthly credit amount."
+      ]
+    },
+    {
+      "heading": "What can you do with Async?",
+      "paragraphs": [
+        "The main job is editing long recordings. Upload an episode or interview, then ask for pauses, filler words and silence to be removed. The assistant applies the changes and shows them on the timeline.  The transcript is the source of truth for every request.",
+        "Short-form output is a second job. AI Clips finds moments, reframes them vertically and adds subtitles. A thumbnail generator and dubbing tools extend the same project into other formats.  Vertical reframing is useful for Shorts, Reels and TikTok. It saves a separate editing pass.",
+        "Audio tools cover cleanup and repair. You can remove background noise, cut silences and use a multitrack timeline with EQ, compression and fades. Text-to-speech adds narration or replacement lines.  Noise removal works on room tone and hum, not on clipped audio.",
+        "Publishing is included. Async can host a podcast page and publish episodes to major networks. Storage ranges from 2 GB on Free to 1 TB on Teams, so long series need a paid tier.  Hosting is useful if you do not already have a podcast host."
+      ]
+    },
+    {
+      "heading": "Who is Async for?",
+      "paragraphs": [
+        "The target user is a creator who edits alone. Podcasters, YouTubers and social teams benefit most from chat commands. People who already know a timeline editor may find the chat layer slower.  The learning curve is short if you already edit podcasts.",
+        "It also suits teams without a dedicated editor. A producer can describe the desired cut and let the assistant do the first pass. That reduces the training needed before someone can publish an episode.  That is the main selling point for a small team.",
+        "It is a poor fit for frame-accurate work. Complex multicam sequences, motion graphics and colour grading belong in a professional editor. Async is strongest on talking-head content and fast turnaround.  Expect to export to Premiere or Resolve for anything complex."
+      ]
+    },
+    {
+      "heading": "An Async chat-editing workflow",
+      "paragraphs": [
+        "Upload the recording and let transcription finish. The transcript is what the assistant reads when you ask for cuts. Check that speakers are labelled correctly before you start editing.  Accurate speaker labels make later requests easier. Fix them in the transcript first.",
+        "Write specific instructions. Ask to remove pauses longer than one second, or to cut the section between two timestamps. Vague requests produce vague edits and waste credits.  Include timestamps when you can. One clear instruction per message works best. Short commands are cheaper to run.",
+        "Review the timeline after each request. The chat view is convenient, but the timeline shows what actually changed. Undo anything that removed a useful line.  A quick scrub catches most mistakes. The undo history is your safety net. Check audio at the cut points.",
+        "Generate clips only after the main edit is locked. Otherwise you will recreate clips every time the episode changes. Export the finished episode and the social cuts from the same approved version.  That avoids duplicated work and inconsistent clips. That keeps the project tidy."
+      ]
+    },
+    {
+      "heading": "What to check before choosing Async",
+      "paragraphs": [
+        "Get the real price before comparing. Open the checkout for Essentials, Pro and Teams and note the monthly and yearly totals. Without that step, a comparison against Descript or Riverside is guesswork.  Screenshot the totals for your own comparison. Prices may differ by region.",
+        "Understand credit consumption. A simple cut costs less than a generated video or avatar. Model choice and output resolution change the rate, so a credit budget can vary widely between projects.  A five-minute explainer can cost more than an hour of cuts.",
+        "Check the free plan limits. One hour of upload is a lifetime allowance, not a monthly one. The watermark and 160 kbps export also make Free a trial rather than a production plan.  It is a test drive, not a free tier for a weekly show.",
+        "Confirm the features you need on your tier. Some AI models are available only on selected plans, and Business adds custom credit limits. Ask support which models your workflow depends on.  Do not assume every model is included at every tier."
+      ]
+    }
+  ],
+  "limitations": [
+    "Monthly prices for Essentials, Pro and Teams are not published; the pricing page shows a dash.",
+    "Free includes a lifetime one-hour upload allowance, a watermark and 160 kbps MP3 export.",
+    "AI actions consume credits at rates that vary by model, resolution and task length.",
+    "Chat editing is unreliable for frame-accurate multicam or motion-graphics work."
+  ],
+  "faq": [
+    {
+      "question": "Is Async the same as Podcastle?",
+      "answer": "Yes. Async is the rebranded Podcastle, and podcastle.ai now redirects to async.com. Podcast recording, editing and hosting remain part of the product. The desktop editor and recording tools are the same product under a new name."
+    },
+    {
+      "question": "How much does Async cost?",
+      "answer": "The site does not publish monthly prices for Essentials, Pro or Teams. Free is $0, Business is custom, and yearly billing is advertised at up to 40% off."
+    },
+    {
+      "question": "What is Bumblebee?",
+      "answer": "Bumblebee is Async's chat-based editing assistant. You describe an edit in plain language and it applies the change using the platform's editing and generation tools."
+    },
+    {
+      "question": "Does Async have a free plan?",
+      "answer": "Yes. It includes 10 AI credits, one hour of chat upload, 2 GB of storage and a watermark. The upload allowance is for the lifetime of the account."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Async pricing",
+      "url": "https://async.com/pricing"
+    },
+    {
+      "name": "Async",
+      "url": "https://async.com/"
+    }
+  ]
+}

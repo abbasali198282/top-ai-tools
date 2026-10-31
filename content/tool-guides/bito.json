@@ -1,0 +1,114 @@
+{
+  "slug": "bito",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Bito sells two things that sound unrelated but share a goal: lower the cost and raise the quality of AI-assisted engineering. Governor routes coding-agent requests to cheaper models, and the AI Code Review Agent checks pull requests.",
+    "The pricing page mixes quote-only products with per-seat plans. This guide separates the two and explains how Governor sits between an agent and a model. It also notes the free plan that is no longer listed. Both products are aimed at companies rather than individual buyers. The comparison below uses only figures published on the vendor's site."
+  ],
+  "highlights": [
+    {
+      "feature": "Governor model router",
+      "detail": "Governor is a drop-in endpoint for coding agents such as Claude Code, Cursor, Codex, and Copilot. It chooses a model per request, using open-weight models where they are judged sufficient."
+    },
+    {
+      "feature": "Code Context Engine",
+      "detail": "The context engine sends a distilled brief instead of raw search results. Bito says this cuts the context an agent re-reads on each turn, which reduces token spend."
+    },
+    {
+      "feature": "Spend analytics",
+      "detail": "A dashboard breaks down usage and savings across connected agents. It is meant to show where requests go and which model choices changed the bill."
+    },
+    {
+      "feature": "AI code reviews",
+      "detail": "Bito reviews pull requests in GitHub, GitLab, and Bitbucket, and inside VS Code, JetBrains, Cursor, and Windsurf. Teams can add custom guidelines and apply suggested fixes."
+    },
+    {
+      "feature": "Deployment choice",
+      "detail": "Governor runs as a hosted service or on-premises. Code reviews are hosted by default, with a self-hosted add-on available on the Professional plan. The add-on is priced per seat."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Bito cost?",
+      "paragraphs": [
+        "Bito's pricing page covers three products. Governor and AI Architect are usage-based and priced after a conversation. AI Code Reviews are sold per seat with published rates. The published rates apply only to the code review product, so compare like with like.",
+        "Code Reviews cost $15 per seat per month on Team when billed monthly, or $12 on annual billing. Professional costs $25 monthly or $20 annual. Both include 5,000 lines per seat each month. Annual billing lowers the monthly equivalent, but it commits the team for a year.",
+        "Additional review volume costs $5 per 1,000 lines. Professional adds custom guidelines, Jira, Confluence, Google Docs, and CI/CD reviews, plus a 14-day trial with no credit card. Overage is billed separately, so a busy repository can exceed the seat price.",
+        "Enterprise pricing is custom and adds SSO, SAML, multi-organisation support, and on-premises deployment. There is no permanent free plan on the current page. Ask whether the trial covers the review product, Governor, or both. The answer changes what you can test before signing."
+      ]
+    },
+    {
+      "heading": "What does Bito Governor do?",
+      "paragraphs": [
+        "Governor sits between a coding agent and model providers. You point the agent's base URL at Governor, and it forwards each request to a model it selects for that task. That endpoint is meant to replace the provider URL the agent already uses.",
+        "The selection uses the context engine's view of the request plus routing rules. Harder tasks can go to frontier models, while routine ones can use open-weight models. Start with the defaults and inspect the decisions before tuning. A short log of routing decisions shows where each request went.",
+        "Teams can bring their own API keys or connect an existing gateway. In that case model costs pass through to the provider, and Governor adds routing and reporting on top. That option suits teams that already have negotiated provider rates.",
+        "The vendor markets a 40% to 70% reduction in agent spend, but that figure comes from Bito's own material. Treat it as a claim to test on your traffic, not a guarantee. Test the claim on a sample of real tasks before relying on it for budgeting."
+      ]
+    },
+    {
+      "heading": "Who is Bito for?",
+      "paragraphs": [
+        "Governor fits engineering leaders who pay several agent vendors and want one view of spend. It is most useful when a team already runs Claude Code, Cursor, Codex, or Copilot at volume. The value grows with the number of agents and providers in use.",
+        "The code review product fits teams that want automated first-pass feedback in Git and the IDE. It is a better match for organisations than for individual hobbyists. It works in GitHub, GitLab, and Bitbucket, and inside common editors. That coverage matters for teams that review in more than one place.",
+        "Developers looking for a free assistant will not find one here. The entry point is a 14-day trial on Professional, after which a paid plan is required. The trial is the only no-cost route listed. A trial is the only way to judge whether the product fits."
+      ]
+    },
+    {
+      "heading": "A Bito workflow for cutting agent spend",
+      "paragraphs": [
+        "Start with one agent and one repository. Point the agent at the Governor endpoint, index the repo, and confirm that requests still complete with acceptable quality. Record the before and after cost for that repository. One repository also keeps the first bill easy to interpret.",
+        "Let Governor route traffic for a week and compare the dashboard with your existing provider bill. Look at which tasks moved to cheaper models and where quality dropped. Compare token counts as well as dollars, because pricing varies by model.",
+        "Tune the routing rules around the tasks that matter. Keep frontier models for complex refactors and allow open-weight models for search, summarisation, and routine edits. A rule that sends too much work to a cheap model can hurt quality. Keep a short note of each rule and the reason behind it.",
+        "For code review, install the Git app and set guidelines that reflect your standards. Review the first batches closely, then widen the rollout as the noise level falls. Set a line budget for review overage before the first month ends."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Bito",
+      "paragraphs": [
+        "Ask for a Governor quote based on your actual codebase size and request volume. The price is not published, so the contract is the only source of truth. Ask what the quote includes and whether it scales with request volume.",
+        "Model the per-seat review cost including overage. The included 5,000 lines per seat can be consumed quickly by a large repository with frequent pull requests. Measure a typical month before choosing seats. Compare that figure with the included lines before adding seats.",
+        "Check the self-hosted add-on price if code must stay inside your network. It is an extra $5 per seat per month on Professional, not part of the base plan. The two products have separate deployment paths. Ask the vendor to confirm which product the add-on covers.",
+        "Confirm retention and training terms in writing. Bito says it does not store code or train models on it, and a security review should verify that for your deployment. Ask for the retention period and the deletion process in writing."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no permanent free plan, only a 14-day trial on the Professional tier.",
+    "Governor and AI Architect pricing are quote-only and not published.",
+    "Review overage costs $5 per 1,000 lines beyond the included volume.",
+    "Self-hosting code reviews is a paid add-on rather than a standard option."
+  ],
+  "faq": [
+    {
+      "question": "Is Bito free?",
+      "answer": "The current pricing page does not list a free plan. Code Reviews offer a 14-day trial without a credit card, and the other products start with a sales conversation."
+    },
+    {
+      "question": "How much do Bito code reviews cost?",
+      "answer": "Team is $15 per seat monthly or $12 annual, and Professional is $25 monthly or $20 annual. Both include 5,000 lines per seat per month."
+    },
+    {
+      "question": "What is Bito Governor?",
+      "answer": "It is a model router for coding agents. It sits behind an agent endpoint, picks a model per request, and reports spend across connected tools."
+    },
+    {
+      "question": "Can Bito run on-premises?",
+      "answer": "Yes. Governor supports on-premises deployment, and code reviews can be self-hosted as an add-on on the Professional plan. That add-on costs $5 per seat per month on Professional."
+    },
+    {
+      "question": "Does Bito store our code?",
+      "answer": "Bito says it does not store code or train models on it. The claim covers its hosted service, so confirm the terms for your deployment during security review."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Bito pricing",
+      "url": "https://bito.ai/pricing"
+    },
+    {
+      "name": "Bito context engine",
+      "url": "https://bito.ai/product/context-engineering/"
+    }
+  ]
+}

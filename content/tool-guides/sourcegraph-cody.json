@@ -1,0 +1,115 @@
+{
+  "slug": "sourcegraph-cody",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Sourcegraph Cody is an AI coding assistant that answers with context from Sourcegraph's code search. It works in VS Code, JetBrains, Visual Studio and the web.",
+    "Cody is sold as part of Sourcegraph Enterprise, with a $16,000 minimum annual contract. The standalone free and Pro plans were discontinued, so this is an enterprise purchase.",
+    "The product is best understood as a layer on top of code search. Without that index, it is a conventional assistant with a high minimum contract. That distinction drives the buying decision. It also explains the price."
+  ],
+  "highlights": [
+    {
+      "feature": "Answers grounded in code search",
+      "detail": "Cody uses Sourcegraph's Search API to find relevant code before answering. That pulls context from across repositories, not just the open file. The result is more specific to a large codebase."
+    },
+    {
+      "feature": "Chat, auto-edit and prompts",
+      "detail": "Cody offers conversational chat, an auto-edit mode and reusable prompts. Chat explains code, auto-edit proposes changes and prompts standardise common requests. All three run inside the editor."
+    },
+    {
+      "feature": "Works across major editors",
+      "detail": "Extensions exist for VS Code, JetBrains and Visual Studio, plus a web interface. Teams can keep their preferred editor. Feature parity between editors is worth checking."
+    },
+    {
+      "feature": "Repository-wide context",
+      "detail": "Sourcegraph indexes code across many repositories. Cody can draw on that index when a question spans services. This is the main difference from an editor-only assistant."
+    },
+    {
+      "feature": "Enterprise contract",
+      "detail": "Cody is available through Sourcegraph Enterprise at a $16,000 minimum annual contract. The contract includes credits for AI features and scales with team size. Ask how credits are counted."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Sourcegraph Cody cost?",
+      "paragraphs": [
+        "Cody is sold through Sourcegraph Enterprise. The pricing page lists a $16,000 minimum annual contract, which includes credits for AI features. The total scales with team size. There is no free or Pro plan to test first. Sourcegraph discontinued those standalone Cody plans, so buyers commit at the enterprise level. A trial may be available through sales.",
+        "Budget for the platform, not just the assistant. Sourcegraph code search, indexing and deployment are part of the purchase. That makes the comparison with per-seat tools misleading. Ask what happens when the credit balance runs out mid-year. That answer often changes the budget case.",
+        "The minimum buys more than the assistant. Code search, indexing and enterprise controls are part of the platform. That changes the comparison with per-seat tools. Budget for the whole package rather than the AI feature alone, and include the internal engineering time needed to keep repositories indexed."
+      ]
+    },
+    {
+      "heading": "What Cody adds to a coding assistant",
+      "paragraphs": [
+        "The differentiator is context. Cody queries Sourcegraph's search index before it answers. A question about an API can pull in callers from other repositories. Chat handles explanation and exploration. Auto-edit proposes a change in the editor, and prompts save repeatable instructions. The combination covers the common ways developers ask for help.",
+        "The web interface matters for reviewers and architects. They can ask about code without opening an IDE. That extends the assistant beyond the people writing commits. That makes it useful for design reviews as well as coding. Reviewers can check a change before it reaches an editor.",
+        "Search grounding helps with unfamiliar code. A question about a function can surface its callers and tests. The answer cites files, so you can inspect the evidence. That audit trail matters in large organisations, where a wrong answer can send a team down the wrong path for days. That is the difference between a demo and a daily tool."
+      ]
+    },
+    {
+      "heading": "Who Cody is for",
+      "paragraphs": [
+        "Large organisations with many repositories are the intended buyer. The value of code search grows with codebase size. A single-repo team gets less from the indexing layer. Regulated companies often need on-premises or controlled deployment. Sourcegraph sells enterprise deployment options and privacy controls. That fit is a reason to accept the contract size.",
+        "Small teams and individual developers should look at lighter tools. The minimum contract is hard to justify without an enterprise code search need. A smaller team can rarely use enough of the index to justify it. Check the index price before assuming a small team is excluded.",
+        "Architects reviewing cross-service changes get value from the web interface. They can ask questions without setting up an IDE. The same index supports developers in their editors. One platform serves both groups, which is easier to justify than two separate tools. Procurement teams tend to prefer one contract over two."
+      ]
+    },
+    {
+      "heading": "A Cody workflow on an unfamiliar service",
+      "paragraphs": [
+        "Start with a chat question about where a behaviour is implemented. Cody searches the indexed repositories and cites the files it used. Open those files before trusting the summary. Ask a follow-up that crosses repository boundaries, such as which services call an endpoint. This is where the search grounding helps most. Check the answer against the actual references.",
+        "Use auto-edit for the change, then review the diff in the editor. Run the tests that cover the affected service. Prompt templates can capture the steps your team repeats. Keep the prompt short so the diff stays reviewable. Record the prompt that produced the best diff.",
+        "Ask where a behaviour is defined before asking for a fix. The first answer maps the code, and the second changes it. Review both against the cited files. Then run the tests that cover the area, especially when the change crosses repository boundaries. Document the result so the next reviewer can follow it."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Cody",
+      "paragraphs": [
+        "Confirm which repositories are indexed and how fresh the index is. Stale context produces confident but wrong answers. Ask how often indexing runs for active branches. Check editor feature parity. Chat, auto-edit and prompts may not behave identically in every IDE. Test the editor your team actually uses.",
+        "Model the contract against adoption. A $16,000 minimum only pays off if developers use the assistant regularly. Plan onboarding and a way to measure usage. Start with one team and expand only after usage is visible. Review the numbers after the first quarter.",
+        "Check the indexing scope before signing. Repositories outside the index will not inform answers. Ask how permissions are enforced for each repository. A wrong permission model can expose code to the wrong people, so test it with a restricted account. Then run the same test with a developer account."
+      ]
+    }
+  ],
+  "limitations": [
+    "The minimum annual contract is $16,000, which excludes small teams.",
+    "Free and Pro plans are no longer available.",
+    "Answer quality depends on the coverage and freshness of the code index.",
+    "Features can differ between supported editors."
+  ],
+  "faq": [
+    {
+      "question": "How much does Sourcegraph Cody cost?",
+      "answer": "Cody is sold through Sourcegraph Enterprise with a $16,000 minimum annual contract. The contract includes AI credits and scales with team size. Ask for a written quote."
+    },
+    {
+      "question": "Is there a free version of Cody?",
+      "answer": "No. Sourcegraph discontinued the standalone free and Pro plans. Cody is now offered as part of the enterprise platform. Buyers need an enterprise contract to use it."
+    },
+    {
+      "question": "Which editors does Cody support?",
+      "answer": "Cody has extensions for VS Code, JetBrains and Visual Studio, plus a web interface. Check feature parity for your editor before standardising. Test the one your team uses."
+    },
+    {
+      "question": "How is Cody different from other coding assistants?",
+      "answer": "Cody grounds answers in Sourcegraph's code search index. That gives it repository-wide context across large, multi-repo codebases. That context is the main reason enterprises choose it."
+    },
+    {
+      "question": "Does Cody require Sourcegraph?",
+      "answer": "Yes. Cody is part of the Sourcegraph platform and relies on its code search and indexing. It is not a standalone extension you can buy separately."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sourcegraph pricing",
+      "url": "https://sourcegraph.com/pricing"
+    },
+    {
+      "name": "Sourcegraph Cody",
+      "url": "https://sourcegraph.com/cody"
+    },
+    {
+      "name": "Cody documentation",
+      "url": "https://sourcegraph.com/docs/cody"
+    }
+  ]
+}

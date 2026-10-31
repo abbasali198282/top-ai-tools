@@ -1,0 +1,108 @@
+{
+  "slug": "gpt4all",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "GPT4All is a free, open-source desktop chatbot from Nomic AI. It runs language models on your own computer, including laptops without a dedicated graphics card.",
+    "The app bundles a model library, a chat interface and LocalDocs, which answers questions about your own files. Everything stays on the device, so it works offline. The model library lists quantised builds, so you can pick a size that fits your memory.",
+    "There is no subscription. The project also ships a local server mode and Python bindings for developers who want to build on the same runtime."
+  ],
+  "highlights": [
+    {
+      "feature": "Runs locally without a GPU",
+      "detail": "GPT4All is designed for ordinary consumer hardware. It can use a GPU when one is available, but a CPU-only laptop is enough to start. That lowers the entry cost compared with GPU-dependent stacks."
+    },
+    {
+      "feature": "Local document chat",
+      "detail": "LocalDocs indexes files you add and answers questions with retrieved passages. You can keep a private knowledge base without uploading documents. The quality depends on the files and the model you choose."
+    },
+    {
+      "feature": "One-click installers",
+      "detail": "Installers are provided for Windows, macOS and Linux. The app manages model downloads and chat history in one place. Users do not need a Python environment to get started."
+    },
+    {
+      "feature": "Local server mode with API access",
+      "detail": "A server mode exposes the local model to other programs on your machine. Developers can query it from scripts or an internal tool. Traffic stays local unless you deliberately open it to a network."
+    },
+    {
+      "feature": "Python bindings",
+      "detail": "Python bindings let developers load models and generate text from their own code. That supports experiments and internal tools built on the same local runtime. Packaging and distribution remain your responsibility."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "GPT4All pricing: free, with hardware as the cost",
+      "paragraphs": [
+        "GPT4All is free to download and use. Nomic AI does not list a paid tier for the desktop app. The code is released under the MIT licence, while individual model weights carry their own terms. Software cost is zero. The practical cost is hardware. A machine with 8GB of memory can run small models, and 16GB opens more options.",
+        "Faster CPUs and GPUs improve response time rather than changing the feature set. Memory is the constraint that matters most. Because there is no metering, heavy use costs nothing extra. That makes the app attractive for long drafting sessions and repeated document questions. Check model licences before commercial distribution of output. A permissive app licence does not grant rights to every model."
+      ]
+    },
+    {
+      "heading": "How GPT4All runs a local model",
+      "paragraphs": [
+        "The app downloads a model file and loads it into memory. Inference happens on the device, so prompts and answers do not leave the machine. Chat history is stored locally as well. Closing the app does not send anything to a server. LocalDocs adds retrieval. It splits your documents into chunks, finds relevant passages for a question and passes them to the model.",
+        "This works best with clean text files rather than scanned images. Conversion to plain text often fixes poor answers. For developers, the local server exposes an endpoint that other software can call. Python bindings offer a more direct route inside a script. Both approaches use the same downloaded model. That keeps experiments consistent with the desktop app."
+      ]
+    },
+    {
+      "heading": "Who GPT4All suits",
+      "paragraphs": [
+        "Privacy-first individuals are the core audience. Journalists, researchers and clinicians often need to question sensitive documents without a cloud account. A local index keeps that material on one machine. It also works when the internet is unavailable. Small teams without a GPU budget can standardise on it for drafting and summarisation.",
+        "The install is simple, and the model library avoids a separate setup step. Performance will not match a hosted frontier model. For routine writing, that gap is often acceptable. Developers prototyping offline features find the server and Python bindings useful. The same code can later move to a larger runtime. Anyone needing multi-user administration should look elsewhere. GPT4All is a desktop tool, not a shared service."
+      ]
+    },
+    {
+      "heading": "A GPT4All setup, step by step",
+      "paragraphs": [
+        "Install the app for your operating system and open the model library. Pick a model sized for your memory, then download it. Start with a smaller model to confirm the machine handles inference comfortably. You can always move up after a speed test.",
+        "Create a LocalDocs collection and add a few representative files. Ask a question whose answer you already know. If retrieval misses obvious passages, convert the documents to plain text and try again. Clean source files matter more than a clever prompt. Keep collections small and focused. One collection per project is easier to reason about than a single index of everything.",
+        "Remove outdated files so answers do not cite stale material. Name collections so a colleague can find them later. If you need programmatic access, enable the local server and test from a script. Bind it to localhost and avoid exposing it to an untrusted network. Record the model name and version beside any output you publish. That makes later review possible."
+      ]
+    },
+    {
+      "heading": "What to check before standardising on GPT4All",
+      "paragraphs": [
+        "Benchmark on your own documents. Retrieval quality varies with file format, length and language. A model that answers general questions well may still miss details buried in long reports. Test with the messiest files your team actually has. Confirm memory headroom on the oldest laptop in the team.",
+        "A model that fits one machine may fail on another. Standardise on a size that works across the fleet rather than the newest device. A shared model recommendation prevents support tickets. Review the licence for each model you distribute or deploy.",
+        "The app is MIT licensed, but weights are separate. Some models restrict commercial use or require attribution. Keep a short approved list for the team. Decide how updates will be handled. Local installs are not managed centrally, and models change. A short internal note on supported versions prevents months of inconsistent output. Assign one person to own the standard."
+      ]
+    }
+  ],
+  "limitations": [
+    "CPU-only machines produce slow responses on larger models.",
+    "LocalDocs works best with clean text, not scanned documents.",
+    "There is no central admin, sync or team workspace.",
+    "Model quality depends on the weights you download and your memory."
+  ],
+  "faq": [
+    {
+      "question": "Is GPT4All really free?",
+      "answer": "Yes. The desktop app is free and open source under the MIT licence, with no subscription. You pay only for hardware and electricity, and model weights may have their own terms."
+    },
+    {
+      "question": "Do I need a GPU?",
+      "answer": "No. GPT4All runs on CPU-only laptops, though a GPU improves speed. Memory matters most, so choose a model that fits comfortably in your available RAM."
+    },
+    {
+      "question": "What is LocalDocs?",
+      "answer": "LocalDocs is document chat. It indexes files on your device and answers questions using retrieved passages. Your documents stay local, and the app can work offline once the model is downloaded."
+    },
+    {
+      "question": "Can other programs use GPT4All?",
+      "answer": "Yes. A local server mode exposes the model through an API. Python bindings let developers call it from their own code on the same machine, without sending data to a hosted service."
+    },
+    {
+      "question": "Which platforms are supported?",
+      "answer": "GPT4All provides installers for Windows, macOS and Linux. The same app manages model downloads and local chat history on each platform. Hardware requirements vary with model size, so start with a small build."
+    }
+  ],
+  "sources": [
+    {
+      "name": "GPT4All by Nomic AI",
+      "url": "https://www.nomic.ai/gpt4all"
+    },
+    {
+      "name": "GPT4All repository",
+      "url": "https://github.com/nomic-ai/gpt4all"
+    }
+  ]
+}

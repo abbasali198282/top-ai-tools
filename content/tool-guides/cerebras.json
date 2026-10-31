@@ -1,0 +1,114 @@
+{
+  "slug": "cerebras",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Cerebras sells inference served on its own wafer-scale chips. The company rents access through an API rather than selling GPU hours. You send tokens, it returns tokens, and the bill follows published token rates.",
+    "The draw is throughput. Cerebras lists roughly 3,000 tokens per second for GPT OSS 120B. That is a vendor figure, not a benchmark we ran. For teams pushing large volumes or long outputs, the speed difference can matter more than the headline price.",
+    "Its public catalogue is short, so the choice is about speed and fit rather than endless variety."
+  ],
+  "highlights": [
+    {
+      "feature": "Wafer-scale inference",
+      "detail": "Cerebras runs models on its own wafer-scale systems instead of racks of GPUs. The company designs both the chip and the serving stack. Customers reach it through a hosted API or an enterprise agreement."
+    },
+    {
+      "feature": "GPT OSS 120B at $0.35/$0.75",
+      "detail": "The pricing page lists GPT OSS 120B at $0.35 per million input tokens and $0.75 per million output tokens. It also reports about 3,000 tokens per second for that model."
+    },
+    {
+      "feature": "OpenAI-compatible API",
+      "detail": "Requests use the familiar OpenAI chat format. Most code needs a new base URL and API key rather than a rewrite. That keeps switching costs low for a prototype."
+    },
+    {
+      "feature": "Promotional credit",
+      "detail": "Cerebras offers a one-time $5 credit. You must add a valid payment method, and the credit expires after 30 days. Access pauses when the credit runs out unless you buy pay-as-you-go credits."
+    },
+    {
+      "feature": "Enterprise capacity",
+      "detail": "Enterprise pricing is available by agreement. Cerebras also sells its CS-3 systems for organisations that want the hardware on their own site. Both paths are quote-only."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Cerebras pricing: tokens, not GPU hours",
+      "paragraphs": [
+        "Cerebras bills per million tokens. GPT OSS 120B costs $0.35 for input and $0.75 for output. Qwen 3.8 27B costs $0.99 for input and $1.49 for output. Those are the two rates shown on the pricing page.",
+        "A chat request produces both kinds of tokens, so the effective cost depends on prompt and answer length. Long prompts lean on the input rate. Long answers lean on the output rate, which is usually higher.",
+        "The page separates a Developer tier from enterprise plans. Developer pricing is aimed at development, evaluation and experimentation. It is explicitly not intended for production use. Production capacity comes through a commercial agreement.",
+        "There is no open-ended free tier. The $5 credit is a one-time promotion, and it requires a payment method. It expires 30 days after activation, so it is a short trial rather than a permanent free allowance."
+      ]
+    },
+    {
+      "heading": "How Cerebras serves models quickly",
+      "paragraphs": [
+        "Most inference services spread a model across many GPUs. Cerebras keeps a large model on a single wafer-scale engine with memory close to the compute. That design reduces the communication between chips that can slow a response.",
+        "The company reports token speeds in its pricing table. GPT OSS 120B is listed at about 3,000 tokens per second, and Qwen 3.8 27B at about 1,850. Treat those as vendor measurements, not independent results.",
+        "Faster tokens change product design. A coding assistant can stream a longer answer before the user loses patience. A batch job can finish sooner, which matters when you pay by token but also by wall-clock time.",
+        "The benefit is easiest to see with long outputs. A 2,000-token answer takes far less wall-clock time at 3,000 tokens per second than at a few hundred. That is why coding and agent workloads are a natural test."
+      ]
+    },
+    {
+      "heading": "Who Cerebras is for",
+      "paragraphs": [
+        "The service suits teams that serve open-weight models at high volume. If your bottleneck is tokens per second rather than model choice, Cerebras is worth testing. It also fits latency-sensitive demos where a slow first token kills the experience.",
+        "It is a narrower fit for teams that need a specific frontier model. The public catalogue is small, and the pricing page lists only a couple of models at a time. Check the supported model list before you design around it.",
+        "Enterprises with data residency or hardware requirements may prefer the CS-3 route. That is a different purchase from the hosted API, with a sales process and a quote."
+      ]
+    },
+    {
+      "heading": "A Cerebras workflow teardown",
+      "paragraphs": [
+        "Start by creating an account and adding a payment method to unlock the $5 credit. Generate an API key, then point an OpenAI-compatible client at the Cerebras endpoint. Send a small prompt and confirm the model name.",
+        "Measure time to first token and total latency on your own workload. Vendor token rates are useful, but your prompt shape and output length decide the bill. Run a representative sample before committing.",
+        "Compare the result with your current provider on quality and cost per finished task. If the speed gain does not change the product, the cheaper provider may still win. If it does, move a small slice of traffic first.",
+        "Log input and output tokens for every test call. Multiply them by the published rates to estimate the monthly bill. That simple model is more reliable than judging cost from a single short prompt."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Cerebras",
+      "paragraphs": [
+        "Confirm the model you need is still listed. Catalogues change, and the pricing page is the source of truth for rates. A model that disappears will force a migration you did not plan.",
+        "Read the credit terms. The $5 promotion expires after 30 days and needs a payment method. It is easy to assume the service is free when the credit is really a short trial.",
+        "Ask about production limits before launch. The Developer tier is not meant for live traffic. If your product depends on sustained throughput, get the enterprise terms in writing."
+      ]
+    }
+  ],
+  "limitations": [
+    "The public model catalogue is small compared with general-purpose inference providers.",
+    "The $5 credit requires a payment method and expires 30 days after activation.",
+    "Developer-tier pricing is explicitly not intended for production workloads.",
+    "Enterprise and CS-3 pricing are quote-only, so total cost is not public."
+  ],
+  "faq": [
+    {
+      "question": "How much does Cerebras charge for GPT OSS 120B?",
+      "answer": "The pricing page lists $0.35 per million input tokens and $0.75 per million output tokens. It also reports about 3,000 tokens per second for the model."
+    },
+    {
+      "question": "Is there a free Cerebras tier?",
+      "answer": "Cerebras offers a one-time $5 promotional credit. You must add a valid payment method, and the credit expires after 30 days. There is no permanent free allowance."
+    },
+    {
+      "question": "Is the Cerebras API OpenAI-compatible?",
+      "answer": "Yes. Requests use the OpenAI chat format, so existing clients usually need only a new base URL and API key. Check model names against the current catalogue."
+    },
+    {
+      "question": "Can I use Cerebras in production?",
+      "answer": "Production use requires a commercial agreement. The Developer tier is described as being for development, evaluation and experimentation, not live production traffic. Ask sales about capacity before a public launch."
+    },
+    {
+      "question": "Does Cerebras sell hardware?",
+      "answer": "Yes. Cerebras sells CS-3 systems as well as cloud inference. Hardware and enterprise cloud terms are quoted through sales rather than published online. The hosted API is the self-service route."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cerebras inference pricing",
+      "url": "https://www.cerebras.ai/pricing"
+    },
+    {
+      "name": "Cerebras",
+      "url": "https://www.cerebras.ai"
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "slug": "langfuse",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Langfuse is an open-source platform for tracing and improving LLM applications. It records what a model call did, stores prompts with versions and runs evaluations against collected data. The code is MIT licensed and can be self-hosted.",
+    "The hosted cloud has a free Hobby plan, a Core plan at $29 per month and a Pro plan at $199. An Enterprise tier is $2,499 per month. All plans meter usage in units, so the entry price is not the whole story.",
+    "The trade is control versus convenience. Self-hosting keeps data in your infrastructure, while the cloud removes the database and upgrade work."
+  ],
+  "highlights": [
+    {
+      "feature": "Open-source tracing",
+      "detail": "Langfuse records traces, spans and generations for an AI application. The software is MIT licensed, so you can run it yourself. Self-hosting removes the per-unit platform fee but adds operational work."
+    },
+    {
+      "feature": "Prompt management",
+      "detail": "Prompts are stored with versions and labels. The application fetches a prompt at runtime instead of hard-coding it. That lets a team change wording without a full deploy."
+    },
+    {
+      "feature": "Evaluations and scores",
+      "detail": "You can attach scores to traces and build evaluation pipelines. Datasets hold the cases you test against. Results stay linked to the traces that produced them."
+    },
+    {
+      "feature": "Cost analytics",
+      "detail": "The platform calculates cost from token usage and model prices. You can break it down by user, session or feature. That makes an expensive path visible before the invoice arrives."
+    },
+    {
+      "feature": "Free cloud tier",
+      "detail": "Hobby costs nothing and includes 50,000 units per month, 30 days of data access and two users. No credit card is required. It is aimed at hobby projects and proofs of concept."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Langfuse pricing: free, $29 core, $199 pro",
+      "paragraphs": [
+        "Hobby is free with 50,000 units per month, 30 days of data access and two users. Core costs $29 per month and raises the allowance to 100,000 units, 90 days of data and unlimited users.",
+        "Pro costs $199 per month. It keeps 100,000 units but extends data access to three years. It also adds retention management, unlimited annotation queues, higher rate limits and compliance reports.",
+        "Enterprise is $2,499 per month with 100,000 units, audit logs, SCIM and custom rate limits. A Teams add-on costs $300 per month and brings enterprise SSO and fine-grained RBAC.",
+        "Extra units cost $8 per 100,000 on the paid cloud plans, with lower rates at volume. A unit is not a request, so estimate from your actual trace and observation volume rather than request count alone."
+      ]
+    },
+    {
+      "heading": "Tracing, prompts and evaluations",
+      "paragraphs": [
+        "A trace is the container for one operation, such as a user question. Inside it, spans and generations show retrieval, tool calls and model responses. The timeline makes a slow or wrong step easy to find.",
+        "Prompts live in the platform with versions and labels. The SDK fetches the version assigned to an environment. A rollback is a label change rather than a code rollback.",
+        "Evaluations attach scores to traces or dataset runs. You can score with code, a model or a human review queue. The scores become a record of quality that can be compared across releases.",
+        "Cost analytics uses token counts and model prices to estimate spend. It is an estimate, not an invoice, but it is close enough to spot a runaway prompt. Filter by user or session to find the source."
+      ]
+    },
+    {
+      "heading": "Who Langfuse is for",
+      "paragraphs": [
+        "The strongest fit is an engineering team that wants to own its observability data. Self-hosting keeps traces inside their infrastructure. The MIT licence also makes the platform easier to inspect and extend.",
+        "It suits teams that care about prompts as much as logs. Storing prompts with versions and linking them to traces closes the gap between a change and its effect. Evaluation adds a quality check on top.",
+        "It is heavier than a simple log dashboard. A team with one prompt and no evaluation plan may not need it. The free cloud plan is a low-risk way to test whether the workflow sticks.",
+        "The self-hosted route also appeals to platform teams. They can put Langfuse next to their existing database and backup process. That avoids a new vendor review, but it does not avoid the work of running another service."
+      ]
+    },
+    {
+      "heading": "A Langfuse workflow teardown",
+      "paragraphs": [
+        "Create a project and copy the keys. Add the SDK to one service and trace a single request. Check that the trace shows the model, tokens, latency and any nested spans you expected.",
+        "Move one prompt into prompt management and fetch it by label. Compare the traced output with the previous hard-coded version. Then create a small dataset from real cases and attach a scorer.",
+        "Run the evaluation before and after a change. Review the traces behind any score drop. Keep the dataset and prompt versions together so the next release starts from a known baseline.",
+        "Add a small amount of metadata, such as environment and feature name. It is easier to decide on tags at the start than to backfill thousands of traces later. The tags make the dashboards useful when volume grows."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Langfuse",
+      "paragraphs": [
+        "Understand the unit meter. Hobby includes 50,000 units and Core includes 100,000. A trace with many spans can consume more than a simple request, so measure a real workload first.",
+        "Decide between cloud and self-hosting. Self-hosting is free under the MIT licence but needs a database, object storage and upgrades. The cloud removes that work at a per-unit price.",
+        "Check the retention you need. Hobby keeps 30 days and Core keeps 90. Pro extends to three years, which matters for audits or long-term quality reviews."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free Hobby plan is limited to two users and 30 days of data.",
+    "Usage is metered in units, so a trace-heavy app can exceed the included amount.",
+    "Self-hosting is free but requires you to run and upgrade the stack.",
+    "Enterprise features such as audit logs and SCIM start at $2,499 per month."
+  ],
+  "faq": [
+    {
+      "question": "How much does Langfuse cost?",
+      "answer": "Hobby is free, Core is $29 per month and Pro is $199 per month. Enterprise is $2,499 per month. Paid plans include 100,000 units, with extra units at $8 per 100,000."
+    },
+    {
+      "question": "Is Langfuse open source?",
+      "answer": "Yes. Langfuse is MIT licensed and can be self-hosted. The cloud service is a separate hosted option with plan limits and per-unit pricing. The code and the hosted plans are different purchase decisions."
+    },
+    {
+      "question": "What is a Langfuse unit?",
+      "answer": "Units are the usage measure for the cloud plans. They are not the same as requests, because a trace can contain several observations. Check the current definition before estimating a bill."
+    },
+    {
+      "question": "Does Langfuse include prompt management?",
+      "answer": "Yes. Prompts are stored with versions and labels and can be fetched at runtime. That lets teams change prompts without redeploying the application. The app requests the label it needs."
+    },
+    {
+      "question": "Can Langfuse run evaluations?",
+      "answer": "Yes. It supports scores, datasets and evaluation pipelines. Results link back to traces so a reviewer can inspect the request behind a score. Scores can come from code, a model or a person."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Langfuse pricing",
+      "url": "https://langfuse.com/pricing"
+    },
+    {
+      "name": "Langfuse documentation",
+      "url": "https://langfuse.com/docs"
+    }
+  ]
+}

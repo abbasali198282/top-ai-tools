@@ -1,0 +1,114 @@
+{
+  "slug": "braintrust",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Braintrust is a workspace for testing and watching AI applications. It records traces of model calls, runs evaluations against datasets and compares prompts or models in a playground. The goal is to make quality measurable before and after a release.",
+    "It is aimed at product and ML teams that ship LLM features. A free Starter plan covers small projects without a credit card, and the paid Pro plan is $249 per month. Both plans meter model credits, processed data and scores.",
+    "The platform is most useful once a team has real traffic to inspect and a repeatable way to score answers."
+  ],
+  "highlights": [
+    {
+      "feature": "Tracing and debugging",
+      "detail": "Braintrust logs each step of an AI request as a trace. You can inspect inputs, outputs, latency and errors in one view. That makes a bad answer easier to reproduce than reading raw logs."
+    },
+    {
+      "feature": "Evals and experiments",
+      "detail": "You define test cases, run them against a prompt or model and score the results. Experiments can be compared side by side. The workflow is built for repeated evaluation, not a one-off script."
+    },
+    {
+      "feature": "Dataset management",
+      "detail": "Datasets hold the cases you evaluate against. They live in the platform and can be reused across experiments. That keeps a team from rebuilding the same test set in a notebook."
+    },
+    {
+      "feature": "AI proxy with caching",
+      "detail": "Braintrust offers a proxy that sits between your app and model providers. It can cache and log requests. The logs feed the same tracing and cost views as direct SDK instrumentation."
+    },
+    {
+      "feature": "SDKs and MCP server",
+      "detail": "SDKs cover Python, TypeScript, Go, Ruby and C#, among other languages. An MCP server connects coding agents to Braintrust data. A CLI handles instrumentation and eval runs."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Braintrust pricing: free starter, $249 pro",
+      "paragraphs": [
+        "Starter costs $0 per month and does not require a credit card. It includes $10 in model credits, 1GB of processed data and 10,000 scores. Data is retained for 14 days, and users, projects and datasets are unlimited.",
+        "Pro costs $249 per month. It raises the allowance to $100 in model credits, 5GB of processed data and 50,000 scores. Retention extends to 30 days, and the plan adds custom charts, environments, RBAC and priority support.",
+        "Overage is metered. Extra processed data is $4 per GB on Starter and $3 per GB on Pro. Extra scores are $2.50 per 1,000 on Starter and $1.50 per 1,000 on Pro. Pro also charges $0.50 per GB per month for longer retention.",
+        "Enterprise is custom priced. It adds custom retention and export, on-premises or hosted deployment, and premium support. The public page does not list an enterprise starting price."
+      ]
+    },
+    {
+      "heading": "Tracing, evals and datasets in Braintrust",
+      "paragraphs": [
+        "A trace shows the full path of a request. For an agent, that may include several model calls, tool use and retrieval. Braintrust records each span so you can find the step that failed.",
+        "An eval attaches a dataset to a task and a set of scorers. You run the task over the cases and review the scores. The same setup can compare two prompts or two models without rewriting the test harness.",
+        "The playground is for quick comparisons. You change a prompt or model and inspect outputs before committing to a full eval. Datasets and experiments keep that exploration connected to the rest of the project.",
+        "A useful habit is to add every production failure to a dataset. The eval suite then grows from real behaviour rather than guesses. Over time it becomes the team's memory of what went wrong."
+      ]
+    },
+    {
+      "heading": "Who Braintrust is for",
+      "paragraphs": [
+        "The fit is a team shipping an LLM feature to real users. They need to know whether a prompt change helped, and they need evidence beyond a few manual checks. Braintrust puts traces, datasets and scores in one place.",
+        "It also suits teams with several engineers touching prompts. Shared datasets and experiment history reduce the chance that two people test against different cases. The playground gives non-specialists a way to inspect behaviour.",
+        "It is overkill for a solo prototype with one prompt and no users. The free plan makes it cheap to try, but the real value appears when quality regressions cost money or trust."
+      ]
+    },
+    {
+      "heading": "A Braintrust workflow teardown",
+      "paragraphs": [
+        "Start by instrumenting one endpoint with an SDK or the proxy. Confirm that traces arrive with the fields you need. Add metadata such as user tier or prompt version so later filters are useful.",
+        "Build a small dataset from real cases, including failures. Write a scorer that matches the task, such as exact match or a model-graded rubric. Run a baseline experiment before changing anything.",
+        "Change one variable, rerun the experiment and compare scores. If the change wins, keep the dataset for the next release. Review traces for the cases that regressed, because an average can hide a bad segment."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Braintrust",
+      "paragraphs": [
+        "Check the retention window. Starter keeps data for 14 days and Pro for 30. If you need a year of history for audits, the enterprise terms matter more than the monthly fee.",
+        "Estimate processed data and score volume. These meters drive overage, and a busy evaluation suite can consume them faster than expected. Model credits are a separate meter on top.",
+        "Decide how you will score quality. A platform cannot supply a good rubric for your product. Budget time for dataset curation and scorer design, not just integration.",
+        "Finally, check who owns the evaluation loop. If no one reviews failing cases, the dashboards become decoration. Assign an owner and a release check that uses the scores."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free Starter plan retains data for only 14 days.",
+    "The jump from free to the Pro plan is $249 per month.",
+    "Processed data, scores and model credits are separate metered overages.",
+    "Evaluation quality depends on the datasets and scorers your team writes."
+  ],
+  "faq": [
+    {
+      "question": "How much does Braintrust cost?",
+      "answer": "Starter is free with $10 in model credits, 1GB of processed data and 10,000 scores. Pro is $249 per month with larger allowances. Enterprise pricing is custom."
+    },
+    {
+      "question": "Does Braintrust require a credit card?",
+      "answer": "No. The Starter plan is free and the pricing page says no credit card is required. Paid usage and overages are billed once you upgrade or exceed the included amounts."
+    },
+    {
+      "question": "What is Braintrust used for?",
+      "answer": "It is used for tracing LLM calls, running evaluations and comparing prompts or models. Teams use it to catch quality regressions before shipping a change."
+    },
+    {
+      "question": "Which languages does Braintrust support?",
+      "answer": "Its documentation lists SDKs for Python, TypeScript, Go, Ruby, C# and Java, among others. There is also a CLI and an MCP server for agent integrations."
+    },
+    {
+      "question": "Is Braintrust only for evaluations?",
+      "answer": "No. It also provides observability through traces, a prompt playground, dataset management and an AI proxy with caching and logging. The eval tools sit alongside those features."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Braintrust pricing",
+      "url": "https://www.braintrust.dev/pricing"
+    },
+    {
+      "name": "Braintrust documentation",
+      "url": "https://www.braintrust.dev/docs"
+    }
+  ]
+}

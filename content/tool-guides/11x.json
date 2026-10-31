@@ -1,0 +1,113 @@
+{
+  "slug": "11x",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "11x sells AI agents that work revenue pipelines. Alice handles outbound prospecting, Julian answers inbound demand, and a third agent pursues expansion inside existing accounts.",
+    "The agents research prospects, send personalised outreach and reply across email, chat, voice and messaging channels. Activity is meant to land in the CRM rather than a separate spreadsheet.",
+    "There is no public price list. 11x routes buyers through a demo and scopes the contract afterwards. Teams should arrive with a defined sales motion and clean CRM data. A shortlist helps: decide which funnel stage the agent should own first."
+  ],
+  "highlights": [
+    {
+      "feature": "AI agents for outbound, inbound and expansion",
+      "detail": "Alice runs outbound research and outreach. Julian qualifies inbound enquiries and books meetings. The expansion agent contacts existing customers about upgrades and routes complex deals to a rep."
+    },
+    {
+      "feature": "Multichannel outreach",
+      "detail": "Agents work across email, voice, chat, SMS and WhatsApp. A prospect can start on one channel and continue on another. The agent keeps context through the CRM rather than a single inbox."
+    },
+    {
+      "feature": "CRM-native sync and enrichment",
+      "detail": "Salesforce appears among the integrations, and CRM context feeds personalisation. Research draws on account updates and contact details. Activity is written back so reps see what the agent did."
+    },
+    {
+      "feature": "Inbound routing and booking",
+      "detail": "Julian qualifies inbound leads in multiple languages, then books a meeting with the right rep. Routing rules can send enquiries to a specific calendar. Chili Piper is supported for handoff."
+    },
+    {
+      "feature": "Voice and chat on your site",
+      "detail": "A phone number or voice widget lets a website answer enquiries directly. The voice agent is pitched at qualification and meeting booking rather than full support. A demo line is available before purchase."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "11x pricing: no public price list",
+      "paragraphs": [
+        "11x does not publish plan prices. The pricing URL returns a not-found page, and the homepage offers a demo instead of a checkout. That is a deliberate sales-led model rather than a missing page. Buyers cannot self-serve a subscription today. The practical route is a scoped quote. Expect questions about target accounts, contact volume, channels and CRM.",
+        "Each of those changes the amount of agent capacity and implementation work required. A broad brief will produce a broad, expensive proposal. Because no figure is listed, ignore older third-party numbers. A contract signed last year may not match today's packaging. Ask for the annual total, the included volume and the cost of additional contacts in writing. Also ask what happens if you exceed the volume."
+      ]
+    },
+    {
+      "heading": "How 11x's agents work",
+      "paragraphs": [
+        "Alice starts with research. It reads account and contact data, looks for live signals and drafts a message for that specific person. The agent then sends outreach and handles replies across the configured channels. Each message should reference something real about the prospect. Julian covers the other direction. It answers inbound enquiries by voice, chat, SMS, email or WhatsApp, qualifies the request and books time with the right rep.",
+        "Routing rules decide where each conversation goes. The agent can follow custom routing rather than a single queue. The expansion agent works existing accounts. It watches CRM and usage signals, then starts conversations about upgrades. Simple renewals can be handled by the agent, while larger deals are passed to a person. That split keeps high-value negotiations human."
+      ]
+    },
+    {
+      "heading": "Who 11x is for",
+      "paragraphs": [
+        "The target buyer is a B2B revenue team with a defined ideal customer profile. If the sales motion depends on personalised outreach at volume, an agent can take the repetitive first steps. Teams with no ICP definition will struggle to get useful output.",
+        "The agent amplifies whatever targeting you give it. It also suits companies that already run inbound demand. Julian adds coverage outside office hours and in more languages than a small team can staff. Handoff rules matter more than raw answer quality here.",
+        "A fast route to a human is often the winning feature. Expansion use cases fit subscription businesses with clear upgrade paths. Companies selling one-off projects have less to automate. In every case, a human still owns the deal once a meeting is booked. The agent is strongest before the first real conversation."
+      ]
+    },
+    {
+      "heading": "An 11x rollout, step by step",
+      "paragraphs": [
+        "Define the ICP and the offer before any configuration. The agent can only personalise around a clear segment and a specific reason to reach out. Vague inputs produce generic email that gets ignored. Write three example messages you would be happy to receive.",
+        "Connect the CRM and map the fields the agent may read and write. Clean the data first, because the agent will amplify whatever is already there. Agree which lifecycle stages belong to the agent and which stay with reps. Ambiguity here causes duplicate outreach. Launch on one channel and a small list. Email is easier to review than voice, so start there if the team is new to AI outreach.",
+        "Read every reply for the first two weeks and correct the prompt and qualification rules. Keep a shared log of failures. Add voice and messaging once reply quality is stable. Set routing so hot leads reach a person quickly. Review meetings booked against pipeline created, not message volume. A high reply rate with no meetings is not success."
+      ]
+    },
+    {
+      "heading": "What to check before committing to 11x",
+      "paragraphs": [
+        "Ask what is included in the annual figure. Contact volume, channels, voice minutes and implementation support may each be priced separately. Get the overage rules in writing before you launch. A pilot that works can become expensive at full volume.",
+        "Check how the agent handles a negative reply and an opt-out. Compliance depends on prompt design and suppression lists, not just the model. Ask to see the default behaviour and the audit trail. Test an unsubscribe path end to end. Confirm CRM write access and field mapping.",
+        "A bad sync can pollute reports and annoy reps. Test on a sandbox or a small segment before connecting production. Decide who owns cleanup when a record is wrong. Request references from companies with a similar sales motion. Results depend heavily on list quality, offer and follow-up rules. A reference in a different market tells you less than a pilot in yours. Agree success measures before the contract starts."
+      ]
+    }
+  ],
+  "limitations": [
+    "11x publishes no prices, so every deal starts with a scoped quote.",
+    "There is no self-serve checkout or public free tier.",
+    "Voice and messaging costs depend on volume and contract terms.",
+    "Results depend on CRM data quality and a clearly defined ICP."
+  ],
+  "faq": [
+    {
+      "question": "How much does 11x cost?",
+      "answer": "11x does not publish pricing. The website routes buyers to a demo, and the contract is scoped to channels, contact volume and CRM requirements. Treat any figure you see elsewhere as unverified."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "No public free trial is listed. The homepage demo lets you try the voice agent, but full deployment starts with a sales conversation. Expect a scoped contract rather than a self-serve checkout."
+    },
+    {
+      "question": "Does 11x replace SDRs?",
+      "answer": "The agents handle research, outreach, replies and meeting booking. Complex deals, negotiation and closing still need people. Most teams use 11x to add capacity rather than remove the whole team."
+    },
+    {
+      "question": "Which channels does 11x cover?",
+      "answer": "Email, voice, chat, SMS and WhatsApp, plus social outreach for outbound. Inbound agents can answer voice and chat enquiries and route them to the right rep."
+    },
+    {
+      "question": "Does 11x integrate with Salesforce?",
+      "answer": "Yes. Salesforce is listed among the CRM integrations, and Chili Piper is supported for inbound routing. Confirm the exact field mapping and write permissions during scoping."
+    }
+  ],
+  "sources": [
+    {
+      "name": "11x",
+      "url": "https://www.11x.ai/"
+    },
+    {
+      "name": "11x Alice agent",
+      "url": "https://www.11x.ai/worker/alice"
+    },
+    {
+      "name": "11x Julian agent",
+      "url": "https://www.11x.ai/worker/julian"
+    }
+  ]
+}

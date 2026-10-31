@@ -1,0 +1,109 @@
+{
+  "slug": "hailuo-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Hailuo AI is MiniMax's consumer video studio. It generates short clips from text prompts or uploaded references, with an emphasis on keeping a subject consistent across shots.",
+    "The public site now leads with MiniMax H3, which accepts image, video and audio references. Clips render at up to 2K and default to five seconds.",
+    "Subscription prices are no longer published on the public pages. This guide separates what is verifiable from what you must confirm inside the app. The consumer app and the developer API are priced in completely different ways."
+  ],
+  "highlights": [
+    {
+      "feature": "Reference-driven generation",
+      "detail": "The prompt box accepts up to twelve references, labelled Refs in the interface. Images, video and audio can each guide the output rather than text alone."
+    },
+    {
+      "feature": "Omni Reference",
+      "detail": "Omni Reference keeps a character or object recognisable across separate generations. That is the feature most short-form creators use to build a recurring on-screen persona."
+    },
+    {
+      "feature": "Text to video and image to video",
+      "detail": "A written prompt or an uploaded still can start a clip. The MiniMax API documentation lists text, image, first and last frame, and reference tasks for the same models."
+    },
+    {
+      "feature": "Short clips at up to 2K",
+      "detail": "The interface defaults to five second clips and offers 2K output on the H3 model. Longer sequences are assembled by generating and joining multiple shots."
+    },
+    {
+      "feature": "Developer API",
+      "detail": "MiniMax sells the same video models through its platform API, priced per second of output. Developers can call it without using the consumer interface."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Hailuo AI cost?",
+      "paragraphs": [
+        "No subscription prices are published on the public site. The pricing URL redirects to the app homepage, and plan details appear only after signing in. A promotional banner offers 3,000 free credits for downloading the MiniMax Design app. That is a new-user allowance rather than a standing free tier.",
+        "Developers have clearer numbers. MiniMax lists H3 output at $0.13 per second at 2K and $0.08 per second at 768P. Cheaper variants exist. H3-Highspeed costs $0.06 per second at 768P, and H3-Lite costs $0.04 at 768P or $0.025 at 480P. The first five reference images per task are free.",
+        "Developers get published per-second rates. H3 output costs $0.13 per second at 2K and $0.08 at 768P. Highspeed and Lite variants trade quality for lower prices. The public site still advertises 3,000 free credits for installing the MiniMax Design app. Treat that as a trial rather than a standing free tier. Subscription tiers appear only inside the product after sign-in."
+      ]
+    },
+    {
+      "heading": "What Hailuo AI generates",
+      "paragraphs": [
+        "The core output is a short video clip. You describe motion, camera behaviour and subject, then choose resolution and aspect ratio before rendering. References change the behaviour. Supplying a photo keeps a face or product recognisable, while a video reference can transfer motion or pacing.",
+        "References are the centre of the interface. The prompt box accepts up to twelve items, labelled Refs, covering images, video and audio. Omni Reference keeps a character or product recognisable between separate renders. Audio can be supplied as a reference too. The API documentation notes that audio input is free, which makes lip-sync and rhythm-driven clips practical.",
+        "A gallery of community outputs sits on the homepage. It doubles as inspiration and as a realistic sample of what the model produces at each setting. H3 accepts image, video and audio inputs and renders at up to 2K. The default clip length is five seconds, with several aspect ratios available. Longer sequences are assembled by generating separate shots."
+      ]
+    },
+    {
+      "heading": "Who Hailuo AI is for",
+      "paragraphs": [
+        "Short-form creators are the main audience. Five second clips suit social hooks, product teasers and looped backgrounds better than narrative scenes. Small brands use it for concept visuals before committing to a shoot. A generated clip can test a lighting idea or camera move cheaply.",
+        "Developers building video features should go straight to the API. Per-second pricing is published, which makes cost modelling far easier than consumer plans. Filmmakers needing long continuous takes will find the format restrictive. Sequences are built from short shots rather than single extended renders."
+      ]
+    },
+    {
+      "heading": "A Hailuo AI clip from prompt to export",
+      "paragraphs": [
+        "Prepare the reference before writing the prompt. A clean, well-lit photo of the subject produces more consistent results than a cluttered frame. Describe camera movement and subject action separately. Mixing both into one long sentence gives the model conflicting instructions.",
+        "Render at the lowest resolution that meets the brief. Test the composition cheaply, then re-render the approved shot at 2K. Check the first and last frames before committing to a longer sequence. Continuity problems are easier to fix on a single clip than across an edit.",
+        "Audio references cost nothing according to the API documentation. That makes lip-sync and rhythm-driven experiments cheaper. Keep reference images clean and well lit, because clutter confuses identity retention. Download the approved clip rather than relying on the gallery. Credits cover generation, not permanent hosting."
+      ]
+    },
+    {
+      "heading": "What to check before paying for Hailuo AI",
+      "paragraphs": [
+        "Open the billing screen and record the plan prices yourself. They are not public, and promotional credit offers can mask the real monthly cost. Confirm how many credits a 2K render consumes. Resolution and clip length both change the cost, so a single test tells you little about a full project.",
+        "Compare subscription credits with API pricing before committing. Per-second billing is easier to model for steady output. A monthly plan only makes sense when you generate regularly and value the interface. Check the commercial terms for generated footage. Consumer plans and API usage can carry different licences. Compare against API pricing if you generate at volume. Per-second billing is often cheaper than subscription credits once output passes a few hundred clips."
+      ]
+    }
+  ],
+  "limitations": [
+    "Subscription prices and credit allowances are not published publicly and appear only after sign-in.",
+    "Clips default to five seconds, so longer sequences must be generated and joined manually.",
+    "Credit consumption varies by resolution and model, which makes monthly costs hard to predict.",
+    "Consumer plan terms and API terms differ, so commercial use needs checking in both places."
+  ],
+  "faq": [
+    {
+      "question": "How much does Hailuo AI cost?",
+      "answer": "Subscription prices are not published publicly and appear only after signing in. API pricing starts at $0.025 per second for H3-Lite at 480P."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "A promotional banner offers 3,000 free credits for downloading the MiniMax Design app. That is a new-user offer rather than a permanent free plan."
+    },
+    {
+      "question": "How long are Hailuo AI clips?",
+      "answer": "The interface defaults to five second clips at up to 2K resolution. Longer sequences are built by generating separate shots and editing them together."
+    },
+    {
+      "question": "What is Omni Reference?",
+      "answer": "It is a reference input that keeps a subject consistent across generations. The prompt box accepts up to twelve references, including images, video and audio."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. MiniMax sells the H3 family through its platform API with per-second pricing, including text to video, image to video and reference tasks."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hailuo AI homepage",
+      "url": "https://hailuoai.video/"
+    },
+    {
+      "name": "MiniMax API pricing",
+      "url": "https://platform.minimax.io/docs/pricing/overview"
+    }
+  ]
+}

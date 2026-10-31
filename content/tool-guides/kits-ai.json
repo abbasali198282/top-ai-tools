@@ -1,0 +1,115 @@
+{
+  "slug": "kits-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Kits.AI (kits.ai) is a browser studio for AI vocals. You upload a dry vocal or type lyrics, then convert the performance into a licensed voice model. The company also sells stem separation, mastering and harmony tools.",
+    "Its library is built around artist-licensed voices rather than scraped likenesses. That is the main difference from general voice changers. Producers can also train a private clone or design a voice from traits.",
+    "This guide covers the 2026 plans and how download minutes work. It also lists what to test before you put a Kits voice on a release."
+  ],
+  "highlights": [
+    {
+      "feature": "Artist-licensed voice library",
+      "detail": "Kits advertises more than 100 royalty-free artist voices. The models are licensed for use on the platform, which reduces the legal risk of publishing an AI cover. Check the terms for each voice before release."
+    },
+    {
+      "feature": "Voice cloning",
+      "detail": "Starter and above include professional voice cloning, while Free includes instant cloning with lower model quality. You can keep several custom voices in your account, limited by voice slots on the Starter plan."
+    },
+    {
+      "feature": "Vocal Blender and Vocal Designer",
+      "detail": "Blender mixes two or more voices into a new tone. Designer builds a voice from selectable traits. Both create custom models that occupy voice slots and can be reused across projects."
+    },
+    {
+      "feature": "Stem separation and mastering",
+      "detail": "The Stem Splitter isolates vocals, drums, bass and instruments. Vocal Remover strips vocals or reverb, and AI Mastering finishes a track. These tools sit beside conversion rather than replacing a full DAW."
+    },
+    {
+      "feature": "Kits API",
+      "detail": "The API exposes voice conversion, voice blending and vocal removal. Developers generate API tokens in the dashboard and send audio jobs programmatically. It is aimed at apps that need music-grade voice models."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Kits.AI cost?",
+      "paragraphs": [
+        "Free costs $0 and includes 15 conversion minutes. It gives you no voice slots and no download minutes, so you can hear results but cannot export them. Voice Designer, Vocal Blender and generative vocals are available for testing. It is a demo tier, not a production tier.",
+        "Starter costs $10 per month, or $96 billed yearly. It includes 60 conversion minutes, two voice slots and 15 download minutes. Professional cloning, advanced settings and the Choir tool arrive at this tier. Most hobby projects start here. It is the cheapest way to export a finished vocal.",
+        "Producer costs $30 monthly, or $192 yearly. Conversions and voice slots become unlimited, and download minutes rise to 60. Professional costs $60 monthly, or $480 yearly, with unlimited downloads as well. The jump from Producer to Professional is mostly about export volume.",
+        "Kits says annual billing saves up to 47%, depending on the plan. It also states that unlimited usage is subject to fair use. Existing subscriptions can carry different prices, so confirm the figure inside your account before upgrading. Download minutes are the real constraint for most users."
+      ]
+    },
+    {
+      "heading": "What can you do inside Kits.AI Studio?",
+      "paragraphs": [
+        "The core action is vocal conversion. You upload a dry acapella, pick a voice, and the service renders a new take. Advanced settings let you adjust how closely the output follows the source performance. The original timing and phrasing are preserved.",
+        "Around that sit utility tools. Stem Splitter separates a mixed track, Vocal Remover isolates or removes a part, and Vocal Enhance cleans noise. Harmonies, pitch editing and key detection help tidy an arrangement before conversion. These are practical additions rather than headline features.",
+        "Generative tools go further. Vocal Generator turns lyrics into a topline idea, and the AI Instrument Library offers session instruments. Speaking Voices produces voiceover from a script in a chosen voice. The desktop app gives the studio a native window.",
+        "The API mirrors part of the studio. It supports conversion, blending and vocal removal, which covers most batch use cases. Mixing and arrangement still happen in your own DAW. The API is a delivery channel, not a separate product. Treat it as infrastructure rather than a creative tool."
+      ]
+    },
+    {
+      "heading": "Who is Kits.AI for?",
+      "paragraphs": [
+        "The main user is a music producer or songwriter. It suits quick demos, AI covers and vocal ideas that a session singer would otherwise record. The licensed library matters most for published work. It also helps when a label wants a known tone without booking the artist.",
+        "Content creators are a second group. They use speaking voices and short conversions for videos, podcasts and social clips. The free tier is enough to judge quality before paying. Download limits decide whether the workflow is practical week to week.",
+        "It is less suited to podcast cleanup or meeting transcription. Those jobs need different tools. Kits is built around singing and musical material, and its pricing is structured around conversion and download minutes. Buyers with speech-heavy work should look elsewhere."
+      ]
+    },
+    {
+      "heading": "A Kits.AI vocal workflow, step by step",
+      "paragraphs": [
+        "Begin with a clean take. Record a dry vocal with no reverb, compression or backing track. Conversion works best when the source is isolated, because the model copies pitch, timing and expression from what it hears. A noisy take produces a noisy result.",
+        "Upload the file and choose a voice. Audition two or three options before committing, since each model handles range and tone differently. Save the one that fits, then adjust advanced settings if the plan allows it. Keep the original file untouched.",
+        "Render and download. Watch your download minutes, not just conversions. A Producer plan gives 60 download minutes, which can disappear quickly across several revisions of a three-minute song. Bounce only when the part is final. Download only after the arrangement is settled.",
+        "Finish outside Kits. Take the converted stem into your DAW for tuning, effects and mixing. If you used an artist voice, keep a record of the license terms with the project files. That record matters if a distributor asks questions later."
+      ]
+    },
+    {
+      "heading": "What to check before buying Kits.AI",
+      "paragraphs": [
+        "Check the download allowance first. Free cannot export at all, and Starter's 15 minutes is modest. Producer and Professional change the economics, especially if you revise a vocal many times. Count revisions, not songs. That number predicts your monthly cost better than the headline price.",
+        "Read the license for the specific voice. A royalty-free label does not mean every use is permitted. Confirm that your release, monetization and platform distribution are covered before you publish. Save a copy of the terms you relied on. When in doubt, ask Kits support in writing.",
+        "Test your own material. Upload a verse with vibrato, a belt and a quiet passage. Listen for artifacts at the edges and in sustained notes, then compare models rather than trusting a demo reel. Your microphone and room will expose different flaws.",
+        "Consider the API only if you need volume. The studio is the primary product, and API work still consumes plan capacity. Ask how API jobs are metered before you build a pipeline around them. Support response time matters for production use."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free includes 15 conversion minutes but zero download minutes, so exports require a paid plan.",
+    "Starter caps you at two voice slots and 15 download minutes per month.",
+    "Unlimited conversion and voice slots are subject to fair use, not an absolute guarantee.",
+    "Kits is a vocal tool, not a DAW; arrangement and final mixing happen elsewhere."
+  ],
+  "faq": [
+    {
+      "question": "Can I use Kits.AI for free?",
+      "answer": "Yes, with 15 conversion minutes, no voice slots and no download minutes. You can test the studio and generative tools, but you need a paid plan to export audio."
+    },
+    {
+      "question": "How much does Kits.AI cost?",
+      "answer": "Starter is $10 per month or $96 yearly. Producer is $30 monthly or $192 yearly, and Professional is $60 monthly or $480 yearly. Annual billing is discounted."
+    },
+    {
+      "question": "Are the artist voices licensed?",
+      "answer": "Kits describes its library as royalty-free and artist-licensed. License terms can vary by voice, so confirm the specific model covers your release and monetization plans."
+    },
+    {
+      "question": "Does Kits.AI have an API?",
+      "answer": "Yes. The API supports voice conversion, voice blending and vocal remover jobs. You create tokens in the dashboard and send audio jobs from your own application."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kits.AI pricing",
+      "url": "https://kits.ai/pricing"
+    },
+    {
+      "name": "Kits.AI features",
+      "url": "https://kits.ai/features"
+    },
+    {
+      "name": "Kits API",
+      "url": "https://www.kits.ai/api"
+    }
+  ]
+}

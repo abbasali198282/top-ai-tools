@@ -1,0 +1,112 @@
+{
+  "slug": "superwhisper",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Superwhisper (superwhisper.com) is a voice-to-text app for macOS, Windows, iOS and Android. It transcribes speech locally or through a cloud model and pastes the result into whatever app you are using.",
+    "The app is built around modes. A message mode writes casually, an email mode writes formally, and a legal mode can be more precise. Each mode can select its own voice model and language model.",
+    "This guide covers the 2026 pricing and the free tier's limits. It also explains how offline processing changes the privacy story. It explains which features need a paid plan and how the trial works."
+  ],
+  "highlights": [
+    {
+      "feature": "Offline transcription",
+      "detail": "Local models run on your machine, so audio does not need to leave the device. That suits confidential notes and travel without a reliable connection. Offline quality depends on the hardware you own."
+    },
+    {
+      "feature": "Custom modes",
+      "detail": "Each mode bundles a voice model, a language model and formatting rules. You can create one for support replies and another for long documents. Modes can be tied to specific apps."
+    },
+    {
+      "feature": "Custom vocabulary",
+      "detail": "Names, abbreviations and technical terms can be entered once and reused. The app then prefers those spellings in later dictation. This reduces the corrections needed for specialised work."
+    },
+    {
+      "feature": "File and clipboard transcription",
+      "detail": "Pro can transcribe audio and video files, not just live speech. The clipboard integration pastes the edited transcript into the active app. File transcription is useful for interviews and meeting recordings."
+    },
+    {
+      "feature": "Bring your own AI keys",
+      "detail": "Pro users can connect their own API keys for cloud models. The homepage lists GPT, Claude, Llama, Grok and Gemini among the choices. That gives control over cost and model selection."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Superwhisper cost?",
+      "paragraphs": [
+        "Free costs $0 and includes voice-to-text in any app, 100 or more languages and unlimited Whisper models. Meetings are available on Mac only. Custom prompt control and email support are included, and no card is required. It is a usable daily driver for simple dictation. The main limits are model choice and file transcription.",
+        "Pro costs $8.49 per month, $84.99 per year or $249.99 as a lifetime licence. It adds your own AI API keys, unlimited cloud and local models, file transcription and translation to English. Priority support and a 30-day refund are included. Annual billing saves roughly two months against monthly. The lifetime option removes recurring fees entirely.",
+        "A free trial covers 3,000 words of Pro features before the free tier applies. That is enough to test cloud models and file transcription. After the trial, the free features remain available indefinitely. Three thousand words is roughly ten minutes of continuous speech. Test the features you care about first.",
+        "Enterprise is custom priced and adds SOC 2 Type II certification, centralized billing and authentication, model access control and hosted models. Volume discounts are available. The site asks teams to contact sales for a quote. Expect a security review before deployment."
+      ]
+    },
+    {
+      "heading": "What makes Superwhisper different?",
+      "paragraphs": [
+        "The first difference is where processing happens. Local models keep audio on the device, while cloud models offer higher accuracy and speed. You can choose per mode rather than committing to one approach. That flexibility suits both privacy and quality. Switching is a setting, not a separate product.",
+        "The second is the mode system. Most dictation tools apply one cleanup style everywhere. Superwhisper lets a mode carry its own prompt, so the same voice can produce a chat reply or a formal paragraph. A mode can also choose its own language model. That is closer to a writing assistant than a transcriber.",
+        "The third is model choice. Pro supports bring-your-own keys and several model providers. That means you are not locked into one vendor's transcription or editing model. You pay those providers directly for usage. The trade-off is more setup and more accounts to manage.",
+        "The app also works at the system level. It inserts text wherever the cursor is, including browsers, editors and chat apps. There is no separate editor to learn. That keeps the workflow close to typing. It also means permission settings matter from day one."
+      ]
+    },
+    {
+      "heading": "Who is Superwhisper for?",
+      "paragraphs": [
+        "Writers and knowledge workers are the core users. Drafting by voice is faster than typing for many people, especially when the text needs structure. Modes keep the output consistent across apps. The free tier is enough to test the habit. Pro adds the models that make longer drafts practical.",
+        "Developers use it to dictate prompts and commit messages. The vocabulary feature handles library names and camel-case identifiers. It also works well with agentic coding tools that accept typed instructions. Speaking a prompt can be faster than typing one. Accuracy on code terms depends on the vocabulary list.",
+        "Privacy-sensitive users choose the offline mode. Journalists, clinicians and lawyers can dictate without uploading audio. They should still confirm which models run locally on their hardware. Offline mode is only as private as the machine. Disk encryption and device policy still matter.",
+        "Casual users may not need Pro. The free tier covers basic dictation and Whisper models. Pro makes sense when file transcription, translation or cloud models become part of the routine. Try the trial before deciding. The lifetime licence only pays off with long-term use."
+      ]
+    },
+    {
+      "heading": "A Superwhisper dictation workflow",
+      "paragraphs": [
+        "Install the app and grant microphone and accessibility permissions. The accessibility permission lets it type into other apps. On Windows, check the equivalent system setting during setup. Without permission, dictation will not reach the cursor. Restart the app after changing anything.",
+        "Create a mode for each writing context. Start with a message mode and an email mode. Give each a short instruction that describes the tone you want. Keep the instructions specific and brief. You can duplicate a mode and adjust it later.",
+        "Add names and acronyms to the vocabulary list. Do this before a long dictation session, not after. The app will then spell them correctly from the first attempt. Review the list after a week. Remove entries that cause false matches.",
+        "Use push-to-talk for short bursts and a toggle for longer drafts. Review the inserted text before sending anything external. The transcript is a draft, not a final document. Speaking punctuation can help in noisy rooms. A headset microphone improves accuracy more than a new model."
+      ]
+    },
+    {
+      "heading": "What to check before buying Superwhisper",
+      "paragraphs": [
+        "Check your hardware. The support page notes that offline models run best on Apple Silicon Macs. Intel Macs work better with cloud models, which changes the privacy calculation. Memory matters as much as the chip. Test a long file before relying on offline mode.",
+        "Decide between a subscription and a lifetime licence. The lifetime option costs $249.99 and avoids recurring fees. It is worth it only if you expect to use the app for several years. The yearly plan is cheaper in the short term. A 30-day refund reduces the risk.",
+        "Confirm the platforms you need. The app covers macOS, Windows, iOS and Android. Meetings are Mac-only, and some features may vary by platform. Check the release notes for your device. The mobile apps are mainly for dictation. A tablet is not a substitute for a desktop for longer files.",
+        "Test the free tier with your own vocabulary. Dictate a paragraph containing names and technical terms. If corrections are frequent, spend time on the vocabulary list before paying. Compare one cloud model against one local model. That tells you which tier you actually need."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier is limited to Whisper models and does not include file transcription or translation.",
+    "Meetings are Mac-only, even though dictation works on four platforms.",
+    "Offline models run best on Apple Silicon; Intel Macs are steered toward cloud models.",
+    "The lifetime licence is $249.99 upfront, which only pays off over several years of use."
+  ],
+  "faq": [
+    {
+      "question": "How much does Superwhisper cost?",
+      "answer": "Pro is $8.49 per month, $84.99 per year or $249.99 for a lifetime licence. Free covers basic dictation, and Enterprise is custom priced. No card is needed to start on the free tier."
+    },
+    {
+      "question": "Does Superwhisper work offline?",
+      "answer": "Yes, using local models. Offline processing keeps audio on your device. The company notes that local models run best on Apple Silicon Macs. Cloud models need a connection and send audio to a provider."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. You can try Pro features for 3,000 words, then continue on the free tier. The free tier remains available without a time limit. The trial does not require a card."
+    },
+    {
+      "question": "Can Superwhisper transcribe files?",
+      "answer": "Yes, on Pro. It can transcribe audio and video files as well as live dictation, and it can translate other languages into English. File transcription is one of the main reasons to upgrade."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Superwhisper",
+      "url": "https://superwhisper.com/"
+    },
+    {
+      "name": "Superwhisper pricing section",
+      "url": "https://superwhisper.com/#pricing"
+    }
+  ]
+}

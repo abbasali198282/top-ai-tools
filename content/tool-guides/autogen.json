@@ -1,0 +1,114 @@
+{
+  "slug": "autogen",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "AutoGen is Microsoft's open-source framework for building multi-agent applications in Python. It provides high-level conversational agents, a lower-level event-driven runtime, and a visual tool for prototyping without code.",
+    "The code is free under the MIT licence, and there is no hosted AutoGen service to subscribe to. This guide explains the layers, the cost you do carry, and what a small agent team looks like in practice. The framework is a library rather than a service, so you choose where it runs. That freedom is also the main operational burden. The examples are small enough to run locally."
+  ],
+  "highlights": [
+    {
+      "feature": "AgentChat",
+      "detail": "AgentChat is the high-level API for conversational single and multi-agent apps. It requires Python 3.10 or newer and is the recommended starting point for most prototypes."
+    },
+    {
+      "feature": "AutoGen Core",
+      "detail": "Core is the event-driven runtime beneath AgentChat. It supports distributed agents, asynchronous messaging, and custom workflows that go beyond a group chat. It is the layer to choose for custom control."
+    },
+    {
+      "feature": "AutoGen Studio",
+      "detail": "Studio is a web interface for prototyping agents without writing code. It is installed separately and built on AgentChat, so a prototype can later move into Python."
+    },
+    {
+      "feature": "Extensions",
+      "detail": "Extensions connect agents to external services. Examples include an MCP workbench, an OpenAI Assistant agent, and a Docker command-line code executor. Each extension is installed separately."
+    },
+    {
+      "feature": "MIT-licensed code",
+      "detail": "The source code is released under the MIT licence, while the documentation uses CC-BY-4.0. That permissive code licence makes commercial use and modification straightforward. The documentation licence is separate from the code."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does AutoGen cost?",
+      "paragraphs": [
+        "AutoGen has no licence fee. The code is MIT licensed, and you install the packages from PyPI with pip or another Python package manager. A virtual environment keeps the packages separate from other projects. Pinning versions avoids surprise upgrades. That keeps the install reproducible.",
+        "The real cost is model inference. Agents call providers such as OpenAI, Anthropic, or a local model, and you pay that provider or run the hardware yourself. A local model shifts cost to hardware and electricity. Measure token use before promising a budget.",
+        "There is no managed AutoGen cloud with per-seat pricing. You supply the runtime, whether that is a laptop, a container, or a cluster, and you own the scaling and monitoring. A container image makes the runtime reproducible across machines. Logging and retries are your responsibility.",
+        "That structure is cheap for experiments and predictable for teams that already run Python services. It becomes more expensive when nobody owns the operational work. A small team can start on one machine and move to a cluster later. The migration is easier if the runtime is containerised."
+      ]
+    },
+    {
+      "heading": "What is inside AutoGen?",
+      "paragraphs": [
+        "AgentChat provides agents, teams, and termination conditions. A typical setup has an assistant agent, a user proxy, and a group chat that decides which agent speaks next. A termination condition prevents a conversation from running forever. Start with two agents before adding a third.",
+        "Core handles the messaging layer. It is the choice for deterministic workflows, research systems, and distributed agents that span processes or languages. Core is the better fit when messages must survive a process restart. It also supports agents written in different languages.",
+        "Extensions add tools and integrations. The MCP workbench connects Model Context Protocol servers. The Docker executor runs generated code in a container rather than on the host. Run generated code in a sandbox, never on a developer laptop. Test that sandbox separately from the agent loop.",
+        "Studio gives non-coders a way to assemble agents and test prompts. It is useful for demos and early design, but the underlying behaviour is still AgentChat. Studio is a separate install, not part of the core package. Prototypes should be exported before they grow."
+      ]
+    },
+    {
+      "heading": "Who is AutoGen for?",
+      "paragraphs": [
+        "It fits Python developers and researchers building custom agent systems. The framework gives control over message flow, tools, and termination, which matters for non-standard designs. Researchers value the ability to change the message flow. That control comes with more code to maintain.",
+        "Teams that want to embed agents in an existing Python service can use Core without adopting a vendor platform. The MIT licence keeps that option open. The library fits an existing service without a new vendor contract. Deployment stays inside your normal pipeline.",
+        "Buyers who want a managed console, SLAs, and no code should look elsewhere. AutoGen is a library, and support comes from the community and documentation. Support depends on documentation and community answers. A team without Python skills should not start here."
+      ]
+    },
+    {
+      "heading": "An AutoGen workflow with two agents",
+      "paragraphs": [
+        "Install the AgentChat package and a model extension. Create an assistant agent with a system message, then create a second agent for review or a user proxy for input. A clear system message sets the agent's role and limits. Keep the first conversation short.",
+        "Define a team and a termination condition. A simple round-robin or selector group lets agents take turns until a maximum number of messages is reached. A maximum message count is the simplest safety net. Log every turn so a failure can be replayed.",
+        "Add tools only after the basic conversation works. A code executor or MCP tool increases what the agents can do, and it also increases the ways a run can fail. Add one tool at a time and test the failure path.",
+        "Prototype the same idea in Studio if you want to show it to non-developers. Then move the working design back into Python so it can be tested and deployed. Studio is useful for a demo, not for production traffic. The Python version remains the source of truth."
+      ]
+    },
+    {
+      "heading": "What to check before adopting AutoGen",
+      "paragraphs": [
+        "Confirm the package versions you need. AutoGen changed its architecture after 0.2, and older tutorials may use APIs that no longer exist in current releases. Check the release notes before following an older tutorial. Pin the version in your requirements file.",
+        "Decide who owns the runtime. A framework does not provide hosting, logging, retries, or cost controls, so those pieces need an owner before production. Someone must own logs, retries, and cost alerts. A framework will not supply those by default.",
+        "Budget for model calls, not licences. Multi-agent conversations multiply requests, and a group chat can consume far more tokens than a single assistant. A group chat can multiply token use with every turn. Set a per-run budget and stop runaway loops.",
+        "Check the Python requirement. AgentChat needs Python 3.10 or newer, which may matter if your service runs on an older interpreter. Check the interpreter before adopting the newest release. Older services may need an upgrade first. Plan that work into the project."
+      ]
+    }
+  ],
+  "limitations": [
+    "AutoGen is a library, not a managed service with hosting or an SLA.",
+    "Building and running agents requires Python development work.",
+    "The architecture changed after version 0.2, so older examples may not run.",
+    "Multi-agent conversations can multiply model usage and cost."
+  ],
+  "faq": [
+    {
+      "question": "Is AutoGen free?",
+      "answer": "Yes. The code is MIT licensed and free to use. You pay for model inference and the infrastructure that runs your agents. The infrastructure bill is yours to manage."
+    },
+    {
+      "question": "Does AutoGen require coding?",
+      "answer": "AgentChat and Core are Python libraries. AutoGen Studio offers a no-code interface for prototyping, but production systems usually need Python work. Studio is installed separately."
+    },
+    {
+      "question": "What is the difference between AgentChat and Core?",
+      "answer": "AgentChat is the high-level API for conversational agents and teams. Core is the event-driven runtime for distributed or custom agent systems. Most projects start with AgentChat."
+    },
+    {
+      "question": "Can AutoGen run code safely?",
+      "answer": "Extensions include a Docker command-line code executor, which runs generated code in a container. You still need to configure isolation and limits. Isolation settings are your responsibility."
+    },
+    {
+      "question": "Does AutoGen support MCP?",
+      "answer": "Yes. Extensions include an MCP workbench for connecting Model Context Protocol servers to agents. That workbench is one of several extensions. It requires a running MCP server."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AutoGen documentation",
+      "url": "https://microsoft.github.io/autogen/stable/"
+    },
+    {
+      "name": "AutoGen repository",
+      "url": "https://github.com/microsoft/autogen"
+    }
+  ]
+}

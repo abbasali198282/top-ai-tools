@@ -1,0 +1,109 @@
+{
+  "slug": "synthflow",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Synthflow builds AI voice and chat agents for customer calls. The platform covers inbound reception, outbound campaigns and appointment booking on real phone numbers.",
+    "It is sold as an annual enterprise agreement. There is no free plan, no trial and no published per-minute rate. The contract is scoped to call volume, telephony, integrations and launch support.",
+    "That makes Synthflow a sales-led purchase rather than a self-serve tool. Buyers should expect a scoping call, a demo and a security review before they see a number. The process rewards teams that arrive with clear call volumes and a defined use case."
+  ],
+  "highlights": [
+    {
+      "feature": "Inbound and outbound voice agents",
+      "detail": "Agents answer incoming lines and run outbound batches from one workspace. Campaigns dial a contact list, while inbound agents follow routing and escalation rules. Both write transcripts and recordings to the call log."
+    },
+    {
+      "feature": "No-code call flow builder",
+      "detail": "Flows are assembled visually from prompts, knowledge, actions and conditions. A workspace assistant called Aurora can draft the first version from a description. Teams then test and refine the flow without shipping code."
+    },
+    {
+      "feature": "Built-in telephony and number provisioning",
+      "detail": "You can buy or import a phone number and attach it to an agent. Concurrency planning is part of the contract, so call capacity is agreed rather than guessed. WhatsApp Business calling is also supported."
+    },
+    {
+      "feature": "CRM and calendar integrations",
+      "detail": "Salesforce, HubSpot and Stripe appear among the documented integrations. Agents can book meetings, transfer calls and call your own APIs as actions. Webhooks push call data into other systems."
+    },
+    {
+      "feature": "Call analytics and recording",
+      "detail": "Each call keeps a transcript, recording and outcome. Analytics tracks volume and quality over time, and data can be exported. Simulated conversations let teams score an agent before launch."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Synthflow pricing: contract only",
+      "paragraphs": [
+        "The pricing page states the model plainly. Synthflow is sold as an annual enterprise agreement, scoped to call volume, phone system, integrations, security needs and launch support. No figure appears anywhere on that page. Buyers cannot compare list prices or estimate a starting cost without a conversation. There is no free plan, no trial and no rate per minute. Every new deployment starts on an enterprise contract.",
+        "That makes the buying process closer to a telecom deal than to a software subscription with a checkout page. Expect a demo, a scoping call and a security review first. The contract also covers concurrency, routing, escalation paths, handoffs and fallback logic. BPOs and software platforms can add white-label terms. Ask for the total annual cost including numbers, minutes and implementation work. A low headline figure can hide setup fees."
+      ]
+    },
+    {
+      "heading": "How Synthflow agents handle a call",
+      "paragraphs": [
+        "An agent is built from instructions, a knowledge base and a set of actions. The knowledge base answers product or policy questions from your documents and websites. Actions cover transfers, meeting bookings and calls to your own APIs. Memory lets the agent recognise a returning contact.",
+        "Test Center runs simulated conversations and scores them against your criteria before launch. That matters because a voice agent can sound confident while giving a wrong answer. Catching that in a simulation is far cheaper than catching it on a live call.",
+        "Custom evaluations let you define your own pass marks. In production, calls arrive through a provisioned or imported number. Campaigns dial lists in batches, and workflows trigger agents when an event fires. Every call lands in the log with a transcript and recording for review. Analytics then shows volume, outcomes and quality over time."
+      ]
+    },
+    {
+      "heading": "Who Synthflow is for",
+      "paragraphs": [
+        "The stated focus is mid-market and enterprise teams with high call volumes. Clinics, service businesses and agencies are common fits. A reception line that repeats the same five answers is the simplest place to start. Outbound campaigns come later, once the inbound agent is stable. BPOs and software platforms get a different angle. White-label subaccounts let them resell voice agents under their own brand.",
+        "That requires the enterprise contract, so it is not a self-serve option for a small reseller. Setup effort sits with the platform team. Small teams may find the commitment hard to justify. Without a trial, the only way to judge call quality is a guided demo and reference calls. Budget time for a pilot clause in the contract. Decide what call outcomes would make the renewal worthwhile."
+      ]
+    },
+    {
+      "heading": "A Synthflow deployment, step by step",
+      "paragraphs": [
+        "Begin with one call type and a written script. List the questions callers actually ask, then collect the documents that answer them. A tight knowledge base produces fewer wrong answers than a large, messy one. Start with the top ten questions and expand from evidence.",
+        "Build the agent and attach actions. Transfers, bookings and API calls should be tested against real systems, not mocked. Run simulated conversations and score them before a single customer hears the agent. Fix failures in the flow rather than the prompt alone. Provision a number and route a share of live traffic. Keep a human fallback for anything the agent cannot resolve.",
+        "Review transcripts weekly and fix the top three failure reasons. Small corrections compound faster than a full rewrite of the flow. Expand to outbound only after inbound is stable. Batch campaigns raise different risks around consent, timing and list quality. Document the escalation path before volume increases. Check the calling rules for each country before you add it. A small pilot list is the safest way to test outbound."
+      ]
+    },
+    {
+      "heading": "What to check before signing with Synthflow",
+      "paragraphs": [
+        "Ask for the full annual figure in writing. The contract bundles telephony, concurrency, integrations and support, so a low headline can hide implementation fees. Compare the total against your current cost per call, including staff time. Include the cost of any number migration. Confirm which numbers and countries are covered.",
+        "Number availability and call pricing vary by market, and the public page does not list either. Check that your target regions are supported before committing to a launch date. A missing country can stall an entire campaign. Test latency and accent handling on real calls. Voice quality depends on the model, the network and the phone line, and a scripted demo hides most of that.",
+        "Insist on a pilot with your own callers and your own scripts. Measure how often callers ask to repeat themselves. Review data handling and recording retention. Calls contain personal data, and the contract scopes security review. Ask where recordings are stored, how long they are kept and who can export them. Get the answers written into the agreement. Retention rules often decide whether a regulated buyer can proceed."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free plan, trial or published per-minute rate.",
+    "The annual contract bundles telephony and support into one quoted figure.",
+    "White-label subaccounts require an enterprise agreement.",
+    "Call capacity and concurrency are negotiated rather than self-serve."
+  ],
+  "faq": [
+    {
+      "question": "How much does Synthflow cost?",
+      "answer": "Synthflow does not publish prices. It is sold as an annual enterprise agreement scoped to call volume, telephony, integrations, security needs and launch support. You need a quote from the sales team."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "No. The pricing page states there is no free plan or trial. New customers start on an enterprise contract after a demo and a scoping conversation about call volume."
+    },
+    {
+      "question": "Are phone numbers included?",
+      "answer": "Numbers are part of the contract. You can buy or import a number and attach it to an agent. Availability and pricing depend on the countries you need to cover."
+    },
+    {
+      "question": "Does Synthflow have an API?",
+      "answer": "Yes. Synthflow documents an API, webhooks and integrations with Salesforce, HubSpot and Stripe. Concurrency limits are set by your contract rather than a public plan."
+    },
+    {
+      "question": "Can agencies white-label Synthflow?",
+      "answer": "Yes, through white-label subaccounts in an enterprise contract. The pricing page lists this option for BPOs and software platforms. It is not offered to individual self-serve customers, so agencies must discuss it during scoping."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Synthflow pricing",
+      "url": "https://synthflow.ai/pricing"
+    },
+    {
+      "name": "Synthflow documentation",
+      "url": "https://docs.synthflow.ai/getting-started"
+    }
+  ]
+}

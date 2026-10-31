@@ -1,0 +1,110 @@
+{
+  "slug": "skyvern",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Skyvern is an open-source browser automation agent. It reads rendered pages with vision models and language models instead of CSS selectors. That approach survives redesigns which break scripted bots, and it handles pages that never expose clean markup.",
+    "The company sells a managed cloud on three tiers. Hobby costs $29 per month and Pro costs $149. Enterprise is quoted and adds compliance features for regulated buyers.",
+    "A 14-day trial supplies 30,000 credits with Hobby limits. The source code is also published, so engineering teams can self-host the same agent inside their own network."
+  ],
+  "highlights": [
+    {
+      "feature": "Vision-based workflow automation",
+      "detail": "Skyvern looks at the rendered page rather than the underlying HTML. Agents locate fields and buttons the way a person would. A layout change is less likely to break a saved workflow, which cuts maintenance time."
+    },
+    {
+      "feature": "CAPTCHA and 2FA handling",
+      "detail": "Hobby includes a basic CAPTCHA solver. Pro adds an advanced solver plus 2FA and TOTP support. Logins that need a one-time code can therefore run without a person present at the keyboard."
+    },
+    {
+      "feature": "Open-source self-hosted option",
+      "detail": "The code is published on GitHub and can run in Docker. Teams with strict data rules keep browser sessions inside their own network. Self-hosting moves upgrades and maintenance onto your engineers."
+    },
+    {
+      "feature": "Public API and SDKs",
+      "detail": "Python and TypeScript SDKs trigger workflows from your own systems. Webhooks report results back when a run finishes or fails. The same workflow can serve an internal tool or a customer product."
+    },
+    {
+      "feature": "Concurrency by tier",
+      "detail": "Hobby allows 10 simultaneous runs, Pro allows 25 and Enterprise allows 100. That number often decides the plan. Batch portal work needs spare capacity at month end, not average days."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Skyvern pricing: Hobby, Pro and Enterprise",
+      "paragraphs": [
+        "Hobby costs $29 per month and includes 30,000 credits. Skyvern estimates that allowance at roughly 1,200 actions. The plan covers 10 concurrent runs, a basic CAPTCHA solver, webhooks, stored credentials and country-level geo-targeting. Email support is the only channel listed.",
+        "Pro costs $149 per month for 150,000 credits, or about 6,200 actions. It raises concurrency to 25 and adds an advanced CAPTCHA solver, team workspaces, 2FA support, residential proxies and city-level targeting. An extra Skyvern SMS number costs $10 each month.",
+        "Enterprise pricing is custom. The tier adds 100 concurrent runs, HIPAA support, a SOC 2 report, a dedicated Slack channel, Azure Key Vault and Bitwarden. Custom code blocks and human-in-the-loop review are also included. Every self-serve plan starts with a 14-day trial."
+      ]
+    },
+    {
+      "heading": "How Skyvern's agents read a page",
+      "paragraphs": [
+        "A workflow is a sequence of steps rather than a recorded macro. Skyvern renders the page, interprets what it sees and decides where to click or type. Selectors are not the contract, so a moved button does not automatically break the run.",
+        "That is the core promise. Workflows can include navigation, form entry, file downloads, data extraction and waits. Credentials are stored in the workspace so agents can sign in without exposing passwords in prompts. Pro adds one-time-code handling for accounts with two-factor authentication.",
+        "Enterprise adds human review steps. Developers call workflows through the API or the Python and TypeScript SDKs. Webhooks deliver run status and extracted data to another system. Teams that cannot send data to a vendor can run the open-source build in Docker. That option shifts operations to your own infrastructure."
+      ]
+    },
+    {
+      "heading": "Who Skyvern is built for",
+      "paragraphs": [
+        "The clearest fit is back-office work spread across web portals. Insurance quotes, supplier invoices, government filings and carrier dashboards all resist tidy APIs. An agent that reads the screen can cover several of them with one pattern. The work is repetitive but rarely identical. Engineering teams use Skyvern to replace fragile Selenium scripts. The pitch is less maintenance when a vendor redesigns a page.",
+        "Operations teams use it without writing code, though someone still has to define and test each workflow. Ownership matters more than job title. Regulated buyers should look at Enterprise. HIPAA support, a SOC 2 report, key vault integrations and human review are contract features. Smaller teams can start on Hobby and move up when concurrency or captcha difficulty becomes a blocker. Buying more plan than you need wastes credits."
+      ]
+    },
+    {
+      "heading": "A Skyvern workflow, step by step",
+      "paragraphs": [
+        "Start with one portal and one outcome. Write down the fields to read, the fields to fill and the file to collect. A narrow first workflow is easier to judge than a broad automation programme. Pick a task you already understand well.",
+        "Build the steps in the editor or through the SDK. Add stored credentials, then run the workflow against a test account. Watch where the agent hesitates, because those steps usually need a clearer instruction or a longer wait. Fix one failure at a time. Schedule the workflow or trigger it by API. Send results to a webhook so a human can review exceptions.",
+        "Check the credit burn after the first week, then decide whether the allowance fits the monthly volume. A pilot should answer that question. Keep a copy of the workflow definition in version control if you use the API. When a portal changes, compare the failing step with the last working version. That habit turns a broken run into a short fix. It also helps a new teammate understand the automation."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Skyvern",
+      "paragraphs": [
+        "Estimate actions per run, not runs per month. A long portal session with many clicks can consume far more credits than a short form. The action estimate on the pricing page is a useful sanity check for your own numbers.",
+        "Multiply it by your real volume. Confirm the captcha and login requirements of your target sites. Basic solving sits on Hobby, while advanced solving and 2FA start on Pro. If your portals demand one-time codes, the cheaper plan will not finish the job. Test with a real account. Decide where browser sessions and credentials may live. The cloud is quicker to start, while Docker self-hosting keeps traffic inside your network.",
+        "Self-hosting also means you own upgrades, monitoring and uptime. That is a real staffing cost. Test concurrency during your busiest week. Ten parallel runs may be ample for a pilot and far too few for month-end processing. Ask about overage pricing before a large batch, because the public page does not list a rate. Get the answer in writing."
+      ]
+    }
+  ],
+  "limitations": [
+    "Hobby includes only a basic CAPTCHA solver, not the advanced one.",
+    "Two-factor and TOTP support start on the Pro plan.",
+    "Credits are consumed by actions, so long portal sessions cost more.",
+    "Self-hosting moves upgrades, monitoring and scaling onto your own team."
+  ],
+  "faq": [
+    {
+      "question": "How much does Skyvern cost?",
+      "answer": "Hobby costs $29 per month with 30,000 credits. Pro costs $149 per month with 150,000 credits. Enterprise pricing is custom and adds compliance features, higher concurrency and support options."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. Every self-serve plan starts with a 14-day trial that includes 30,000 credits under Hobby limits. Cancel before day 14 and you pay nothing for the trial period."
+    },
+    {
+      "question": "Is Skyvern open source?",
+      "answer": "Yes. The code is published on GitHub and can run in Docker. Self-hosting suits teams that cannot send browser sessions to a vendor, but it moves maintenance to your engineers."
+    },
+    {
+      "question": "Does Skyvern handle CAPTCHAs and two-factor authentication?",
+      "answer": "Hobby includes basic CAPTCHA solving. Advanced solving, 2FA and TOTP support require Pro or Enterprise. Check your target sites before choosing a tier, because login requirements decide the plan."
+    },
+    {
+      "question": "Can I trigger workflows from my own application?",
+      "answer": "Yes. Skyvern offers a public API, Python and TypeScript SDKs, and webhooks. Those let your systems start runs and receive results without opening the dashboard."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Skyvern pricing",
+      "url": "https://www.skyvern.com/pricing"
+    },
+    {
+      "name": "Skyvern",
+      "url": "https://www.skyvern.com/"
+    }
+  ]
+}

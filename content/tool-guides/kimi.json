@@ -1,0 +1,111 @@
+{
+  "slug": "kimi",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Kimi is Moonshot AI's assistant, built for long documents and multi-step work. The consumer app runs on the web, desktop and mobile, and Moonshot sells the same model family through an API.",
+    "The app is free with a Kimi account. Developers pay per token for K3-series models, with a one-million-token context window and tool calling. This guide separates what is free from what is billed.",
+    "The split matters when you compare it with tools that charge a flat seat price. Kimi's free app is generous, while the API is metered. A team may use both for different jobs."
+  ],
+  "highlights": [
+    {
+      "feature": "One-million-token context",
+      "detail": "Kimi's API models accept up to one million tokens of context. That is enough for long reports, codebases and transcripts. A large window still needs a clear question to be useful."
+    },
+    {
+      "feature": "Agent mode",
+      "detail": "Kimi can work through multi-step tasks rather than answer in one turn. Moonshot markets an agent mode that plans and executes subtasks. Supervision matters because the steps can touch real files or services."
+    },
+    {
+      "feature": "Deep Research",
+      "detail": "The app includes a research mode that gathers and synthesises sources. It is aimed at questions that need more than a single web lookup. Output still needs a source check."
+    },
+    {
+      "feature": "Plugins and scheduled tasks",
+      "detail": "Kimi lists plugins and scheduled tasks among its consumer features. Plugins extend what the assistant can reach, while schedules repeat a prompt. Both move it beyond a plain chat window."
+    },
+    {
+      "feature": "Token-based API pricing",
+      "detail": "The K3.1 Pro API costs $2 per million input tokens and $10 per million output tokens. K3 costs $3 and $15, and the Highspeed variant costs $4 and $20."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Kimi cost?",
+      "paragraphs": [
+        "The consumer app is free to use with an account. Moonshot does not publish a consumer subscription price on the pages we checked. Usage limits for the free app are also not stated clearly. API pricing is public. K3.1 Pro costs $2 per million input tokens and $10 per million output tokens. K3 costs $3 and $15, while K3.1 Pro Highspeed costs $4 and $20.",
+        "Those figures are per million tokens, so a long document upload is charged by size. Output tokens usually cost more than input. Estimate both before you commit a workload to the API. A short test with your own documents gives a better estimate than a rate table.",
+        "Watch the output side of the bill. Long answers and agent traces generate many output tokens. A cheaper input rate does not help if the model writes pages of text. Cap output length for routine calls and reserve long answers for real analysis."
+      ]
+    },
+    {
+      "heading": "Kimi's key features",
+      "paragraphs": [
+        "Long context is the headline. Kimi's API models accept up to one million tokens, which suits contract review, research packs and large code folders. The app can also read uploaded files directly. Agent mode handles tasks that need several steps. Kimi can plan, act and report back within one session. The value shows up on repetitive work such as gathering figures from several documents.",
+        "The consumer app adds Deep Research, Docs, plugins and scheduled tasks. Together they cover research, drafting and recurring prompts. Developers get tool calling and visual reasoning through the API. File handling is central to the app. You can upload PDFs, spreadsheets and slides, then ask questions across them. The model cites sections when it can. Check the source before quoting a figure in your own work."
+      ]
+    },
+    {
+      "heading": "Who should use Kimi?",
+      "paragraphs": [
+        "Researchers and analysts with long PDFs are a natural fit. Uploading a report and asking for a comparison beats pasting excerpts into a small context window. The free app makes that easy to test. Developers building agent workflows should look at the API. The price per token is low relative to many frontier models. Tool calling and a large context window reduce the plumbing needed.",
+        "Casual users who want a polished ecosystem may prefer other assistants. Kimi's strength is document depth and agent work, not a large library of third-party integrations. Consultants and legal reviewers can use Kimi for first-pass document work. A long context window reduces the need to split a contract into chunks. The final judgement still belongs to a person. Treat the output as a map of the document, not a ruling."
+      ]
+    },
+    {
+      "heading": "A Kimi workflow for a long report",
+      "paragraphs": [
+        "Begin by uploading the source documents and asking for a structured summary. Name the sections you want, such as method, findings and caveats. A vague request produces a vague summary. Follow up with questions that require cross-referencing. Ask where two documents disagree, and request page references. This is where a large context window earns its keep.",
+        "For a broader question, switch to Deep Research and let Kimi gather outside sources. Then use agent mode to draft a memo from the collected notes. Check every quoted figure against the original. Save the prompts that produce good summaries. A repeatable structure beats a clever one-off question. Include a request for page references and explicit caveats. Reuse the template across similar documents, then compare results."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Kimi",
+      "paragraphs": [
+        "Confirm the context limit for the exact model you call. The family shares a headline number, but effective recall can drop in very long prompts. Test with a document where you know the answers. Check where data is processed and retained. Consumer uploads and API requests may follow different policies. Teams with regulated documents need that difference in writing.",
+        "Measure output token use, since it costs more than input. A verbose model can double a bill even when the input is small. Set a maximum output length for routine calls. Check how uploaded files are stored. Consumer uploads and API requests may follow different rules. If the document is confidential, confirm retention in writing. Also test the model in English and in your other working languages."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free consumer app does not publish clear usage limits.",
+    "Long context does not guarantee accurate recall across a whole document.",
+    "Consumer features and availability can vary by region.",
+    "API costs depend on both input and output token volume."
+  ],
+  "faq": [
+    {
+      "question": "Is Kimi free?",
+      "answer": "The consumer app is free with a Kimi account. Moonshot does not publish a consumer subscription price on the pages we checked. API use is billed per token."
+    },
+    {
+      "question": "How much does the Kimi API cost?",
+      "answer": "K3.1 Pro costs $2 per million input tokens and $10 per million output tokens. K3 costs $3 and $15, and K3.1 Pro Highspeed costs $4 and $20."
+    },
+    {
+      "question": "What is Kimi's context window?",
+      "answer": "Kimi's API models support up to one million tokens of context. That allows long documents or code folders in a single request, subject to the model's effective recall."
+    },
+    {
+      "question": "Does Kimi have an agent mode?",
+      "answer": "Yes. Kimi offers an agent mode for multi-step tasks, alongside Deep Research, plugins and scheduled tasks in the consumer app. It is aimed at multi-step work."
+    },
+    {
+      "question": "Can I use Kimi without an account?",
+      "answer": "No. The app requires a Kimi account, and API access requires a developer account with billing details. There is no guest mode on the website."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kimi",
+      "url": "https://www.kimi.com"
+    },
+    {
+      "name": "Kimi open platform",
+      "url": "https://platform.kimi.ai"
+    },
+    {
+      "name": "Kimi English site",
+      "url": "https://www.kimi.com/en"
+    }
+  ]
+}

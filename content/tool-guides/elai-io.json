@@ -1,0 +1,114 @@
+{
+  "slug": "elai-io",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Elai.io is an avatar video generator aimed at corporate learning. You paste a script, a link or a slide deck, choose a presenter and receive a narrated video. Quizzes and SCORM export let the result sit inside a learning management system.",
+    "The platform also builds a presenter from a selfie and clones a voice in 28 languages. Its pricing is simple: a free minute, then two paid tiers with monthly minute allowances. Team features such as 4K output and extra editors start on the middle plan. Prices are listed in US dollars."
+  ],
+  "highlights": [
+    {
+      "feature": "AI avatar presenters",
+      "detail": "Elai offers a library of stock presenters and a selfie-based custom avatar. The custom route needs one photo rather than a studio session, which keeps a course visually consistent. Avatar choice is limited on the free minute."
+    },
+    {
+      "feature": "Voice cloning in 28 languages",
+      "detail": "A recorded sample can be turned into a synthetic voice that speaks other languages. That helps a trainer appear to present in markets they do not cover. Team plans allow one clone, and enterprise allows three."
+    },
+    {
+      "feature": "Article and PDF to video",
+      "detail": "Text, URLs, PDFs and PowerPoint decks can seed a video. The editor then splits the source into scenes with narration and visuals. Most projects need a script pass before the scenes look right."
+    },
+    {
+      "feature": "Interactive quizzes",
+      "detail": "Videos can include questions that pause playback and check understanding. That turns a passive module into a short assessment. Results can be tracked when the video is exported to an LMS."
+    },
+    {
+      "feature": "SCORM export",
+      "detail": "Elai lists SCORM export so a module can report completion and scores to an LMS. MP4 export remains available for simpler sharing. Teams without an LMS can ignore this feature entirely."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Elai.io pricing: minutes and seats",
+      "paragraphs": [
+        "The free plan includes one minute, one user, more than 80 avatars and 75 or more languages. It is enough to test the editor and hear a voice, but not to finish a module. No card is required to start.",
+        "Creator costs $29 per month, or $23 per month on annual billing, which comes to $276 per year. It includes 15 minutes each month, full HD output and the full avatar and voice library. The plan covers one user only.",
+        "Team costs $125 per month, or $100 per month annually, at $1,200 per year. It raises the allowance to 50 minutes, adds two more editors and three guests, and unlocks 4K video. It also includes premium voices, one selfie avatar and one voice clone.",
+        "Enterprise is quoted by sales with unlimited users, three voice clones, three selfie avatars, SSO and a brand kit. Extra minutes cost $2 each on paid plans. That rate matters when a project runs past its monthly allowance, which happens during revisions."
+      ]
+    },
+    {
+      "heading": "Elai.io features for training teams",
+      "paragraphs": [
+        "The editor is built around slides and scenes rather than a free timeline. Each block holds a presenter, narration and supporting visuals. That structure suits scripted training and makes a late edit predictable. Designers who need free keyframes will miss them.",
+        "Source options include plain text, a URL, a PDF, a PowerPoint file and a blog post. Auto translation produces versions for other regions, and a brand kit applies colours and logos. Screen recording is available for software walkthroughs, so a demo can sit beside the presenter.",
+        "Interactivity is a real differentiator for this price band. Quizzes pause the video and branch to different paths, and SCORM export reports the result. A compliance module can therefore check understanding rather than only play. That is the main reason training teams pick Elai.",
+        "Voice cloning covers 28 languages and sits on Team and Enterprise plans. The selfie avatar is a quick route to a recognisable presenter without a studio. Both features need clear consent from the person involved, including the right to withdraw later."
+      ]
+    },
+    {
+      "heading": "Who Elai.io is for",
+      "paragraphs": [
+        "Corporate learning teams are the primary audience. Onboarding, compliance refreshers and product training all follow scripts that change. A re-render is cheaper than a new shoot, and the presenter stays the same. That consistency matters when a course is updated every quarter, and it removes the scheduling problem of gathering staff for filming.",
+        "Small businesses use Creator for explainers and internal updates. Agencies use Team to produce modules for several clients in one workspace. Both groups benefit from the quiz and SCORM combination, which few tools at this price offer. A single workspace can hold several client brands, although seats are limited. Teams with more than three editors need enterprise terms.",
+        "The free minute is too small for a real course, so the product is effectively paid from the start. Teams wanting cinematic footage or complex motion design should look elsewhere. Solo creators may find the one-seat limit on Creator restrictive once a reviewer joins. Elai's advantage is training interactivity, not visual spectacle."
+      ]
+    },
+    {
+      "heading": "An Elai.io workflow teardown",
+      "paragraphs": [
+        "Begin with the script, not the template. A training module needs learning objectives and a clear sequence before any avatar appears. Paste the text and let the editor propose scenes, then fix the order by hand. A script written for a document usually needs cuts before it works as narration.",
+        "Trim each scene to one idea. Long paragraphs produce long shots that lose attention. Split a dense section into two scenes with a visual change between them. Shorter scenes also make later edits cheaper, because a change touches less footage.",
+        "Choose the presenter and voice together. A formal compliance topic and a friendly product tour need different delivery. Preview a full sentence before committing to a voice, because short samples hide pacing problems. Listen for odd emphasis on product names, and rewrite the line rather than accepting a robotic read.",
+        "Add a quiz where recall matters, and write distractors that reflect real mistakes rather than obvious wrong answers. Test the branch logic before exporting, including the path a failing learner takes. Export SCORM for the LMS and MP4 for the intranet. Check the package in a test environment, because captions can drop on export. A learner who fails should see a useful explanation."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Elai.io",
+      "paragraphs": [
+        "Estimate minutes per learner, not per video. A ten-minute module with two revisions can consume 30 minutes of allowance. The $2 extra-minute rate adds up quickly across a curriculum, so track usage weekly. A pilot module reveals the real burn before a catalogue is promised.",
+        "Confirm the seat count you need. Creator is one user, and Team includes three editors plus three guests. A review group larger than that needs enterprise terms or a second seat, so plan the workflow first. Subject experts often need access only for review, and guest seats can cover them.",
+        "Check the resolution requirement. Creator exports full HD, while 4K sits on Team. If your LMS or channel needs 4K, the entry plan will not do, and you should price Team from the start. File size and playback also change at 4K, so ask your LMS administrator what the platform can serve.",
+        "Ask how SCORM results are reported, because completion, score and time tracking can differ between packages. Test one module with your LMS administrator before a rollout. Get consent for any selfie avatar or cloned voice, and record the approved uses with an end date. Store the signed form with the project files."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan offers one minute, which is too little for a full module.",
+    "Creator includes a single user and full HD output, not 4K.",
+    "Extra minutes cost $2 each once the monthly allowance runs out.",
+    "Voice cloning and selfie avatars are limited to one on Team and three on Enterprise."
+  ],
+  "faq": [
+    {
+      "question": "How much does Elai.io cost?",
+      "answer": "Creator costs $29 per month, or $23 per month on annual billing with 15 minutes. Team costs $125 monthly, or $100 annually, with 50 minutes. Enterprise pricing is quoted."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. The free plan includes one minute, one user and access to the avatar library. It is enough for a test, not for a complete training module."
+    },
+    {
+      "question": "Can Elai.io export to an LMS?",
+      "answer": "Yes. Elai lists SCORM export, which lets a video report completion and quiz results to a learning management system. MP4 export is also available for simpler sharing."
+    },
+    {
+      "question": "Does Elai.io support quizzes?",
+      "answer": "Yes. Videos can include interactive quizzes and branching. Combined with SCORM export, that allows a module to check understanding rather than only play. It suits compliance checks."
+    },
+    {
+      "question": "Can I create an avatar from a selfie?",
+      "answer": "Yes. Team and Enterprise plans include selfie avatars. Team allows one, Enterprise allows three, and written consent is needed from the person shown. A photo is the only input."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Elai.io pricing",
+      "url": "https://elai.io/pricing/"
+    },
+    {
+      "name": "Elai.io",
+      "url": "https://elai.io/"
+    }
+  ]
+}

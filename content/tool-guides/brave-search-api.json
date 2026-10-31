@@ -1,0 +1,113 @@
+{
+  "slug": "brave-search-api",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "The Brave Search API gives developers programmatic access to Brave's own web index. Queries return structured JSON for web, news, images, videos and places. There is no fallback to Google or Bing, which makes the index the product.",
+    "Brave sells prepaid credits rather than subscriptions. The Search plan costs $5 per 1,000 requests, and an Answers plan adds grounded summaries with citations. A credit card is required, and each plan includes a small monthly credit. The API is aimed at AI agents and search products, and privacy is part of the pitch."
+  ],
+  "highlights": [
+    {
+      "feature": "Independent web index",
+      "detail": "Every result comes from Brave's own crawler and ranking system. The company says there is no fallback to another engine for any query. That matters when you need a second source of web data."
+    },
+    {
+      "feature": "Web, news, image, video and place search",
+      "detail": "One key covers several endpoints, including web search, news, images, videos and Places. Results arrive as JSON with ranking and filter parameters. Developers can request extra snippets and schema-enriched fields."
+    },
+    {
+      "feature": "Answers with citations",
+      "detail": "The Answers endpoint runs a search and returns a written response with citations. It supports streaming and works with the OpenAI SDK. Pricing combines a per-request fee with a token fee."
+    },
+    {
+      "feature": "LLM Context for grounding",
+      "detail": "The LLM Context endpoint returns ranked page text that a model can answer from. It is built for retrieval rather than for human-readable search results. Token limits and context thresholds are configurable."
+    },
+    {
+      "feature": "Goggles and custom reranking",
+      "detail": "Goggles let a developer apply custom ranking and filtering to results. That supports specialised indexes, such as a set of trusted domains. The Search plan lists Goggles as a special feature."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What the Brave Search API costs",
+      "paragraphs": [
+        "The Search plan costs $5 per 1,000 requests and supports 50 queries per second. It includes $5 in free credits every month, applied automatically. Credits are prepaid, so there is no monthly subscription to cancel. Volume beyond the credit is billed at the same rate.",
+        "The Answers plan costs $4 per 1,000 requests plus $5 per million input and output tokens. It supports 2 queries per second and includes $5 in monthly credits. Answers supports citations, streaming and the OpenAI SDK. The token fee can dominate at long answers.",
+        "Enterprise pricing is custom and covers higher capacity, bespoke endpoints, invoicing and full-funnel zero data retention. Brave requires a credit card even for the free credits, as an anti-fraud measure. That is unusual for a developer API and worth planning for. Prepaid credits never become a subscription."
+      ]
+    },
+    {
+      "heading": "Brave Search API endpoints and features",
+      "paragraphs": [
+        "Web search is the base endpoint. It returns titles, URLs, snippets and extra metadata, with parameters for region, freshness and result count. News, images, videos and Places use the same key and a similar response shape. Places covers local points of interest.",
+        "The Answers endpoint combines retrieval with generation. It can ground an answer on one search or several, and it returns citations alongside the text. Streaming responses keep a chat interface responsive, and token usage is billed separately from requests. That split matters for cost estimates.",
+        "LLM Context is designed for agents. It returns extracted page text, ranked and trimmed to a token budget, instead of a list of links. Developers can set the maximum tokens and a context threshold. This saves a separate crawling step and reduces prompt assembly work.",
+        "Goggles and schema enrichment support specialised search. A Goggle can rerank or filter results for a domain or topic. Schema-enriched results add structured metadata that saves parsing work downstream. These features sit on the Search plan and are the main reason to choose Brave over a wrapper."
+      ]
+    },
+    {
+      "heading": "Who the Brave Search API is for",
+      "paragraphs": [
+        "The API fits teams building AI assistants that need fresh web context. A chat product can call Search for links or Answers for a cited response. LLM Context suits agents that need page text without running their own crawler. All three paths use one key.",
+        "It also fits privacy-sensitive products. Brave says queries are not shared or used for training, and zero data retention is architectural. Companies that cannot send queries to Google have a credible alternative. Check the storage rights on your plan, because not every plan allows storing results.",
+        "It is a weaker fit for teams that need Google's exact result set. Brave's independent index will differ, especially for very local or long-tail queries. Products that depend on Google rankings should test coverage before switching. A hybrid approach may be safer."
+      ]
+    },
+    {
+      "heading": "A workflow teardown: grounding an AI answer with Brave",
+      "paragraphs": [
+        "Start with an API key and a prepaid credit purchase. Send a test query to the web endpoint with your target region and freshness settings. Read the JSON shape before writing parsing code, because fields differ by endpoint. Keep the first test small and cheap.",
+        "For an AI answer, call Answers with a clear question and a small result set. Inspect the citations, not just the prose. If a citation is weak, fall back to Search and let your model read the source pages. That fallback is cheaper than a wrong answer.",
+        "For an agent, call LLM Context with a token budget that matches the model. Feed the returned text into the prompt with source URLs preserved. Log the query and the sources so you can audit a bad answer later. Auditability matters more than elegance, and it helps with debugging prompts.",
+        "Watch the credit balance during the first month. A chat product can generate far more requests than expected, and Answers adds token charges on top. Set a spend limit and sample responses for quality before scaling traffic. Cheap queries are not cheap at volume."
+      ]
+    },
+    {
+      "heading": "What to check before committing to the Brave Search API",
+      "paragraphs": [
+        "Confirm that Brave's index covers your queries. Test a sample of real searches against your current provider and compare the top results. Coverage gaps are easier to find before launch than after customers report them. Local and niche queries deserve extra attention.",
+        "Check the rate limits against your traffic. Search allows 50 queries per second, while Answers allows two. A chat feature with bursty traffic may need queuing, or a Search-first design with selective Answers calls. Rate limits shape the architecture, so plan for backoff from day one.",
+        "Read the storage and training terms for your plan. Brave says results can be stored with a plan that includes storage rights. If you cache pages or train models, confirm that your plan permits it in writing. The FAQ points to plan-specific rights.",
+        "Budget for the credit card requirement and prepaid top-ups. Finance teams may expect an invoice, and Enterprise is the route for that. Also decide whether you need Answers or can build summarisation on top of Search. The second option is often cheaper."
+      ]
+    }
+  ],
+  "limitations": [
+    "A credit card is required, even to use the free monthly credits.",
+    "Answers is limited to two queries per second.",
+    "There is no Google or Bing fallback when the index lacks a result.",
+    "Storing results requires a plan that includes storage rights."
+  ],
+  "faq": [
+    {
+      "question": "How much does the Brave Search API cost?",
+      "answer": "Search costs $5 per 1,000 requests, and Answers costs $4 per 1,000 plus $5 per million tokens. Each includes $5 in monthly credits, and Enterprise is custom."
+    },
+    {
+      "question": "Is there a free tier?",
+      "answer": "Each plan includes $5 in free credits every month, applied automatically. A credit card is still required to prevent abuse. Credits are prepaid, not a subscription."
+    },
+    {
+      "question": "Does Brave use Google or Bing results?",
+      "answer": "No. Brave says every result comes from its own index, with no fallback to Google or Bing. That independence is the main reason some teams choose it."
+    },
+    {
+      "question": "What does the Answers endpoint return?",
+      "answer": "Answers returns a generated response with citations, grounded on one or more searches. It supports streaming and the OpenAI SDK, and token usage is billed separately."
+    },
+    {
+      "question": "What are the API rate limits?",
+      "answer": "Search supports 50 queries per second, while Answers supports two. Enterprise plans can be negotiated for higher capacity and custom endpoints. Check limits before designing bursty traffic."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Brave Search API",
+      "url": "https://brave.com/search/api/"
+    },
+    {
+      "name": "Brave Search API documentation",
+      "url": "https://api-dashboard.search.brave.com/documentation/pricing"
+    }
+  ]
+}

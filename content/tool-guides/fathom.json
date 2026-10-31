@@ -1,0 +1,113 @@
+{
+  "slug": "fathom",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Fathom (fathom.ai) records and summarises meetings on Zoom, Google Meet and Microsoft Teams. It can join as a bot or capture audio without one, and it produces a summary immediately after the call.",
+    "The free plan is unusually generous. It covers unlimited recordings and transcripts for individuals, which is why many people start there and never upgrade.",
+    "This guide covers the 2026 prices, the gap between individual and team plans, and the CRM features behind the higher tiers.",
+    "It also flags where the free plan stops and what a sales team should budget for."
+  ],
+  "highlights": [
+    {
+      "feature": "Bot-free or bot capture",
+      "detail": "Fathom can send a visible notetaker into the call or capture audio locally. Bot-free capture is labelled beta and is available on Mac. The choice matters when guests are uneasy about recording bots."
+    },
+    {
+      "feature": "Instant summaries",
+      "detail": "A structured summary with action items appears after the call. You can choose from more than 15 templates, including sales frameworks such as BANT. The summary can be edited before sharing."
+    },
+    {
+      "feature": "Ask Fathom",
+      "detail": "A conversational assistant answers questions about past meetings. It can search across calls and surface decisions or commitments. The answers are drawn from your own recordings."
+    },
+    {
+      "feature": "CRM sync",
+      "detail": "Business syncs notes and fields to Salesforce and HubSpot automatically. It can update records after a meeting without manual entry. CRM field sync is not part of the cheaper tiers."
+    },
+    {
+      "feature": "API and MCP",
+      "detail": "A public API and MCP integration connect meeting data to other tools. Developers can build custom workflows around transcripts and summaries. The API is documented on Fathom's developer hub."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Fathom cost?",
+      "paragraphs": [
+        "Free is described as free forever for individuals. It includes unlimited recordings and transcriptions, instant summaries and clips. You can choose bot or bot-free capture, and no credit card is required. That makes it easy to test on real calls rather than a demo.",
+        "Premium costs $20 per month, or $16 per month on annual billing. It adds advanced summaries, AI action items, a conversational assistant and a custom meeting bot. It is the first tier with the full individual feature set, and it has no seat minimum.",
+        "Team costs $19 monthly, or $15 monthly on annual billing, with a two-user minimum. It adds global search, shared playlists and collaboration through comments, folders and keyword alerts. The per-user price is lower than Premium, but only if you buy at least two seats.",
+        "Business costs $34 monthly or $25 annual per user. It adds CRM field sync, Deal View, coaching metrics and custom summary templates. Enterprise is quote-only and adds SSO, SCIM, organisation-wide security controls and a dedicated success manager. Pricing is listed in US dollars on the vendor site."
+      ]
+    },
+    {
+      "heading": "What does Fathom capture?",
+      "paragraphs": [
+        "Meetings are the core input. Fathom records Zoom, Google Meet and Microsoft Teams calls, with a bot or a local capture mode. The recording is transcribed and summarised automatically, usually within minutes of the call ending. There is no separate transcription step to trigger.",
+        "Summaries are chronological by default. Advanced templates reshape them for sales calls, customer success or internal reviews. You can edit the output and share it by link or email, and the shared page keeps the recording alongside the notes. Templates can be switched after the call as well.",
+        "Clips and playlists turn a long call into short highlights. Teams can collect moments across meetings and comment on them. That is useful for coaching and for sharing customer evidence with people who were not on the call. Each clip keeps its timestamp and transcript context.",
+        "Integrations push the output into other tools. Slack, Notion, Asana, Salesforce and HubSpot are listed, along with Zapier. The API and MCP cover custom workflows that the native integrations do not reach. That matters for teams with an internal data warehouse or a bespoke CRM."
+      ]
+    },
+    {
+      "heading": "Who is Fathom for?",
+      "paragraphs": [
+        "Sales teams are the clearest fit. Call summaries, CRM sync and coaching metrics map directly onto a sales workflow. The free plan lets a representative test it without a budget request, which shortens the usual procurement debate. Business is the tier that closes the loop with Salesforce or HubSpot.",
+        "Customer success and support teams use it to keep context. Shared folders and search make past commitments easy to find. Business adds the deal and coaching views those managers want, while Team covers the shared library and comments. That split is worth mapping before you choose a tier.",
+        "Individuals get a strong free product. Unlimited recordings and summaries cover most personal use. Upgrading to Premium makes sense when you need action items, advanced templates or the assistant, rather than simply more recording time. Nothing in the free tier is time-limited.",
+        "It is less suited to in-person recording without a laptop. Bot-free capture is Mac-only and in beta. Teams that meet in rooms should test that mode before standardising on Fathom, or keep a phone recorder as a fallback. A phone recording plus a manual upload covers the gap."
+      ]
+    },
+    {
+      "heading": "A Fathom meeting workflow",
+      "paragraphs": [
+        "Connect your calendar and choose a capture mode. Bot capture is the simplest and works on any platform. Bot-free capture needs the desktop app and a Mac, so check that the machine you use for calls supports it. The calendar connection is the only setup step.",
+        "Let the meeting run normally. Fathom records, transcribes and prepares the summary in the background. You can mark moments during the call if the interface is open, which makes the later clip search faster. Notes appear soon after the call ends.",
+        "Review the summary before sharing. Check names, numbers and action items. Apply a template if the default structure does not match the meeting type, and edit anything the model has phrased awkwardly. A two-minute review protects the credibility of the notes.",
+        "Send the notes to your team or CRM. On Business, fields can sync automatically. On Free and Premium, share the link or copy the summary into your own tools, which keeps the workflow manual but predictable. Decide who owns follow-up before the meeting starts."
+      ]
+    },
+    {
+      "heading": "What to check before buying Fathom",
+      "paragraphs": [
+        "Check the seat minimum. Team requires at least two users, so a solo buyer should compare Premium instead. The per-user price can look cheaper than it is once the minimum is applied to a one-person business. A two-person team gets better value from Team.",
+        "Decide whether you need CRM sync. It starts at Business, not Team. A sales team that lives in Salesforce or HubSpot should budget for the higher tier rather than assume Team will connect. That single feature can decide the plan.",
+        "Confirm the bot-free mode on your platform. It is beta and Mac-only at the time of writing. Windows users may have to rely on the bot, which some clients and candidates dislike on a first call. Test with a friendly participant before a sensitive conversation.",
+        "Review the security terms. SOC 2 Type II, GDPR and HIPAA compliance are listed, but the specific controls vary by plan. Enterprise adds SSO, SCIM and custom retention, which regulated buyers usually need. Ask for the subprocessors and retention window in writing."
+      ]
+    }
+  ],
+  "limitations": [
+    "Bot-free capture is a beta feature and is only available on Mac.",
+    "CRM field sync and coaching metrics require the Business plan.",
+    "Team pricing has a two-user minimum, so solo users pay more than the headline rate.",
+    "The free plan is strong for individuals but lacks team collaboration and advanced summaries."
+  ],
+  "faq": [
+    {
+      "question": "How much does Fathom cost?",
+      "answer": "Free is free forever for individuals. Premium is $20 per month or $16 annually. Team is $19 or $15 with a two-user minimum, and Business is $34 or $25."
+    },
+    {
+      "question": "Is Fathom really free?",
+      "answer": "Yes, for individuals. The free plan includes unlimited recordings and transcriptions, instant summaries, clips and a choice of bot or bot-free capture. No card is needed to start."
+    },
+    {
+      "question": "Does Fathom work without a bot?",
+      "answer": "Yes, but bot-free capture is labelled beta and runs on Mac. Bot capture works across Zoom, Google Meet and Microsoft Teams. Windows users can still use the standard bot."
+    },
+    {
+      "question": "Does Fathom sync with Salesforce?",
+      "answer": "Yes, on the Business plan. It syncs CRM fields and can update records after meetings. Team and Premium do not include CRM field sync. A sales team that lives in that CRM should budget for the higher tier."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Fathom pricing",
+      "url": "https://fathom.ai/pricing"
+    },
+    {
+      "name": "Fathom",
+      "url": "https://fathom.ai/"
+    }
+  ]
+}

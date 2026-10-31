@@ -1,0 +1,109 @@
+{
+  "slug": "taskade",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Taskade combines tasks, notes, mind maps and AI agents in one workspace. Projects can be viewed as lists, boards, calendars or org charts.",
+    "AI agents can be trained on your files and given tools, then used inside automations. A separate feature, Genesis, builds small web apps from a prompt. Projects, agents and automations are grouped into workspaces, so client work stays separate.",
+    "The free plan is real but limited. Paid plans start at $6 per month and raise AI credits, automation runs and the number of people in a workspace."
+  ],
+  "highlights": [
+    {
+      "feature": "Built-in AI agents",
+      "detail": "Each agent gets a role, tools and knowledge sources. Agents can answer, write, research and act in the background. Pro plans remove the agent limit that applies to Free and Starter."
+    },
+    {
+      "feature": "Multiple project views",
+      "detail": "The same project can appear as a list, board, calendar, mind map or org chart. Teams pick the view that fits the work. Switching views does not duplicate the underlying tasks."
+    },
+    {
+      "feature": "Automations with 100+ integrations",
+      "detail": "Automations connect triggers, AI steps, agents and external tools. Documented integrations include Slack, Gmail, HubSpot and Stripe. Run limits rise from 10 a month on Free to 10,000 on Business."
+    },
+    {
+      "feature": "Taskade Genesis apps",
+      "detail": "Genesis turns a prompt into a hosted web app with a database. Free users can publish up to three apps. Paid plans remove that cap and support custom domains on Business."
+    },
+    {
+      "feature": "API and MCP access",
+      "detail": "The Taskade API, webhooks and HTTP requests are included on Business. MCP lets tools such as Claude Desktop, Cursor and VS Code work with your workspace. Lower plans do not include the API."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Taskade pricing: seats, credits and runs",
+      "paragraphs": [
+        "Free costs nothing and covers one user, three Genesis apps and automations that run ten times a month. It includes no monthly AI credits. You earn credits by inviting people or sharing the product. Starter costs $6 per month billed yearly at $72.",
+        "It adds three users, three agents, 350 automation runs, 10,000 AI credits and 5GB of storage. Pro costs $10 per month, or $120 yearly. Pro covers ten users, unlimited agents, 1,000 runs and 50,000 credits. Business costs $25 per month, or $300 yearly, for unlimited users, 150,000 credits, 10,000 runs and API access. Max costs $100 per month."
+      ]
+    },
+    {
+      "heading": "How Taskade agents and automations work",
+      "paragraphs": [
+        "An agent is configured with a role, instructions and knowledge. You can upload PDFs, documents and spreadsheets, or point it at projects and websites. Agents then answer questions or produce drafts inside your workspace. Each agent can learn from up to fifty sources. Automations chain triggers, AI steps and actions.",
+        "A new form entry can create a task, ask an agent to summarise it and notify a channel. Multi-agent workflows let one agent research and another write. Business allows 10,000 runs a month. Credits are consumed by AI work, including agent conversations and automation AI steps. They are shared across the people in a workspace. A busy teammate can use more than their share, so usage needs some oversight."
+      ]
+    },
+    {
+      "heading": "Who Taskade is for",
+      "paragraphs": [
+        "Small teams that want tasks and AI in one place are the clearest fit. A five-person agency can run projects, agents and client portals without stitching three subscriptions together. The flat pricing helps at that size. Operations teams use automations to move work between tools.",
+        "The integration list covers common SaaS apps, and MCP connects AI coding tools to the same workspace. That reduces copy-paste between systems. It also keeps project context in one place. Solo users can stay on Free, but the lack of monthly credits makes heavy AI use awkward. Anyone relying on agents daily should budget for at least Starter. Agencies with several clients will need Pro or Business for seats.",
+        "Consultants who deliver client portals are another fit, because Genesis apps can be published without a developer. Check the app limits on your plan first. Free stops at three apps, and custom domains are a Business feature. Agencies should price the upgrade into a quote."
+      ]
+    },
+    {
+      "heading": "A Taskade project, step by step",
+      "paragraphs": [
+        "Create a workspace per client or team. Each workspace keeps its own projects, agents and automations, so work does not mix. Free allows one workspace, which is tight for agencies. Paid plans remove that limit. Add a project and choose a view.",
+        "Import existing tasks or start from a template. A list is easiest for capture, while a board helps once work is moving. The same tasks appear in every view. Train an agent on the project and a few reference files.",
+        "Give it a narrow role, such as client status summaries. Test its answers before attaching it to an automation. A broad role produces vague output. Build one automation end to end. Start with a simple trigger and one action, then add AI steps. Watch the run count for a week before expanding. Review credit use across the workspace at the same time."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Taskade",
+      "paragraphs": [
+        "Map seats to plans before buying. Starter covers three users and Pro covers ten, and the price is not per seat. A team of eight needs Pro even if the credit allowance looks generous on Starter. Confirm the API requirement.",
+        "If you need custom integrations, webhooks or HTTP requests, Business is the entry point. Budget for the jump rather than assuming Pro includes it. The same applies to custom domains and branding. Estimate automation runs per month. A workflow that fires on every form submission can exhaust a low allowance quickly.",
+        "Count real events, not ideal ones. Add a buffer for testing and retries. Check how credits are shared. Because teammates draw from one pool, a single heavy user can starve the rest. Agree usage norms or add credits before a busy period. Monitor the first month closely."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan includes no monthly AI credits.",
+    "API access starts on the Business plan.",
+    "Starter limits a workspace to three agents.",
+    "AI credits are shared across everyone in a workspace."
+  ],
+  "faq": [
+    {
+      "question": "Is Taskade free?",
+      "answer": "Yes. The free plan includes one user, three Genesis apps and ten automation runs a month, but no monthly AI credits. Credits must be earned or purchased through a paid plan."
+    },
+    {
+      "question": "How much does Taskade cost?",
+      "answer": "Starter costs $6 per month billed yearly, Pro $10, Business $25 and Max $100. Monthly billing is also offered. Enterprise pricing is custom, and the free plan costs nothing."
+    },
+    {
+      "question": "Does Taskade have an API?",
+      "answer": "Yes, on the Business plan and above. Business includes the Taskade API, webhooks, HTTP requests and MCP connections to tools such as Cursor and Claude Desktop."
+    },
+    {
+      "question": "What are Taskade AI agents?",
+      "answer": "Agents are configurable assistants with a role, tools and knowledge sources. They can answer questions, draft content and run steps inside automations. Each agent can learn from up to fifty uploaded sources."
+    },
+    {
+      "question": "What is Taskade Genesis?",
+      "answer": "Genesis builds hosted web apps from a prompt, with a database included. Free users can publish three apps, while paid plans remove that limit and add custom domains."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Taskade pricing",
+      "url": "https://www.taskade.com/pricing"
+    },
+    {
+      "name": "Taskade",
+      "url": "https://www.taskade.com/"
+    }
+  ]
+}

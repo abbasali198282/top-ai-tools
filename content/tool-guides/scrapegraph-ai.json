@@ -1,0 +1,114 @@
+{
+  "slug": "scrapegraph-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "ScrapeGraphAI turns web pages into structured data with prompts instead of selectors. Send a URL and a description of the fields you want, and the service returns JSON. The same idea is available as a hosted API and as an open-source Python library.",
+    "The hosted product adds crawling, scheduling, proxies and credit-based billing. The library runs on your own machine or server with an LLM of your choice. Both approaches now suit teams that would rather describe the data than maintain fragile CSS selectors. The aim is data, not HTML."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt-based extraction",
+      "detail": "You describe the fields you want in plain language, and an LLM fills a JSON object from the page. No CSS selector or XPath is required. A schema can lock the output shape."
+    },
+    {
+      "feature": "Five services in one API",
+      "detail": "Scrape, Extract, Search, Crawl and Monitor share one API key and one billing system. A workflow can fetch a page, parse it, search the web and watch for changes without extra vendors."
+    },
+    {
+      "feature": "Credit-based pricing",
+      "detail": "Each endpoint has a credit cost, and a free plan includes 500 one-time credits. Paid plans start at $20 per month for 10,000 credits. Top-up packs never expire."
+    },
+    {
+      "feature": "Open-source Python library",
+      "detail": "The MIT-licensed package builds scraping pipelines as graphs. Developers can run it locally with Ollama or a hosted model, and change nodes when a site needs special handling."
+    },
+    {
+      "feature": "SDKs and agent integrations",
+      "detail": "Official SDKs cover Python and JavaScript. Integrations exist for LangChain, LlamaIndex, CrewAI, Zapier and n8n, and an MCP server exposes the API to agent tools."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What ScrapeGraphAI costs",
+      "paragraphs": [
+        "The Free plan includes 500 one-time API credits, 10 requests per minute, one monitor and one concurrent crawl. Starter costs $20 per month for 10,000 credits, 100 requests per minute, five monitors and three concurrent crawls. Paid plans are month-to-month.",
+        "The $100 plan raises the allowance to 100,000 credits, 500 requests per minute, 25 monitors and 15 concurrent crawls. It also adds basic proxy rotation. At $500 you get 750,000 credits, 5,000 requests per minute, 100 monitors, 50 concurrent crawls and priority support.",
+        "Extra credits can be bought as one-time packs: 1,000 for $5, 10,000 for $40 or 50,000 for $150. Those packs never expire and stack on a subscription. A custom plan covers ad-hoc credits, custom rate limits, a dedicated contact and an SLA."
+      ]
+    },
+    {
+      "heading": "How the API services work",
+      "paragraphs": [
+        "Scrape fetches a page and returns markdown, HTML, a screenshot, links, images, a summary or branding data. Extract takes a prompt and returns structured fields. Search runs a web query and extracts structured fields from the results in one call, without a second request.",
+        "Crawl walks a whole site asynchronously and supports start, stop and resume from the dashboard or the API. Monitor runs on a cron schedule, watches pages for changes and fires a webhook when something differs. Schema stores reusable JSON schemas so output stays consistent.",
+        "Every request lands in History, where past results can be inspected and retrieved by date. The API accepts a URL, HTML or markdown as input for extraction when you already hold the content. That means a page fetched elsewhere can still be parsed with the same prompt."
+      ]
+    },
+    {
+      "heading": "How credits are counted",
+      "paragraphs": [
+        "A credit is not the same as a request. A basic Scrape in markdown costs one credit, a screenshot costs two and branding analysis costs 25. Extract costs five credits per call, before any stealth modifier. The count depends on the endpoint and the output format, so a screenshot costs more than clean markdown.",
+        "Search costs two credits per result without a prompt and five per result with one. Crawl charges two credits to start plus the per-page scrape cost. Monitor adds five credits only when it detects a change. A search with ten results and a prompt therefore costs 50 credits.",
+        "Stealth mode adds a modifier to the base cost of several endpoints. Credit packs make small jobs easy to budget, but a large crawl can consume thousands of credits. Estimate pages times cost per page before launching one. A 1,000-page crawl at one credit per page costs 1,002 credits before stealth."
+      ]
+    },
+    {
+      "heading": "The open-source library",
+      "paragraphs": [
+        "The open-source package is a Python library released under the MIT licence. It is the original project behind the hosted API. It builds scraping pipelines as graphs, with nodes for fetching, parsing and generating. SmartScraperGraph handles the common case of one page and one prompt.",
+        "Installation is a pip command plus Playwright for browser rendering. The library needs an LLM: local models through Ollama, or a hosted provider such as OpenAI or Anthropic. Model choice drives both quality and cost. Both paths need a model with a reasonable context window.",
+        "Pipelines can be customised by swapping nodes or adding steps for login, pagination or validation. Because the code runs locally, data does not pass through a vendor. Custom nodes can also call your own validation or storage code. The trade-off is that you operate the browser, retries and scaling."
+      ]
+    },
+    {
+      "heading": "Integrations and fit",
+      "paragraphs": [
+        "Official SDKs exist for Python and JavaScript, with typed clients and retry handling. The API is a plain REST service, so any language with an HTTP client can call it. A dashboard holds keys, shows past jobs and reports usage against the plan.",
+        "Integrations cover LangChain, LlamaIndex, CrewAI, Vercel AI SDK, Zapier, n8n, Pipedream and Bubble. An MCP server exposes the service to agent tools. Most integrations wrap the same REST endpoints. That makes extraction a callable step inside a larger workflow or a chat assistant.",
+        "The product fits lead lists, price monitoring, research datasets and agent memory. It is less suited to millions of simple pages where a regex or a static parser is cheaper. Prompt-based extraction earns its cost on messy layouts. Simple blogs and product feeds rarely justify it."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits are consumed per endpoint, and stealth mode adds a surcharge. A crawl budget is easy to underestimate on large sites.",
+    "AI extraction can vary between runs. A schema reduces drift but does not guarantee identical output for ambiguous pages.",
+    "The open-source library needs an LLM key and Playwright. Running it at scale means managing browsers, retries and rate limits yourself.",
+    "The free tier is a one-time credit grant. There is no monthly refresh, so ongoing use needs a paid plan or extra top-ups."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. It includes 500 one-time credits, 10 requests per minute, one monitor and one concurrent crawl. There is no monthly credit refresh, so it works as a trial."
+    },
+    {
+      "question": "Do purchased credits expire?",
+      "answer": "No. One-time credit packs never expire and stack on top of a monthly subscription. Plan credits reset each billing month, so unused plan credits do not roll over."
+    },
+    {
+      "question": "Can I self-host ScrapeGraphAI?",
+      "answer": "Yes. The Python library is MIT-licensed and runs locally, but you supply the LLM key and install Playwright. You also handle browsers, retries and scale."
+    },
+    {
+      "question": "What counts as one credit?",
+      "answer": "It depends on the endpoint. Markdown scraping costs one credit, screenshots cost two, extraction costs five and branding analysis costs 25. Stealth mode adds a modifier."
+    },
+    {
+      "question": "Does it replace a traditional scraper?",
+      "answer": "Not always. Static pages with a stable layout are cheaper to parse with code. Prompt-based extraction helps when layouts change often or the fields vary between pages."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ScrapeGraphAI pricing",
+      "url": "https://scrapegraphai.com/pricing"
+    },
+    {
+      "name": "ScrapeGraphAI documentation",
+      "url": "https://docs.scrapegraphai.com/"
+    },
+    {
+      "name": "ScrapeGraphAI on GitHub",
+      "url": "https://github.com/ScrapeGraphAI/Scrapegraph-ai"
+    }
+  ]
+}

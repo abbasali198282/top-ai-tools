@@ -1,0 +1,110 @@
+{
+  "slug": "pieces",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Pieces is a local-first memory layer for people who work across many apps. It captures what appears on screen, indexes that activity and lets an assistant answer questions about your recent work.",
+    "The product now centres on long-term memory rather than a snippet shelf. Pieces OS runs on the desktop and keeps the store on your machine. Paid plans add more capture and organisation features.",
+    "That shift matters. Pieces is less a snippet locker now and more a personal record of work that other AI tools can query. The privacy model follows from that."
+  ],
+  "highlights": [
+    {
+      "feature": "Always-on activity capture",
+      "detail": "Pieces forms memories from the apps you already use, roughly every two seconds according to its site. It captures what you see and use by default. Audio capture is optional."
+    },
+    {
+      "feature": "Search across your own history",
+      "detail": "Saved activity becomes a searchable timeline with summaries. You can return to a page, error message or decision from hours ago. This is the core value the product sells."
+    },
+    {
+      "feature": "On-device storage",
+      "detail": "Pieces OS keeps the memory store local to your machine. The company presents this as a privacy advantage. Cloud models may still be called when you ask a question."
+    },
+    {
+      "feature": "MCP connections to other AI tools",
+      "detail": "Pieces exposes memory through MCP, so tools such as Cursor can query it. That lets another assistant use your work history as context. Setup happens through the desktop runtime."
+    },
+    {
+      "feature": "Pro and Enterprise plans",
+      "detail": "Pro costs $18.99 per month or $169.99 per year. Enterprise costs $22.99 per month or $275.88 per year and adds organisation-wide capture and feature controls."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Pieces cost?",
+      "paragraphs": [
+        "The pricing page we checked listed two paid plans and a seven-day trial. Pro costs $18.99 per month or $169.99 per year. Enterprise costs $22.99 per month or $275.88 per year. Enterprise adds organisation-wide capture and feature controls. That matters for teams that want a shared memory layer rather than a personal one. The trial requires a card according to the page.",
+        "We did not find a permanent free plan on that page, despite older descriptions of Pieces as free. Buyers should confirm the current offer before assuming a no-cost tier exists. Annual billing lowers the monthly equivalent for Pro. Enterprise adds controls that a solo user does not need. The trial is short, so test retrieval on day one. A week passes quickly when you are busy."
+      ]
+    },
+    {
+      "heading": "What Pieces actually does",
+      "paragraphs": [
+        "The product watches the apps you use and records context around your work. It builds a timeline of pages, code, messages and documents. Summaries make that history easier to scan later. Search is the main interface. You ask what you were doing when a certain error appeared, and Pieces retrieves the surrounding activity. The answer depends on what was captured at the time.",
+        "MCP support extends the memory beyond its own app. Another AI assistant can request relevant history and use it in a prompt. That turns Pieces into a context source rather than a destination. Capture is broad by default. It records the apps and windows you use, not just code. That scope is the point and the risk. Review the exclusion list before a full day of work."
+      ]
+    },
+    {
+      "heading": "Who should use Pieces?",
+      "paragraphs": [
+        "Developers who jump between documentation, chat and an editor are a strong fit. The memory layer can recover the page or command behind a bug. It reduces the time spent retracing steps. Support engineers and researchers also benefit. Their work leaves a trail across tickets, browsers and notes. A searchable timeline is more useful than a folder of screenshots.",
+        "Privacy-sensitive users should read the capture rules first. Always-on recording is powerful and invasive in equal measure. The local store helps, but it is not the same as never capturing. Consultants who switch between client systems benefit from a single history. The memory spans tools that do not talk to each other. That reduces the cost of context switching. It does not replace notes for decisions you must defend."
+      ]
+    },
+    {
+      "heading": "A Pieces workflow for a debugging session",
+      "paragraphs": [
+        "Install the desktop app and let it run through a normal working day. Do not change your habits at first. The point is to capture the real mix of tools you use. When a bug reappears, search for the error text or the page title. Open the surrounding timeline and read what you tried. This often recovers a command or link you would have lost.",
+        "Ask for a summary of the session before you hand it to a colleague. Then connect Pieces to your coding assistant through MCP. The assistant can pull the same history into its context. Start with one project, not your whole desktop. Capture a debugging or research session and then search it. If retrieval works, expand to other apps. Keep a weekly habit of deleting sensitive memories."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Pieces",
+      "paragraphs": [
+        "Decide which apps and windows may be captured. Exclude password managers, private chats and anything regulated. Check whether screen capture includes content you never intended to store. Confirm where the data lives and how it is backed up. A local store can be lost with a disk failure. Ask what happens when you delete a memory or leave the organisation.",
+        "Test retrieval with questions you know the answer to. Memory tools can surface plausible but wrong context. Accuracy on your own history is the only benchmark that matters. Check the supported desktop platforms before buying. The runtime is a local install, not a browser extension. Also confirm how updates affect stored data. A major version change should not wipe your history."
+      ]
+    }
+  ],
+  "limitations": [
+    "Always-on capture can record sensitive screens and messages.",
+    "The current pricing page lists no permanent free plan.",
+    "The experience depends on a desktop runtime, not a browser alone.",
+    "Retrieved memories can be incomplete or misleading."
+  ],
+  "faq": [
+    {
+      "question": "How much does Pieces cost?",
+      "answer": "Pro costs $18.99 per month or $169.99 per year. Enterprise costs $22.99 per month or $275.88 per year and adds organisation controls. A seven-day trial is offered."
+    },
+    {
+      "question": "Is Pieces free?",
+      "answer": "Older descriptions called Pieces free, but the pricing page we checked listed Pro and Enterprise plans with a trial. We did not find a permanent free plan there."
+    },
+    {
+      "question": "Where is my data stored?",
+      "answer": "Pieces OS keeps the memory store on your device, which the company presents as local-first. Check the current policy for any cloud processing when you ask questions."
+    },
+    {
+      "question": "What is MCP support in Pieces?",
+      "answer": "Pieces exposes its memory through MCP, so other AI tools such as Cursor can query your work history as context. Setup runs through Pieces OS."
+    },
+    {
+      "question": "Does Pieces record audio?",
+      "answer": "Audio capture is optional according to the site. Screen and app activity are captured by default, so review the settings before installing. Audio is off unless you enable it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pieces",
+      "url": "https://pieces.app"
+    },
+    {
+      "name": "Pieces pricing",
+      "url": "https://pieces.app/pricing"
+    },
+    {
+      "name": "Pieces documentation",
+      "url": "https://docs.pieces.app"
+    }
+  ]
+}

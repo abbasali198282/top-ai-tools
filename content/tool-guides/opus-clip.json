@@ -1,0 +1,114 @@
+{
+  "slug": "opus-clip",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Opus Clip turns long recordings into short vertical clips. It scans a podcast, webinar or livestream, finds moments likely to travel, and cuts them with captions and reframing. Each candidate receives a virality score to help you choose.",
+    "The tool also accepts prompts through ClipAnything, so you can request a specific kind of moment rather than accept the default picks. Paid plans add brand templates, scheduling and an API. A free tier processes a limited number of credits each month. Clips are produced in vertical, square and widescreen formats. The workflow assumes the source has clear speech."
+  ],
+  "highlights": [
+    {
+      "feature": "Virality scoring",
+      "detail": "Every candidate clip receives a score that estimates its short-form potential. The score ranks clips rather than guaranteeing performance. Treat it as a sorting aid, not a promise of views."
+    },
+    {
+      "feature": "Auto-reframing with tracking",
+      "detail": "Opus Clip converts widescreen footage to vertical while following the active speaker. Manual tracking can be set when the automatic choice is wrong. That keeps a two-person interview readable on a phone."
+    },
+    {
+      "feature": "ClipAnything prompts",
+      "detail": "You can describe the moment you want, such as a disagreement or a product demo. The model then searches the source for matching sections. This works beyond talking-head podcasts, including sport and gaming footage."
+    },
+    {
+      "feature": "Animated captions",
+      "detail": "Captions are generated with keyword highlighting and emoji. More than 20 languages are supported, according to the vendor. Styles can be saved as brand templates on paid plans."
+    },
+    {
+      "feature": "Publishing and API",
+      "detail": "Clips can be scheduled to YouTube Shorts, TikTok and Instagram Reels. Pro adds connections for several accounts and export to Premiere Pro or DaVinci Resolve. Business adds API access and priority processing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Opus Clip pricing: free credits and paid seats",
+      "paragraphs": [
+        "The free plan includes 60 credits per month and renders clips up to 1080p. It adds a watermark and does not allow editing. Clips stop being exportable after three days, which makes the tier a trial rather than a publishing option.",
+        "Starter costs $15 per month and includes 150 credits, watermark removal, filler and silence removal, and one brand template. It is available on monthly billing only. That limit matters for teams that prefer annual invoicing. There is no annual rate for this tier.",
+        "Pro costs $29 per month, or $14.50 per month when billed annually at $174. It includes 300 credits, unused credits that roll over for two months, two seats and six social connections. Pro adds AI B-roll, dubbing, multiple aspect ratios and a limited API.",
+        "Business pricing is quoted and includes custom credits, seats and connections. It adds priority processing, a master service agreement, dedicated storage and full API access. A quote also covers custom brand assets. Teams processing hours of footage each week should ask for one."
+      ]
+    },
+    {
+      "heading": "Opus Clip features that decide the output",
+      "paragraphs": [
+        "The model watches the whole recording and proposes moments with a start and end point. You review a ranked list rather than scrubbing the source. Each clip arrives with captions and a vertical frame already applied. You can adjust the start and end point before export.",
+        "Reframing follows the speaker, which is the hardest part of repurposing an interview. When two people speak, manual tracking keeps the right face in view. A poorly framed clip is the most common reason a cut gets rejected. Review the reframe on a phone before publishing.",
+        "ClipAnything accepts natural-language requests for a type of moment. That helps with footage that is not a podcast, such as sport, gaming or a product demo. The prompt narrows the search but still returns several options. Prompts work best when they describe visible action.",
+        "Brand templates apply fonts, colours and logos across a series. The scheduler publishes to connected accounts, and exports to editing software are available on Pro. The API supports automated pipelines for larger teams. Templates keep a series recognisable, so avoid changing them every week."
+      ]
+    },
+    {
+      "heading": "Who Opus Clip is for",
+      "paragraphs": [
+        "Podcasters and streamers are the core users. A two-hour recording can yield a week of shorts without a manual edit. The virality score helps choose which moments to post first. One weekly session can produce a month of clips. Track which clips earn the most follows, not views.",
+        "Marketing teams use the tool to turn webinars and interviews into social proof. Agencies use brand templates and multiple seats to serve several clients. Media publishers use the API to clip a daily show automatically. Webinar clips often work as ads when the audio is clean.",
+        "The product is a poor fit for narrative editing or projects needing frame-accurate sound. It also struggles when the source has no clear speaker, such as a landscape documentary. Teams wanting full creative control should edit manually. Decent audio is a prerequisite."
+      ]
+    },
+    {
+      "heading": "An Opus Clip workflow teardown",
+      "paragraphs": [
+        "Start with a clean source file. Good audio and a stable wide shot give the reframe model more to work with. Upload the original rather than a compressed export from another platform. Avoid clipping the audio at the recording stage, because software cannot recover it.",
+        "Let the first pass finish before reviewing anything. The ranked list is easier to judge as a whole. Watch each candidate on mute to see whether the visual story holds without sound. Note the two clips you would actually post.",
+        "Prompt for a specific moment when the default picks miss the point. A request for a customer objection or a product demo can surface better material. Keep the prompt short and concrete. Review the returned clips rather than trusting the first result.",
+        "Choose a brand template and adjust the caption style. Check that captions do not cover a face or a lower-third graphic, and trim the first second if a clip starts mid-word. Captions should sit inside the safe area on the smallest phone you own. Schedule the strongest clips rather than posting everything on one day. Spacing them across a week gives each one room."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Opus Clip",
+      "paragraphs": [
+        "Test the free tier with one real recording. Sixty credits are enough to judge clip quality, but the watermark and three-day expiry limit the test. Do not plan a launch on the free plan. Use a recording you know well so the comparison is fair.",
+        "Compare Starter and Pro on credits alone. Starter offers 150 credits monthly, while Pro offers 300 and rolls unused credits for two months. A team with an irregular publishing calendar benefits from the rollover. Podcasters are the common case. Overages and top-up prices matter more than the headline rate.",
+        "Check the seat and connection limits. Pro includes two seats and six social connections, which may not cover an agency. Business pricing is the route for more. A two-person interview also needs manual tracking more often. Count every person who will touch the account.",
+        "Confirm which languages your source uses. Captions cover more than 20 languages, but accuracy varies with audio quality, and a heavily accented recording may need manual fixes. Listen to the captions rather than only reading them. If you plan automation, read the API terms, because full access sits on Business while Pro includes only limited access."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free clips carry a watermark and stop being exportable after three days.",
+    "Starter is available on monthly billing only, with no annual option.",
+    "Pro includes two seats and six social connections, which may be tight for agencies.",
+    "Full API access requires Business pricing rather than a listed plan."
+  ],
+  "faq": [
+    {
+      "question": "How much does Opus Clip cost?",
+      "answer": "Starter costs $15 per month with 150 credits. Pro costs $29 monthly, or $14.50 per month on annual billing at $174. Business pricing is quoted by sales."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. The free plan includes 60 credits per month. Clips carry a watermark and stop being exportable after three days, so it is best for testing."
+    },
+    {
+      "question": "What is a credit?",
+      "answer": "Credits are consumed when Opus Clip processes source video into clips. The number used depends on the length of the source and the processing options you choose."
+    },
+    {
+      "question": "Can I choose which moments are clipped?",
+      "answer": "Yes. The default pass ranks candidates for you, and ClipAnything accepts a prompt describing the moment you want. You can also trim the start and end before export."
+    },
+    {
+      "question": "Does Opus Clip post to social media?",
+      "answer": "Yes. Clips can be scheduled to YouTube Shorts, TikTok and Instagram Reels. Pro includes six social account connections, and Business adds custom limits and API access."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Opus Clip pricing",
+      "url": "https://www.opus.pro/pricing"
+    },
+    {
+      "name": "Opus Clip",
+      "url": "https://www.opus.pro/"
+    }
+  ]
+}

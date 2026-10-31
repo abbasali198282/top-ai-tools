@@ -1,0 +1,111 @@
+{
+  "slug": "notta",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Notta (notta.ai) turns speech into searchable text. It records meetings with a bot or directly on your device, transcribes uploaded audio and video, and summarises the result. It handles both live calls and recorded files, so one tool can cover a mixed research week.",
+    "The product spans live meetings, interviews, lectures and podcast files. It also translates transcripts and can answer questions across a library of past meetings.",
+    "This guide covers the 2026 plans and the free-minute limits that shape daily use. It also follows the workflow from recording to published notes."
+  ],
+  "highlights": [
+    {
+      "feature": "Bot and bot-free recording",
+      "detail": "A meeting bot can join Zoom, Meet, Teams or Webex. A desktop recorder captures audio without a bot for in-person and browser calls. The two modes suit different consent expectations."
+    },
+    {
+      "feature": "File and link transcription",
+      "detail": "You can upload audio or video, or paste a YouTube link. The file is transcribed and added to your library. Upload counts are limited on every plan, including the free tier."
+    },
+    {
+      "feature": "AI notes and action items",
+      "detail": "Each recording can produce a summary with decisions and next steps. The free plan includes 10 summaries per month. Longer or more complex meetings may need a paid tier."
+    },
+    {
+      "feature": "Bilingual transcription",
+      "detail": "Notta can transcribe two languages at once and translate in real time. That suits multilingual teams and interviews with mixed-language speech. Accuracy depends on audio quality."
+    },
+    {
+      "feature": "Cross-meeting Q&A",
+      "detail": "You can ask questions across your meeting history rather than one transcript. Answers cite the meetings they came from. The feature becomes more useful as the archive grows."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Notta cost?",
+      "paragraphs": [
+        "Free includes 120 transcription minutes each month and a single seat. Each conversation is capped at three minutes, which rules out most real meetings. The plan allows 50 uploads and 10 AI summaries, and no credit card is needed. Treat it as a trial rather than a working allowance.",
+        "Pro costs $8.17 per month when billed annually at $97.99. It raises the allowance to 1,800 minutes and five hours per recording. Uploads rise to 100 and summaries to 100, while transcript export and translation unlock. Monthly billing costs more than the annual figure shown here.",
+        "Business costs $16.67 per seat per month when billed annually at $199.99. It includes unlimited transcription, 200 uploads and 200 AI summaries. Web meeting video recording, security controls, usage reports and CRM integrations are added. The per-seat price means a small team pays several times the Pro rate.",
+        "Enterprise is quote-only and targets organisations with advanced security needs. The page does not publish a figure, so procurement has to request one. Check the billing toggle before comparing, because monthly prices are higher. Annual totals are shown as $97.99 and $199.99."
+      ]
+    },
+    {
+      "heading": "What can Notta record and transcribe?",
+      "paragraphs": [
+        "Live meetings are the main source. A bot joins Zoom, Meet, Teams or Webex, and a desktop app records locally without one. Both routes produce a transcript with speaker labels and a summary. The bot route is easier, while the local route avoids an uninvited participant.",
+        "Files and links cover everything else. You can upload audio or video, or paste a YouTube URL, and the result lands in the same library. Screen recording captures a presentation together with its audio. Upload counts are limited on every plan.",
+        "Mobile and hardware options extend capture. The iOS and Android apps record on the phone, and the Notta Memo device records in-person calls. A Chrome extension captures browser tabs. These options matter for interviews that happen away from a desk.",
+        "Outputs go beyond plain text. Notta can build documents, infographics and follow-up emails from a meeting. A document builder exports to PDF, Word, Excel or slides. That makes the transcript a starting point rather than the final deliverable. It is a convenience, not a research tool."
+      ]
+    },
+    {
+      "heading": "Who is Notta for?",
+      "paragraphs": [
+        "Journalists and researchers use it to turn interviews into quotes. The upload route handles recorder files, and the transcript stays searchable. Speaker labels separate interviewer and subject. A three-minute free cap makes the paid tier necessary for real interviews. The paid tiers remove that friction.",
+        "Students and educators use it for lectures. A phone recording becomes notes and a summary that can be reviewed later. The free tier's three-minute cap rules out a full lecture. Pro's 1,800 minutes is a better fit for a semester.",
+        "Business teams use it for meetings and client calls. CRM and Slack integrations push notes into existing workflows. Teams with heavy meeting loads should compare minute allowances carefully. A weekly one-hour call uses about four hours a month. Check the allowance against your busiest month."
+      ]
+    },
+    {
+      "heading": "A Notta transcription workflow",
+      "paragraphs": [
+        "Choose the capture route before the meeting starts. Use the bot when everyone expects a recorder, and the desktop recorder when a bot would be intrusive. Test the microphone level first. A quiet room matters more than a better model.",
+        "Let the transcript finish before editing. Speaker labels and timestamps are generated during processing. Correct names in the transcript so the summary does not repeat the error. Names are the most common source of confusion. Read the transcript before the summary.",
+        "Review the AI notes against the recording. Check decisions, owners and dates. Add anything that was agreed off-microphone. A summary that misses a commitment is worse than no summary. Keep the recording until the notes are approved. Two passes are usually enough.",
+        "Export or share the result. Pro adds transcript export and translation, while Business adds CRM and Zapier connections. Move the notes into your own system before the library grows too large. A searchable archive is only useful if people can find it."
+      ]
+    },
+    {
+      "heading": "What to check before buying Notta",
+      "paragraphs": [
+        "Count minutes per month, not per meeting. A weekly one-hour call uses about four hours of the 1,800-minute Pro allowance. Several recurring meetings can consume it quickly. Add uploads and summaries to the same calculation. The free tier rarely covers a working month.",
+        "Check the per-recording cap. Free stops at three minutes, which rules out most conversations. Pro and Business allow recordings up to five hours. Long lectures and interviews need that headroom. The cap applies per file, not per month. Long files also take longer to process.",
+        "Confirm the export and translation you need. Transcript export and translation are Pro features, not free ones. Teams working across languages should test a paired transcript before committing. Machine translation still needs a human check. Ask for a sample in your language.",
+        "Decide between Pro and Business. Business is per seat and adds video recording, admin controls and CRM integration. A solo user rarely needs it, while a team usually does. Compare the per-seat total with the value of those controls. Seat count matters more than the headline price."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free caps each conversation at three minutes, which is too short for most meetings or lectures.",
+    "The free plan includes 120 minutes per month and only 10 AI summaries.",
+    "Transcript export and translation require the Pro plan or higher.",
+    "Business is priced per seat, so a small team pays more than a solo Pro subscription."
+  ],
+  "faq": [
+    {
+      "question": "How much does Notta cost?",
+      "answer": "Pro is $8.17 per month billed annually at $97.99. Business is $16.67 per seat per month billed annually at $199.99, and Enterprise is quote-only. Prices are listed in US dollars on the vendor site."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. It includes 120 transcription minutes per month, 50 uploads and 10 AI summaries. Each conversation is capped at three minutes. The cap makes it useful for short notes rather than long meetings."
+    },
+    {
+      "question": "Does Notta need a bot to join meetings?",
+      "answer": "No. It offers a bot for Zoom, Meet, Teams and Webex, plus a bot-free desktop recorder for in-person and browser calls. Choose bot-free when a visible recorder would distract participants."
+    },
+    {
+      "question": "Can Notta translate transcripts?",
+      "answer": "Yes. Translation and bilingual transcription are available, with transcript translation included from the Pro plan. Real-time translation is also listed for meetings. Check the language pair you need before relying on it."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Notta pricing",
+      "url": "https://www.notta.ai/en/pricing"
+    },
+    {
+      "name": "Notta",
+      "url": "https://www.notta.ai/en"
+    }
+  ]
+}

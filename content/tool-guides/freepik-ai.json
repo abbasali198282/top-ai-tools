@@ -1,0 +1,108 @@
+{
+  "slug": "freepik-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Freepik AI is the generative layer on top of a large stock library. Image, video and audio models sit beside vectors, photos and templates in one subscription.",
+    "The Freepik pricing URL now redirects to Magnific, where the combined suite is sold. Plans are built around annual credit balances rather than monthly allowances.",
+    "This guide explains the current prices, what each tier unlocks and how to judge whether the stock library is worth the subscription. Plan names now come from Magnific. Check the current page before comparing prices. Credits are granted once a year, so plan the balance before a busy quarter."
+  ],
+  "highlights": [
+    {
+      "feature": "Mixed stock and generation",
+      "detail": "Generated images sit alongside photos, vectors, PSD files and templates in the same workspace. Designers can fill gaps with stock instead of generating everything from scratch."
+    },
+    {
+      "feature": "Image and video models",
+      "detail": "The suite routes prompts to multiple image and video models, including Nano Banana, Kling and Seedance variants. Model choice affects both output and credit cost."
+    },
+    {
+      "feature": "Magnific upscaling",
+      "detail": "Upscaling tools from Magnific are bundled in, with Topaz added on higher tiers. That covers the common need to enlarge a generated image without losing detail."
+    },
+    {
+      "feature": "Brand Kit and Spaces",
+      "detail": "Magnific One applies brand direction to generated images, and Spaces provides a shared canvas for team workflows. Both are included in every paid plan."
+    },
+    {
+      "feature": "Annual credit balance",
+      "detail": "Credits arrive once a year rather than monthly, starting at 240,000 on Premium. They stay valid for twelve months and can be topped up at any time."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does Freepik AI cost?",
+      "paragraphs": [
+        "Three individual plans are published. Premium costs $20 per month, or $14.50 per month billed annually, and includes 240,000 credits per year. Premium+ costs $45 per month, or $33.75 annually, and raises the balance to 600,000 credits. It also adds unlimited generations on selected models, including Nano Banana 2 at 1K. Pro Starter costs $110 per month, or $82.50 annually, with 1.5 million credits and access to 2K generation on the same model.",
+        "All prices exclude VAT and local taxes. Credits are valid for one year and do not reset monthly, which suits bursty production better than steady drip use. Annual billing saves 25 percent across all three tiers. Prices exclude VAT and local taxes, so checkout totals are higher in most regions. A 30-day refund guarantee applies, and there are no cancellation fees."
+      ]
+    },
+    {
+      "heading": "What is included in Freepik AI?",
+      "paragraphs": [
+        "The asset library is the differentiator. More than 250 million photos, vectors, videos and PSD files sit beside the generators, all under one commercial licence. Every paid plan includes Magnific One and the Brand Kit, which apply art direction to generated images. Spaces provides a shared canvas for team workflows. Metadata export and lineage help teams track which assets came from which model.",
+        "Editing tools cover upscaling, background removal, relighting and video editing. Several are branded as Magnific tools, reflecting how the two products have merged. Distribution features matter for teams. API access is billed by credit, and plugins exist for Photoshop, Figma, ComfyUI and Claude or ChatGPT through MCP.",
+        "Audio is included too, with music, voice and sound effect generation listed across the paid tiers rather than sold as an add-on. The stock library covers photos, vectors, illustrations, icons, 3D models, video templates and PSD files. Audio generation includes music, voice and sound effects. A music rights licence arrives with Premium+ and above."
+      ]
+    },
+    {
+      "heading": "Who Freepik AI suits",
+      "paragraphs": [
+        "Designers who already buy stock are the natural audience. Replacing a stock subscription and a separate image generator with one bill is the main argument. Teams already paying for stock should compare the combined bill first. Replacing a stock subscription and a separate generator is the main saving. Solo creators may find the annual credit pool harder to plan around.",
+        "Marketing teams producing regular social and campaign assets benefit from the mix. A generated hero image can sit beside licensed photography without a licence mismatch. Solo creators may find Premium sufficient, though the annual credit pool rewards planning. Heavy video users should compare per-clip credit costs before choosing. Enterprise and agency buyers have separate Business and Enterprise routes, which are not priced on the public plan table."
+      ]
+    },
+    {
+      "heading": "A Freepik AI workflow with stock and generation",
+      "paragraphs": [
+        "Search the library first. If an existing photo or vector fits, using it saves credits and often produces a more credible result than a generated alternative. Generate only what the library cannot supply. Keep prompts specific and check the model's credit cost before running a large batch. Upscale the chosen output, then bring it into the editor for cropping and colour work. Generated files usually need a pass at full resolution before use.",
+        "Check the credit cost before running a batch. Kling 4.0 at 1080p costs 840 credits for a three second clip. Kling 2.5 at 720p is unlimited on paid plans, so model choice changes both quality and budget. Document which assets are generated and which are licensed stock. That record simplifies approval and avoids licence confusion when a campaign is revisited."
+      ]
+    },
+    {
+      "heading": "What to check before buying",
+      "paragraphs": [
+        "Confirm which site you are buying from. The Freepik pricing URL redirects to Magnific, and plan names differ from older Freepik tiers. Read the unlimited claims carefully. Unlimited generation applies to specific models, not the entire catalogue, and other models still draw on credits.",
+        "Confirm which models are unlimited on your tier. Premium+ covers 30 or more models for the year, including Nano Banana 2 at 1K. Pro Starter adds 2K generation and a larger annual balance.",
+        "Check the credit cost of your main format. A three second Kling clip at 1080p is listed at 840 credits, which is a large slice of a monthly budget. Budget for tax. Listed prices exclude VAT and local taxes, so the checkout total will be higher in most regions."
+      ]
+    }
+  ],
+  "limitations": [
+    "The pricing page now redirects to Magnific, so plan names and terms differ from older Freepik documentation.",
+    "Credits are allocated annually, which makes it easy to overspend early and run dry later in the year.",
+    "Unlimited generation applies only to selected models, while others still consume credits per output.",
+    "Listed prices exclude VAT and local taxes, so the checkout total is higher in most regions."
+  ],
+  "faq": [
+    {
+      "question": "How much does Freepik AI cost?",
+      "answer": "Premium is $20 per month or $14.50 on annual billing. Premium+ is $45 or $33.75, and Pro Starter is $110 or $82.50."
+    },
+    {
+      "question": "Is there a free tier?",
+      "answer": "A limited free allowance has historically existed with attribution. The current pricing page leads with paid plans, so check the sign-up flow for today's terms."
+    },
+    {
+      "question": "Do credits reset each month?",
+      "answer": "No. Credits are granted annually, valid for one year and do not reset monthly. Top-ups can be purchased when the balance runs low."
+    },
+    {
+      "question": "What does Premium+ add?",
+      "answer": "It raises the annual balance to 600,000 credits, adds music rights and unlocks unlimited generations on selected models such as Nano Banana 2 at 1K."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. API access is included with credit-based usage, and plugins connect the suite to Photoshop, Figma and ComfyUI."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Freepik and Magnific pricing",
+      "url": "https://www.freepik.com/pricing"
+    },
+    {
+      "name": "Magnific pricing page",
+      "url": "https://www.magnific.com/pricing"
+    }
+  ]
+}

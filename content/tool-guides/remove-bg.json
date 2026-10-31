@@ -1,0 +1,112 @@
+{
+  "slug": "remove-bg",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Remove.bg is a one-click background remover that has been a default tool for product photos and quick cutouts. That standalone service is closing.",
+    "The company now directs users to Canva, which has absorbed the background removal technology. The website and customer accounts stop working on 1 December 2026.",
+    "This guide explains what still works, what happens to subscriptions and credits, and how to move a workflow before the shutdown. The dates are fixed. Subscribers, credit holders and developers each face a different migration path. Canva is the stated replacement for single images and bulk batches."
+  ],
+  "highlights": [
+    {
+      "feature": "Automatic cutouts",
+      "detail": "Upload a photo and the service returns a transparent PNG with the subject isolated. It handles people, products, animals and vehicles without manual masking."
+    },
+    {
+      "feature": "Bulk processing",
+      "detail": "Batch editing let sellers process a folder of product shots at once. Canva now offers equivalent bulk background removal in its editor and desktop app."
+    },
+    {
+      "feature": "Plugins and integrations",
+      "detail": "Remove.bg shipped plugins for Photoshop, Figma and e-commerce tools. These integrations are discontinued on 1 December 2026 alongside the website."
+    },
+    {
+      "feature": "API access",
+      "detail": "A self-service API allowed developers to remove backgrounds programmatically. It stops accepting requests on 1 December 2026 and moves to Leonardo.ai."
+    },
+    {
+      "feature": "Enterprise contracts",
+      "detail": "Enterprise API agreements continue as normal and are not affected by the migration. New enterprise work starts at 100,000 images per year by quote."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What happened to Remove.bg?",
+      "paragraphs": [
+        "Remove.bg has been part of Canva since 2021. Canva has now built background removal into its own platform, so the two products are being consolidated. The standalone website will not be available from 1 December 2026 at 9:00am CET. Accounts and stored data become inaccessible at the same moment. Canva's background remover uses the same underlying technology. The difference is that cutouts happen inside a design editor rather than a single-purpose page.",
+        "For anyone with bookmarks, scripts or plugin workflows, the practical effect is a forced migration on a fixed date. The consolidation follows Canva's 2021 acquisition of remove.bg. Rather than maintain two overlapping products, Canva is folding the tool into its design platform. Existing users keep the same cutout technology, but lose the single-purpose page."
+      ]
+    },
+    {
+      "heading": "How much does Remove.bg cost now?",
+      "paragraphs": [
+        "No subscription prices are published any more. The pricing page now promotes Canva and lists a free tier with one trial credit for AI edits. The page describes basics at no cost, with API and integrations included. That reflects the wind-down rather than a normal paid plan structure.",
+        "Enterprise solutions start at 100,000 images per year and are quoted individually. Those contracts continue unaffected through the migration. Existing subscribers keep access until 1 December 2026. Annual plans receive a pro-rata refund for unused time, paid automatically to the original payment method.",
+        "Canva's page lists a free tier with one trial credit for AI edits. It also lists basics at no cost, with API and integrations included while the wind-down continues. Enterprise pricing starts at 100,000 images per year and is quoted individually. Annual plans receive an automatic pro-rata refund for unused time. Monthly plans simply end, and any renewal on or after 1 November is free. No action is required to receive the annual refund."
+      ]
+    },
+    {
+      "heading": "What to check before Remove.bg shuts down",
+      "paragraphs": [
+        "Monthly subscriptions run until the shutdown date and then end. Any final renewal on or after 1 November 2026 is free. Unused pay-as-you-go credits expire on 1 December 2026. The company recommends spending them before the migration date. Export your invoices and credit usage report before the shutdown. Account pages disappear with the site, and those records cannot be downloaded afterwards.",
+        "The Photoshop plugin and other integrations are discontinued on the same date. Canva points professional editing users toward Affinity for local work. Account data stays accessible until the shutdown moment. Invoices and credit usage reports must be downloaded before then. Support handles remaining questions through the usual channel."
+      ]
+    },
+    {
+      "heading": "Who Remove.bg still suits",
+      "paragraphs": [
+        "For the next month, it remains the fastest route for a single cutout. Uploading a photo and downloading a transparent PNG takes seconds. E-commerce sellers with a backlog should clear it now rather than rebuilding a pipeline. Bulk removal in Canva is the stated replacement for volume work.",
+        "Developers need to plan an API migration. Leonardo.ai now carries the background removal endpoint, and enterprise customers can keep their existing contracts. Leonardo.Ai publishes a migration guide, and its endpoint supports upscaling and scene generation. Test a sample batch before pointing production traffic at the new service. Anyone starting fresh should skip the standalone tool and begin in Canva. A new account has only weeks of useful life."
+      ]
+    },
+    {
+      "heading": "A Remove.bg cutout workflow before the shutdown",
+      "paragraphs": [
+        "Download everything you need from the dashboard first. Invoices, credit history and any saved assets should be exported before the site closes. Process outstanding images in batches while bulk editing still works. Group similar subjects together, since consistent lighting produces cleaner edges. Keep the original files. Cutouts downloaded today remain usable, but you will want the source photos if a future tool produces better edges.",
+        "Test the Canva replacement on a small set before committing a catalogue. Check fine detail such as hair, transparent packaging and thin straps. Update any internal documentation that references remove.bg URLs. Scripts pointing at the old API will fail silently once the endpoint stops responding.",
+        "The Photoshop plugin disappears with the rest of the integrations. Affinity is free and includes the same background removal technology. Using it requires a Canva Pro subscription for the Canva AI feature. Canva says additional functionality will arrive before the shutdown date. The background remover already uses the same technology as remove.bg. Bulk removal is available inside Canva, including in its desktop app."
+      ]
+    }
+  ],
+  "limitations": [
+    "The standalone service shuts down on 1 December 2026, so new subscriptions have almost no useful life.",
+    "Pay-as-you-go credits expire on the shutdown date and are not refunded.",
+    "The self-service API stops accepting requests, forcing a migration to Leonardo.ai.",
+    "The Photoshop plugin and other integrations are discontinued on the same date."
+  ],
+  "faq": [
+    {
+      "question": "Is Remove.bg shutting down?",
+      "answer": "Yes. The standalone website and accounts stop working on 1 December 2026 at 9:00am CET, with background removal moving into Canva."
+    },
+    {
+      "question": "How much does Remove.bg cost?",
+      "answer": "No subscription prices are published now. The pricing page promotes Canva, lists a free tier with one trial credit and quotes enterprise work from 100,000 images per year."
+    },
+    {
+      "question": "Will I get a refund?",
+      "answer": "Annual subscribers receive a pro-rata refund for unused time, sent automatically. Monthly plans simply end on the shutdown date."
+    },
+    {
+      "question": "What happens to my credits?",
+      "answer": "Unused pay-as-you-go credits expire on 1 December 2026. Use them before that date, since no refund is offered for them."
+    },
+    {
+      "question": "Where does the API go?",
+      "answer": "The self-service API moves to Leonardo.ai, which is also part of Canva. Enterprise API contracts are unaffected and continue as normal."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Remove.bg migration FAQ",
+      "url": "https://www.remove.bg/faq"
+    },
+    {
+      "name": "Remove.bg pricing",
+      "url": "https://www.remove.bg/pricing"
+    },
+    {
+      "name": "Remove.bg homepage",
+      "url": "https://www.remove.bg/"
+    }
+  ]
+}

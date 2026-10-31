@@ -1,0 +1,112 @@
+{
+  "slug": "you",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "You.com began as an AI search assistant and now sells search and model access to developers. Its answers combine live web results with citations, so you can check where a claim came from.",
+    "The published price list covers API calls rather than a consumer subscription. That makes You.com a practical choice for teams building search-grounded features. It is less obvious for someone who just wants a chat app.",
+    "The assistant itself remains available, but the published economics favour builders. That focus shapes both the strengths and the gaps below. A buyer should know which product they are pricing."
+  ],
+  "highlights": [
+    {
+      "feature": "Search with citations",
+      "detail": "Answers come back with links to the pages used. That gives a reader a way to verify a claim before acting on it. The approach suits research and support tasks where sources matter."
+    },
+    {
+      "feature": "Inference Router",
+      "detail": "The router sends a request to one of several open-weight models. You pick a model or let the service choose. The goal is to match cost and quality to each task."
+    },
+    {
+      "feature": "Free starting credits",
+      "detail": "New accounts receive $10 in credits, and verified accounts receive another $90. That is enough to test the main endpoints against real queries. No card is needed to begin."
+    },
+    {
+      "feature": "Separate search and contents calls",
+      "detail": "Web Search returns results, while Contents fetches and extracts page text. Splitting the two lets you pay for full page reads only when needed. It also gives finer control over context."
+    },
+    {
+      "feature": "Research endpoints by depth",
+      "detail": "You.com sells research at several depths, from Lite to Frontier. Higher tiers cost more per 1,000 calls. Buyers can match the endpoint to how much digging a question needs."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does You.com cost?",
+      "paragraphs": [
+        "You.com publishes per-call prices. Web Search costs $5 per 1,000 calls, and the Answer API costs the same. Contents costs $1 per 1,000 pages fetched. Research is priced by depth. Lite costs $12 per 1,000 calls, Standard $50, Deep $100, Exhaustive $450 and Frontier $1,200. Finance research costs $110 for Deep and $500 for Exhaustive.",
+        "Free credits total $100: $10 at sign-up and $90 after verification. Enterprise pricing is custom and aimed at accounts above one million monthly calls. No consumer subscription price is published. Watch the unit of each price. Search and answers are sold per 1,000 calls, while contents is sold per 1,000 pages. A single user question can trigger several calls and page fetches. Model the chain rather than the headline rate."
+      ]
+    },
+    {
+      "heading": "What You.com does well",
+      "paragraphs": [
+        "The service is built around grounding. A search call returns fresh results, and the answer endpoint can cite them. That reduces the chance of a confident reply with no source behind it. The Inference Router adds model flexibility. A cheap model can handle routine queries, while a stronger one handles hard cases. Because both sit behind one API key, switching does not require a new contract.",
+        "The Contents endpoint is the quiet workhorse. It turns a URL into readable text for summarisation or extraction. Teams often need that step more than another chat interface. Search quality varies by query. A niche technical question may return thin results, while a news query returns plenty. The answer endpoint can only work with what retrieval finds. Test both common and obscure topics before you promise coverage."
+      ]
+    },
+    {
+      "heading": "Who should use You.com?",
+      "paragraphs": [
+        "Developers building search-grounded products are the clearest fit. A support bot or research tool needs fresh pages and citations. You.com sells both through one billing account. Analysts who need current answers also benefit. The assistant can summarise live results instead of relying on a training cut-off. Checking the cited pages remains part of the job.",
+        "Buyers who want a fixed monthly seat price should look at other tools. You.com's public list is usage-based, and costs rise with call volume. Budget owners need to watch that curve. A pilot with real traffic is the only reliable forecast.",
+        "Product teams adding a research panel are a good fit. The API returns citations that can sit beside the generated text. That transparency is easier to defend than an unsourced paragraph. It also gives users a route to verify a surprising claim."
+      ]
+    },
+    {
+      "heading": "A You.com workflow for a research feature",
+      "paragraphs": [
+        "Start with a search call for each question. Inspect the returned URLs and snippets before you build anything on top. Bad retrieval will defeat a good model every time. Fetch full pages only for results that look useful. The Contents endpoint returns text you can chunk or summarise. This two-step pattern keeps page costs down.",
+        "Then call the answer or research endpoint with the gathered context. Log the citations alongside the reply so users can audit it. Compare a cheaper research tier with a deeper one on the same questions. Record the tier and the question so the comparison stays fair.",
+        "Cache pages you fetch repeatedly. The Contents endpoint charges per page, and the same URL often appears across queries. A small store with a refresh rule cuts cost and latency. Respect each site's terms when you cache its content. Add a timestamp so stale pages are refreshed instead of served forever."
+      ]
+    },
+    {
+      "heading": "What to check before committing to You.com",
+      "paragraphs": [
+        "Model the cost per finished answer, not per call. One answer may need a search, several page fetches and a generation step. Multiply that chain by your monthly volume. Read the citation behaviour carefully. Some answers may cite a page without using its main claim. Test with questions where the correct source is known.",
+        "Confirm how the router chooses models and whether you can pin one. Also check rate limits and data handling before sending user queries through the API. Read the rate limits before launch. A burst of traffic can hit a ceiling that a demo never shows. Ask about retries, error codes and timeout behaviour. Build a fallback that returns links when generation fails."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no published consumer subscription price on the pricing page.",
+    "Costs scale with calls, pages and research depth, which complicates budgeting.",
+    "Citations still need human checks for accuracy and relevance.",
+    "The cheapest research tier may not support the depth some questions need."
+  ],
+  "faq": [
+    {
+      "question": "How much does You.com cost?",
+      "answer": "API pricing starts with $100 in free credits. Web Search and the Answer API cost $5 per 1,000 calls, and Contents costs $1 per 1,000 pages. Research tiers range from $12 to $1,200 per 1,000 calls."
+    },
+    {
+      "question": "Does You.com require a credit card to start?",
+      "answer": "No. The free credits are available at sign-up, with a further $90 after account verification. You can test the endpoints before adding billing details. That keeps the trial simple."
+    },
+    {
+      "question": "What is the Inference Router?",
+      "answer": "It routes each request to one of several open-weight models. You can choose a model or let the router decide based on the task. That choice is optional."
+    },
+    {
+      "question": "Are You.com answers cited?",
+      "answer": "Yes. Search-grounded answers include links to the pages used. The citations are a starting point for verification, not a guarantee that every claim is correct."
+    },
+    {
+      "question": "Is there an enterprise plan?",
+      "answer": "Yes. You.com offers custom enterprise terms for accounts with very high call volumes, above one million monthly calls. Contact sales for a quote. Ask for volume pricing details."
+    }
+  ],
+  "sources": [
+    {
+      "name": "You.com pricing",
+      "url": "https://you.com/pricing"
+    },
+    {
+      "name": "You.com",
+      "url": "https://you.com"
+    },
+    {
+      "name": "You.com API documentation",
+      "url": "https://you.com/docs"
+    }
+  ]
+}

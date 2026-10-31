@@ -1,0 +1,111 @@
+{
+  "slug": "cleanvoice-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Cleanvoice AI (cleanvoice.ai) edits spoken audio automatically. It removes filler words, mouth sounds, breaths, long silences and background noise from podcasts and video interviews.",
+    "You upload a recording and get a cleaned version back, with an option to review the cuts on a timeline. The service also writes a transcript and summary and can process multitrack files.",
+    "This guide covers the 2026 credit pricing, what the cleanup actually catches, and where the automated pass still needs a human. Pricing is credit-based, so plans are easy to compare once you know your monthly hours."
+  ],
+  "highlights": [
+    {
+      "feature": "Filler word removal",
+      "detail": "The service finds ums, uhs and repeated words, then cuts them while keeping the sentence intact. You can review the result before export. It is the feature most podcasters buy the tool for."
+    },
+    {
+      "feature": "Mouth sounds and breath removal",
+      "detail": "Clicks, lip smacks and audible breaths are detected separately from speech. Removing them makes a close-miked track sound cleaner without a manual edit pass. Aggressive settings can thin out natural speech."
+    },
+    {
+      "feature": "Silence and dead-air trimming",
+      "detail": "Long pauses are shortened rather than deleted outright. That keeps the rhythm of a conversation while removing awkward gaps. You can tune how much silence survives."
+    },
+    {
+      "feature": "Audio Enhancer",
+      "detail": "A studio-sound style enhancer lifts clarity and evens out tone. It works on noisy or dull recordings, but it cannot recover audio that was clipped at the source. Use it after cleanup, not instead of it."
+    },
+    {
+      "feature": "Timeline export",
+      "detail": "Cleanvoice can export an edited timeline rather than only a flattened file. That lets you reopen the project in an editor and adjust individual cuts. It is useful when the automatic pass gets a line wrong."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Cleanvoice AI cost?",
+      "paragraphs": [
+        "A free trial is available without a credit card. It is a trial rather than a permanent free tier. You need a plan or credits to keep processing after it ends. The trial is the right place to test your own recordings.",
+        "Pay-as-you-go credits start at €10 for five hours, which works out at €2 per hour. Ten hours cost €18, and 30 hours cost €40. Dollar prices are $11, $20 and $45. Purchased credits stay valid for two years. Credits are bought in blocks rather than seats.",
+        "Monthly subscriptions start at €10 for 10 hours, or €1 per hour. The 30-hour plan costs €26, and the 100-hour plan costs €85. Dollar equivalents are $11, $28 and $90. Yearly billing costs €100, €260 and €850. The per-hour rate falls as the block gets larger.",
+        "A custom plan starts at $0.01 per minute for users processing more than 200 hours. It adds custom API endpoints and priority support. All published plans include every feature, and prices exclude VAT. VAT is added at checkout for EU buyers. The API is aimed at high-volume users."
+      ]
+    },
+    {
+      "heading": "What can Cleanvoice AI remove?",
+      "paragraphs": [
+        "The cleanup list is specific. Filler words, mouth sounds, breaths, background noise, silence, echo and reverb each have a control. You can run all of them or select only the problems in your recording. Each control can be adjusted separately before processing.",
+        "Video podcasts are supported, not just audio. That matters for interview shows that publish to YouTube. The tool edits the audio track and returns a file you can rematch to the video in your editor. Check the file size limits before uploading a long session.",
+        "Transcription and summary are included. The transcript gives you a searchable record and a starting point for show notes. It is not a replacement for a dedicated meeting assistant. It is a convenience, not a research tool. Keep the summary short if you plan to publish it.",
+        "A timeline export lets you refine the automatic edit. If a cut lands mid-word, you can fix it in your editor instead of reprocessing the whole episode. That is the escape hatch that makes automation practical. That saves a full reprocess when one cut is wrong."
+      ]
+    },
+    {
+      "heading": "Who is Cleanvoice AI for?",
+      "paragraphs": [
+        "Podcasters are the core user. A weekly interview show generates hours of raw tape, and most of the editing time goes to filler and silence. Automating that pass can save an evening per episode. It also suits producers who edit several shows a week.",
+        "Video producers and editors also benefit. They can clean a talking-head recording before cutting visuals, so the audio is ready when the edit begins. Multitrack support helps with remote interviews. Freelancers can bill cleanup as a separate pass. Remote interviews are the common case.",
+        "It is not a full DAW. Music mixing, sound design and precise compression still belong elsewhere. Cleanvoice handles the repetitive cleanup that precedes those jobs, and it expects you to finish the episode in another tool. Expect a learning curve around the settings."
+      ]
+    },
+    {
+      "heading": "A Cleanvoice AI episode workflow",
+      "paragraphs": [
+        "Record as you normally would, but keep one speaker per track where possible. Cleaner source files make the automatic detection more reliable. Note the timestamps of any section you already know needs manual work. Name the files clearly so the upload maps to the right speaker.",
+        "Upload the tracks and choose the cleanup options. Start with filler words, silence and noise before adding breath removal. Over-processing at the first pass makes it harder to hear what went wrong. Preview a short section before running the full episode.",
+        "Review the output, not just the waveform. Listen at double speed and watch the transcript for missing words. Automatic cuts can remove a short word that sounded like a filler. Take notes on any word that disappears. A second listen at normal speed catches the rest.",
+        "Export the timeline if you need to adjust cuts, or download the finished audio. Then add music, ads and mastering in your editor. Keep the original recording until the episode is published. Back up the project file before the final export."
+      ]
+    },
+    {
+      "heading": "What to check before buying Cleanvoice AI",
+      "paragraphs": [
+        "Count processed hours, not finished runtime. A one-hour episode with two tracks can consume more credit than expected. The billing page measures the audio you send, so multitrack shows need a bigger plan. A two-person show with separate tracks doubles that figure.",
+        "Check the rollover rule. Subscription credits roll over up to three times your plan limit, and unused credits do not last forever. Pay-as-you-go credits last two years, which suits occasional projects. Pay-as-you-go suits one-off interviews and archive work. The free tier is not designed for batch work.",
+        "Test the cleanup on your worst recording. A noisy room and a bad microphone are the real test. Listen for removed consonants and unnatural gaps before you trust a batch of episodes to the service. Compare two settings and keep the better one.",
+        "Confirm the export you need. If you edit in Premiere or DaVinci Resolve, timeline export matters. If you only publish audio, a flattened file is enough. Also check whether your language is handled well. Ask support about your language before committing."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no permanent free tier; the free option is a trial, and processing then requires credits or a plan.",
+    "Credits are consumed by uploaded audio length, so multitrack interviews cost more than the finished runtime suggests.",
+    "The automatic pass can cut short words or natural pauses, so every episode needs a listening review.",
+    "Cleanvoice is a cleanup tool, not a full editor; music, mixing and mastering happen elsewhere."
+  ],
+  "faq": [
+    {
+      "question": "How much does Cleanvoice AI cost?",
+      "answer": "Subscriptions start at €10 or $11 per month for 10 hours. Pay-as-you-go starts at €10 or $11 for five hours, and a custom API plan starts at $0.01 per minute."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. Cleanvoice offers a free trial without a credit card. It is time or usage limited, and continued processing requires a subscription or credit purchase."
+    },
+    {
+      "question": "Does Cleanvoice work on video podcasts?",
+      "answer": "Yes. It processes the audio from video recordings as well as audio-only files. It can also export a timeline for further editing in a video editor."
+    },
+    {
+      "question": "Can I edit the automatic cuts?",
+      "answer": "Yes. Timeline export lets you reopen the project and adjust individual cuts. You can also review the processed file and reprocess it with different settings."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cleanvoice AI pricing",
+      "url": "https://cleanvoice.ai/pricing/"
+    },
+    {
+      "name": "Cleanvoice AI",
+      "url": "https://cleanvoice.ai/"
+    }
+  ]
+}

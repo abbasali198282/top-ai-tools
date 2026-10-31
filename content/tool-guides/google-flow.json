@@ -1,0 +1,107 @@
+{
+  "slug": "google-flow",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Google Flow is a filmmaking interface wrapped around Google's video and image models. It is built for assembling shots rather than producing one-off clips.",
+    "The studio pairs Veo 3.1 and Gemini Omni with tools for scene building, ingredients, extension and video-to-video editing. Access runs through a Google AI subscription or a free daily credit allowance.",
+    "This guide covers the published plans, the real cost of each generation and the workflow that suits the tool. The free allowance is generous enough to test the workflow. Credits, not features, decide what a project costs."
+  ],
+  "highlights": [
+    {
+      "feature": "Ingredients to Video",
+      "detail": "Characters, objects and locations can be saved as reusable ingredients. Each new shot references them, which keeps a cast visually consistent across a sequence."
+    },
+    {
+      "feature": "SceneBuilder",
+      "detail": "SceneBuilder arranges shots into a sequence inside the studio. It gives a project a timeline structure instead of a folder of disconnected clips."
+    },
+    {
+      "feature": "Video extension and editing",
+      "detail": "Clips can be extended beyond their initial length, and existing video can be edited through video-to-video prompts. Both features reduce the need to re-render from scratch."
+    },
+    {
+      "feature": "Gemini Omni",
+      "detail": "Omni accepts image, video or audio references and supports conversational editing. It sits alongside Veo as an alternative model with different strengths and credit costs."
+    },
+    {
+      "feature": "Free daily credits",
+      "detail": "Every account receives 50 Flow credits per day, even without a subscription. Subscribers add monthly credits on top of the daily allowance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Google Flow cost?",
+      "paragraphs": [
+        "Flow itself has no separate subscription. Access comes through Google AI plans, and a free tier provides 50 Flow credits per day. Google AI Plus costs $4.99 per month and adds 200 monthly credits plus 1080p video upscaling. Pro costs $19.99 and adds 1,000 monthly credits with credit top-ups. Ultra costs $99.99 per month with 10,000 monthly credits and 4K upscaling. A second Ultra tier at $199.99 supplies 25,000 monthly credits and more storage.",
+        "Prices vary by market, and the daily 50 credits reset rather than accumulate. Monthly subscription credits also do not roll over. The plans are sold through Google One rather than Flow itself. Prices may vary by market, and the page states that clearly. Pro and Ultra subscribers can buy extra AI credits in supported regions."
+      ]
+    },
+    {
+      "heading": "What Google Flow includes",
+      "paragraphs": [
+        "The model set covers video and images. Veo 3.1 handles video with native audio, Gemini Omni Flash offers faster generation, and Nano Banana Pro produces stills. Generation modes are unusually broad for a consumer tool. Text to video, frames to video and ingredients to video all appear in the free tier, as does video extension.",
+        "Editing tools sit alongside generation. Video-to-video editing, SceneBuilder, characters and avatars are listed for free accounts, though some tools are usage-only without a plan. Upscaling differs by tier. Free accounts get 2K image upscaling, Plus and above add 1080p video, and 4K video upscaling is reserved for Ultra.",
+        "Flow also ships a set of custom tools. Storyboard Studio writes a script and visualises a storyboard, while Type Overlays adds animated text. Other tools resize videos, render sketches and capture 360 degree environments. An agent sits alongside the generators. It works from project context and helps iterate on ideas inside the studio. Google describes it as a creative partner rather than a single prompt box."
+      ]
+    },
+    {
+      "heading": "Who Google Flow is for",
+      "paragraphs": [
+        "Flow suits creators building short narrative sequences. The ingredient system and scene builder are aimed at continuity, which single-clip generators handle poorly. Agencies use it for concept films and pitch visuals. A sequence can be assembled and revised before any production budget is committed. Solo creators can work entirely on the free daily allowance, though video generation may be unavailable during peak hours without a subscription.",
+        "Editors wanting frame-accurate control will find it limiting. Flow is a generation studio, not a replacement for a timeline editor. Artists use Flow for music videos, concept films and experimental work. Google's own gallery shows short films made with the studio. Agencies can pitch a sequence before any production budget is committed."
+      ]
+    },
+    {
+      "heading": "A Google Flow scene build",
+      "paragraphs": [
+        "Create the ingredients first. Save the character, the key prop and the location before generating any shot, because reusing them is what holds a sequence together. Generate the establishing shot and approve it. Everything that follows inherits the lighting and framing decisions made here. Start with the free daily allowance before subscribing. Fifty credits cover a few Fast renders or a single Quality clip. That is enough to test whether the model suits your subject.",
+        "Add shots one at a time into SceneBuilder. Rendering a whole sequence before reviewing individual clips wastes credits on mistakes that repeat. Use extension only when a shot needs more time. Extending is cheaper than regenerating, but it can drift from the original prompt over long durations. Export the finished sequence and keep the ingredients. They are the reusable asset for the next project in the same visual world."
+      ]
+    },
+    {
+      "heading": "What to check before subscribing to Google Flow",
+      "paragraphs": [
+        "Price your typical render. A Veo 3.1 Quality clip costs 100 credits, so a 1,000 credit Pro month covers about ten of them. Compare models by cost. Veo 3.1 Fast costs 20 credits and Lite costs 10, while Omni Flash ranges from 7 to 15 depending on clip length. Ultra subscribers pay half price for Veo 3.1 Lite and Fast. Quality clips still cost 100 credits for every tier. Omni Flash edits cost 40 credits regardless of clip length or resolution.",
+        "Confirm that your country is supported and that you meet the 18+ requirement. Feature access also varies between web and mobile. The free tier may block video generation during peak hours. Check availability in your country and the 18+ requirement. Google notes that features vary by subscription tier, platform and region. Confirm the upscaling you need. 1080p requires Plus or above, and 4K video upscaling is limited to Ultra subscribers."
+      ]
+    }
+  ],
+  "limitations": [
+    "A Veo 3.1 Quality clip costs 100 credits, so the monthly allowance covers only a handful of premium renders.",
+    "Free accounts may be blocked from video generation during peak hours, roughly 2pm to 5pm UTC.",
+    "Daily and monthly credits do not roll over, so unused allowance is lost.",
+    "Features and model access vary by country, platform and subscription tier."
+  ],
+  "faq": [
+    {
+      "question": "How much does Google Flow cost?",
+      "answer": "Flow is free with 50 daily credits. Google AI Plus is $4.99 per month, Pro is $19.99, and Ultra tiers cost $99.99 and $199.99."
+    },
+    {
+      "question": "Do I need a subscription to use Flow?",
+      "answer": "No. A Google account provides 50 Flow credits per day, though video generation may be unavailable during peak hours without a paid plan."
+    },
+    {
+      "question": "How many credits does a video cost?",
+      "answer": "Veo 3.1 Lite costs 10 credits, Fast costs 20 and Quality costs 100. Omni Flash ranges from 7 to 15 credits depending on clip length."
+    },
+    {
+      "question": "What is Ingredients to Video?",
+      "answer": "It saves characters, objects and locations as reusable references. New shots draw on them so a cast stays consistent across a sequence."
+    },
+    {
+      "question": "Can I use Flow output commercially?",
+      "answer": "Google AI subscriptions include access to Flow for creative work. Check the current Google terms for the specific commercial use you have in mind."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google Flow overview and plans",
+      "url": "https://flow.google.com/"
+    },
+    {
+      "name": "Google Flow credit costs",
+      "url": "https://support.google.com/flow/answer/16526234?hl=en"
+    }
+  ]
+}

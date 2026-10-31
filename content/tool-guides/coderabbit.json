@@ -1,0 +1,112 @@
+{
+  "slug": "coderabbit",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "CodeRabbit reviews pull requests and posts line-level comments before a human opens the diff. It connects to GitHub, GitLab and Bitbucket and works inside the existing review process.",
+    "Public repositories get free reviews. Paid plans are billed per user, with three tiers and custom enterprise terms. The tool is aimed at teams that already review code regularly.",
+    "The value depends on signal quality. A review that comments on everything trains the team to ignore it. The first month is an evaluation, not a rollout. Treat it that way and the buying decision gets easier."
+  ],
+  "highlights": [
+    {
+      "feature": "Line-by-line PR comments",
+      "detail": "CodeRabbit posts findings against the exact changed line. Reviewers see the issue in context rather than in a separate report. Comments read like a reviewer's notes."
+    },
+    {
+      "feature": "Sixty-plus analysers",
+      "detail": "The review pipeline combines more than 50 analyzers with AI models. Static checks catch known patterns while the model handles intent. That mix targets bugs, style and security."
+    },
+    {
+      "feature": "Project learning",
+      "detail": "CodeRabbit says it learns project-specific patterns over time. Repeated corrections can shape later reviews. The feature is useful, but it still needs configuration and feedback."
+    },
+    {
+      "feature": "Threaded Q&A on a pull request",
+      "detail": "You can ask questions in the PR thread and get an answer with context. This helps when a comment is unclear. It keeps the discussion next to the code."
+    },
+    {
+      "feature": "Free for public repositories",
+      "detail": "Open-source projects receive free reviews. That makes CodeRabbit easy to evaluate on a real repository. Private work requires one of the paid tiers. That makes evaluation easy."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does CodeRabbit cost?",
+      "paragraphs": [
+        "Essentials costs $30 per user per month, or $24 per user per month billed annually. Team costs $60 monthly or $48 annually. Advanced costs $90 monthly or $72 annually. Enterprise pricing is custom. Public repositories are reviewed free, which is a genuine route to testing the product. Paid plans add private repository support and team controls.",
+        "Prices are per user, so cost follows headcount rather than review volume. A large engineering organisation should model that before choosing a tier. Seat management matters as much as features. Contractors and part-time reviewers still need a seat. Budget for that when you size the rollout.",
+        "Annual billing saves per seat, but it also commits for a year. Start monthly while you measure the false-positive rate. Move to annual only after the team trusts the comments. Seat count is the other variable, and it changes as the team hires. Ask for a quote if seats change often."
+      ]
+    },
+    {
+      "heading": "What CodeRabbit checks",
+      "paragraphs": [
+        "Reviews cover bugs, style, security concerns and missing tests. The analyser stack adds checks that a language model alone might miss. Findings appear as comments on the changed lines. The agent can explore the repository for context. A call site or configuration file may be pulled into the review. That reduces comments based on an isolated diff.",
+        "CodeRabbit also offers triage, security scanning and CLI or IDE integrations. Those extend the review beyond the pull request page. Not every feature is available on every tier. Configuration controls which checks run. You can turn off style rules that clash with your formatter. Keep security and test checks on. Review the settings after the first month, when you know which comments your reviewers actually read and which they skip."
+      ]
+    },
+    {
+      "heading": "Who CodeRabbit is for",
+      "paragraphs": [
+        "Teams with steady pull request volume get the clearest return. A first pass catches small issues before a colleague spends time on them. The reviewer then focuses on design and intent. Open-source maintainers can use the free public-repo reviews without a sales call. That is a low-risk way to see whether the comments are useful. Busy maintainers may find the triage helpful.",
+        "Solo developers with occasional commits may not need it. A per-user subscription is harder to justify when review load is low. The free public tier may be enough. Maintainers of busy open-source projects get free public reviews. That can cover the first pass on drive-by contributions. A human decides what merges. The free tier is a genuine evaluation route, not a crippled demo, so start if your code is public."
+      ]
+    },
+    {
+      "heading": "A CodeRabbit workflow for a pull request",
+      "paragraphs": [
+        "Install the app on one repository and open a normal pull request. Wait for the review to finish before requesting human reviewers. Read the comments as you would a colleague's notes. Reply to a comment that seems wrong. The threaded chat explains the reasoning or corrects itself. This is faster than silently ignoring a false positive.",
+        "Tune the configuration after a week. Disable checks that add noise and keep the ones that catch real defects. Review the settings with the team so everyone expects the same behaviour. Keep a short record of the checks you disabled and why.",
+        "Open a small pull request first, not a giant refactor. A focused diff shows whether comments are relevant. Fix the easy findings and reply to the wrong ones. Then try a larger change and compare the review quality. Keep the review focused on code you own."
+      ]
+    },
+    {
+      "heading": "What to check before committing to CodeRabbit",
+      "paragraphs": [
+        "Measure the false-positive rate on your own code. A noisy reviewer trains people to ignore comments. Run a trial on two or three active repositories before buying seats. Check the data handling terms for private code. Reviews send diffs and context to a service. Confirm retention and training rules match your policy.",
+        "Decide how human review changes. CodeRabbit should reduce routine checks, not remove accountability. Keep a named reviewer for design and risk. Check how the tool handles generated files and vendored code. Reviews of lockfiles or minified assets waste attention. Configure exclusions early. Also confirm that private code is not used for training, and get that assurance in writing. Store that answer with the contract."
+      ]
+    }
+  ],
+  "limitations": [
+    "Automated comments can be noisy or wrong on unfamiliar code.",
+    "Pricing is per user, which can be costly for large teams.",
+    "Configuration and tuning are needed to get useful reviews.",
+    "It does not replace human judgement on design or risk."
+  ],
+  "faq": [
+    {
+      "question": "How much does CodeRabbit cost?",
+      "answer": "Essentials is $30 per user per month, or $24 billed annually. Team is $60 or $48, and Advanced is $90 or $72. Enterprise pricing is custom."
+    },
+    {
+      "question": "Is CodeRabbit free for open source?",
+      "answer": "Yes. Public repositories receive free reviews. Private repositories require a paid plan. The free tier is not a time-limited trial, and it stays free for public projects."
+    },
+    {
+      "question": "Which platforms does CodeRabbit support?",
+      "answer": "CodeRabbit integrates with GitHub, GitLab and Bitbucket. It also offers CLI and IDE options and chat integrations for Slack and Discord. Check your host before installing."
+    },
+    {
+      "question": "Can I ask questions about a review?",
+      "answer": "Yes. You can reply in the pull request thread and get an answer with context. That helps clarify a comment without leaving the review. The thread stays with the pull request."
+    },
+    {
+      "question": "Does CodeRabbit learn my codebase?",
+      "answer": "CodeRabbit states that it learns project-specific patterns over time. Results still depend on configuration and the feedback your team gives. Give it time and feedback."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CodeRabbit pricing",
+      "url": "https://www.coderabbit.ai/pricing"
+    },
+    {
+      "name": "CodeRabbit documentation",
+      "url": "https://docs.coderabbit.ai"
+    },
+    {
+      "name": "CodeRabbit documentation overview",
+      "url": "https://docs.coderabbit.ai/overview"
+    }
+  ]
+}

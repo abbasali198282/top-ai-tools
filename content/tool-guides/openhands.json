@@ -1,0 +1,112 @@
+{
+  "slug": "openhands",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "OpenHands is an open-source platform for software engineering agents. An agent can read code, run shell commands, edit files and execute tests to close a real issue.",
+    "The project is released under the MIT licence. It offers a GUI, a CLI and an SDK, plus a hosted cloud with team controls. You can start locally for free.",
+    "That combination makes it more than a coding chatbot. It is closer to a junior engineer that needs a clear ticket and a watchful reviewer. The setup reflects that responsibility. It is a tool for teams, not a toy."
+  ],
+  "highlights": [
+    {
+      "feature": "Agents that act, not just suggest",
+      "detail": "OpenHands agents operate a workspace rather than only writing text. They browse files, run commands and edit code. Tests can be executed to check the result."
+    },
+    {
+      "feature": "Docker-based sandboxing",
+      "detail": "Agent work runs inside a sandboxed environment. That limits what a wrong command can touch on the host. Isolation is a core part of the design, not an add-on."
+    },
+    {
+      "feature": "Three interfaces",
+      "detail": "Agent Canvas provides a graphical workspace. A CLI supports terminal workflows, and an SDK allows programmatic control. Teams can choose the surface that fits their process."
+    },
+    {
+      "feature": "MIT licence",
+      "detail": "The core project is open source under the MIT licence. You can inspect, modify and self-host it. That freedom matters to teams that cannot send code to a hosted service."
+    },
+    {
+      "feature": "Cloud team plan",
+      "detail": "OpenHands Cloud offers hosted execution, integrations, collaboration, access controls, usage reporting and budget management. The Teams plan costs $500 per month for up to 10 users."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does OpenHands cost?",
+      "paragraphs": [
+        "The open-source edition is free under the MIT licence. You provide the machine, the container runtime and the model access. Model calls are billed by whichever provider you connect. OpenHands Cloud has a Teams plan at $500 per month for up to 10 users. It adds hosted execution, collaboration and budget controls. Enterprise pricing is custom and includes unlimited seats and support.",
+        "The cloud fee does not include model usage in most setups. Budget for tokens separately, especially if agents run long tasks. A single issue can consume many model calls. A long agent run can cost more than the cloud seat itself.",
+        "The open-source route is cheap in licence fees and expensive in time. Someone must maintain containers, updates and model keys. Compare that effort with the cloud plan. The $500 team fee may be the smaller cost once you count engineering hours. A shared deployment also gives you usage reporting, which is hard to build yourself."
+      ]
+    },
+    {
+      "heading": "What OpenHands can do",
+      "paragraphs": [
+        "The agent loop is the heart of the product. It reads the task, inspects the repository and chooses an action. Actions include running a command, editing a file or opening a test result. Because the agent executes commands, it can reproduce a bug before fixing it. It can also run the test suite after a change. That closed loop is more useful than a chat answer alone.",
+        "The SDK exposes the same capability to code. A team can launch agents from a script or CI job. The GUI and CLI cover interactive work, while the SDK covers automation. That makes batch experiments practical without a human at the keyboard.",
+        "The SDK is the automation path. A script can start an agent, pass a repository and collect the result. That fits batch work such as test repairs. It also makes runs repeatable across many issues, which matters when you compare models and prompts at scale."
+      ]
+    },
+    {
+      "heading": "Who OpenHands is for",
+      "paragraphs": [
+        "Engineering teams with a backlog of small issues are a good fit. Well-scoped bugs and test fixes suit an agent that can run code. Vague product work suits it less. Platform teams that want control over execution should look at the open-source edition. Self-hosting keeps code and commands inside your infrastructure. It also means you own upgrades and security.",
+        "Non-technical users will struggle. The product assumes familiarity with repositories, containers and test commands. It is a developer tool, not a general assistant. Research teams use OpenHands to study agent behaviour. The open code and sandbox make experiments reproducible. That transparency is hard to get from a hosted black box. It is a reason the project has a following among agent researchers, whose papers point back to the open stack."
+      ]
+    },
+    {
+      "heading": "An OpenHands workflow for a GitHub issue",
+      "paragraphs": [
+        "Pick an issue with a clear reproduction and a known test file. Give the agent the issue text and point it at the repository. Ambiguous acceptance criteria produce wandering work. Let the agent reproduce the bug first. Review the commands it runs and the files it opens. If it cannot reproduce the problem, stop and refine the task.",
+        "Review the resulting diff before merging. Run the tests yourself and check for unrelated edits. Keep the agent's sandbox isolated from production credentials. Write the task as you would for a new colleague. Include the failing test, the expected behaviour and the files to avoid. A narrow scope produces a smaller diff. A broad request produces a long review that costs more than the fix."
+      ]
+    },
+    {
+      "heading": "What to check before committing to OpenHands",
+      "paragraphs": [
+        "Estimate model spend per issue. Agent runs involve many turns and large context windows. A cheap model may fail more often and cost more in retries. Review the sandbox configuration. Docker isolation is only as strong as its settings. Mount only the directories the agent needs and avoid passing long-lived secrets.",
+        "Decide who reviews agent output. Autonomy does not remove accountability. A named reviewer and a test gate keep the workflow honest. Check the container image and its permissions. The agent can run any command the sandbox allows. Remove production keys and limit network access. Log every command for later review, and rotate any secret that slips through. A short incident review after each run improves the setup."
+      ]
+    }
+  ],
+  "limitations": [
+    "Autonomous agents can make plausible but incorrect changes.",
+    "Self-hosting requires container and operations skills.",
+    "Model usage is billed separately from the cloud plan.",
+    "The Teams plan covers up to 10 users before enterprise pricing."
+  ],
+  "faq": [
+    {
+      "question": "Is OpenHands free?",
+      "answer": "The core project is open source under the MIT licence and free to self-host. OpenHands Cloud starts with a Teams plan at $500 per month for up to 10 users."
+    },
+    {
+      "question": "What can an OpenHands agent do?",
+      "answer": "It can browse code, run shell commands, edit files and execute tests. That lets it work through a GitHub issue end to end under review."
+    },
+    {
+      "question": "How does OpenHands isolate agent work?",
+      "answer": "Execution runs inside Docker-based sandboxes. This limits what the agent can access on the host, provided the sandbox is configured carefully. Review the mount settings before a run."
+    },
+    {
+      "question": "Does OpenHands have an SDK?",
+      "answer": "Yes. OpenHands offers a GUI called Agent Canvas, a CLI and an SDK for programmatic control of agents. It is documented alongside the other interfaces."
+    },
+    {
+      "question": "Is model usage included in the cloud price?",
+      "answer": "No. The cloud plan covers hosted execution and team features. Model calls are billed by your chosen provider and should be budgeted separately. Set a budget before the first run."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenHands pricing",
+      "url": "https://www.openhands.dev/pricing"
+    },
+    {
+      "name": "OpenHands documentation",
+      "url": "https://docs.openhands.dev"
+    },
+    {
+      "name": "OpenHands",
+      "url": "https://www.openhands.dev"
+    }
+  ]
+}

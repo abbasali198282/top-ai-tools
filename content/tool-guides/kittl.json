@@ -1,0 +1,111 @@
+{
+  "slug": "kittl",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Kittl is a browser design tool built around merchandise and print. Its editor combines vector work, text effects and mockups with a large library of AI image and video models.",
+    "The pitch is one place to design a t-shirt, preview it on a garment and export print-ready files. Credits, rather than feature gates, separate the paid plans, and every editor gets its own monthly allowance.",
+    "This guide covers the published prices, which tools are genuinely unlimited and what the licence terms allow. Figures come from the Kittl pricing page in October 2026."
+  ],
+  "highlights": [
+    {
+      "feature": "AI Vector Generator",
+      "detail": "Prompts produce editable vector artwork rather than flat images. That matters for print work, where scalable paths hold up on garments and large format output without pixelation."
+    },
+    {
+      "feature": "Vectorizer",
+      "detail": "The Vectorizer converts an existing bitmap, including a generated image, into scalable paths. It is the bridge between AI output and print-ready production files, though cleanup is usually needed."
+    },
+    {
+      "feature": "Text effects",
+      "detail": "Kittl applies warps, outlines, textures and layered styles to live text. Designs stay editable, so a phrase can be restyled without rebuilding the artwork around it."
+    },
+    {
+      "feature": "Mockup generator",
+      "detail": "Finished designs drop onto product mockups inside the editor. Sellers can preview a shirt, label or poster before exporting listing images and print files for a store."
+    },
+    {
+      "feature": "AI tokens per editor",
+      "detail": "Each paid seat receives its own monthly token allowance. Pro includes 2,000 tokens, Expert 6,000 and Max 12,000, with daily bonus tokens on the top two tiers."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does Kittl cost?",
+      "paragraphs": [
+        "Four plans are published. Free includes 100 one-time AI tokens, five saved projects and 500MB of storage, and it is limited to personal use. That makes it a trial rather than a production tier, since nothing made there can be sold.",
+        "Pro costs $15 per month, or $12 per month billed annually at $144. It adds 2,000 monthly tokens per editor, 10GB of storage and a commercial licence. For a single seller printing a few designs a week, this is the plan the other tiers are measured against.",
+        "Expert costs $35 per month, or $26 monthly on the $312 annual plan. It raises the allowance to 6,000 tokens plus 200 daily, and storage to 100GB. Max costs $65 per month, or $48 monthly on the $576 annual plan. It includes 12,000 tokens plus 600 daily and 1TB of storage."
+      ]
+    },
+    {
+      "heading": "What Kittl does well",
+      "paragraphs": [
+        "Vector output is the standout. Most AI design tools return flat images, while Kittl pushes generated art and traced bitmaps toward editable paths suited to screen printing. That single difference decides whether a design can be prepared for production without a separate vector editor.",
+        "The unlimited tools are genuinely useful. Flux Schnell image generation, background removal and upscaling are listed as unlimited on paid plans, subject to fair use. Concept rounds therefore cost time rather than credits, which changes how freely you can explore directions before settling on one.",
+        "Typography handling is stronger than average. Text effects, custom font uploads, transparent exports and custom artboard sizes are all included from the Pro tier upward. Video has arrived as well, with Seedance, Kling, Veo and Runway listed among the available models."
+      ]
+    },
+    {
+      "heading": "Who should use Kittl?",
+      "paragraphs": [
+        "Print-on-demand sellers are the clearest fit. The combination of vector output, mockups and commercial licensing maps directly onto marketplace requirements. A seller can move from a slogan idea to a listing image and a print file. That happens without buying three separate tools or learning a desktop suite.",
+        "Small brands producing labels, packaging and merchandise benefit from the template library and font collection. The editor is approachable without a design background. Mockups let a founder judge a design on the product itself. That is where buyers actually see it.",
+        "Hobbyists can stay on the free plan, but the personal-use restriction rules out selling anything made there. Agencies handling multiple clients should ask about team workspaces and brand management. Those features are quoted through sales rather than listed on the pricing table."
+      ]
+    },
+    {
+      "heading": "A Kittl t-shirt design workflow",
+      "paragraphs": [
+        "Start with the garment in mind. Choose an artboard sized for the print area, then sketch the layout with text before generating any artwork. Setting the print area first prevents the common mistake of building a beautiful design that does not fit the intended placement.",
+        "Generate a small set of concepts and pick one with clean edges. Busy images vectorize badly, so favour bold shapes and limited colours. Run the chosen image through the Vectorizer, then clean up stray nodes. This step separates a file that prints reliably from one that only looks right on screen.",
+        "Apply text effects, place the design on a mockup and export both the print file and the listing image. Check the licence badge on every asset used, including fonts and stock elements. A commercial plan does not automatically license third-party material you bring in."
+      ]
+    },
+    {
+      "heading": "What to check before choosing a Kittl plan",
+      "paragraphs": [
+        "Estimate token use per design. Vector generation and video consume tokens quickly, while unlimited Flux Schnell images cover most concept rounds. Track a week of real work before choosing a tier. The published allowances say little about how a particular workflow burns through them.",
+        "Confirm the commercial licence. Free is personal use only, and resale requires Pro or above. Note that daily tokens are promotional. Kittl states they are available for a limited time and subject to change, so a workflow may need replanning later.",
+        "Check the seat model. Tokens are allocated per editor, so a three-person studio needs three seats rather than one shared pool. If you also need shared brand controls, ask sales for a quote rather than assuming the listed plans cover it."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan is restricted to personal use, so anything made there cannot be sold.",
+    "Daily bonus tokens on Expert and Max are promotional and can change without notice.",
+    "Team workspaces, custom brand management and design requests are quote-only through sales.",
+    "Vectorized output often needs manual node cleanup before it is genuinely print-ready."
+  ],
+  "faq": [
+    {
+      "question": "How much does Kittl cost?",
+      "answer": "Pro costs $15 per month or $12 monthly on the $144 annual plan. Expert is $35 monthly or $26 on the $312 yearly plan, and Max is $65 monthly or $48 yearly."
+    },
+    {
+      "question": "Is Kittl free?",
+      "answer": "Yes, with 100 one-time AI tokens, five saved projects and 500MB of storage. The free plan is for personal use only and does not include a commercial licence."
+    },
+    {
+      "question": "Can I sell designs made in Kittl?",
+      "answer": "Yes on paid plans, which include a commercial licence. The free plan does not permit resale of the artwork you create, so upgrade before listing anything."
+    },
+    {
+      "question": "What is an AI token?",
+      "answer": "Tokens pay for generative actions such as image, vector and video creation. Each model consumes a different amount, and allowances are assigned per editor rather than per account."
+    },
+    {
+      "question": "Does Kittl export vector files?",
+      "answer": "Yes. The AI Vector Generator and Vectorizer produce scalable artwork, and paid plans allow transparent and high-resolution exports. Most files still need node cleanup before a printer accepts them."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kittl pricing",
+      "url": "https://www.kittl.com/pricing"
+    },
+    {
+      "name": "Kittl homepage",
+      "url": "https://www.kittl.com/"
+    }
+  ]
+}

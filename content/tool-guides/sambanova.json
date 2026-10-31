@@ -1,0 +1,118 @@
+{
+  "slug": "sambanova",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "SambaNova runs a cloud for serving open-weight models on its own Dataflow hardware. It is not a GPU rental shop. You call an API, pay per token and let SambaNova handle the machines.",
+    "The company also sells on-premises systems for enterprises. For most developers, the relevant product is SambaNova Cloud. It offers an OpenAI-compatible endpoint, published token rates and a free plan that leads into pay-as-you-go use.",
+    "The platform competes on speed and simplicity rather than the widest model catalogue. Buyers should compare the served model, latency and token price on their own workload."
+  ],
+  "highlights": [
+    {
+      "feature": "Dataflow hardware",
+      "detail": "SambaNova serves models on Reconfigurable Dataflow Units rather than GPUs. The architecture is designed for large models and high utilization. Customers do not manage the hardware when they use the cloud."
+    },
+    {
+      "feature": "Published token rates",
+      "detail": "The cloud pricing page lists gpt-oss-120b at $0.22 per million input tokens and $0.59 per million output tokens. Llama 3.3 70B is $0.60 and $1.20 on the same basis."
+    },
+    {
+      "feature": "OpenAI compatibility",
+      "detail": "The API accepts OpenAI-style requests, and the documentation also describes Anthropic compatibility. In many cases you change the base URL, key and model name. Existing SDK code can often stay in place."
+    },
+    {
+      "feature": "Free plan with a catch",
+      "detail": "SambaNova lists a Free plan for exploring the cloud. Its plans page says you add a payment method and purchase credits before running requests. That is a trial path, not an unlimited free tier."
+    },
+    {
+      "feature": "On-premises option",
+      "detail": "SambaNova sells SambaStack systems for organisations that need models inside their own network. Those deployments are quoted and supported through sales rather than self-service checkout."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "SambaNova pricing: per-token rates",
+      "paragraphs": [
+        "Rates are published per million tokens on the cloud pricing page. gpt-oss-120b costs $0.22 for input and $0.59 for output. Meta Llama 3.3 70B costs $0.60 and $1.20, while gemma-4-31B-it costs $0.38 and $1.15.",
+        "Larger models cost more. DeepSeek V3.1 and V3.2 are each $3.00 for input and $4.50 for output. MiniMax-M3.1-Flash is $0.30 for input and $1.20 for output, with a cached input rate of $0.03.",
+        "The cheapest published starting point is gpt-oss-120b at $0.22 per million input tokens. That is a real rate, but it applies to one model. A workload that needs a larger model will pay several times more.",
+        "Plans add another layer. The Free plan requires a payment method and credits according to the plans page. Developer is pay-as-you-go, and Enterprise is a subscription with production rate limits and optional add-ons such as BYOC."
+      ]
+    },
+    {
+      "heading": "What Dataflow changes for buyers",
+      "paragraphs": [
+        "SambaNova's hardware is reconfigurable, which means the chip can be arranged around a model's dataflow rather than only around matrix math. The company argues this keeps large models efficient at inference time.",
+        "For a buyer, the practical question is whether the served model is fast enough and accurate enough. The architecture matters less than the endpoint's latency and the price per finished task. Test both on your own prompts.",
+        "The cloud abstracts the hardware completely. You do not choose a GPU, a driver or a container. That removes operational work, but it also removes control over the serving stack.",
+        "That trade is reasonable for most application teams. Few products need to tune a kernel or pick an interconnect. They need a stable endpoint, predictable tokens and a bill they can explain to finance."
+      ]
+    },
+    {
+      "heading": "Who SambaNova is for",
+      "paragraphs": [
+        "Teams that want open-weight models without GPU operations are the core fit. A small engineering group can call an API instead of building a serving cluster. That is useful for prototypes that may never justify dedicated infrastructure.",
+        "Companies with strict data rules may look at SambaStack. Running the system on their own premises keeps traffic inside the network. That path comes with a sales cycle and a hardware commitment.",
+        "It is a weaker fit for teams that need a very broad model catalogue or fine-grained GPU control. SambaNova serves a selected set of models. If your product depends on a model outside that set, the platform is not a match."
+      ]
+    },
+    {
+      "heading": "A SambaNova workflow teardown",
+      "paragraphs": [
+        "Create a SambaNova Cloud account and open the API keys page. Generate a key, then point an OpenAI-compatible client at the cloud endpoint. Select a model from the current list and send a short test request.",
+        "Run a sample of real traffic through the model. Record input and output tokens, then multiply by the published rates. This catches the difference between a cheap model and a cheap workload.",
+        "If the results hold, move a limited amount of production traffic and watch rate limits. Keep a fallback provider configured in case the model or capacity is unavailable. Review the bill after the first full week.",
+        "Write down the model version and endpoint in your service config. When the catalogue changes, you will need to know exactly what you were calling. That record also makes a later price comparison honest."
+      ]
+    },
+    {
+      "heading": "What to check before committing to SambaNova",
+      "paragraphs": [
+        "Confirm the exact model version. Names such as Llama 3.3 70B and DeepSeek V3.1 refer to specific checkpoints. A version change can alter both output quality and price.",
+        "Check the free-plan terms before you plan a trial. The plans page says a payment method and credits are needed to run requests. Budget for that step rather than assuming a no-card trial.",
+        "Ask about rate limits for your expected volume. Developer limits are standard, while production limits are an enterprise feature. A demo can pass while a launch-day spike fails."
+      ]
+    }
+  ],
+  "limitations": [
+    "The Free plan requires a payment method and purchased credits before requests can run.",
+    "The cheapest token rate applies to one small model, not the whole catalogue.",
+    "The model list is selective, so a specific open-weight model may not be available.",
+    "Enterprise pricing, production rate limits and on-premises systems are quote-only."
+  ],
+  "faq": [
+    {
+      "question": "How much does SambaNova Cloud cost?",
+      "answer": "Rates are per million tokens. gpt-oss-120b is $0.22 input and $0.59 output, Llama 3.3 70B is $0.60 and $1.20, and DeepSeek V3.1 is $3.00 and $4.50."
+    },
+    {
+      "question": "Does SambaNova have a free tier?",
+      "answer": "It lists a Free plan, but the plans page says you add a payment method and purchase credits before running requests. Treat it as a low-commitment trial rather than a permanent free allowance."
+    },
+    {
+      "question": "Is SambaNova OpenAI-compatible?",
+      "answer": "Yes. The developer documentation describes OpenAI compatibility, and it also covers Anthropic compatibility. You generally change the base URL, API key and model name. The docs cover both request formats."
+    },
+    {
+      "question": "Does SambaNova run on GPUs?",
+      "answer": "Its cloud runs on SambaNova's Reconfigurable Dataflow Units, not customer-managed GPUs. Customers interact with an API and do not choose hardware or drivers. You pick a model, not a card."
+    },
+    {
+      "question": "Can I run SambaNova on my own servers?",
+      "answer": "Yes, through SambaStack. SambaNova sells on-premises systems for enterprises that need models inside their own network. Pricing and support are handled through sales. Expect a hardware contract rather than a card checkout."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SambaNova Cloud pricing",
+      "url": "https://cloud.sambanova.ai/pricing"
+    },
+    {
+      "name": "SambaNova Cloud plans",
+      "url": "https://cloud.sambanova.ai/plans"
+    },
+    {
+      "name": "SambaNova developer documentation",
+      "url": "https://docs.sambanova.ai/cloud/docs/get-started/overview"
+    }
+  ]
+}

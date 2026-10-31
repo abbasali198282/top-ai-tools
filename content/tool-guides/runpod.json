@@ -1,0 +1,117 @@
+{
+  "slug": "runpod",
+  "updatedAt": "2026-11-01T00:00:00Z",
+  "intro": [
+    "RunPod rents GPUs by the hour, sells serverless inference by the second and runs multi-node clusters for training. The catalogue spans consumer cards up to B300 accelerators across more than 30 regions.",
+    "There are three ways to buy. A Pod is a dedicated machine, a Serverless endpoint scales to zero, and a Cluster handles distributed jobs. All three sit in one console with API, CLI and SDK access.",
+    "The pricing page was updated on 8 October 2026, and it lists hourly rates per GPU rather than a single starting price. Storage and network volumes are billed separately from compute."
+  ],
+  "highlights": [
+    {
+      "feature": "GPU Pods",
+      "detail": "A Pod is a dedicated GPU instance with a chosen template, disk and network volume. Rates run from $0.27 per hour for an RTX A5000 to $8.99 per hour for a B300."
+    },
+    {
+      "feature": "Serverless endpoints",
+      "detail": "Serverless runs a handler behind an HTTP endpoint and scales workers with demand, including down to zero. Billing is per second against a published hourly rate for each GPU."
+    },
+    {
+      "feature": "GPU clusters",
+      "detail": "Multi-node clusters launch in minutes and scale to 64 GPUs with shared storage. H200 SXM nodes list at $6.35 per GPU-hour and A100 SXM at $2.15, with larger jobs quoted."
+    },
+    {
+      "feature": "Per-second billing",
+      "detail": "Serverless workers bill by the second rather than the hour. That suits bursty inference, where requests arrive every few minutes and a warm GPU would otherwise sit idle."
+    },
+    {
+      "feature": "FlashBoot cold starts",
+      "detail": "RunPod advertises sub-200ms FlashBoot cold starts for serverless endpoints. Faster starts make scale-to-zero practical, though real latency still depends on model size and image weight."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "RunPod pod pricing by GPU",
+      "paragraphs": [
+        "Pod rates are hourly and depend on the card. The cheapest listed option is an RTX A5000 with 24 GB at $0.27 per hour. An RTX 3090 with 24 GB is $0.50, and an A40 or RTX A6000 with 48 GB is $0.59.",
+        "Mid-range cards cost more, and memory size drives much of the difference. An RTX 4090 with 24 GB is $0.89 per hour, and an RTX 6000 Ada with 48 GB is $0.99. An L40S with 48 GB is $1.09, and an A100 with 80 GB is $1.79 on PCIe or SXM.",
+        "At the top, an H100 PCIe with 80 GB is $2.89 per hour and an H100 SXM is $3.99. An H200 with 141 GB is $5.29 and a B200 with 180 GB is $7.99. A B300 with 288 GB is the most expensive card at $8.99 per hour.",
+        "RunPod lists Community Cloud and Secure Cloud rates in separate views, and the two can differ. The figures in this guide come from the default view, so check the other tab before budgeting a production run. A quote for one tier is not a quote for both."
+      ]
+    },
+    {
+      "heading": "Serverless rates in RunPod",
+      "paragraphs": [
+        "Serverless is priced per GPU-hour of worker time and billed by the second. The same card costs more than in a Pod because the platform manages scaling and cold starts for you. You pay only while a worker is running.",
+        "Small cards start at $0.58 per hour for 16 GB options such as the A4000. A 24 GB L4, A5000 or RTX 3090 pool is $0.75, and a 48 GB A6000 or A40 is $1.22. An 80 GB A100 is $2.72.",
+        "Large models push the rate up. An H100 worker is $5.39 per hour, an H200 is $6.99, a B200 is $10.79 and a B300 is $11.99. These rates assume the worker is running rather than queued or still starting up.",
+        "RunPod also sells public endpoints for specific models, priced per request or per unit rather than per GPU-second. Image models are commonly billed per image and speech models per thousand characters. Check the model page for the unit before comparing it with a token rate."
+      ]
+    },
+    {
+      "heading": "Clusters, storage and extras",
+      "paragraphs": [
+        "Clusters are for jobs that do not fit one machine. Self-serve options list H200 SXM at $6.35 per GPU-hour and A100 SXM at $2.15. L40S, H100 SXM and B200 clusters are handled through sales, so their rates are not published on the page.",
+        "Storage is billed separately from compute. Container disk is $0.10 per GB per month. A volume disk is $0.10 per GB while a Pod runs, and $0.20 per GB when idle. That gap is easy to overlook when a job finishes.",
+        "Network storage is $0.07 per GB per month under one terabyte and $0.05 above it. The high-performance tier is $0.14 per GB per month. Model weights of 100 GB therefore add a real monthly line to a bill, even while the GPU is off."
+      ]
+    },
+    {
+      "heading": "A RunPod workflow",
+      "paragraphs": [
+        "Start in the console and pick a GPU, a template and a disk size. Templates cover common stacks such as PyTorch, ComfyUI and vLLM, so a working environment boots without custom setup. That cuts the time usually spent on drivers and CUDA versions.",
+        "Connect over SSH or the built-in Jupyter session, then move data onto a network volume if it must survive the Pod. Container disk disappears when the Pod is terminated. Copy anything you want to keep before you stop the machine.",
+        "For inference at scale, write a handler and deploy it as a serverless endpoint. Set a minimum and maximum worker count, then send requests to the endpoint URL and let the platform scale. A queue-based client handles bursts without timeouts.",
+        "Track spend per Pod rather than per day. A forgotten Pod is the most common way to burn budget, and terminating rather than stopping avoids paying for idle GPU time. Review spend during a long run rather than afterwards, when the invoice is already fixed."
+      ]
+    },
+    {
+      "heading": "What to check before renting from RunPod",
+      "paragraphs": [
+        "Confirm availability before planning a run. GPU stock varies by region and by tier. A card listed on the pricing page may be unavailable in your preferred location. Pick a fallback card in advance, so a launch day is not lost.",
+        "There is no free tier, and a payment method is required before any workload runs. Evaluation therefore costs real money from the first minute. Budget a short pilot rather than assuming a free trial exists, and size that pilot against the hourly rate.",
+        "Compare a Pod with a serverless endpoint at your traffic level. A Pod is cheaper per hour, while serverless wins when utilisation is low and cold starts are tolerable. Run the numbers at your own request rate, then add the cost of a warm worker if latency matters.",
+        "Read the storage terms carefully. Idle volumes cost more than running ones, and a stopped Pod can still incur volume charges while the GPU is not billing. Delete volumes you no longer need, and check the dashboard for disks left behind by old jobs."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier, and a payment method is required before any workload runs.",
+    "Pod rates are hourly, so an idle or forgotten Pod keeps billing until it is terminated.",
+    "Idle volume storage costs $0.20 per GB per month, double the running rate, which surprises teams with large weights.",
+    "GPU availability varies by region and tier, and some cluster options are quote-only rather than self-serve.",
+    "Community and secure cloud rates differ, so the headline figures are not one universal price.",
+    "Cluster rates for L40S, H100 SXM and B200 are not published and require a sales conversation."
+  ],
+  "faq": [
+    {
+      "question": "Does RunPod have free GPUs?",
+      "answer": "No. The platform has no free tier, and a payment method is needed before workloads run. New users should expect to pay from the first minute of GPU time."
+    },
+    {
+      "question": "What is the cheapest GPU on RunPod?",
+      "answer": "The lowest listed Pod rate is $0.27 per hour for an RTX A5000 with 24 GB of memory. An RTX 3090 with the same memory is $0.50 per hour."
+    },
+    {
+      "question": "How is serverless billed?",
+      "answer": "Serverless workers bill per second against an hourly GPU rate. An A100 worker is listed at $2.72 per hour, and an H100 worker at $5.39 per hour."
+    },
+    {
+      "question": "Can I rent more than one GPU?",
+      "answer": "Yes. Pods can use several GPUs, and clusters scale to 64 GPUs with shared storage. Larger reservations and multi-node jobs are handled by the sales team."
+    },
+    {
+      "question": "Is there an API?",
+      "answer": "Yes. Pods, endpoints and volumes can be managed through the RunPod API, and a command line tool and SDKs are documented. That makes repeatable deployments practical."
+    }
+  ],
+  "sources": [
+    {
+      "name": "RunPod GPU pricing",
+      "url": "https://www.runpod.io/pricing"
+    },
+    {
+      "name": "RunPod documentation",
+      "url": "https://docs.runpod.io/overview"
+    }
+  ]
+}

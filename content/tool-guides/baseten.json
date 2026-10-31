@@ -1,0 +1,115 @@
+{
+  "slug": "baseten",
+  "updatedAt": "2026-11-01T00:00:00Z",
+  "intro": [
+    "Baseten is a platform for serving machine learning models in production. It sells instant access to optimised open models and the infrastructure to run your own weights with autoscaling and per-minute billing.",
+    "The company builds around Truss, its open-source packaging format. A model is bundled with its environment and pushed to Baseten. It is then served behind an API that scales with traffic rather than a fixed server count.",
+    "Billing runs on two tracks: per token for hosted models, and per minute of compute for dedicated deployments. The entry plan has no monthly fee."
+  ],
+  "highlights": [
+    {
+      "feature": "Model APIs",
+      "detail": "A library of pre-optimised open models is available immediately, with no deployment step. Requests use an OpenAI-compatible interface, and rates are published per million input and output tokens."
+    },
+    {
+      "feature": "Dedicated deployments",
+      "detail": "Custom and fine-tuned models run on dedicated GPUs with autoscaling. Compute is billed down to the minute, and Baseten states that idle time is not charged while a model sits unused."
+    },
+    {
+      "feature": "Truss packaging",
+      "detail": "Truss is an open-source standard for bundling a model with its dependencies. It supports models built in any framework, which keeps the deployment artefact portable rather than tied to one runtime."
+    },
+    {
+      "feature": "Fast cold starts",
+      "detail": "Baseten treats fast cold starts as a core feature of its inference stack. That matters for spiky traffic, where scale-to-zero saves money only if the first request after a pause is not slow."
+    },
+    {
+      "feature": "Training and compliance",
+      "detail": "On-demand GPU compute is offered for training jobs alongside inference. The platform states SOC 2 Type II and HIPAA compliance, which widens the set of teams that can put it into production."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Baseten costs",
+      "paragraphs": [
+        "The Basic plan costs nothing per month and is billed pay as you go. It includes dedicated deployments, model APIs, training, fast cold starts and email or in-app chat support. A small team can therefore launch without signing a long contract.",
+        "Pro and Enterprise are quote-only. Pro adds priority access to high-demand GPUs, dedicated compute and higher model API rate limits. Enterprise adds self-hosting, custom SLAs, RBAC and data residency controls for larger buyers. Both are priced by sales rather than a public table.",
+        "The published starting points are tokens and minutes. Model APIs begin at $0.01 per million input tokens, and dedicated T4 compute begins at $0.01052 per minute. That works out to roughly 63 cents per hour if the GPU runs continuously."
+      ]
+    },
+    {
+      "heading": "Baseten token and GPU rates",
+      "paragraphs": [
+        "Hosted model pricing is per million tokens, with input and output priced separately. The small Base Labs models start at $0.01 and $0.035 per million input tokens, while mammoth-1 is $0.10. Output rates are often several times the input rate on larger models.",
+        "Mid-sized open models sit higher. GLM-5.3-Flash is $0.15 input and $0.50 output, DeepSeek V4 Flash is $0.30 and $1.20, and GPT OSS 120B is $0.10 and $0.50. Cached input is cheaper where the model supports it. All figures are per million tokens.",
+        "The largest models cost real money. Kimi K3 is listed at $3.00 per million input tokens and $15.00 per million output tokens. That rate is meant for hard reasoning work, not for high-volume chat that a smaller model can handle.",
+        "Dedicated compute is quoted per minute instead. A T4 is $0.01052, an L4 is $0.01414, an A10G is $0.02012 and an A100 with 80 GB is $0.06667 per minute. An H100 with 80 GB is $0.10833 and a B200 with 180 GB is $0.16633, about $9.98 per hour."
+      ]
+    },
+    {
+      "heading": "Who Baseten is for",
+      "paragraphs": [
+        "The platform suits teams with a model that is not on a public API. Fine-tuned language models, custom speech models and image pipelines all follow the same deployment path, so one toolchain covers several products. That path rewards a team with an existing training pipeline and its own evaluation set.",
+        "It also fits products with uneven traffic. Autoscaling plus per-minute billing avoids paying for a full day of GPU time to serve a morning spike. That saving holds only while cold starts stay within the product's stated tolerance for total delay.",
+        "Regulated industries are a third group. Healthcare teams get HIPAA coverage, and enterprise buyers can self-host or run in their own cloud when data cannot leave the perimeter. Both options are quoted rather than self-serve, so budget time for a security review."
+      ]
+    },
+    {
+      "heading": "A Baseten deployment workflow",
+      "paragraphs": [
+        "Package the model with Truss, including weights, Python dependencies and a predict function. Test it locally in the same environment, then push it from the CLI. The build produces a versioned model, so a bad release can be rolled back without rebuilding everything.",
+        "Configure autoscaling next. Set a minimum and maximum replica count, then choose the GPU type. Concurrency per replica matters as much as replica count, because it decides how much traffic one card can absorb before it queues. Measure both before a launch.",
+        "Call the deployment through its own endpoint or through the OpenAI-compatible route. Add timeouts and retries on your side. A cold start after scale-to-zero adds latency to the first request of a quiet period, so warm the model before a demo.",
+        "Watch the metrics after launch. Utilisation and queue depth show whether the bottleneck is GPU memory, concurrency or cold starts, and each points to a different fix. Review them weekly for the first month, and then monthly after traffic settles."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Baseten",
+      "paragraphs": [
+        "Get a quote for Pro before assuming the Basic plan covers your traffic. Priority GPU access and higher rate limits sit behind the paid tiers, and those tiers publish no rates at all. Ask what a realistic monthly commitment looks like.",
+        "Test cold start behaviour with your actual model size. A large model loads slower, so scale-to-zero may cost more in latency than it saves in compute. Measure the first request after an idle period, not a warm one from your test script.",
+        "Compare the hosted model APIs against running the same weights yourself. At low volume the per-token route is simpler. The crossover to a dedicated GPU depends on your utilisation, and a floor of one replica sets the minimum monthly bill.",
+        "Check the region and compliance story for your data. Self-hosting and custom regions are enterprise features, not defaults on the entry plan. Confirm both before a security review rather than after, because a late answer can delay a launch by weeks."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pro and Enterprise pricing is quote-only, so the published rates cover only the Basic pay-as-you-go plan.",
+    "Dedicated GPU billing is per minute with a minimum replica, so a warm floor of one card is a constant cost.",
+    "Self-hosting, custom regions and RBAC are enterprise features and are not available on the entry plan.",
+    "The hosted model catalogue is narrower than general-purpose inference marketplaces, which focus on breadth over optimisation.",
+    "Cold start latency after scale-to-zero is not published per model, so it needs measuring on your own weights."
+  ],
+  "faq": [
+    {
+      "question": "Does Baseten have a free tier?",
+      "answer": "The Basic plan has no monthly fee and is billed pay as you go. New accounts also receive credits to try deployments, according to the pricing page."
+    },
+    {
+      "question": "What is the cheapest GPU?",
+      "answer": "A T4 with 16 GiB is listed at $0.01052 per minute, which is about 63 cents per hour. L4 and A10G cards cost slightly more per minute of compute."
+    },
+    {
+      "question": "Do I pay when my model is idle?",
+      "answer": "Baseten states that idle time is not billed, and that you pay while a model deploys, scales or predicts. Any minimum replica you configure still counts as running compute."
+    },
+    {
+      "question": "Can I deploy a fine-tuned model?",
+      "answer": "Yes. Custom and fine-tuned models are packaged with Truss, pushed to the platform and served on dedicated GPUs with autoscaling configured by you. That route avoids the shared hosted model APIs."
+    },
+    {
+      "question": "Is the API OpenAI-compatible?",
+      "answer": "Yes. Baseten's model APIs are OpenAI-compatible, so common client libraries work with a base URL and key change, and client SDKs are provided. Migration is usually a configuration change."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Baseten pricing",
+      "url": "https://www.baseten.co/pricing/"
+    },
+    {
+      "name": "Baseten Truss documentation",
+      "url": "https://docs.baseten.co/truss/overview"
+    }
+  ]
+}

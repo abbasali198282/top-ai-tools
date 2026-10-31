@@ -1,0 +1,113 @@
+{
+  "slug": "vast-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Vast.ai is a marketplace where people rent out GPUs they own. Buyers search live listings, compare prices and start a container on someone else's machine. The company does not own most of the hardware. Hosts set rates, and the marketplace moves with supply and demand.",
+    "The appeal is price. Vast's pricing table lists RTX 3090 rentals from $0.12 per hour and H100 SXM cards from $1.73 per hour. You trade some polish and predictability for access to cheap compute. That marketplace structure is the main thing to understand before comparing it with a fixed-price cloud."
+  ],
+  "highlights": [
+    {
+      "feature": "Marketplace pricing",
+      "detail": "Hosts publish their own hourly rates, so identical GPU models can carry different prices. Vast's table shows from-rates rather than a fixed catalogue. Check the specific machine before you assume a price."
+    },
+    {
+      "feature": "On-demand and interruptible",
+      "detail": "On-demand rentals reserve a machine for as long as you keep it. Interruptible instances cost at least 50% less but can be reclaimed. Use them for checkpointed training, not for long unbroken jobs."
+    },
+    {
+      "feature": "Per-second billing",
+      "detail": "Active GPU time is billed per second. Storage and bandwidth are separate charges that continue while an instance exists. Stopping an instance does not stop storage billing."
+    },
+    {
+      "feature": "Templates and custom images",
+      "detail": "You can launch from prebuilt templates or supply your own Docker image. SSH and Jupyter access work as expected. That makes the service familiar to anyone who has used a cloud VM."
+    },
+    {
+      "feature": "API, SDK and CLI",
+      "detail": "Rentals can be created and managed from the web console, API, Python SDK or CLI. Scripted launches help teams spin up short experiments without clicking through a dashboard."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Vast.ai pricing: what the marketplace charges",
+      "paragraphs": [
+        "Vast publishes from-rates, not a single price list. The page listed RTX 3090 at $0.12 per hour and RTX 4090 at $0.13. A100 SXM4 80GB started at $0.40, and H100 SXM 80GB started at $1.73. Each figure is the lowest current listing for that card, not a guaranteed rate.",
+        "A verified host with fast interconnect may cost more than the headline number. The same GPU model can appear at several prices on the same day. Filter by VRAM, location and price, then read the specific listing before you launch.",
+        "Rental is prepaid. You add credit by card through Stripe, or with crypto through BitPay and Crypto.com. Vast charges active GPU time per second, plus storage and bandwidth for every instance that exists. Those extra meters can outlast the job itself.",
+        "Storage keeps billing while an instance is stopped, so destroy machines you no longer need. A zero balance stops instances automatically, but it does not erase the storage charge. Set a balance alert before a long run."
+      ]
+    },
+    {
+      "heading": "On-demand versus interruptible on Vast.ai",
+      "paragraphs": [
+        "On-demand means the machine stays yours while you pay. Vast describes it as the option that guarantees uptime. That suits a training job that cannot restart cleanly or a demo that must stay live during a review.",
+        "Interruptible instances are cheaper because a host can take the GPU back. Vast says they are at least 50% cheaper than on-demand. The trade is obvious: your process can stop without warning, and you need recent checkpoints.",
+        "For fine-tuning, batch inference or rendering, interruptible capacity can cut the bill sharply. For a multi-day run with no checkpointing, the savings may not survive one eviction. Match the rental type to the cost of a restart.",
+        "You can mix the two. Run a short on-demand test to confirm the image and data path. Then move the same container to interruptible machines for the long sweep. That pattern keeps setup problems away from the cheap capacity."
+      ]
+    },
+    {
+      "heading": "Who Vast.ai is for",
+      "paragraphs": [
+        "Independent developers use Vast for short training runs and image generation. The low from-rates make experiments affordable when a project has more time than budget. Students and hobbyists can rent a large card for a few hours.",
+        "Research groups use it to add capacity around a deadline. They can rent several machines, run a sweep and release them. That avoids a long reservation on a larger cloud.",
+        "It is a weaker fit for regulated workloads or teams that need contractual uptime. Hosts are independent operators, and the marketplace model brings variance. A managed cloud is easier to audit and support.",
+        "A good test is one job with a known runtime. Price it on Vast, run it once, then compare the final bill with the estimate. That tells you whether the marketplace fits your workload better than a familiar cloud."
+      ]
+    },
+    {
+      "heading": "A Vast.ai workflow teardown",
+      "paragraphs": [
+        "Start with a filter for GPU model, VRAM and hourly price. Vast shows live listings with the host's rate and machine details. A cheaper card with less VRAM may fail before a pricier one earns its cost.",
+        "Choose a template or your own Docker image, then set disk size and launch. The instance boots with SSH and Jupyter access. Keep code and data in a volume if you plan to move between machines.",
+        "Run the job, watch the spend meter and checkpoint to external storage. When the work finishes, download the artifacts and destroy the instance. Destroying is the step that stops both GPU and storage billing."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Vast.ai",
+      "paragraphs": [
+        "Check the full listing, not the search result. Bandwidth, disk size and host reliability affect the real cost. A cheap GPU on a slow link can lose hours to data transfer. A short benchmark transfer will expose that risk before the paid run starts.",
+        "Confirm the rental type. An interruptible instance is not a reservation, and a host can reclaim it. If the job cannot resume, pay for on-demand or use a cloud with stronger guarantees.",
+        "Think about data exposure. You are running on someone else's hardware, so avoid sensitive datasets unless your policy allows it. Vast's own billing FAQ covers charges, not compliance certification."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier; rentals are prepaid and you must add credit first.",
+    "The published GPU rates are from-rates and change with live marketplace supply.",
+    "Interruptible instances can be reclaimed at any time, so long jobs need checkpoints.",
+    "Storage and bandwidth are billed separately and storage continues while an instance is stopped."
+  ],
+  "faq": [
+    {
+      "question": "How much does Vast.ai cost per hour?",
+      "answer": "Its pricing page listed RTX 3090 from $0.12 per hour, RTX 4090 from $0.13, A100 80GB from $0.40 and H100 80GB from $1.73 on 31 October 2026. These are from-rates for live listings."
+    },
+    {
+      "question": "Does Vast.ai require a credit card?",
+      "answer": "You need a payment method to add credit. Vast accepts major cards through Stripe and crypto through BitPay and Crypto.com. Rentals draw down the prepaid balance."
+    },
+    {
+      "question": "What is an interruptible instance?",
+      "answer": "It is a discounted rental that a host can reclaim. Vast says interruptible capacity costs at least 50% less than on-demand. Use it only when you can resume from a checkpoint."
+    },
+    {
+      "question": "Can I rent more than one GPU?",
+      "answer": "Yes. Vast supports single GPUs and multi-GPU clusters, with configurable RAM, disk and interconnect. Availability depends on the hosts online at that moment, so check before planning a cluster."
+    },
+    {
+      "question": "Why is my bill higher than the GPU rate?",
+      "answer": "GPU time is only one meter. Storage and bandwidth are charged separately, and storage keeps running after an instance stops. Destroy idle instances to end those charges."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vast.ai pricing",
+      "url": "https://vast.ai/pricing"
+    },
+    {
+      "name": "Vast.ai billing FAQ",
+      "url": "https://docs.vast.ai/guides/reference/faq/billing"
+    }
+  ]
+}

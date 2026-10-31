@@ -1,0 +1,118 @@
+{
+  "slug": "gumloop",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Gumloop lets teams build AI agents that work across their business apps. You describe a job, connect the services it needs, and let the agent run from chat, a schedule, or an event.",
+    "The product has moved toward agents, while still listing its older workflows as a legacy feature. This guide covers the credit-based Pro plan, the orchestration fee, and how a first agent comes together. The platform is aimed at business teams rather than software engineers. A first agent can be assembled without writing code. That makes the pricing page easy to read for a non-technical buyer."
+  ],
+  "highlights": [
+    {
+      "feature": "20,000 monthly credits",
+      "detail": "The Pro plan includes 20,000 credits per month. Credits cover model calls and other metered work, and the plan starts at $37 per month after a 14-day trial."
+    },
+    {
+      "feature": "35+ models",
+      "detail": "Gumloop offers more than 35 models and allows teams to bring their own API keys. Enterprise adds custom proxy support for organisations with stricter model access rules."
+    },
+    {
+      "feature": "Business connectors",
+      "detail": "Agents connect to tools such as Slack, HubSpot, Salesforce, Gmail, Notion, and Gong. The connectors let an agent read context and take action without custom code."
+    },
+    {
+      "feature": "MCP and CLI",
+      "detail": "Pro includes one hosted MCP server and access to the Gumloop CLI. Enterprise can host more MCP servers and proxy connections to external ones. The CLI can start runs from a terminal."
+    },
+    {
+      "feature": "Unlimited seats",
+      "detail": "Both Pro and Enterprise include unlimited seats, teams, and agents. Collaboration is not metered per person, which keeps the plan simple as a team grows."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Gumloop cost?",
+      "paragraphs": [
+        "Pro starts at $37 per month and begins with a 14-day free trial. It includes 20,000 credits per month, unlimited agents, unlimited seats, and 35 or more models. Credits cover model calls and other metered work, so usage sets the real bill.",
+        "An 8% orchestration fee applies to the Pro plan. Enterprise can negotiate discounts on that fee and gets custom credit levels, VPC deployment, SSO, SCIM, audit logs, and role-based access. That fee is charged on top of the plan and the credits.",
+        "There is no permanent free tier. The trial is the evaluation path, and after it ends a Pro or Enterprise subscription is required to keep running agents. The trial is long enough to build and test one agent. The trial is the only way to test the platform before paying.",
+        "The pricing page lists legacy workflows alongside agents. Teams that built on the older workflow builder should confirm how those flows are supported before upgrading. Migration may be needed before the next renewal. Ask for a written migration path if legacy workflows are in use."
+      ]
+    },
+    {
+      "heading": "What can you build with Gumloop?",
+      "paragraphs": [
+        "The core unit is an agent with instructions, a model, and a set of connectors. It can answer questions, research accounts, triage tickets, or prepare campaign work. A clear job description keeps the agent from drifting. Instructions, model choice, and connectors are the three parts to configure.",
+        "Agents can run from a chat interface, on a schedule, or from an event. The pricing page also lists concurrent workflow runs and agent chats, which matter for teams running many jobs at once. Pro allows five concurrent workflow runs and 25 concurrent agent chats.",
+        "A Company Brain and GitHub skill sync let an agent use shared knowledge and versioned instructions. That is useful when several people maintain the same automation. Version history makes a bad change easier to reverse. A shared brain reduces repeated instructions across agents.",
+        "The CLI and MCP hosting extend Gumloop beyond its own interface. Developers can script runs or connect the platform to other AI tools that speak the Model Context Protocol. The API and CLI are documented for teams that want scheduled runs."
+      ]
+    },
+    {
+      "heading": "Who is Gumloop for?",
+      "paragraphs": [
+        "It fits operations, go-to-market, customer success, and data teams that need automation without engineering time. The templates and connectors are aimed at business workflows, not software builds. That focus keeps setup short for non-technical teams. A department can start with one process and add more later.",
+        "Teams that already pay for several SaaS tools can connect them and let an agent move data between them. Unlimited seats make it practical to give access to a whole department. A shared agent can read from one tool and write to another.",
+        "Engineering-heavy teams may prefer a code-first framework. Gumloop is a managed platform, and its value comes from speed of assembly rather than deep customisation. Gumloop still allows code steps inside a workflow. A code-first framework gives more control but needs engineering time."
+      ]
+    },
+    {
+      "heading": "A Gumloop agent workflow",
+      "paragraphs": [
+        "Start from a template or a blank agent. Give it a clear job, such as researching an account or triaging a support ticket. Connect the apps it needs to read and write. Start with one app and one clear output to keep the first run simple.",
+        "Write instructions that describe the steps and the boundaries. Include what the agent should do when data is missing, because a vague instruction produces unpredictable runs. Add detail only when a run fails in a repeatable way. Test the failure path as well as the happy path.",
+        "Test in chat with a real example before adding a trigger. Check the output, the tool calls, and the credit cost of one run, then adjust the model or the prompt. A single run's credit cost is the number to compare across models.",
+        "Once the result is reliable, attach a schedule or event and let it run. Review the first few runs manually, then widen access to the team as confidence grows. A schedule can run an agent before the team arrives at work."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Gumloop",
+      "paragraphs": [
+        "Estimate credits per run, not per month. A single agent that reads many documents or calls several models can consume a large share of the 20,000 included credits. Set a monthly ceiling and watch the first week's use. Track credits per run for the first week.",
+        "Add the 8% orchestration fee to the plan price when comparing vendors. The fee applies on Pro, and Enterprise discounts are negotiated rather than published. Ask for the effective rate on your expected volume. A percentage fee grows with credit use, not with seats.",
+        "Check concurrency limits. Pro allows 5 concurrent workflow runs and 25 concurrent agent chats, which may be tight for a busy shared agent. Check the limit against peak hours, not the daily average. Ask what happens when a run hits the concurrency limit.",
+        "Ask about the legacy workflow roadmap if you depend on it. The pricing page labels workflows as legacy, so long-term support is a fair question. Legacy support terms belong in the contract, not a blog post. A short support clause is better than an assumption."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier beyond the 14-day trial.",
+    "Pro carries an 8% orchestration fee on top of the plan and credits.",
+    "Pro limits concurrency to 5 workflow runs and 25 agent chats.",
+    "Older workflow features are labelled legacy, so migration may be needed."
+  ],
+  "faq": [
+    {
+      "question": "How much does Gumloop cost?",
+      "answer": "Pro starts at $37 per month with 20,000 credits and a 14-day trial. Enterprise pricing is custom and adds security and deployment controls. Unlimited seats are included on Pro."
+    },
+    {
+      "question": "Is there a free Gumloop plan?",
+      "answer": "No permanent free plan is listed. The entry point is a 14-day free trial on Pro, after which a paid subscription is required. The trial does not require a permanent commitment."
+    },
+    {
+      "question": "What is the 8% orchestration fee?",
+      "answer": "It is a fee added to Pro usage on top of the plan price and credits. Enterprise customers can negotiate discounts on that fee. It is separate from the credit charge."
+    },
+    {
+      "question": "Can Gumloop agents use our own API keys?",
+      "answer": "The pricing page lists bring-your-own API keys and 35 or more models. Enterprise adds custom proxy support for stricter model access. Those models can be swapped per agent."
+    },
+    {
+      "question": "Does Gumloop have an API?",
+      "answer": "Yes. Gumloop documents a REST API, a CLI, and MCP hosting, so agents can be run or connected outside the web interface. The API is documented for scripted runs."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Gumloop pricing",
+      "url": "https://www.gumloop.com/pricing"
+    },
+    {
+      "name": "Gumloop product page",
+      "url": "https://www.gumloop.com/home"
+    },
+    {
+      "name": "Gumloop documentation",
+      "url": "https://docs.gumloop.com/"
+    }
+  ]
+}

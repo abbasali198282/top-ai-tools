@@ -1,0 +1,107 @@
+{
+  "slug": "meta-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Meta AI is the assistant built into Facebook, Instagram, WhatsApp, Messenger and the meta.ai website. It answers questions, writes text and generates images inside apps people already use.",
+    "The service is free with a Meta account. Meta's product page mentions an optional subscription for more usage but does not publish a price. This guide covers what is actually documented.",
+    "The appeal is convenience rather than depth. It is the assistant most likely to be one tap away when a question appears in a chat. That proximity is the product. It also sets the limits."
+  ],
+  "highlights": [
+    {
+      "feature": "Built into Meta's apps",
+      "detail": "You can reach Meta AI from Facebook, Instagram, WhatsApp, Messenger or the web. There is no separate app to install on mobile. The assistant sits where conversations already happen."
+    },
+    {
+      "feature": "Image generation and editing",
+      "detail": "Meta AI creates images from text prompts and can edit photos. In WhatsApp it can also work with a group image. Results are designed for sharing inside the chat."
+    },
+    {
+      "feature": "Answers, reasoning and coding help",
+      "detail": "The assistant handles general questions, explanations and coding assistance. It also helps with planning and shopping queries. These are broad consumer tasks rather than specialist workflows."
+    },
+    {
+      "feature": "No extra account",
+      "detail": "Meta AI uses your existing Meta account. There is no separate sign-up form or password. That keeps access simple, but it also ties usage to your social profile."
+    },
+    {
+      "feature": "Free to use",
+      "detail": "Meta describes the assistant as free. Some usage limits may apply, and Meta mentions a subscription that unlocks more. No consumer price for that subscription is published on the page."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Meta AI cost?",
+      "paragraphs": [
+        "Meta AI is free with a Meta account. There is no separate subscription required to ask questions or generate images. The assistant appears inside apps you may already use. Meta's product page notes that a subscription can unlock more usage. It does not publish a price for that option. We therefore cannot quote a monthly or annual figure.",
+        "For developers, model access is a separate matter. Meta publishes open-weight models and offers developer platforms, but those are not the same product as the consumer assistant. Free access has limits. Meta notes that a subscription can unlock more usage, without listing a price. Treat the free tier as the default and watch for prompts to upgrade. Do not promise unlimited use to a team. Prices may differ by country."
+      ]
+    },
+    {
+      "heading": "What Meta AI can do",
+      "paragraphs": [
+        "The assistant answers questions and helps with writing. It can explain a topic, draft a message or work through a planning problem. The tone is aimed at a general audience. Image tools are a major part of the offering. You can generate a picture from a prompt, edit an existing photo or animate an image. WhatsApp users can create and edit images in a group chat.",
+        "Meta also lists coding help and shopping assistance. Those features are useful for quick tasks, not for replacing a dedicated development tool. Expectations should match the consumer setting. Treat coding answers as a first draft and test the code yourself.",
+        "Group context is a practical advantage. Meta AI can work with the photo or thread already in the chat. That saves a copy-and-paste step. It also means the assistant sees content other people shared, which is worth remembering. Ask before sharing a screenshot with a client."
+      ]
+    },
+    {
+      "heading": "Who should use Meta AI?",
+      "paragraphs": [
+        "People who already live in Meta's apps get the most convenience. A question in a WhatsApp group can be answered without switching apps. That frictionless access is the main advantage. Small businesses that use Instagram and WhatsApp can draft captions and reply ideas. The assistant is close to the place where the content will be posted. Human review is still essential.",
+        "Developers building products should look at Meta's developer offerings instead. The consumer assistant does not provide the API controls, logs or deployment options a product team needs. Community managers and small shop owners get quick drafts where they already work. A caption or reply can be produced without another app. Editing remains essential. The assistant does not know your customers, your offers or your voice."
+      ]
+    },
+    {
+      "heading": "A Meta AI workflow inside WhatsApp",
+      "paragraphs": [
+        "Start in the chat where the task lives. Mention Meta AI and describe what you need, such as a caption for a photo. Keeping the request specific produces a more usable draft. Ask for two or three variations rather than one. Compare them against your brand voice and pick the closest. Edit the result yourself before sending it to customers.",
+        "For an image, describe the scene, style and format. Generate a draft and refine one detail at a time. Check that the result is appropriate before sharing it in a group. Ask for options that differ in tone, not wording. One formal and one playful draft is easier to judge. Pick the closest and rewrite it yourself. Then check the image or claim before posting. That check takes a minute."
+      ]
+    },
+    {
+      "heading": "What to check before using Meta AI",
+      "paragraphs": [
+        "Review how your prompts relate to your Meta account. The assistant is tied to your profile, and settings can affect what is stored. Read the current privacy controls before sharing sensitive details. Check image rights and platform rules. Generated images may carry labelling or usage restrictions. Do not assume a picture is cleared for advertising without checking.",
+        "Confirm availability in your country and app version. Rollouts differ by region and device. A feature shown in a demo may not appear in your account yet. Check who else can see the conversation. A group chat includes other members, and the assistant may use that context. Avoid sharing private customer details. Review the platform's data controls before relying on it for client work."
+      ]
+    }
+  ],
+  "limitations": [
+    "Meta AI is only available inside Meta's apps and on the web.",
+    "The optional higher-usage subscription has no published price.",
+    "Image generation carries platform rules and labelling requirements.",
+    "The consumer assistant lacks business administration and API controls."
+  ],
+  "faq": [
+    {
+      "question": "Is Meta AI free?",
+      "answer": "Yes. Meta AI is free with a Meta account. Meta mentions a subscription that unlocks more usage but does not publish its price. Check your account for the offer."
+    },
+    {
+      "question": "Where can I use Meta AI?",
+      "answer": "Meta AI is available in Facebook, Instagram, WhatsApp, Messenger and at meta.ai. It uses your existing Meta account rather than a separate login. Availability varies by country."
+    },
+    {
+      "question": "Can Meta AI generate and edit images?",
+      "answer": "Yes. It generates images from prompts and can edit photos. WhatsApp also supports creating and editing images in chats. The feature works in the mobile apps and on the web."
+    },
+    {
+      "question": "Does Meta AI have an API?",
+      "answer": "The consumer assistant does not expose a public API. Developers should look at Meta's separate model and developer platforms for programmatic access. Check the developer terms first."
+    },
+    {
+      "question": "Do I need a separate account for Meta AI?",
+      "answer": "No. Meta AI works with your existing Meta account across its apps and the website. You do not create a new profile for it. The same login covers every surface."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Meta AI",
+      "url": "https://ai.meta.com/meta-ai/"
+    },
+    {
+      "name": "Meta AI website",
+      "url": "https://www.meta.ai"
+    }
+  ]
+}

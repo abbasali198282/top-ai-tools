@@ -1,0 +1,109 @@
+{
+  "slug": "character-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Character.AI is a consumer chat platform built around personas rather than a single assistant. You talk to characters made by other users, official teams or yourself, and each one has its own voice.",
+    "The service is free with limits and ads. A c.ai+ subscription removes ads and adds memory and model benefits. It is entertainment and practice software, not a workplace tool.",
+    "The library is huge, and quality varies. Treat the first few chats as samples before you invest time in a character. A good opening message tells you a lot."
+  ],
+  "highlights": [
+    {
+      "feature": "Characters with defined personalities",
+      "detail": "Creators set a name, greeting and personality description for each character. Those choices shape how the chat responds. The result feels more like a scene than a general question-and-answer session."
+    },
+    {
+      "feature": "A large published library",
+      "detail": "Character.AI hosts official and community-made characters across many genres. You can start chatting without creating anything. The library is the quickest way to judge whether the style suits you."
+    },
+    {
+      "feature": "c.ai+ removes ads",
+      "detail": "The paid tier removes advertising and adds the best memory option. It also lists unlimited access to top models and chat customisation. Free users get basic memory, 15 pins and slower responses."
+    },
+    {
+      "feature": "Mobile and web apps",
+      "detail": "Character.AI runs on iOS, Android and the web. Chats and characters follow the account across devices. Voice input is available in the mobile apps. Chats sync through the account."
+    },
+    {
+      "feature": "No coding required",
+      "detail": "Building a character means writing instructions in plain language. There is no prompt syntax to learn and no deployment step. Publishing makes the character available to other users."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Character.AI cost?",
+      "paragraphs": [
+        "The free tier includes ads, basic memory, 15 pins and limited features. Slow mode applies when demand is high. That is enough to test the experience, but heavy users will feel the limits. c.ai+ costs $9.99 per month or $94.99 per year. The annual price is shown against a $119.88 list price. During our check the monthly option also displayed a temporary $3.99 rate.",
+        "A lower-cost Lite tier appears in the plan structure, but its price was not shown without an active session. Confirm the offer in your own account before subscribing. The annual option is the only published discount. Check whether it applies in your region.",
+        "Monthly pricing is the flexible option. Annual billing lowers the effective rate but locks in a longer term. The temporary monthly discount we saw may not last. Confirm the renewal price rather than the first charge, and check whether taxes are added. The checkout page shows the final amount."
+      ]
+    },
+    {
+      "heading": "What Character.AI is good at",
+      "paragraphs": [
+        "The product is strongest at sustained conversation. Characters keep a tone and a setting across many turns. That makes it useful for roleplay, storytelling and low-pressure practice. Creation is deliberately simple. You write a greeting and a description, then test the result. The platform handles hosting and discovery, so the creator focuses on the character rather than the infrastructure.",
+        "The mobile apps make short sessions easy. A user can continue a story on a phone and pick it up later on the web. That convenience explains much of the product's appeal. Voice input is the fastest way to start a session on a phone.",
+        "Voice input makes mobile chats feel natural. The apps also support longer sessions than a quick browser visit. Characters can be edited after publication. That lets a creator fix a weak greeting without starting the whole character again, which saves hours."
+      ]
+    },
+    {
+      "heading": "Who should use Character.AI?",
+      "paragraphs": [
+        "People who enjoy interactive fiction are the core audience. Writers can test dialogue and explore a scene from a character's point of view. The lack of a blank prompt lowers the starting effort. Language learners sometimes use characters for low-stakes conversation. A patient persona can make practice less intimidating. Accuracy still matters, so a teacher should review the output.",
+        "Teams looking for a support bot or an internal assistant should choose another product. Character.AI has no public API and no administrative controls for business use. Tabletop players use characters as improvisation partners. A persona can play a non-player character for a session. The value comes from quick reactions, not deep rules knowledge. The human still runs the game and decides what happens next."
+      ]
+    },
+    {
+      "heading": "A Character.AI workflow for creating a persona",
+      "paragraphs": [
+        "Decide what the character wants in a conversation. A clear goal produces more consistent replies than a list of adjectives. Write that goal into the description in plain language. Draft a greeting that sets the scene and invites a reply. Test it with several opening messages, including one that changes the subject. Note where the character breaks tone.",
+        "Revise the description rather than arguing with the bot. Publish only when the persona holds up across a dozen turns. After publishing, watch how other users talk to it and refine again. Small changes beat a full rewrite of the description. Keep the versions that work.",
+        "Give the character one clear motivation and one flaw. Flaws create better dialogue than a list of talents. Test a scene where the character does not get what it wants. That reveals whether the persona holds under pressure. A second test with a new person helps."
+      ]
+    },
+    {
+      "heading": "What to check before subscribing to Character.AI",
+      "paragraphs": [
+        "Test memory on a long conversation. Ask the character to recall a detail from earlier and see whether it holds. Memory quality is the main reason to pay for c.ai+. Expect content filters to interrupt some scenes. Filters protect the platform but can break a narrative at an awkward moment. Check that your intended use survives them.",
+        "Confirm the current price in your region. Promotional rates and annual discounts change, and the checkout total is the only figure that matters. Check how the character handles a topic outside its setting. A pirate asked about tax law may break character or invent nonsense. Decide whether that is acceptable for your use. Also review the platform rules for public characters. Public characters can be reported by anyone."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no public API for building on Character.AI.",
+    "Content filters can interrupt roleplay and fictional scenes.",
+    "Free accounts face ads, slower responses and basic memory.",
+    "The platform offers no team administration or business controls."
+  ],
+  "faq": [
+    {
+      "question": "Is Character.AI free?",
+      "answer": "Yes. The free tier includes ads, basic memory, 15 pins and limited features. A paid c.ai+ subscription removes ads and adds memory and model benefits."
+    },
+    {
+      "question": "How much does c.ai+ cost?",
+      "answer": "c.ai+ is listed at $9.99 per month or $94.99 per year, against a $119.88 annual list price. A temporary $3.99 monthly rate appeared during our check."
+    },
+    {
+      "question": "Can I create my own character?",
+      "answer": "Yes. You set a name, greeting and personality description, then publish the character for others. No coding is required. The editor is free, and you can keep the character private instead."
+    },
+    {
+      "question": "Does Character.AI have an API?",
+      "answer": "No. Character.AI does not offer a public API for developers. It is a consumer app for iOS, Android and the web. There is no developer programme."
+    },
+    {
+      "question": "Is there a cheaper Lite plan?",
+      "answer": "A Lite tier is referenced in the plan structure, but its price was not visible without an active session. Check your account for the current offer."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Character.AI subscription page",
+      "url": "https://character.ai/plus"
+    },
+    {
+      "name": "Character.AI",
+      "url": "https://character.ai"
+    }
+  ]
+}

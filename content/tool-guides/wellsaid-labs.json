@@ -1,0 +1,110 @@
+{
+  "slug": "wellsaid-labs",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "WellSaid Labs turns written scripts into spoken audio for training, marketing, and media teams. The product centres on a web studio. There you paste a script, choose a voice, and adjust pacing and pronunciation before export. Its voices come from licensed recordings of professional actors. That licensing model is the company's main argument for enterprise buyers. Pricing is published and metered in minutes per month, with annual billing offering much lower effective rates. This guide covers what WellSaid publishes, which limits each plan carries, and where the tool fits best."
+  ],
+  "highlights": [
+    {
+      "feature": "Studio script editor",
+      "detail": "The Studio editor combines script writing, voice selection, and audio preview on a single screen. You can assign different voices to alternate paragraphs and adjust pitch, tone, and pace before rendering the final file."
+    },
+    {
+      "feature": "Licensed voice library",
+      "detail": "WellSaid advertises more than 280 voices modeled on recordings from professional voice actors who licensed their likeness. The catalogue is heavily English, which matters if your training content ships in several languages."
+    },
+    {
+      "feature": "Pronunciation controls",
+      "detail": "The editor lets you correct how names, acronyms, and technical terms are spoken. Fixes are stored with the project, so repeated product names stay consistent across a long course or a series of modules."
+    },
+    {
+      "feature": "Shared team projects",
+      "detail": "Higher tiers add shared projects and a team workspace. Several people can comment on scripts and revise wording in place. Re-rendered audio replaces the old file, so nobody emails versions back and forth."
+    },
+    {
+      "feature": "Integrations and API",
+      "detail": "Adobe Express integration starts at the Pro tier and Adobe Premiere Pro at Business. A documented API lets product teams generate speech inside their own applications instead of exporting files by hand."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How WellSaid Labs works",
+      "paragraphs": [
+        "The workflow starts with a script pasted into the Studio editor. You select a voice and preview lines as you type. That makes it easy to catch awkward phrasing before a full render. Rendering produces an audio file you can download and drop into a video editor or a learning management system.",
+        "Projects hold the script, the voice settings, and the pronunciation dictionary together. That matters for courseware, where a single module may be revised five times. You reopen the project, edit the sentence that changed, and re-render only that audio rather than rebuilding the whole lesson.",
+        "The editor exposes controls for pitch, tone, and pace. These are modest adjustments rather than full performance direction. A narrator can sound calmer or more upbeat. The tool does not offer the emotional range of a recorded session with a voice actor."
+      ]
+    },
+    {
+      "heading": "WellSaid Labs pricing and plan limits",
+      "paragraphs": [
+        "Starter costs 19 dollars per month on monthly billing and includes 20 minutes of audio each month. Paying annually drops the effective rate to 10 dollars per month, or 120 dollars for 240 minutes across the year. Starter caps you at ten projects and the standard English voices, with caption files and 24 kilohertz output.",
+        "Pro costs 49 dollars monthly. Billed annually it is 33 dollars per month, or 396 dollars for 2,160 minutes a year. It removes the project cap, unlocks higher-fidelity output up to 48 kilohertz, and adds the Adobe Express integration. Teams producing a course every month usually land here.",
+        "Business is 160 dollars per user per month on annual billing. That is 1,920 dollars per user per year, with up to five seats. Each seat includes 2,880 minutes a year, a shared workspace, and the Premiere Pro integration. Larger organizations are routed to Enterprise pricing, which WellSaid quotes rather than publishes.",
+        "The free tier allows three minutes of downloadable audio per month. It carries no commercial usage rights and asks for no credit card. That is enough to judge voice quality on your own script, but not enough to produce anything you can publish."
+      ]
+    },
+    {
+      "heading": "Voice quality and the licensed-actor model",
+      "paragraphs": [
+        "WellSaid's voices are trained on recordings made with actors under contract, and the company frames this as a rights-clearance advantage. For a bank or a hospital, the question is rarely whether a voice sounds good. It is whether legal can prove the voice was obtained with consent for commercial use.",
+        "In practice the voices handle long-form narration well. Corporate explanation, product walkthroughs, and e-learning scripts are the material the library was clearly built for. The output is steady and predictable, which is what a forty-minute compliance module needs from a narrator.",
+        "Short, punchy advertising copy is a weaker fit. Synthetic narration can sound flat next to a performance recorded for a specific campaign. Teams producing brand films usually still book a human, and use WellSaid for the volume work underneath. Budget a human read for the hero spot only."
+      ]
+    },
+    {
+      "heading": "Who WellSaid Labs suits, and who it does not",
+      "paragraphs": [
+        "Learning and development teams are the clearest fit. They revise scripts constantly, need consistent pronunciation of internal jargon, and often publish in several formats. A project-based editor with a saved pronunciation dictionary removes most of the friction in that cycle.",
+        "Agencies producing training or explainer content for clients also benefit. The Business workspace keeps client projects separated and lets reviewers comment without a separate file exchange. The seat-based pricing rewards small teams that share a production queue. Agree a review order before the first render.",
+        "Individual podcasters and YouTube creators should look elsewhere. The minute allowances are modest for weekly publishing, the catalogue is English-first, and the entry plan limits output fidelity. Creator-first tools usually cost less per finished minute and offer far more voice variety. Check the output ceiling before paying for a year."
+      ]
+    },
+    {
+      "heading": "A practical WellSaid Labs workflow",
+      "paragraphs": [
+        "Start by testing the free minutes with a real script rather than a sample paragraph. Paste a section that includes product names, numbers, and an acronym or two. Listen for how the voice handles those cases before you commit to a paid tier. Pronunciation is where synthetic narration usually fails.",
+        "Once a voice is chosen, build the pronunciation list early. Add every internal term, client name, and abbreviation the project will use, then render a short test. Fixing these entries later means re-rendering everything that contains them, and minutes are the unit you are paying for.",
+        "Keep scripts in a plain document and paste them in sections. Long single blocks are harder to review, and a mistake near the end forces a full re-render. Splitting a module into paragraphs lets you regenerate one section without touching the rest of the audio."
+      ]
+    }
+  ],
+  "limitations": [
+    "The voice library is heavily English, so multilingual training programmes will need a different vendor for most languages.",
+    "Minute allowances are small at the entry tier, and unused minutes do not appear to roll over between billing periods.",
+    "Emotional range is limited compared with a directed recording session, which rules out cinematic or character work.",
+    "Enterprise pricing is quote-only, so larger buyers cannot estimate cost without contacting sales."
+  ],
+  "faq": [
+    {
+      "question": "Does WellSaid Labs offer a free plan?",
+      "answer": "It offers a free tier with three minutes of downloadable audio per month. The plan does not include commercial usage rights and does not require a credit card. It is intended for evaluating voice quality, not for publishing finished work."
+    },
+    {
+      "question": "How much does WellSaid Labs cost per month?",
+      "answer": "Starter is 19 dollars monthly or 10 dollars per month billed annually. Pro is 49 dollars monthly or 33 dollars annually. Business is 160 dollars per user per month on annual billing, and Enterprise pricing is quoted on request."
+    },
+    {
+      "question": "Can I use WellSaid audio commercially?",
+      "answer": "Yes, on paid plans. The free tier explicitly excludes commercial rights. Paid subscribers can publish generated audio in training courses, ads, and products, The licence terms in each customer agreement still apply."
+    },
+    {
+      "question": "Does WellSaid Labs have an API?",
+      "answer": "Yes. WellSaid documents an API for generating speech programmatically, aimed at product teams embedding narration in their own software. Access is part of paid plans rather than the free evaluation tier."
+    },
+    {
+      "question": "Which languages does WellSaid Labs support?",
+      "answer": "The catalogue is built around English voices, and the published plans refer to English voice access. Teams needing French, German, Spanish, or Asian language narration should confirm current coverage with sales before committing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "WellSaid Labs pricing",
+      "url": "https://www.wellsaid.io/pricing"
+    },
+    {
+      "name": "WellSaid Labs homepage",
+      "url": "https://www.wellsaid.io/"
+    }
+  ]
+}

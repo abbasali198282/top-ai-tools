@@ -1,0 +1,108 @@
+{
+  "slug": "lm-studio",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "LM Studio is a desktop app for running local language models on macOS, Windows and Linux. It combines model search, chat, a local API server and developer tooling.",
+    "The app is free. Paid plans add hosted open-source models, web search and higher usage limits under a product called Bionic.",
+    "It suits people who want a graphical interface for local models, plus a familiar API for their own code. No terminal is required to get started. Download the app, search for a model in the built-in catalogue, then load it and start chatting."
+  ],
+  "highlights": [
+    {
+      "feature": "In-app model search and download",
+      "detail": "LM Studio searches and downloads models through Hugging Face. Downloads are managed inside the app, with prompts and model settings stored locally. That avoids manual file handling for most users."
+    },
+    {
+      "feature": "OpenAI-compatible local server",
+      "detail": "The app serves local models on OpenAI-like endpoints. Existing tools can point at the local address instead of a cloud provider. Requests can stay on the machine or be shared on the network."
+    },
+    {
+      "feature": "Developer SDKs and CLI",
+      "detail": "Python and TypeScript SDKs load models, generate text and build agents. A command-line tool handles chat, downloads and server control. Integrations cover editors and MCP tools."
+    },
+    {
+      "feature": "Offline voice transcription",
+      "detail": "The free app includes offline speech transcription according to the pricing page. Audio is processed locally rather than uploaded. That is useful for meeting notes and interviews."
+    },
+    {
+      "feature": "LM Link across devices",
+      "detail": "LM Link routes workloads across machines on the free plan for up to five devices. A laptop can use a desktop with more memory. Paid plans raise limits and add hosted capacity."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "LM Studio pricing: free app with paid cloud tiers",
+      "paragraphs": [
+        "The desktop app costs nothing. The free plan includes local models, offline voice transcription and LM Link for up to five devices. That covers most personal and small-team use. You can run a capable model without a subscription. Bionic+ costs $20 per month and adds US-hosted open-source models plus web search.",
+        "Pro costs $100 per month and raises usage limits to five times the lower tier. Both are listed as monthly prices. No annual discount is shown. The paid tiers matter when local hardware is the bottleneck or when a task needs a larger model. Hosted inference also helps when a laptop must stay cool and responsive. Check the current limits before relying on hosted capacity for production traffic."
+      ]
+    },
+    {
+      "heading": "How LM Studio serves a local model",
+      "paragraphs": [
+        "You search for a model in the app and download it. LM Studio reports what your hardware can run and loads the weights locally. Chat then runs against that model on your machine. No account is needed for local use. The local server exposes OpenAI-like endpoints for other software. You can call it from a script, an editor plugin or an agent framework.",
+        "The server can also be reached by other devices on your network. That makes a desktop GPU usable from a laptop. Bionic adds an agent interface for work and code. It can read pages, run tasks and use tools, with local or hosted models behind it. The documentation separates app, developer and agent guides. That separation helps teams choose the right surface."
+      ]
+    },
+    {
+      "heading": "Who LM Studio is for",
+      "paragraphs": [
+        "Developers testing an AI feature are a strong fit. The local endpoint lets them iterate without cloud bills or rate limits. Switching to a hosted provider later is mostly a configuration change. The code does not need a rewrite. Privacy-focused users get a polished alternative to command-line runtimes.",
+        "Model management, chat and transcription sit behind one interface. Data stays on the device unless hosted models are used. That is easy to explain to a compliance reviewer. Teams with mixed hardware benefit from LM Link. A modest laptop can borrow capacity from a stronger desktop. Anyone needing central administration should check whether the paid tiers cover it. Local installs are managed per machine."
+      ]
+    },
+    {
+      "heading": "An LM Studio setup, step by step",
+      "paragraphs": [
+        "Install the app and check the hardware estimate before downloading. Pick a model that fits your memory with room to spare. A larger file is not automatically better for your task. Start with a small model and measure speed. Run a few prompts and note the speed.",
+        "Then open the developer tab and start the local server. Point a small script at the endpoint and confirm it returns a response. Fix connection issues before building anything larger. Add the SDK or CLI if you plan to automate downloads and model loading.",
+        "Keep model files on a drive with space, because local libraries grow quickly. Name folders consistently so old models are easy to find or delete. If you use hosted models, compare the monthly cost with your own usage. A paid tier can be cheaper than a hardware upgrade, but only if the hosted models fit the work. Test quality on your own prompts first."
+      ]
+    },
+    {
+      "heading": "What to check before committing to LM Studio",
+      "paragraphs": [
+        "Confirm the memory requirement for the models you want. The app estimates compatibility, but long context windows consume more. Test with realistic prompt lengths rather than a short greeting. A model that loads may still run out of memory mid-task.",
+        "Review what the paid tiers actually add. Hosted models and web search are cloud features, so local-only work may never need them. Do not pay for capacity you will not use. Start free and upgrade when a specific limit bites.",
+        "Check that your target integrations are supported. The documentation lists editors, MCP tools and SDKs. A missing integration can mean falling back to raw HTTP calls. That is workable but adds engineering time. Decide how you will manage model versions across a team. Local installs drift, and output changes with the weights. A short internal standard keeps results comparable. Write down the model name and settings for any published work."
+      ]
+    }
+  ],
+  "limitations": [
+    "Local model speed depends on your RAM, VRAM and processor.",
+    "Hosted models and web search require a paid Bionic plan.",
+    "LM Link on the free plan covers up to five devices.",
+    "Hosted open-source models are served from the United States."
+  ],
+  "faq": [
+    {
+      "question": "Is LM Studio free?",
+      "answer": "Yes, the desktop app has a free plan. It covers local models, offline voice transcription and LM Link for up to five devices. Paid plans start at $20 per month."
+    },
+    {
+      "question": "How much do paid plans cost?",
+      "answer": "Bionic+ costs $20 per month and adds hosted open-source models and web search. Pro costs $100 per month with five times the usage limits of the lower tier."
+    },
+    {
+      "question": "Does LM Studio have an API?",
+      "answer": "Yes. It serves local models on OpenAI-compatible endpoints. The app also provides Python and TypeScript SDKs plus a CLI, which cover automation and model management from your own scripts."
+    },
+    {
+      "question": "Which operating systems are supported?",
+      "answer": "LM Studio runs on macOS, Windows and Linux. Installers are available from the downloads page. The local server works on each platform, so the same API calls should behave consistently across operating systems."
+    },
+    {
+      "question": "Can LM Studio use hosted models?",
+      "answer": "Yes, on paid plans. Bionic+ and Pro add US-hosted open-source models and web search. The free plan focuses on models running on your own machine, with optional LM Link access across devices."
+    }
+  ],
+  "sources": [
+    {
+      "name": "LM Studio pricing",
+      "url": "https://lmstudio.ai/pricing"
+    },
+    {
+      "name": "LM Studio documentation",
+      "url": "https://lmstudio.ai/docs"
+    }
+  ]
+}

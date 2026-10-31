@@ -1,0 +1,115 @@
+{
+  "slug": "voicemod",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Voicemod (voicemod.net) changes your voice live during calls, streams and games. It installs a virtual microphone, applies a voice filter, and passes the result to Discord, Zoom, OBS or a game.",
+    "The app ships with more than 200 voices and a soundboard for dropping clips mid-conversation. A custom filter builder called Voicelab is reserved for paying users.",
+    "The download is free, but the full library needs Voicemod Pro. This guide explains what each tier includes and why the price is hard to find. It also covers the extra costs that appear at checkout."
+  ],
+  "highlights": [
+    {
+      "feature": "200+ real-time voices",
+      "detail": "The library covers robots, creatures, celebrities and AI-trained voices. Free users get a rotating selection, while Pro unlocks the full catalogue. All voices run in real time with low latency."
+    },
+    {
+      "feature": "Voicelab",
+      "detail": "Voicelab lets you stack effects such as reverb, delay, vocoder and pitch shift into a custom voice. You can name it, add an image and save it for later. It is a Pro-only feature."
+    },
+    {
+      "feature": "Soundboard",
+      "detail": "The soundboard plays clips into your mic feed on a keybind. Pro removes the single-board limit and lets you build as many boards as you like. A companion phone app works as a remote control."
+    },
+    {
+      "feature": "Noise suppression",
+      "detail": "Voicemod includes background noise suppression and voice enhancement alongside the effects. That keeps the virtual mic usable in rooms that are not treated for recording. It is not a studio denoiser."
+    },
+    {
+      "feature": "Keybinds and integrations",
+      "detail": "You can bind voices, sounds and effect toggles to keys, so you never alt-tab mid-game. Elgato Stream Deck, OBS, Razer and Corsair integrations extend that control to hardware and lighting."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Voicemod cost?",
+      "paragraphs": [
+        "Voicemod does not publish a Pro price on its website. The pricing URL redirects to the homepage, and the support centre tells users to check products and prices inside the app. That makes comparison shopping awkward. The redirect is easy to miss.",
+        "The free download is genuine, not a timed trial. It includes a rotating set of voices and one soundboard with a few slots. Pro unlocks the full voice library, unlimited soundboards, Voicelab and all themed collections. That is the main reason to install before deciding.",
+        "Subscriptions are sold through the desktop app or the mobile checkout. Voicemod also sells voice packs and hardware separately. Store content is not included in Pro, so a bundle can cost more than the subscription alone. Budget for the subscription plus any packs you want.",
+        "Because prices vary by region and platform, treat any figure you see in a review as a snapshot. Check the in-app checkout for your own currency before you commit to an annual plan. Annual plans usually cost less per month than monthly ones."
+      ]
+    },
+    {
+      "heading": "What does Voicemod include?",
+      "paragraphs": [
+        "The core is a virtual microphone. After installation you select Voicemod as the input device in the app you are using. Every voice and sound then flows through that virtual device. Once set, every app uses the same processed signal.",
+        "Voices are organised as presets with adjustable settings. You can change pitch, reverb and other parameters inside a preset. Voicelab goes further by letting you build a filter chain from scratch. Presets can be edited without touching the underlying model.",
+        "The soundboard handles clips. It ships with themed boards, and you can record new sounds from any source, including a browser or a game. Instant Replay can capture the last 30 seconds of audio. Clips can be trimmed and assigned to a board.",
+        "Extras include a mobile soundboard app for iOS and Android. Voicemod Key is a small device that brings voice changing to phones and consoles. These extras are optional and priced separately. Neither is required for desktop use. Desktop users can ignore both add-ons."
+      ]
+    },
+    {
+      "heading": "Who is Voicemod for?",
+      "paragraphs": [
+        "The primary audience is gamers and streamers. Low latency and keybinds matter more than broadcast-grade audio. The voice library is tuned for entertainment, not narration. Latency is the feature that matters most in a live call. A stable connection matters more than a fancy effect.",
+        "Casual users also use it for calls and voice chats. The free tier is enough to try a few voices and a small soundboard. Upgrading makes sense when a favourite voice disappears from the daily rotation. Watch how often your favourite voices appear.",
+        "It is a poor fit for podcast production or voiceover work. Those jobs need clean, consistent audio and editable takes. Voicemod is designed for live performance and reaction, not post-production. Expect to record elsewhere if you need clean narration. Keep it out of the production chain."
+      ]
+    },
+    {
+      "heading": "A Voicemod setup, step by step",
+      "paragraphs": [
+        "Install the desktop app and let it add the virtual microphone. On Windows or macOS, approve any audio driver prompts. Then open the app you want to use and set Voicemod as the microphone. The installer explains this step on first run.",
+        "Pick a voice and test your levels. Speak normally and watch the input meter. If the effect clips, lower the gain in Voicemod rather than in the game or chat app. A short test sentence is enough to set a safe level.",
+        "Assign keybinds for the voices and sounds you use most. Keep the bindings away from keys your game already uses. A wrong bind can mute you or trigger a sound at the worst moment. Write the bindings down if you use several boards.",
+        "Add the soundboard and any hardware controls last. Test in a private call before going live. Confirm that other participants hear the effect and not your raw microphone. Ask a friend to confirm before you stream. Troubleshooting is easier before an audience arrives."
+      ]
+    },
+    {
+      "heading": "What to check before installing Voicemod",
+      "paragraphs": [
+        "Find the actual Pro price in your region. Open the app, start a checkout and note the currency, term and renewal date. The website will not tell you, and prices differ between desktop and mobile stores. Screenshot the checkout summary for your records.",
+        "Check the operating system. Voicemod runs on Windows and macOS, and the mobile soundboard app covers iOS and Android. Voice changing on console or phone needs the separate Voicemod Key hardware. Check the requirements page for your OS version. Console support depends on that accessory.",
+        "Listen for artefacts on your own voice. AI voices are trained with English-speaking actors, so English performs best. Other languages may work but can sound less natural. Test a second language if your audience is not English. Record a sample and listen back with headphones.",
+        "Confirm what Free includes on the day you install. The rotating library changes, so a voice you like may become Pro-only. Read the comparison in the support centre before paying for a year. The free tier is the honest way to judge the library."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pro pricing is not published on the website; it appears only inside the app or mobile checkout.",
+    "Voicelab is Pro-only, and Free users get a rotating voice selection and one soundboard.",
+    "AI voices are trained with English-speaking actors, so English output sounds most natural.",
+    "Voice packs, themed collections and the Voicemod Key device are sold separately from Pro."
+  ],
+  "faq": [
+    {
+      "question": "How much does Voicemod Pro cost?",
+      "answer": "Voicemod does not publish Pro pricing on its website. The support centre directs users to the in-app checkout, where the price is shown in local currency before purchase."
+    },
+    {
+      "question": "Is Voicemod free?",
+      "answer": "The download is free and includes a rotating set of voices plus one soundboard. Pro unlocks the full library, unlimited soundboards, Voicelab and premium collections."
+    },
+    {
+      "question": "Does Voicemod work on Mac?",
+      "answer": "Yes, it runs on Windows and macOS. The separate soundboard app runs on iOS and Android, and Voicemod Key extends voice changing to mobile and console."
+    },
+    {
+      "question": "Can I use Voicemod in Discord and OBS?",
+      "answer": "Yes. Voicemod provides a virtual microphone that Discord, Zoom, OBS and most games can select as an input. The support site lists compatible apps and setup steps."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Voicemod",
+      "url": "https://www.voicemod.net/"
+    },
+    {
+      "name": "Voicemod features: Free vs PRO",
+      "url": "https://support.voicemod.net/hc/en-us/articles/360014300760-Voicemod-Features-Free-vs-PRO"
+    },
+    {
+      "name": "How to purchase Voicemod PRO",
+      "url": "https://support.voicemod.net/hc/en-us/articles/360013354920-How-to-purchase-a-Voicemod-license"
+    }
+  ]
+}

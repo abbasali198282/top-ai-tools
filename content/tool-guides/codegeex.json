@@ -1,0 +1,118 @@
+{
+  "slug": "codegeex",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "CodeGeeX is Zhipu AI's coding assistant, delivered as a plugin for common editors. It handles completion, comment-to-code generation, explanation, translation between languages, and chat from a side panel. The plugin targets developers who want help inside the editor rather than another browser tab. It supports a broad set of IDEs and several mainstream languages.",
+    "The product does not publish a consumer price list. This guide covers what the plugin does, how installation works, and which commercial terms you must confirm with the vendor. It also notes where the experience differs by editor."
+  ],
+  "highlights": [
+    {
+      "feature": "Multilingual completion",
+      "detail": "CodeGeeX suggests the current line or several lines ahead as you type. The vendor lists Python, Java, C++, JavaScript, and Go among supported languages. The plugin adapts to the file you have open."
+    },
+    {
+      "feature": "Comment-to-code",
+      "detail": "Writing a natural-language comment can trigger a code suggestion for that comment. This works best for small, clearly described functions rather than large features with hidden context."
+    },
+    {
+      "feature": "Code translation",
+      "detail": "The plugin translates code between programming languages at a semantic level. It is useful for porting a routine or reading an example written in a language you do not use daily."
+    },
+    {
+      "feature": "Chat side panel",
+      "detail": "A panel answers technical questions without leaving the editor. The marketplace listing says users can choose between Pro and Lite models. That gives a trade-off between quality and speed."
+    },
+    {
+      "feature": "Enterprise deployment",
+      "detail": "The vendor offers an Enterprise plan with project-level infilling, chat, retrieval, a management platform, and self-hosted deployment. It can run on-premises or inside a customer VPC."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does CodeGeeX cost?",
+      "paragraphs": [
+        "CodeGeeX does not publish a price list for the plugin. The site offers a download link and an install guide. No subscription tiers, credit meter, or per-seat rate appears on the product pages. The download page is the only public purchase path.",
+        "The only commercial track shown is an Enterprise plan with a contact button. That plan adds project-level context, a management console, and self-hosted deployment. Its price is quote-only and depends on the deployment. Pricing depends on the size of the deployment.",
+        "Because there is no published usage policy, heavy users cannot estimate throttling from the site. Ask the vendor directly about request limits, model access, and support terms. Those answers matter before a team relies on the plugin. Ask for a trial before a wider rollout.",
+        "The underlying CodeGeeX models are released publicly on GitHub for research and local use. That is separate from the hosted plugin. The public weights do not include the vendor's managed service or support. Check the model licence before shipping generated code."
+      ]
+    },
+    {
+      "heading": "Which CodeGeeX features work inside the editor?",
+      "paragraphs": [
+        "Completion is the core feature. The plugin predicts the next line or a block as you type. You accept a suggestion with Tab or dismiss it by continuing to type normally. It works in the file you have open, not just a chat box.",
+        "Selected code can be explained, commented, translated, or turned into unit tests from the right-click menu. The marketplace listing also names code review and bug fixing. These actions work on a selection rather than the whole repository. The selected range limits what the model can see.",
+        "The chat panel accepts questions about code or general technical topics. It can use the open file as context, which is faster than copying a snippet into a browser tab. Follow-up questions keep the thread. Answers stay in the panel for later reference.",
+        "CodeGeeX supports VS Code, IntelliJ IDEA, PyCharm, WebStorm, Visual Studio, GoLand, Android Studio, PhpStorm, and HBuilderX. The exact feature set can differ between editors. Check your editor before standardising. Installation steps are documented per editor. The vendor publishes a separate guide for each plugin."
+      ]
+    },
+    {
+      "heading": "Who is CodeGeeX for?",
+      "paragraphs": [
+        "It fits individual developers who want a lightweight assistant and already work in a supported IDE. The install is quick, and there is no separate account tier to evaluate first. A single extension covers most common editing tasks. That makes it easy to try without a procurement cycle.",
+        "Teams working across several languages benefit from translation and comment generation. Students and developers reading unfamiliar code can use explanation and chat without leaving the file. The plugin lowers the cost of exploring a new codebase. The chat panel is useful for explaining unfamiliar syntax.",
+        "Organisations that need code to stay inside their network should look at the Enterprise deployment. The public plugin is a hosted service. Data leaves the local machine when a request runs, so privacy review comes first. The enterprise route is the only self-hosted option."
+      ]
+    },
+    {
+      "heading": "A CodeGeeX workflow in VS Code",
+      "paragraphs": [
+        "Install the extension from the marketplace, then sign in with the account the plugin prompts for. Open a project and start typing in a file to see inline suggestions. The first suggestions show how well the model understands your style.",
+        "When a suggestion is close but not right, edit it rather than asking again. Completion works best when the surrounding code, imports, and naming conventions are already clear. A little context goes a long way. Small edits keep the model on track.",
+        "For a larger task, write a comment that describes the function, then accept the generated block. Select the result and ask for an explanation or unit tests before you commit it. Review generated tests for real assertions. A failing test is a useful signal.",
+        "Use the chat panel for questions that span files. Paste the relevant signature or error message, ask for the cause, and apply the fix manually. Keeping the diff small makes the change easier to review. Keep the question narrow to get a usable answer."
+      ]
+    },
+    {
+      "heading": "What to check before standardising on CodeGeeX",
+      "paragraphs": [
+        "Confirm the commercial terms in writing. The absence of a public price does not mean the plugin is unlicensed for business use. The Enterprise contract is where usage rights and support are defined. Ask for the licence terms in writing.",
+        "Ask where code is processed and whether prompts are retained. This matters for regulated codebases and for any team that cannot send source to an external service. Get the answer in writing rather than assuming. Retention policy belongs in the same review.",
+        "Check that your editor is supported at the feature level you need. Completion is broad, but chat, review, and test generation may not be identical across every plugin. Test the specific actions your team will use. A quick test in each editor avoids surprises.",
+        "Test the languages you actually use. The vendor lists several mainstream languages, but quality varies by language and by context. A short pilot on real files is more useful than a demo. Pilot with the files your team edits most."
+      ]
+    }
+  ],
+  "limitations": [
+    "No public price list or usage limits are published for the plugin.",
+    "Enterprise features, including self-hosting, are quote-only through sales.",
+    "The hosted plugin sends code to an external service, so it is not private by default.",
+    "Feature parity varies across the supported editors and is not documented per IDE."
+  ],
+  "faq": [
+    {
+      "question": "Is CodeGeeX free?",
+      "answer": "The vendor does not publish a price for the plugin, and installation has no listed fee. Enterprise terms are quote-only, so confirm commercial use with the vendor."
+    },
+    {
+      "question": "Which editors does CodeGeeX support?",
+      "answer": "It supports VS Code, IntelliJ IDEA, PyCharm, WebStorm, Visual Studio, GoLand, Android Studio, PhpStorm, and HBuilderX, with features varying by editor. Check the marketplace listing for your editor before standardising."
+    },
+    {
+      "question": "Can CodeGeeX translate code between languages?",
+      "answer": "Yes. It performs semantic-level translation and supports multiple programming languages, which helps when porting routines or reading unfamiliar examples. The result still needs a review by someone who knows the target language."
+    },
+    {
+      "question": "Does CodeGeeX work offline?",
+      "answer": "The public plugin is a hosted service and needs a connection. The Enterprise plan offers self-hosted deployment on-premises or in a VPC for restricted networks."
+    },
+    {
+      "question": "Which models does CodeGeeX use?",
+      "answer": "The plugin is built on Zhipu AI's code models, and the marketplace listing lets users choose between Pro and Lite options. The model family is also published on GitHub."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CodeGeeX product page",
+      "url": "https://codegeex.ai/en-US/"
+    },
+    {
+      "name": "CodeGeeX installation guide",
+      "url": "https://codegeex.ai/en-US/downloadGuide"
+    },
+    {
+      "name": "CodeGeeX on the VS Code Marketplace",
+      "url": "https://marketplace.visualstudio.com/items?itemName=aminer.codegeex"
+    }
+  ]
+}

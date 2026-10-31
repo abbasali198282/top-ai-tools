@@ -1,0 +1,111 @@
+{
+  "slug": "microsoft-designer",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Microsoft Designer is a free consumer design app that turns text prompts into images, social posts, invitations and stickers. It runs on the web, on mobile and inside Copilot.",
+    "The app itself costs nothing with a Microsoft account. Paid Microsoft 365 plans raise the AI credit allowance for the account owner. They also unlock the full Office suite around it, which is where most of the extra spend goes.",
+    "This guide explains the current prices, what the app produces and where the credit limits actually show up in daily use. Prices come from Microsoft's product and plan pages."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt to design",
+      "detail": "A sentence describing an occasion produces a finished layout, not just an image. Designer arranges text, imagery and colour into an editable design you can adjust afterwards."
+    },
+    {
+      "feature": "Invitations and stickers",
+      "detail": "The template set leans toward personal events and messaging. Invitations, collages, wallpapers, avatars, banners and chat stickers are all listed as starting points in the app."
+    },
+    {
+      "feature": "Background tools",
+      "detail": "Backgrounds can be removed or blurred in one click, and unwanted objects can be erased. Those edits work on uploaded photos as well as on images the app generates."
+    },
+    {
+      "feature": "Resize and restyle",
+      "detail": "A finished design can be resized for another channel or restyled with a new frame and treatment. Resizing keeps the layout rather than rebuilding it from scratch for each format."
+    },
+    {
+      "feature": "Copilot and Office access",
+      "detail": "Designer is reachable from Copilot and from inside Word and PowerPoint. Subscribers can ask Copilot to create images or banners without leaving the document they are editing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does Microsoft Designer cost?",
+      "paragraphs": [
+        "Designer is free to use with a Microsoft account. The free tier includes a monthly AI credit allowance that covers image creation and editing. Microsoft does not publish a fixed number for that allowance on the product page. Signing in is the only requirement to start.",
+        "Microsoft 365 Personal costs $9.99 per month or $99.99 per year. Family costs $12.99 per month or $129.99 per year and covers up to six people. Premium costs $19.99 per month or $199.99 per year and is positioned for heavier AI use across the suite.",
+        "Paid plans give the account owner up to four times more credits than the free tier. Microsoft no longer sells separate Designer boosts. The product page states that every image is now automatically boosted, so generation speed no longer depends on how often you create."
+      ]
+    },
+    {
+      "heading": "What Microsoft Designer can make",
+      "paragraphs": [
+        "Image generation is the core. Prompts produce illustrations, product shots and backgrounds, and the editor lets you crop, add text and place the result into a layout. Output is raster, which suits screens and short-run digital use rather than commercial print.",
+        "Design generation goes a step further. You describe an event or campaign and receive a composed post or invitation with editable text and imagery already arranged. The starting point is often usable, which is the main reason the app appeals to people with no design training.",
+        "Photo editing is included. Background removal, background blur, object erase and restyle tools cover the retouching most social posts need. Smaller assets are supported too, including icons, clip art, avatars, wallpapers and stickers for messaging or profile use, and they export quickly."
+      ]
+    },
+    {
+      "heading": "Who Microsoft Designer suits",
+      "paragraphs": [
+        "It fits people who need a decent graphic quickly and do not want to learn a design tool. Small businesses, teachers and community organisers are the natural audience, because the templates already match the formats those groups publish most often.",
+        "Microsoft 365 subscribers get the most value, because Designer sits alongside Word, PowerPoint and Copilot under one subscription. For a household already paying for Office, the design tool is bundled into an existing bill. It is not a separate purchase.",
+        "Professional designers will hit the ceiling fast. There is no vector export or CMYK workflow, and control over grids and typography is limited compared with a page layout application. Teams needing shared brand assets should check the brand kit features in Microsoft 365 plans before relying on them."
+      ]
+    },
+    {
+      "heading": "A prompt to finished post in Designer",
+      "paragraphs": [
+        "Start with a specific prompt. Name the format, the audience and the mood. A vague request returns generic layouts that take longer to fix than to regenerate. Mentioning the platform early also helps the app choose a sensible aspect ratio and text size.",
+        "Pick the closest design and edit the text first. Copy length drives layout, so settle the headline before adjusting images or colours. Replace any generated image that looks off. Uploading a real product photo usually reads better than a synthetic one for commercial posts.",
+        "Resize for each channel at the end, then export. Keep the original design so future posts can reuse the same structure. If a design will be printed, check the export resolution before sending it to a printer, because screen-focused templates rarely include bleed."
+      ]
+    },
+    {
+      "heading": "What to check before relying on Designer",
+      "paragraphs": [
+        "Check your credit balance before a busy week. Credits refresh monthly, are shared across Microsoft AI features and are consumed by Copilot interactions as well as images. A team that leans on Copilot for writing may find fewer credits left for design work than expected.",
+        "Confirm the licence for commercial use. The app is consumer-oriented, and brand kits and higher usage sit with paid Microsoft 365 plans. Read the terms for the specific use you have in mind rather than assuming a free account covers client work.",
+        "Test the export formats you need. Designer is built for screen output, so print work with bleed and CMYK requirements belongs elsewhere. On a Family plan, also review what other members can access, because AI features are tied to the subscription owner."
+      ]
+    }
+  ],
+  "limitations": [
+    "Designer is built for screen formats and does not provide vector, CMYK or print-ready output.",
+    "Free accounts receive a limited monthly credit allowance that Microsoft does not state as a fixed number on the product page.",
+    "AI features on Family plans are tied to the subscription owner and cannot be shared with every member.",
+    "Layout control is template-led, with limited precision for grids, typography and multi-page documents."
+  ],
+  "faq": [
+    {
+      "question": "Is Microsoft Designer free?",
+      "answer": "Yes. The app is free with a Microsoft account and includes a monthly AI credit allowance for image creation and editing. No subscription is needed to start using it."
+    },
+    {
+      "question": "How much does Microsoft 365 cost?",
+      "answer": "Personal is $9.99 per month or $99.99 per year. Family is $12.99 monthly or $129.99 yearly, and Premium is $19.99 monthly or $199.99 yearly, all billed by Microsoft."
+    },
+    {
+      "question": "Do paid plans include more AI credits?",
+      "answer": "Yes. Microsoft says Personal, Family and Premium plans provide up to four times more credits. The extra allowance applies to the account owner and covers Designer and other AI features."
+    },
+    {
+      "question": "What happened to image boosts?",
+      "answer": "Boosts were retired. Every image is now automatically boosted. All images are created at the quickest available speed regardless of how often you generate them."
+    },
+    {
+      "question": "Can I use Designer output commercially?",
+      "answer": "Designer is aimed at everyday creators, and brand kit features come with Microsoft 365 plans. Check Microsoft's terms for the specific commercial use you have in mind before publishing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Microsoft Designer product page",
+      "url": "https://www.microsoft.com/en-us/microsoft-365/microsoft-designer"
+    },
+    {
+      "name": "Microsoft Designer app",
+      "url": "https://designer.microsoft.com/"
+    }
+  ]
+}

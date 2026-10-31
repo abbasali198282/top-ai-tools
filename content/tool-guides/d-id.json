@@ -1,0 +1,115 @@
+{
+  "slug": "d-id",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "D-ID is a video platform built around talking avatars. You write a script, choose a presenter and render a clip without a camera, actor or studio. The same account also builds interactive agents that answer viewer questions in real time.",
+    "The studio targets marketing, training and explainer work where one familiar face must appear across many videos. Paid plans are sold in monthly minutes, and API calls draw from that same balance. A 14-day trial includes three minutes for a first test, with no card required. Prices are published in US dollars."
+  ],
+  "highlights": [
+    {
+      "feature": "Photorealistic talking avatars",
+      "detail": "D-ID animates a presenter's face and mouth to match recorded or synthetic speech. Stock presenters cover most scripts, and a personal avatar can be built from an uploaded video. The result looks like a filmed talking head rather than a cartoon character."
+    },
+    {
+      "feature": "Text, audio or photo driven animation",
+      "detail": "You can type a script, upload a recorded voice track, or start from a still photo. Each route feeds the same rendering pipeline. Teams that already record narration can keep their own audio and swap only the visuals."
+    },
+    {
+      "feature": "More than 120 languages and accents",
+      "detail": "The studio offers voices across many languages and regional accents. The separate Video Translate tool re-voices existing footage for other markets. Both options reduce the need to refilm a message for every country."
+    },
+    {
+      "feature": "Agentic Video and live agents",
+      "detail": "Agentic Video adds a question-and-answer layer to a rendered clip, so viewers can ask follow-up questions. D-ID also sells real-time conversational avatars for websites and kiosks. These are separate products with their own limits."
+    },
+    {
+      "feature": "API billed against the same minutes",
+      "detail": "Developers can generate avatars, videos and streams through the API. Usage is deducted from the plan balance rather than billed on a second meter. That makes cost forecasting simpler for teams that mix the app and the API."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "D-ID pricing: minutes, watermarks and licences",
+      "paragraphs": [
+        "The trial costs nothing for 14 days and includes three minutes. Lite costs $4.70 per month on annual billing, or $56 per year, and includes ten minutes each month. Pro costs $16 per month annually, or $191 per year, with fifteen minutes included.",
+        "Advanced costs $108 per month on annual billing, or $1,293 per year, and raises the allowance to 100 minutes. Enterprise pricing is quoted by sales rather than published. Monthly billing costs more, and the annual discount is advertised as up to 45%.",
+        "Minutes renew each month and unused time is lost. A video is rounded up to the nearest fifteen seconds, so a 70-second clip consumes 75 seconds. That rounding matters most when you produce a series of short social clips, where seconds add up.",
+        "Lite carries a full D-ID watermark, Pro adds a small AI label, and Advanced lets you replace both with a custom logo. Commercial use also begins at Pro. Any campaign that runs as paid media should budget above the entry tier."
+      ]
+    },
+    {
+      "heading": "D-ID features that shape the final video",
+      "paragraphs": [
+        "Studio work starts from a template or a blank canvas. You choose a presenter, add a script or audio file, then arrange scenes with backgrounds, text and images. Templates give structure, while the blank route gives control over every frame and transition.",
+        "Avatars come in three broad types. Stock presenters are ready immediately, photo avatars animate a still image, and personal avatars are trained from a short video. Higher tiers allow more personal avatars, more voice clones and faster processing. Stock avatars need no setup at all.",
+        "Voice quality matters as much as the face. D-ID offers standard and premium voices, plus voice cloning from Pro upward. Pronunciation of product names and acronyms still needs a listen before publishing, because synthetic voices misread unusual words. A second listen after rendering catches timing problems.",
+        "Expressive avatars aim to match facial expression to the sentiment of a line. That helps longer explanations feel less mechanical. Comic timing and strong emotion remain difficult, so keep those scripts for filmed talent where nuance matters. Short, factual clips work best."
+      ]
+    },
+    {
+      "heading": "Who D-ID is for",
+      "paragraphs": [
+        "Learning teams use D-ID to update compliance and onboarding modules without booking a studio. A script change becomes a re-render, and the presenter stays consistent across the library. That consistency is the main draw for internal communication at scale. A whole library can be updated in an afternoon.",
+        "Marketing teams use it for localized explainers and personalized outreach. A single presenter can speak several languages, and Video Translate extends existing footage. Agencies use the API to generate variants at a volume that manual editing cannot match. Brand templates keep those variants recognizable.",
+        "The platform is a weaker fit for cinematic storytelling, comedy or anything that depends on body language. It is also a poor choice for long lessons, because minutes disappear quickly even on the 100-minute tier. Buyers with hour-long courses should look elsewhere.",
+        "Solo creators should compare the ten-minute Lite allowance with real output needs. One two-minute video per week already exceeds that allowance. A monthly review of render minutes avoids surprise upgrades in the middle of a campaign, so check the maths early."
+      ]
+    },
+    {
+      "heading": "A D-ID workflow teardown",
+      "paragraphs": [
+        "Start with the template that matches the format: a square social clip, a widescreen lesson or a vertical ad. Pick the presenter before writing, because avatar choice affects how the script should be phrased and paced. A calm explainer voice suits different copy than a brisk ad read.",
+        "Write for speech, not for print. Short sentences and clear punctuation give the voice natural pauses. Paste the script, choose a voice, then listen to the first thirty seconds before building the rest of the scenes. Fixing tone early saves a full re-render.",
+        "Build each scene around one idea. Add a background, a caption or a supporting image, then move on. When the timeline is complete, render the clip and review it on a phone. Most viewers will see it small, so check captions at that size.",
+        "For Agentic Video, prepare the questions viewers will ask and test the answers before launch. Interactive clips fail when the underlying answers only repeat the narration. Keep a small library of approved openings, sign-offs and backgrounds, and name files clearly. Reusing that library keeps a weekly series consistent and cuts layout time. Assign one owner for that library so it does not drift."
+      ]
+    },
+    {
+      "heading": "What to check before committing to D-ID",
+      "paragraphs": [
+        "Confirm which licence your plan grants. The trial is for personal use, and commercial rights begin on Pro. If a client campaign is involved, the plan tier matters as much as the output quality. Read the terms before rendering anything for a paying client.",
+        "Check the watermark rules before you budget media spend. Trial and Lite videos carry a D-ID mark, Pro keeps an AI label, and Advanced allows your own logo. A visible watermark can disqualify a clip for paid placements or client approval.",
+        "Map your monthly volume against minute allowances. A five-video onboarding series at two minutes each uses ten minutes, which is the entire Lite allowance. The rounding rule adds a little to every clip you render, so leave headroom. Check the allowance before promising a delivery date.",
+        "Get written consent for any avatar built from a real person. The agreement should cover channels, duration and the right to stop use, and local disclosure rules differ by market. Keep the signed form with the project files. If you plan both studio and API use, ask sales how the minutes interact and set an alert at half the allowance."
+      ]
+    }
+  ],
+  "limitations": [
+    "Monthly minutes do not roll over, and unused time is lost at renewal.",
+    "Trial and Lite videos carry a D-ID watermark, and Pro keeps an AI label.",
+    "Commercial use starts at Pro, so the trial cannot support client work.",
+    "Personal avatars and voice clones are capped by tier, with three clones on Advanced."
+  ],
+  "faq": [
+    {
+      "question": "How much does D-ID cost?",
+      "answer": "Lite costs $4.70 per month on annual billing with ten minutes. Pro costs $16 monthly on the same basis with fifteen minutes, and Advanced costs $108 with 100 minutes. Monthly billing is higher."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. The trial runs for 14 days and includes three minutes for videos, agents, translation and API calls. It is limited to personal use and adds a full-screen watermark."
+    },
+    {
+      "question": "Can I use my own photo or video?",
+      "answer": "Yes. Photo avatars animate a still image, and personal avatars are created from an uploaded video. The number of personal avatars depends on your plan."
+    },
+    {
+      "question": "Does the API cost extra?",
+      "answer": "No separate meter applies for standard use. API minutes are deducted from the same balance as studio videos. Enterprise and high-volume terms are quoted by sales."
+    },
+    {
+      "question": "How are minutes counted?",
+      "answer": "Each video is rounded up to the nearest fifteen seconds. A 70-second clip therefore uses 75 seconds of your monthly allowance. Minutes reset each month and do not accumulate."
+    }
+  ],
+  "sources": [
+    {
+      "name": "D-ID pricing",
+      "url": "https://www.d-id.com/pricing/"
+    },
+    {
+      "name": "D-ID AI video generator",
+      "url": "https://www.d-id.com/ai-video-generator/"
+    }
+  ]
+}

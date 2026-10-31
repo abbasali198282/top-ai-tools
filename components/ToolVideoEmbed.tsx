@@ -1,6 +1,7 @@
 ﻿'use client';
 
 import React from 'react';
+import NEW_TOOL_VIDEOS from '@/content/tool-videos.json';
 
 interface VideoItem {
   id: string;
@@ -652,7 +653,7 @@ export default function ToolVideoEmbed({ toolName = 'AI Tool', slug = '' }: Tool
     ],
   };
 
-  let videos = VIDEO_LIBRARY[currentSlug] || EXTRA_VIDEOS[currentSlug];
+  let videos = VIDEO_LIBRARY[currentSlug] || EXTRA_VIDEOS[currentSlug] || (NEW_TOOL_VIDEOS as Record<string, VideoItem[]>)[currentSlug];
   if (!videos) {
     if (currentSlug.includes('beautiful')) {
       videos = VIDEO_LIBRARY['beautiful-ai'];

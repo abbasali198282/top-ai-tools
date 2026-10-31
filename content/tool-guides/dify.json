@@ -1,0 +1,118 @@
+{
+  "slug": "dify",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Dify is an open-source platform for building and running AI applications. It combines a workflow builder, retrieval, model integrations, and monitoring in one console, with a self-hosted community edition and a managed cloud.",
+    "The cloud has a free Sandbox and two annual plans, while the open-source licence adds conditions for multi-tenant use. This guide covers those terms, the published prices, and a typical build path. The console combines build, test, and operations in one place. That breadth is the main reason teams choose it over a single-purpose chatbot tool. The free tier is useful for a trial."
+  ],
+  "highlights": [
+    {
+      "feature": "Workflow and chatflow",
+      "detail": "Dify offers visual workflows for multi-step automation and chatflows for conversational apps. Nodes cover model calls, knowledge retrieval, conditions, code, and external tools. The choice between them is the first design decision."
+    },
+    {
+      "feature": "Agent mode",
+      "detail": "Agents can choose tools and plan steps rather than following a fixed graph. They sit alongside workflows in the same console, so a team can pick the right structure per app."
+    },
+    {
+      "feature": "Knowledge and RAG",
+      "detail": "Knowledge bases ingest documents and support retrieval-augmented answers. Cloud plans meter documents, storage, and knowledge request rates by tier. The tier determines how much can be indexed."
+    },
+    {
+      "feature": "Publishing options",
+      "detail": "Apps can be published as a web app, embedded, or called through an API. Dify also supports publishing an app as an MCP server for other AI tools."
+    },
+    {
+      "feature": "Observability",
+      "detail": "Logs, annotations, and a dashboard show how an app is performing. Teams can review conversations, correct answers, and track usage without adding another tool. That loop is how an app improves after launch."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Dify cost?",
+      "paragraphs": [
+        "The Sandbox plan is free and includes 200 message credits, one member, five apps, 50 documents, and 50MB of knowledge storage. It is a trial of the cloud product. Message credits are consumed by model calls. The free tier is a trial, not a production plan.",
+        "Professional costs $590 per workspace per year. It includes 5,000 message credits per month, three members, 50 apps, 500 documents, and 5GB of storage. The page displays the yearly total by default. That tier is aimed at a small product team.",
+        "Team costs $1,590 per workspace per year with 10,000 credits per month, 50 members, 200 apps, 1,000 documents, and 20GB of storage. Enterprise is custom. Enterprise is quoted rather than listed. Team raises every limit and is meant for a larger group.",
+        "The pricing page shows annual rates by default and advertises a saving for annual billing. Self-hosting the community edition has no licence fee, but you pay for infrastructure. Ask the vendor for the monthly rate if you need to compare. The discount applies only when you pay for a year."
+      ]
+    },
+    {
+      "heading": "What can you build with Dify?",
+      "paragraphs": [
+        "Workflows handle deterministic, multi-step processes. You connect nodes for inputs, model calls, retrieval, branching, and code, then test the graph before publishing. A workflow is the right choice when the sequence is known in advance. Each node can be tested on its own.",
+        "Chatflows and agents handle open-ended conversations. An agent can select tools and decide the next step, while a chatflow keeps the conversation on a defined path. The difference matters when an app needs predictable steps or open-ended help. Agents are harder to test because their path varies.",
+        "Knowledge bases ground answers in your documents. The platform handles chunking, indexing, and retrieval, and the cloud tiers cap documents, storage, and request rates. Retrieval quality depends on chunk size and the embedding model. Test with questions whose answers you already know.",
+        "Apps can be published to a web page, embedded in another product, or called through an API. MCP publishing exposes an app to external AI clients. The publishing choice affects authentication and rate limits. An API app needs a key and a usage policy."
+      ]
+    },
+    {
+      "heading": "Who is Dify for?",
+      "paragraphs": [
+        "It fits product and engineering teams that want to ship LLM features without building every layer. The visual builder covers the common pieces, and the API covers integration. The build path is short for a prototype and longer for production. Plan for review and monitoring from the start.",
+        "Organisations with data-residency needs can self-host the community edition. That path keeps prompts and documents inside their infrastructure, at the cost of running the stack. The community edition is the only route to full data control. That route also means owning upgrades.",
+        "Teams that only need a chatbot may find the platform broader than necessary. The value shows up when an app needs retrieval, tools, monitoring, and a publishing path together. A narrow chatbot can be built with a simpler tool for less."
+      ]
+    },
+    {
+      "heading": "A Dify workflow from idea to published app",
+      "paragraphs": [
+        "Create an app and choose workflow, chatflow, or agent. Add a knowledge base if the answers depend on private documents, and confirm retrieval returns useful passages. A clear app type at the start avoids rework later. Retrieval is worth testing before the prompt work begins.",
+        "Build the steps with nodes. Keep the first version small, test each node, and add branching or code only when the simple path works. A small graph is easier to debug than a large one. Add branching only when a real case needs it.",
+        "Run the app in the built-in preview with real questions. Check the logs and annotations, and correct answers that the retrieval or prompt gets wrong. Annotations turn a wrong answer into a test case for the next version. Review logs after every prompt change.",
+        "Publish to a web app or API, then monitor usage. On a cloud plan, watch message credits and document limits so the app does not hit a tier boundary unexpectedly. A credit warning early in the month prevents a sudden stop."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Dify",
+      "paragraphs": [
+        "Read the licence if you plan to offer Dify as a service. The project uses a modified Apache 2.0 licence with conditions on multi-tenant use and logo retention. A multi-tenant service needs legal review, not just a code audit. The logo condition is easy to overlook.",
+        "Compare cloud tiers by the limits that bind your app. Message credits, documents, storage, members, and trigger events all differ between Sandbox, Professional, and Team. Build a short list of limits that would block your first month. Compare the tier that clears those limits.",
+        "Plan the self-hosted operations. A community deployment needs a database, storage, upgrades, backups, and security patching, and those costs are easy to underestimate. A managed database and object storage are the minimum. Backups need a restore test, not just a schedule.",
+        "Confirm the billing period. The published prices are annual per workspace, so a monthly comparison with other tools needs the monthly equivalent from the vendor. Ask whether a monthly plan exists before assuming the annual rate. The sales team can confirm current terms."
+      ]
+    }
+  ],
+  "limitations": [
+    "The open-source licence adds multi-tenant and branding conditions beyond Apache 2.0.",
+    "Cloud plans meter message credits, documents, storage, and trigger events by tier.",
+    "Published cloud prices are annual per workspace, not monthly.",
+    "Self-hosting requires database, storage, backup, and upgrade work from your team."
+  ],
+  "faq": [
+    {
+      "question": "Is Dify free?",
+      "answer": "The community edition is free to self-host, and the cloud Sandbox is free with 200 credits. Paid cloud plans start at $590 per workspace per year."
+    },
+    {
+      "question": "How much does Dify Professional cost?",
+      "answer": "Professional is $590 per workspace per year with 5,000 message credits per month, three members, 50 apps, and 5GB of knowledge storage. That tier suits a small product team."
+    },
+    {
+      "question": "Can Dify be self-hosted?",
+      "answer": "Yes. The community edition can run on your own infrastructure, and Enterprise adds a commercial licence and advanced deployment options. The community edition is free to run."
+    },
+    {
+      "question": "Does Dify support RAG?",
+      "answer": "Yes. Knowledge bases handle document ingestion, chunking, indexing, and retrieval, and cloud tiers cap documents, storage, and request rates. The tier sets how much can be indexed."
+    },
+    {
+      "question": "Can Dify apps be published as an API?",
+      "answer": "Yes. Apps can be published as a web app, embedded, or called through an API. Dify can also expose an app as an MCP server."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dify pricing",
+      "url": "https://dify.ai/pricing"
+    },
+    {
+      "name": "Dify documentation",
+      "url": "https://docs.dify.ai/en/home"
+    },
+    {
+      "name": "Dify repository and licence",
+      "url": "https://github.com/langgenius/dify"
+    }
+  ]
+}

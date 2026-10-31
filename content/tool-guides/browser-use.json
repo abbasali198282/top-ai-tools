@@ -1,0 +1,118 @@
+{
+  "slug": "browser-use",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Browser Use runs AI agents that control real web browsers. The open-source Python library lets a model read a page, click, type, and complete a task. The cloud adds managed browsers and hosted agents.",
+    "Pricing is pay-as-you-go rather than a subscription. This guide explains the per-hour browser rate, the proxy charge, and the markup on hosted agents. It also covers the limits that come with automating live websites. The library and the cloud solve different problems. One gives control, the other removes browser operations, and cost depends on how long each task runs."
+  ],
+  "highlights": [
+    {
+      "feature": "Open-source library",
+      "detail": "The Python library is MIT licensed and free to install. It connects a model to a browser, exposes page state, and lets the agent choose actions until the task is done."
+    },
+    {
+      "feature": "Cloud browsers",
+      "detail": "Managed browsers run in Browser Use's cloud with stealth settings and session control. They cost $0.02 per hour, with residential proxies billed at $5 per GB."
+    },
+    {
+      "feature": "Hosted web agents",
+      "detail": "You can run an agent without hosting the browser yourself. Hosted agents bill the model cost plus 20%, along with browser time and traffic. The markup is separate from browser time."
+    },
+    {
+      "feature": "Proxies and captchas",
+      "detail": "The cloud offers residential proxies and captcha handling for sites that block simple automation. These features target the practical failures that break scripted scrapers. Both are part of the paid cloud service."
+    },
+    {
+      "feature": "Free starting credit",
+      "detail": "Eligible signups receive $1 of free credit and do not need a card. That is enough to test a small task before committing to paid usage."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How does Browser Use pricing work?",
+      "paragraphs": [
+        "There is no subscription on the pricing page. Cloud browsers cost $0.02 per hour, and residential proxy traffic costs $5 per GB on top of browser time. Browser time is billed by the hour, so short tasks cost little. Proxy traffic is separate from browser time.",
+        "Hosted web agents are billed differently. You pay the model cost plus 20%, plus browser time and traffic. The total depends on the model you choose and how long the task runs. A cheap model can still be expensive if the task takes many steps.",
+        "New eligible accounts get $1 of free credit with no card required. After that, usage is pay-as-you-go and there is no monthly minimum listed. The free credit is small and meant for a test. Check eligibility before assuming it applies.",
+        "The open-source library itself is free. If you run it locally, you pay only your model provider and your own compute and proxy costs. Local runs avoid browser fees but need your own proxy and hardware. That route suits a single developer."
+      ]
+    },
+    {
+      "heading": "What is the difference between browsers and agents?",
+      "paragraphs": [
+        "A cloud browser is infrastructure for your own agent. You connect through the SDK or API, and Browser Use provides the browser, session, and stealth layer. You still write the agent logic that drives the browser. The cloud handles sessions and fingerprints.",
+        "A hosted web agent is a managed run. You give it a task in natural language. The platform runs the agent and returns the result, with model and browser costs combined. That option suits teams without browser infrastructure. That keeps the runtime out of your infrastructure.",
+        "The open-source library is the third option. It gives you the agent loop to run anywhere. That is the right choice when you need custom tools or full control over the environment. You also own the browser and its failures.",
+        "All three share the same idea: the model sees a page and acts on it. The difference is how much of the browser and runtime you manage yourself. The choice usually comes down to control versus maintenance. A prototype can start locally and move later."
+      ]
+    },
+    {
+      "heading": "Who is Browser Use for?",
+      "paragraphs": [
+        "It suits developers building web automation, data extraction, form filling, and testing tools. It is especially useful when a site has no API or changes its markup often. Sites without an API are the clearest use case. A stable API is usually cheaper and faster.",
+        "Teams that need many concurrent sessions can use the cloud instead of maintaining a headless browser fleet. The stealth and proxy options help with sites that block basic bots. A shared session can keep a login alive across tasks. That reduces repeated authentication work.",
+        "It is not a no-code product. Building a reliable agent still requires prompt design, error handling, and a way to verify that the extracted data is correct. Verification is the hard part of any browser agent. Plan a retry path for runs that return bad data."
+      ]
+    },
+    {
+      "heading": "A Browser Use workflow",
+      "paragraphs": [
+        "Install the Python library and choose a model provider. Write a task that states the goal, the starting URL, and what a successful result looks like. State the success condition as data, not prose. A starting URL removes ambiguity. A clear task description saves several failed runs.",
+        "Run the agent locally first and watch its actions. Add constraints when it takes a wrong path, such as limiting the pages it may visit or the fields it may fill. Watch for loops where the agent repeats the same click.",
+        "Move the same task to a cloud browser when you need scale or a residential IP. Reuse a session if the site requires a login, and keep credentials in a secret store. A residential IP helps only when the block is network-based.",
+        "Return structured data rather than a paragraph of text. A schema makes the output testable and lets you retry only the runs that fail validation. A schema also makes retries cheaper because only failed fields rerun. Keep a sample of failures for review."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Browser Use",
+      "paragraphs": [
+        "Read the target site's terms. Automating a site can violate its rules even when the agent behaves like a user, and that risk sits with you. A site can change its terms without changing its markup. Legal review belongs before the first run.",
+        "Estimate cost per task, not per hour. A task that runs for two minutes still consumes model tokens, browser time, and possibly proxy traffic. A two-minute run can still make many model calls. Measure a sample before estimating a month.",
+        "Test captcha and login flows early. These are the steps most likely to fail, and the cloud features that help are part of the paid usage. A login wall can break a flow that worked yesterday. Test with the accounts your team will really use.",
+        "Check concurrency and data retention for your plan. The docs cover limits, EU deployment, and zero data retention, and the answers affect what you can promise customers. Those terms shape what you can tell your own customers. Ask for the retention policy in writing."
+      ]
+    }
+  ],
+  "limitations": [
+    "Costs depend on model tokens, browser hours, and proxy traffic, so bills vary by task.",
+    "Hosted agents add a 20% markup on model cost.",
+    "Automation can breach a website's terms even when it works technically.",
+    "The free credit is limited to eligible signups and is quickly consumed."
+  ],
+  "faq": [
+    {
+      "question": "How much does Browser Use cost?",
+      "answer": "Cloud browsers cost $0.02 per hour plus $5 per GB of residential proxy traffic. Hosted agents bill model cost plus 20%, browser time, and traffic."
+    },
+    {
+      "question": "Is Browser Use open source?",
+      "answer": "Yes. The Python library is MIT licensed and free to run locally. The cloud browsers and hosted agents are paid services. Local use needs only a model provider."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Eligible signups receive $1 of free credit with no card required. It is enough for a small test task. The credit is intended for a small test task."
+    },
+    {
+      "question": "Can Browser Use solve captchas?",
+      "answer": "The cloud offers captcha handling as part of its managed browser features. It is not guaranteed on every site or challenge type. Success varies by site and challenge type."
+    },
+    {
+      "question": "Does Browser Use keep our data?",
+      "answer": "The cloud documents zero data retention and EU deployment options. Confirm the terms for your plan before sending sensitive data. Those options depend on the plan you use."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Browser Use pricing",
+      "url": "https://browser-use.com/pricing"
+    },
+    {
+      "name": "Browser Use product page",
+      "url": "https://browser-use.com/"
+    },
+    {
+      "name": "Browser Use cloud docs",
+      "url": "https://docs.browser-use.com/"
+    }
+  ]
+}

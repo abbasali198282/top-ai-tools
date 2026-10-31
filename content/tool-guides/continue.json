@@ -1,0 +1,107 @@
+{
+  "slug": "continue",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Continue is an open-source coding agent that runs inside VS Code and JetBrains. It offers chat, inline edits, autocomplete and an agent mode that can work across files.",
+    "The extension is free and you supply the model, either through an API key or a local runtime. Continue has joined Cursor, a change that matters for anyone planning a long rollout.",
+    "That ownership change is the main open question. The extension still works, but buyers should ask how support will evolve. The answer may decide a long rollout. It is worth asking early."
+  ],
+  "highlights": [
+    {
+      "feature": "Agent, chat, edit and autocomplete",
+      "detail": "Continue bundles four ways to work with a model. Autocomplete fills code as you type, while chat answers questions about the project. Edit proposes changes, and agent mode carries out multi-step tasks."
+    },
+    {
+      "feature": "Bring your own model",
+      "detail": "You configure Continue with a provider key or a local model server. That keeps model choice and billing in your hands. It also means output quality changes when you switch models."
+    },
+    {
+      "feature": "Editable diffs",
+      "detail": "Proposed changes arrive as a diff you can accept, reject or adjust. Reviewing a diff is faster than rewriting a file. The workflow keeps a human in the loop by default."
+    },
+    {
+      "feature": "Rules and MCP servers",
+      "detail": "Rules encode project conventions for the model, and MCP servers add tools. Together they make answers more specific to your codebase. Both require some setup and maintenance."
+    },
+    {
+      "feature": "Shared configuration through the hub",
+      "detail": "Teams can publish configuration so everyone uses the same models and rules. That reduces drift between developers. It is a practical feature for groups standardising their setup."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Continue cost?",
+      "paragraphs": [
+        "The Continue extension is free and open source. You pay the model provider directly, or nothing if you run a local model. There is no per-seat fee for the core editor plugin. Continue does not publish a team or enterprise price on its site. Buyers who need support contracts or managed deployment should ask the company directly. We found no public figure to quote.",
+        "The real cost is model usage. A large model with long context can be expensive on a busy team. Track token spend per developer before you call the setup cheap. A single expensive model can dominate the bill. Set a spending limit per developer.",
+        "The hidden cost is context. Large files and long chats send many tokens to the provider. A team that chats all day can spend more than a seat licence elsewhere. Measure a week of real use before comparing prices. A short pilot gives you a real number."
+      ]
+    },
+    {
+      "heading": "What Continue's agent can do",
+      "paragraphs": [
+        "The agent can read files, propose edits and run commands in the editor. It works through a task rather than answering one question. You still approve the changes it suggests. Chat is the entry point for most users. You can reference files, the terminal and documentation as context. That makes the answer specific to your project rather than generic.",
+        "Autocomplete runs continuously and quietly. Edit mode handles a targeted rewrite, such as converting a function. The mix lets a developer choose the least disruptive tool for the job. Context providers decide what the model can see. You can include open files, terminal output or documentation. Too much context dilutes the answer and raises cost. Start narrow and add sources only when needed."
+      ]
+    },
+    {
+      "heading": "Who Continue suits",
+      "paragraphs": [
+        "Teams with strict data rules benefit from local model support. Code can stay on hardware you control. That option is rare among polished coding assistants. Developers who like to tune their tools will enjoy the configuration. Models, rules and context providers are all adjustable. The trade-off is time spent setting them up.",
+        "JetBrains users get a first-class option that is not tied to one model vendor. VS Code users get the same flexibility. Groups that want a managed experience may prefer a hosted product. Consultancies with client confidentiality clauses can run a local model on their own hardware. That avoids sending code to a third party. The trade-off is lower quality on hard tasks. Test before promising the setup to a client."
+      ]
+    },
+    {
+      "heading": "A Continue workflow for a small feature",
+      "paragraphs": [
+        "Open the relevant files and ask chat to explain how the feature should fit. Reference the tests and the existing patterns. A short explanation is cheaper than a wrong edit. Switch to edit or agent mode and request the change. Read the diff before accepting it, especially around imports and error handling. Run the test suite yourself.",
+        "If the change keeps failing, add a rule that states the convention. Rules persist across sessions and reduce repeated corrections. Remove rules that no longer match the codebase. Create a rule for the conventions your team keeps repeating. Naming, error handling and test style are good candidates. Put the rule in shared configuration. Then check that new members receive it, and prune rules that no longer apply."
+      ]
+    },
+    {
+      "heading": "What to check before adopting Continue",
+      "paragraphs": [
+        "Ask about the roadmap after the Cursor acquisition. Continue states that it has joined Cursor, and ownership changes can alter priorities. Get a clear answer on support and licensing. Test with the exact model you plan to use. A local model may be cheaper but weaker at multi-file edits. Measure completion quality on your own repository.",
+        "Check how configuration is distributed to the team. Shared rules help only if everyone updates them. Assign an owner for the setup so it does not rot. Ask what happens to the open-source licence after the acquisition. Continue says it has joined Cursor. A licence change would affect self-hosted users. Get the answer in writing before a large rollout, and keep a copy for procurement."
+      ]
+    }
+  ],
+  "limitations": [
+    "Continue has been acquired by Cursor, so long-term direction is uncertain.",
+    "Model quality and cost depend entirely on the provider you choose.",
+    "Rules, MCP and context setup take time to configure well.",
+    "No public team or enterprise price is listed."
+  ],
+  "faq": [
+    {
+      "question": "Is Continue free?",
+      "answer": "Yes. The Continue extension is free and open source. You pay your model provider separately, unless you run a local model. There is no seat fee for the extension."
+    },
+    {
+      "question": "Which IDEs does Continue support?",
+      "answer": "Continue runs in VS Code and JetBrains IDEs. It provides chat, autocomplete, edit and agent modes in both. Both extensions provide the same core modes."
+    },
+    {
+      "question": "Can Continue use local models?",
+      "answer": "Yes. You can connect a local model server instead of a cloud provider. That keeps code on your own hardware, subject to the model's capability."
+    },
+    {
+      "question": "What happened to Continue?",
+      "answer": "Continue's site states that it has joined Cursor and was acquired by Cursor. The extension remains open source, but buyers should ask about future support."
+    },
+    {
+      "question": "Does Continue work with any LLM provider?",
+      "answer": "Continue is designed to work with multiple providers and local models through configuration. Check the current provider list in its documentation before standardising. Configuration decides which models appear."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Continue",
+      "url": "https://www.continue.dev"
+    },
+    {
+      "name": "Continue documentation",
+      "url": "https://docs.continue.dev"
+    }
+  ]
+}

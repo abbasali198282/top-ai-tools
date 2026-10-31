@@ -1,0 +1,113 @@
+{
+  "slug": "krisp",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Krisp (krisp.ai) removes background noise from calls in real time. It installs a virtual microphone and speaker, then cleans audio before it reaches Zoom, Teams or a contact-centre platform.",
+    "The product has expanded beyond noise. It now includes meeting transcription, AI notes, accent conversion and real-time voice translation for call agents.",
+    "This guide covers the 2026 per-user pricing, the accent-conversion limits and the extra tiers. It also explains where the free trial stops and what a call centre should budget for.",
+    "Prices are listed in US dollars on the vendor site."
+  ],
+  "highlights": [
+    {
+      "feature": "Noise and echo cancellation",
+      "detail": "Krisp removes background noise, other voices and echo from both sides of a call. It works as a virtual device, so most meeting apps need no plugin. The cleanup happens before the audio reaches the app."
+    },
+    {
+      "feature": "AI notetaker",
+      "detail": "The notetaker transcribes online and in-person meetings and produces notes with action items. It can run bot-free. Recordings and transcripts are stored in the Krisp app."
+    },
+    {
+      "feature": "Accent conversion",
+      "detail": "Accent conversion softens an agent's accent in real time while keeping the voice. Listener-side conversion is also available. Core includes one hour per day, and Advanced raises the speaker-side limit."
+    },
+    {
+      "feature": "Voice translation",
+      "detail": "Real-time speech-to-speech translation is offered for call-centre agents in more than 60 languages. It is sold as a call-centre add-on rather than a standard meeting feature. Quality varies by language pair."
+    },
+    {
+      "feature": "Developer APIs",
+      "detail": "Krisp exposes voice isolation, noise cancellation, accent conversion and translation APIs. They target voice AI agents and real-time communication platforms. Access starts with an application."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Krisp cost?",
+      "paragraphs": [
+        "Krisp offers a seven-day free trial with no credit card. It includes unlimited transcription, noise cancellation, recording and AI notes for the trial period. It is a trial, not a permanent free tier, so teams should plan a paid seat from the start.",
+        "Core costs $16 per user per month, or $8 per user per month on annual billing. It includes the unlimited notetaker, bot-free transcription, recording, AI notes, integrations and one hour of accent conversion per day. Storage is 10 GB, which fills quickly with video.",
+        "Advanced costs $30 monthly, or $15 monthly on annual billing. It raises accent conversion to four hours per day on the speaker side and makes listener-side conversion unlimited. Salesforce and ConnectWise integrations, manager views and 60 GB of storage are included.",
+        "Enterprise is custom priced and adds SSO, SCIM, advanced security reports, data-centre choice, on-device transcription and unlimited storage. Call-centre plans are separate, with CC Core at $15 per agent per month billed annually. Those plans target agent desks rather than general meetings."
+      ]
+    },
+    {
+      "heading": "What does Krisp clean up?",
+      "paragraphs": [
+        "The core engine separates speech from noise. It handles keyboard clatter, office chatter, traffic and echo. The virtual microphone then feeds the cleaned signal to whatever app you use. No plugin is needed for the meeting platform itself. Setup takes about a minute.",
+        "Voice isolation is a newer mode. It keeps the primary speaker and suppresses nearby voices. That helps in shared offices and call centres where many people speak at once. It is a stronger setting than basic noise removal and can sound more processed.",
+        "Accent conversion changes pronunciation rather than language. It aims to make an agent easier to understand without replacing their voice. The feature is capped by plan and by side of the conversation. Listener-side conversion costs more allowance than speaker-side. Agents should hear a sample before a live call.",
+        "Translation goes a step further. It converts speech into another language in real time, with an accuracy check on calls. It is aimed at support and sales conversations across languages. Quality varies by language pair, so test the pairs you actually use."
+      ]
+    },
+    {
+      "heading": "Who is Krisp for?",
+      "paragraphs": [
+        "Remote workers are the broadest audience. A noisy home office is the classic use case, and the virtual device works with almost any meeting app. The free trial is enough to judge the noise removal. A paid seat makes sense for anyone on calls most of the day.",
+        "Contact centres are the highest-value segment. Noise cancellation, accent conversion and translation all target agent-customer calls. The call-centre plans add monitoring and analytics that ordinary meeting plans lack. That is where the per-agent pricing starts to compete with headset bundles.",
+        "Voice AI developers use the APIs. They need clean audio before speech recognition or turn detection. Krisp sells access through an application rather than a self-serve key. That adds a sales step, which matters for a small team prototyping quickly.",
+        "Podcasters may find it too aggressive. Noise removal can dull room tone and music. It is designed for intelligibility on calls, not for preserving a natural recording. Record a raw backup if the room sound is part of the show."
+      ]
+    },
+    {
+      "heading": "A Krisp call workflow",
+      "paragraphs": [
+        "Install the desktop app and select the Krisp microphone in your meeting tool. Also select the Krisp speaker to clean incoming audio. Test with a colleague before an important call. A two-minute check catches a wrong device selection. Do this once, before the meeting starts.",
+        "Choose a noise profile. The app can remove background noise, voices or both. Start with noise only and add voice removal if the room is busy. Aggressive settings can clip the beginnings of words, so listen to a sample. A short test recording is worth the effort.",
+        "Turn on the notetaker if you want a record. Bot-free mode captures audio locally and produces notes after the call. Check your organisation's consent rules first. A visible note in the meeting chat is a simple courtesy. Consent rules vary by country and by client.",
+        "Review the notes and recordings. Krisp stores them in its app, and the storage limit depends on your plan. Export anything you need to keep before a downgrade. A monthly export habit avoids a surprise at renewal. The export is quick and keeps the archive portable."
+      ]
+    },
+    {
+      "heading": "What to check before buying Krisp",
+      "paragraphs": [
+        "Note that the free option is a seven-day trial. There is no permanent free plan on the pricing page. Budget for Core if you want to keep using it after the trial. A team rollout should include the annual price from the start.",
+        "Check the accent-conversion allowance. Core includes one hour per day, and Advanced raises the speaker side to four hours. Heavy call volumes need the higher tier or a call-centre plan. Measure a typical agent day before choosing. The daily cap resets, so a busy morning can use it up.",
+        "Confirm the integrations you need. Salesforce and ConnectWise are Advanced features. Core covers standard meeting tools and webhooks. A CRM team that needs native sync should price Advanced rather than assume an add-on exists. That gap is easy to miss in a quick trial.",
+        "Ask about on-device processing. Private transcription and recordings are Enterprise features. Regulated teams should confirm data location and BAA availability before a pilot. Those answers can take longer than the technical trial. Start that conversation early. A pilot agreement can cover the gap while you wait."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no permanent free plan; the free option is a seven-day trial.",
+    "Accent conversion is capped at one hour per day on Core and four on Advanced.",
+    "Salesforce and ConnectWise integrations require the Advanced plan.",
+    "On-device private transcription and data-centre choice are Enterprise-only."
+  ],
+  "faq": [
+    {
+      "question": "How much does Krisp cost?",
+      "answer": "Core is $16 per user per month, or $8 billed annually. Advanced is $30 monthly or $15 annually, and Enterprise is custom priced. Call-centre plans start at $15 per agent."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Krisp offers a seven-day free trial without a credit card. The pricing page does not list a permanent free tier, so continued use requires a paid plan."
+    },
+    {
+      "question": "Does Krisp work with Zoom and Teams?",
+      "answer": "Yes. Krisp works as a virtual microphone and speaker. You select it in Zoom, Teams, Meet and most other call apps, and no plugin is needed."
+    },
+    {
+      "question": "What is accent conversion?",
+      "answer": "It softens a speaker's accent in real time while keeping their voice. Listener-side conversion is also available, and call-centre plans add accent packs and analytics."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Krisp pricing",
+      "url": "https://krisp.ai/pricing/"
+    },
+    {
+      "name": "Krisp",
+      "url": "https://krisp.ai/"
+    }
+  ]
+}

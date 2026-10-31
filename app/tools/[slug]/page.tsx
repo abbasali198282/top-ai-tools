@@ -110,8 +110,8 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bito AI (bito.ai). Explore automated pull request reviews, unit test generation, IDE integrations, and zero code retention security.';
   } else if (slug === 'sora' || slug === 'openai-sora') {
-    pageTitle = 'OpenAI Sora (sora.com) Review, Video Generation & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of OpenAI Sora (sora.com). Explore 60-second video diffusion transformer architecture, spacetime latent patches, and C2PA credentials.';
+    pageTitle = 'OpenAI Sora (sora.com) Review: Closed in 2026 | Top AI Tools';
+    pageDesc = 'Sora (sora.com) was discontinued. The web and app closed on 26 April 2026 and the API followed on 24 September 2026. This page records what it did and how to export content before deletion.';
   } else if (slug === 'bolt' || slug === 'bolt-new') {
     pageTitle = 'Bolt.new by StackBlitz (bolt.new) Review, WebContainers & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bolt.new by StackBlitz (bolt.new). Explore in-browser WebContainer development, fullstack prompt execution, and Netlify deployment.';
@@ -658,21 +658,22 @@ const BRAND_METADATA: Record<string, {
   },
   'sora': {
     domain: 'sora.com',
-    url: 'https://openai.com/sora',
+    url: 'https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation',
     cleanName: 'OpenAI Sora (sora.com)',
-    tagline: 'Breakthrough generative video diffusion model simulating the physical world in motion.',
-    tags: ['Video Diffusion Transformer', 'Spacetime Latent Patches', '60-Second Video', 'Temporal Consistency', 'C2PA Content Credentials'],
+    tagline: "OpenAI's text-to-video app, discontinued in 2026.",
+    tags: ['Closed 26 Apr 2026', 'API shut down 24 Sep 2026', 'Storyboard', 'Remix', 'Cameo'],
     paragraphs: [
-      'OpenAI Sora (sora.com) is the premier artificial intelligence video generation model developed by OpenAI. It creates realistic and imaginative video scenes from simple text instructions.',
-      'The model is architected as a diffusion transformer that operates on 3D spacetime latent patches. This enables Sora to maintain temporal continuity, realistic physics, and complex camera movements over videos up to a full minute long.',
-      'Designers, filmmakers, and marketing teams use Sora for rapid visual storyboarding, concept generation, and animation. Every generation incorporates cryptographic C2PA Content Credentials metadata to ensure digital authenticity and origin tracking.'
+      "Sora was OpenAI's text-to-video app. It generated short clips from text prompts and still images, then let people edit them with Storyboard, Remix, Blend and Loop.",
+      'The web and app experiences were discontinued on 26 April 2026. The API followed on 24 September 2026. Visiting sora.com now returns a page that tells users to export their data.',
+      'Existing users can export content during the posted window. OpenAI says remaining Sora data will be permanently deleted. The company lists no direct replacement for the product.'
     ],
     features: [
-      'Generates up to 60 seconds of high-definition photorealistic video from natural text prompts',
-      'Diffusion transformer (DiT) architecture operating on 3D spacetime latent visual patches',
-      'Accurate simulation of real-world physical dynamics, reflections, and persistent lighting',
-      'Supports image-to-video animation, text-to-video synthesis, and seamless scene extensions',
-      'Embedded C2PA Content Credentials metadata cryptographically verifying OpenAI origin'
+      'Web and app discontinued on 26 April 2026',
+      'API discontinued on 24 September 2026',
+      'Storyboard sequenced shots into a scene',
+      'Remix and Blend reworked existing clips',
+      'Cameo placed a consistent likeness in new scenes',
+      'Export window for existing Sora content'
     ],
   },
   'bolt': {

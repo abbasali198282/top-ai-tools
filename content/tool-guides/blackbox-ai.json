@@ -1,0 +1,122 @@
+{
+  "slug": "blackbox-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Blackbox AI no longer presents itself as a consumer coding assistant. Its public site now sells enterprise inference, a multi-model router, a coding agents API, and an open-source CLI. The coding work happens through those surfaces rather than a bundled editor. That shift matters for buyers comparing older reviews with today's product.",
+    "The pricing page starts with a sales conversation, not a credit card. This guide explains how the commit model works, what the router and agents API include, and where the remaining gaps are. It also flags the plans that are no longer listed."
+  ],
+  "highlights": [
+    {
+      "feature": "Blackbox Router",
+      "detail": "One OpenAI-compatible endpoint reaches more than 300 models from closed and open-weight labs. Requests use the same chat, embeddings, and image generation shapes, so existing SDKs can point at a new base URL."
+    },
+    {
+      "feature": "Zero-retention routing",
+      "detail": "The gateway suppresses provider retention and training through contract terms and per-request flags where supported. Enterprise adds PII removal before prompts reach a closed model, so the provider sees less."
+    },
+    {
+      "feature": "Agents API",
+      "detail": "Developers create agent runs over HTTP, stream terminal events, inspect sandbox files, and continue a task. A single task can be sent to several agents at once for comparison."
+    },
+    {
+      "feature": "Open-source CLI",
+      "detail": "The CLI runs in a terminal with plan mode, MCP servers, plugins, hooks, and headless execution. It can dispatch four agents in parallel, each on its own Git worktree."
+    },
+    {
+      "feature": "Single-tenant inference",
+      "detail": "Enterprise Inference runs an open-weight model on capacity reserved for one customer. The deployment is isolated, OpenAI-compatible, and can host your own fine-tuned weights. The model choice stays with the customer."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How does Blackbox AI pricing work?",
+      "paragraphs": [
+        "Blackbox prices enterprise inference by token, not by seat. A customer commits to a token volume through a purchase order, and the balance falls as teams consume it. Consumption is metered at the published per-model rates shown on the pricing page.",
+        "The page says there is no platform fee and no per-seat charge. It also says unused commitment expires at the end of the billing period. Spend alerts fire at 75% and 90% of the commit so the balance does not vanish without warning.",
+        "There is no self-serve checkout on the page. Blackbox says engagements start with a conversation about workload and volume. A forward-deployed engineer then configures the account and any security controls. The process is designed to fit a director-level signature. Budget time for that setup before the contract is signed.",
+        "Customers can connect their own OpenAI, Anthropic, or Google accounts. In that setup, requests route through existing provider relationships and negotiated rates. Usage bills through those providers rather than through a Blackbox token balance. That keeps procurement simple for teams already using those vendors."
+      ]
+    },
+    {
+      "heading": "What does the Blackbox Router include?",
+      "paragraphs": [
+        "The router covers frontier and open models such as Claude, GPT, Gemini, Grok, Llama, Mistral, DeepSeek, and Qwen. At the time of checking, the catalogue listed 311 models from 36 or more labs. Every model sits behind one key and one endpoint.",
+        "Automatic failover keeps requests moving when a provider has an outage. Load balancing spreads traffic for lower latency across available providers. The endpoint supports chat completions, embeddings, and image generation. Retries and fallback are handled by the gateway rather than the client.",
+        "Retention controls are the main differentiator. Blackbox says it suppresses retention and training where provider APIs allow. On Enterprise, it strips personal data before a prompt reaches a closed model. The setting is controlled per request and per contract. That gives security teams a documented switch.",
+        "The vendor is careful about the limit of that promise. It notes the gateway must read a request to route it. Workloads that cannot accept any third party belong on Enterprise Inference instead. It also recommends isolation for the most sensitive workloads."
+      ]
+    },
+    {
+      "heading": "Who is Blackbox AI for?",
+      "paragraphs": [
+        "The current offer fits platform teams that want one contract for many models. It also suits enterprises that need single-tenant inference or a security review before adopting agents. Procurement and legal teams get a single vendor and a single balance.",
+        "Engineering teams building agent products can use the Agents API. They can launch coding runs, compare implementations, and open pull requests from one integration. The CLI covers developers who prefer a terminal and CI pipelines. Both paths share the same model catalogue.",
+        "Individual developers looking for a free chat-and-autocomplete tool will not find that plan on today's pricing page. Buyers should treat older tutorials as descriptions of a previous product line. The current site is written for enterprise accounts. Confirm the current surface before you plan a migration."
+      ]
+    },
+    {
+      "heading": "A Blackbox workflow from task to pull request",
+      "paragraphs": [
+        "Start by pointing an existing SDK at the router's base URL and choosing a model. This is the smallest change and gives you failover and a single key. No application rewrite is needed because the request shape stays the same.",
+        "For a coding task, send the repository, branch policy, model set, and brief to the Agents API. A sandbox starts with terminal, file system, and Git access. The agent can install dependencies, run tests, and build the project. The sandbox is isolated from your production network.",
+        "Subscribe to the event stream to watch logs, edits, and test results. In multi-agent mode, Blackbox, Claude Code, Codex, and Gemini attempt the same task in parallel. Each runtime reports the same event types. That makes comparison straightforward for the reviewer.",
+        "A judge called Chairman LLM ranks the branches for correctness, scope, risk, and clarity. You can override it and choose another result. The chosen branch becomes a scoped pull request with a run summary. The run history stays linked from the pull request."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Blackbox AI",
+      "paragraphs": [
+        "Size the commit against your minimum usage, because the balance expires rather than rolling over. Ask for the per-model rates that will apply to your expected traffic mix. A small commit with top-ups may be safer than a large one.",
+        "Confirm how your data moves. Router traffic still passes through a third party, while single-tenant inference is the option for stricter workloads. The difference matters for regulated code and customer data. Ask for a data-flow diagram during the security review.",
+        "Check whether the coding surfaces you need are generally available. The Agents API and CLI are documented. The older IDE assistant plans are not part of the current pricing page, so verify support before relying on them. Older tutorials may describe a product that no longer exists.",
+        "Ask what the forward-deployed engineer covers and whether that work is included. Blackbox says implementation help is included at no added cost on Enterprise. The contract should state the scope and the response commitments. Get the support boundaries in the same document."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pricing is quote-only, with token commitments bought through a purchase order rather than a card.",
+    "Unused commitment expires at the end of each billing period instead of rolling forward.",
+    "The router still requires a third party to process traffic, so it is not a fully private deployment.",
+    "The consumer coding-assistant plans shown in older reviews are absent from today's pricing page."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free Blackbox AI plan?",
+      "answer": "The current pricing page does not list one. It describes token commitments through sales, so a free tier may exist elsewhere but is not published there."
+    },
+    {
+      "question": "How much does Blackbox AI cost?",
+      "answer": "There is no public starting price. You commit to a token volume at published per-model rates, and the total depends on the models and traffic you expect."
+    },
+    {
+      "question": "What is Chairman LLM?",
+      "answer": "It is the judge used in multi-agent mode. It compares implementations from several agents on correctness, scope, risk, and clarity, and a human can override its choice."
+    },
+    {
+      "question": "Can I use my own model provider accounts?",
+      "answer": "Yes. Headless mode runs agents without an interactive prompt. The CLI supports Docker, GitHub Actions, GitLab CI, and other environments with Node 20 or newer."
+    },
+    {
+      "question": "Does the CLI work in CI pipelines?",
+      "answer": "Yes. Headless mode runs agents without an interactive prompt. The CLI supports Docker, GitHub Actions, GitLab CI, and other environments with Node 20 or newer."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Blackbox AI pricing",
+      "url": "https://www.blackbox.ai/pricing"
+    },
+    {
+      "name": "Blackbox Router",
+      "url": "https://www.blackbox.ai/api"
+    },
+    {
+      "name": "Blackbox Agents API",
+      "url": "https://www.blackbox.ai/agents"
+    },
+    {
+      "name": "Blackbox CLI",
+      "url": "https://www.blackbox.ai/cli"
+    }
+  ]
+}

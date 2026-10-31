@@ -1,0 +1,109 @@
+{
+  "slug": "playground-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Playground AI is a browser-based design canvas with image generation built in. You combine prompts, templates and reference images on a board, then export a finished graphic.",
+    "The product mixes its own PG models with third-party models such as Muse Image, Nano Banana, GPT Image and Seedream. Each generation draws from a shared monthly credit pool. Model choice matters, because premium options consume more credits per image.",
+    "A free plan exists but is very limited. Pro costs $12 per month on annual billing and unlocks more credits, templates, upscaling and higher-resolution editing. Pro Plus raises credits, resolution and API access for heavier work."
+  ],
+  "highlights": [
+    {
+      "feature": "Design canvas and templates",
+      "detail": "The canvas holds text, images and generated art in one board. Templates cover social posts, posters and product graphics. Design files and layers stay editable inside the browser."
+    },
+    {
+      "feature": "Multiple image models",
+      "detail": "One workspace reaches Muse Image, Nano Banana, GPT Image 2, GPT Image 2.5 and Seedream. Pro Plus adds Nano Banana Pro. Each model uses a different number of credits."
+    },
+    {
+      "feature": "AI image editing and extend",
+      "detail": "Pro supports generate, resize and AI extend up to 2048 by 2048 pixels. Pro Plus raises that to 3840 by 2160. Upscaling and background removal are included on both paid tiers."
+    },
+    {
+      "feature": "Commercial use licence",
+      "detail": "Every plan, including Free, includes a worldwide royalty-free licence for output. That is unusual for a free tier. It makes the tool usable for client mock-ups during evaluation."
+    },
+    {
+      "feature": "API access on Pro Plus",
+      "detail": "API access is listed as a Pro Plus extra. You request it through a form rather than getting keys automatically. That suits teams integrating generation into a workflow."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Playground AI pricing: three small tiers",
+      "paragraphs": [
+        "Free includes three monthly credits, five PGv3 images every three hours and two downloads a day. It also carries commercial use rights. Waiting periods apply once limits are reached. Pro costs $12 per month on annual billing, or $15 month to month.",
+        "It includes 150 monthly credits, 75 images per three-hour window, premium templates, upscaling, background removal and 2K editing. Pro Plus costs $36 per month annually, or $45 monthly. It raises credits to 1,000, removes PGv3 caps, allows 4K editing and adds priority support plus API access. Annual Pro Plus bills $432 in total."
+      ]
+    },
+    {
+      "heading": "How Playground AI fits a design task",
+      "paragraphs": [
+        "You start from a blank design, a template or an uploaded image. Prompts generate new visuals in a chosen model. Results can be moved, cropped and combined with text on the same canvas. Nothing needs a separate editor for basic layout. Editing tools handle resizing, extension and background removal.",
+        "That covers the common fixes after generation without opening another app. Pro limits output to 2K, while Pro Plus reaches 4K. Choose the tier based on your largest print size. Exports are limited by plan. Free allows two downloads a day, while paid tiers remove the cap. Pro adds SVG export, which matters for logos and simple graphics. Design files can be reopened and reused for new formats."
+      ]
+    },
+    {
+      "heading": "Who Playground AI is for",
+      "paragraphs": [
+        "Non-designers producing social and marketing graphics are the clearest fit. Templates remove the blank-page problem, and generated images fill gaps without a stock subscription. The browser canvas needs no install. Small marketing teams can keep several models in one place.",
+        "Comparing Muse Image with Seedream on the same brief is faster than signing up for each provider. Credit accounting stays in one dashboard. Professional designers may find the canvas lighter than a full editor. It is better for concepts and quick variants than for precise brand systems. Teams with strict templates should test before switching their workflow."
+      ]
+    },
+    {
+      "heading": "A Playground AI project, step by step",
+      "paragraphs": [
+        "Pick a template close to the final format. Set the canvas size before generating, because resizing later costs credits. Replace placeholder text with your own copy first. A clear headline makes image choice easier. Generate a few options in one model, then try a second model on the same prompt.",
+        "Compare composition rather than colour, since colour is easier to adjust. Keep the prompt that produced the strongest layout. Refine the chosen image with extend or resize. Remove the background if the graphic needs to sit on a coloured layout.",
+        "Watch the credit counter during iteration. Stop when the image is usable rather than perfect. Export at the required size and keep the design file. Reusing the file for a new format is cheaper than starting again. Note which model produced the approved image for future briefs and team handovers."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Playground AI",
+      "paragraphs": [
+        "Count credits against your real output. Three credits a month on Free is a trial, not a workflow. Pro's 150 credits go quickly if you generate variants for every post. Track a normal week before choosing a tier. Confirm the model you need is on your plan.",
+        "Nano Banana Pro is limited on Pro and costs four credits per generation on Pro Plus. Some models are unavailable on Free beyond three images. Check the resolution ceiling. Pro stops at 2K, which is fine for social and web but tight for print.",
+        "Pro Plus is the only tier with 4K editing. Match the plan to your largest deliverable. Ask about API access before buying. It requires a request form and is tied to Pro Plus. Teams needing production keys should confirm approval before committing to an annual plan.",
+        "There is no multi-seat plan, so teams often share a single login. That keeps costs low but makes credit use hard to trace. If several people generate daily, note who runs the largest batches. Compare the combined subscription cost with a per-seat alternative before committing."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan includes only three credits per month.",
+    "API access requires Pro Plus and a request form.",
+    "Credits are shared across all models in the workspace.",
+    "There is no team or multi-seat plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Playground AI free?",
+      "answer": "There is a free plan with three monthly credits, five PGv3 images every three hours and two downloads a day. Commercial use is included, but the limits are tight."
+    },
+    {
+      "question": "How much does Playground AI cost?",
+      "answer": "Pro costs $12 per month on annual billing, or $15 monthly. Pro Plus costs $36 per month annually, or $45 monthly, with 1,000 credits and 4K editing."
+    },
+    {
+      "question": "Can I use Playground AI images commercially?",
+      "answer": "Yes. Every plan lists a worldwide, royalty-free commercial licence, including the free tier. Check the terms for sensitive, branded or regulated content before publishing client work."
+    },
+    {
+      "question": "Does Playground AI have an API?",
+      "answer": "Yes, on Pro Plus. Access is requested through a form rather than granted automatically. Confirm approval before relying on it for production, and ask about rate limits at the same time."
+    },
+    {
+      "question": "Which models are available?",
+      "answer": "Muse Image, Nano Banana, GPT Image 2, GPT Image 2.5 and Seedream, with Nano Banana Pro on paid tiers. Each model consumes credits at a different rate."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Playground AI pricing",
+      "url": "https://playgroundai.com/design/pricing"
+    },
+    {
+      "name": "Playground AI",
+      "url": "https://playgroundai.com/"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "slug": "krea",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Krea is a creative suite for AI images, video, 3D objects and enhancement. It brings several frontier models into one workspace and meters usage with compute units.",
+    "Distinctive tools include real-time generation, LoRA training, a node editor for chaining models, and an upscaler that reaches 22K. A free tier provides daily units for testing. Real-time painting lets you sketch on the canvas and watch the model render as you move.",
+    "Paid plans start at $9 per month. Annual billing takes 40% off, and a separate API is priced on its own page."
+  ],
+  "highlights": [
+    {
+      "feature": "Real-time image generation",
+      "detail": "Krea renders as you draw or adjust a prompt. That makes composition feel closer to sketching than waiting for a batch. Real-time work still consumes compute units."
+    },
+    {
+      "feature": "Video and motion tools",
+      "detail": "The suite covers text-to-video, image-to-video, video restyle and motion transfer. Basic includes selected video models, while Pro unlocks all of them. Video runs cost more units than images."
+    },
+    {
+      "feature": "3D and depth-conditioned controls",
+      "detail": "You can generate 3D objects from text or images and combine them with rendered scenes. Lipsync tools sync video to audio. These controls give designers more direction than a prompt alone."
+    },
+    {
+      "feature": "LoRA training and nodes",
+      "detail": "Basic and above include LoRA training from up to 50 images. The Nodes editor chains models, prompts and processing steps visually. That turns a repeated pipeline into a reusable graph."
+    },
+    {
+      "feature": "Upscaling up to 22K",
+      "detail": "Paid image upscalers support outputs up to 22K, according to the pricing page. Large upscales help with print and detailed composites. The free tier limits upscaling to 2K."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Krea pricing: compute units and seats",
+      "paragraphs": [
+        "Free gives 100 compute units per day, limited upscaling and access to a subset of features. It is enough to test the interface, not to finish a campaign. Daily units reset, so a missed day is lost. Basic costs $9 per month, or $5.25 per month on annual billing, with 5,000 units.",
+        "Pro costs $35, or $21 annual, with 20,000 units and all video models. Max costs $105, or $63 annual, with 60,000 units. Business costs $200 per month, or $160 annual, for 80,000 units and up to fifty seats. Enterprise adds custom compute packages. The pricing page shows a 40% discount for yearly payment."
+      ]
+    },
+    {
+      "heading": "How Krea's workspace fits together",
+      "paragraphs": [
+        "Images, video, 3D and enhancement live in one app rather than separate subscriptions. A generation can move into the editor, upscaler or video tool without leaving the workspace. That reduces file shuffling between vendors. Krea Agent takes a brief and plans a sequence of generations across models.",
+        "Nodes offers manual control for repeatable pipelines. Realtime is for steering an image interactively. Each surface uses the same underlying unit balance. Units are the common currency. A simple image costs less than a video clip, and premium models cost more than in-house ones. Your plan sets a monthly allowance, with top-up packs available for extra capacity. Unused daily free units do not accumulate."
+      ]
+    },
+    {
+      "heading": "Who Krea is for",
+      "paragraphs": [
+        "Designers who want to steer output rather than reroll prompts are the core audience. Realtime, nodes and 3D controls reward someone with a visual idea already in mind. The tool is less useful for fully prompt-driven exploration. Small studios benefit from one subscription covering image, video and upscaling.",
+        "That avoids juggling several providers and credit systems. The trade-off is that unit costs vary by model, so budgeting needs attention. Teams with many seats should compare Business with per-seat tools. Business covers up to fifty people for one flat price. Agencies with heavy video work may still need Enterprise capacity or extra unit packs."
+      ]
+    },
+    {
+      "heading": "A Krea project, step by step",
+      "paragraphs": [
+        "Start in realtime to find a composition. Sketch shapes and adjust the prompt until the layout works. Then move to a higher-quality model for the final render. This keeps expensive generations for images you already like. Train a LoRA if the project needs a consistent character or style.",
+        "Use a clean set of up to fifty images. Name the model clearly so teammates can reuse it. Test it across several prompts before a client sees the result. Build a node graph once a pipeline settles. Chaining generation, upscaling and enhancement saves manual steps.",
+        "Save the graph as a template for similar briefs. Document which models each node calls, because defaults change. Check unit consumption before a video batch. Clips cost far more than stills, and a long sequence can drain a monthly allowance in an afternoon. Top up or wait for the reset. Animate only the frames that survived review."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Krea",
+      "paragraphs": [
+        "Confirm which video models your plan includes. Basic covers selected models, while Pro unlocks all of them. A video-led workflow may need Pro from day one. Compare the monthly difference against buying extra units. Read the commercial licence for your tier.",
+        "Business adds a commercial licence and no-training clauses for your content. Free and individual plans may differ. Client work should be checked against the current terms. Check the API pricing separately. The public API is billed pay-as-you-go on its own page, so subscription units do not cover it.",
+        "Budget for both if you build and create. Test unit burn on your own prompts. Cost per image depends on the model, resolution and number of reruns. A week of real work gives a better estimate than the marketing examples. Start on Basic and upgrade when the limit binds.",
+        "Plan a purchase around the billing cycle, not the trial week. Paid plans set a monthly allowance, and top-up packs cover spikes without changing tiers. Confirm the reset date before a launch, then schedule the heaviest batch early. Keep a margin for client revisions late in the month."
+      ]
+    }
+  ],
+  "limitations": [
+    "Compute unit costs vary widely between models and resolutions.",
+    "Basic includes only selected video models.",
+    "The API is billed separately from subscription units.",
+    "Business covers up to fifty seats before Enterprise is required."
+  ],
+  "faq": [
+    {
+      "question": "Is Krea free?",
+      "answer": "Yes, there is a free tier with 100 compute units per day and limited upscaling. Paid plans start at $9 per month for 5,000 units."
+    },
+    {
+      "question": "How much does Krea cost?",
+      "answer": "Basic costs $9 per month, Pro $35, Max $105 and Business $200. Annual billing takes 40% off, bringing Basic to about $5.25 per month. Enterprise adds custom compute packages."
+    },
+    {
+      "question": "Does Krea have an API?",
+      "answer": "Yes. Krea offers a pay-as-you-go API with its own pricing page. It is separate from the subscription compute units used in the app, so plan and API spend are billed apart."
+    },
+    {
+      "question": "Can I train my own style?",
+      "answer": "Yes. LoRA training is included from the Basic plan and uses up to 50 images to teach a character, style or object. A consistent reference set gives the most reliable results."
+    },
+    {
+      "question": "Does Krea include video generation?",
+      "answer": "Yes. Basic covers selected video models, while Pro unlocks all video models. Video consumes far more compute units than still images. Budget a larger allowance before a video-heavy campaign."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Krea pricing",
+      "url": "https://www.krea.ai/pricing"
+    },
+    {
+      "name": "Krea",
+      "url": "https://www.krea.ai/"
+    }
+  ]
+}

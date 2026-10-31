@@ -1,0 +1,111 @@
+{
+  "slug": "fal",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "fal.ai is a hosted inference platform for generative media. It runs image, video, audio and 3D models behind APIs, with a focus on fast cold starts and high request volume. Developers call a model by name instead of renting and managing a GPU.",
+    "Billing is prepaid and based on output. An image costs a fraction of a cent to a few cents depending on the model, and video is priced per second. The catalogue is large, and each model has its own billing unit. You can start with one model and add others later."
+  ],
+  "highlights": [
+    {
+      "feature": "Hosted media models",
+      "detail": "fal hosts image generators, video models, speech systems and 3D tools. Each is exposed as an API with its own request schema. You do not provision a GPU to try one."
+    },
+    {
+      "feature": "Per-output billing",
+      "detail": "Most models bill per image, megapixel, video second or 1,000 characters. Failed requests and queue time are not charged. The model page states the unit and the rate."
+    },
+    {
+      "feature": "Prepaid credits",
+      "detail": "You buy credits in advance and they are drawn down as you generate. Credits also fund your concurrency limit, which scales with purchase history. There is no monthly subscription."
+    },
+    {
+      "feature": "Low cold starts",
+      "detail": "fal designs its serverless infrastructure to reduce the wait before a model responds. That matters for interactive products where a user is waiting for an image or clip."
+    },
+    {
+      "feature": "Dedicated deployments",
+      "detail": "Busy teams can move from shared endpoints to dedicated capacity. Dedicated deployments are aimed at steady traffic and tighter control. They are a commercial arrangement rather than a listed plan."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "fal.ai pricing: prepaid credits per output",
+      "paragraphs": [
+        "fal uses a prepaid credit model. You purchase credits, then each API call draws down the balance according to the model's rate. The pricing page lists the unit and the price for every model it covers.",
+        "Image examples show the range. FLUX.1 schnell costs $0.003 per megapixel, while Nano Banana costs $0.0398 per image. A higher-resolution output costs proportionally more on megapixel-priced models. Check the model page for the exact unit before you estimate a batch.",
+        "Video is priced per second or per video. H3 Max image-to-video is $0.03 per second, and Kling Video v3 Pro is $0.14 per second. A ten-second clip therefore costs between $0.30 and $1.40 at those rates. Longer clips scale linearly, so duration is the main cost control.",
+        "Audio is priced per 1,000 characters or per second. ElevenLabs TTS Multilingual v2 is $0.10 per 1,000 characters, and its Turbo v2.5 model is $0.05. Server errors and queue time are free, so you pay for successful output. A voiceover script is easy to estimate because the character count is known."
+      ]
+    },
+    {
+      "heading": "Image, video, audio and 3D in one catalogue",
+      "paragraphs": [
+        "The catalogue spans several media types. Image models include FLUX variants and hosted commercial generators. Video includes Kling, H3 Max and Seedance entries. Audio covers text to speech and sound effects.",
+        "Each model keeps its own API shape. fal provides client libraries and a queue for longer jobs. A video request can run asynchronously and return when the render finishes. The queue is the usual path for video, where a render can take minutes.",
+        "There are also workflow and sandbox tools for chaining models. Those are useful for a pipeline such as image to video, but they add configuration. A single model endpoint is the simpler starting point."
+      ]
+    },
+    {
+      "heading": "Who fal.ai is for",
+      "paragraphs": [
+        "The core user is a product team adding generative media to an app. They want an API, not a GPU cluster. fal handles the serving layer, so the team can focus on prompts and user experience. A product can start with one model and add others as the use case grows.",
+        "It also fits agencies and studios that need to generate many variants quickly. Per-output pricing maps cleanly to a client project. A failed render does not add to the bill.",
+        "It is a poor fit for teams that need a free tier or a fixed monthly bill. fal is prepaid, and costs move with output. A high-volume video product should model spend before launch."
+      ]
+    },
+    {
+      "heading": "A fal.ai workflow teardown",
+      "paragraphs": [
+        "Create an account, buy a small credit pack and generate an API key. Pick one model from the catalogue and run its example request. Confirm the output format and the billed unit before building around it. That makes the first integration small and the later expansion optional.",
+        "Estimate cost per user action. A single image at $0.0398 is cheap, but a gallery of ten is $0.398. Video at $0.14 per second adds up quickly, so cap clip length in the product.",
+        "Add the queue for long-running jobs and handle failures without retrying blindly. A retry that succeeds twice still costs twice. Log the model name and unit so a price change is easy to trace."
+      ]
+    },
+    {
+      "heading": "What to check before committing to fal.ai",
+      "paragraphs": [
+        "Read the rate for the exact model you plan to use. A catalogue-wide starting price does not exist, and similar models can differ by an order of magnitude. Resolution and duration change the unit count. A cheap still image and an expensive video clip are different products.",
+        "Check the licence and usage terms for generated media. Model providers can impose their own restrictions. A commercial campaign needs more review than an internal mockup.",
+        "Plan for concurrency. Credits fund both usage and your concurrency limit, and the limit scales with purchase history. A launch spike may need a larger balance or dedicated capacity."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier; usage requires purchased credits.",
+    "Prices vary by model and by output size, so there is no single headline rate.",
+    "Concurrency limits scale with purchase history, which can constrain a sudden launch.",
+    "Generated media is subject to each model provider's licence and usage terms."
+  ],
+  "faq": [
+    {
+      "question": "How much does fal.ai cost?",
+      "answer": "Pricing is per output and varies by model. Examples include $0.003 per megapixel for FLUX.1 schnell and $0.14 per second for Kling Video v3 Pro. Credits are prepaid."
+    },
+    {
+      "question": "Does fal.ai have a free tier?",
+      "answer": "The pricing page does not list a free tier. You buy credits before generating, and each successful output draws down the balance. Failed requests and queue time are not charged."
+    },
+    {
+      "question": "What can I generate on fal.ai?",
+      "answer": "The catalogue covers image, video, audio and 3D models. Examples include FLUX image models, Kling and H3 Max video models, and ElevenLabs speech models. Each model has its own request schema and billing unit."
+    },
+    {
+      "question": "How is video priced?",
+      "answer": "Video models bill per second of generated output or a flat rate per video, depending on the model. Check the model page because the unit and rate differ."
+    },
+    {
+      "question": "Can I get dedicated capacity?",
+      "answer": "Yes. fal offers dedicated deployments for teams that need more control or steady throughput. Those arrangements are handled through sales rather than a published self-service plan."
+    }
+  ],
+  "sources": [
+    {
+      "name": "fal.ai pricing",
+      "url": "https://fal.ai/pricing"
+    },
+    {
+      "name": "fal model API billing docs",
+      "url": "https://docs.fal.ai/model-apis/billing"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "qodo",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Qodo is an AI code review and codebase governance platform. It reviews pull requests with repository context and enforces team standards across projects.",
+    "The current product centres on multi-agent review, rules, cross-repo checks and a software map. A Pro Team plan costs $30 per month, and a 14-day trial needs no card.",
+    "That focus is narrower than its earlier test-generation pitch. Buyers should evaluate the current review stack, not the old product description. The two are not the same purchase, and the difference matters at contract time. Read the current site before you buy."
+  ],
+  "highlights": [
+    {
+      "feature": "Multi-agent code review",
+      "detail": "Qodo runs several review agents rather than a single pass. Each agent can focus on a different concern, such as logic or standards. The combined output is posted to the pull request."
+    },
+    {
+      "feature": "Rules and standards lifecycle",
+      "detail": "Teams encode review rules and manage them over time. The rules give reviewers a shared definition of acceptable code. They also reduce repeated comments about the same convention."
+    },
+    {
+      "feature": "Cross-repo review",
+      "detail": "Qodo can consider related repositories when reviewing a change. That helps when a service and its client evolve together. A single-repo review would miss the other side."
+    },
+    {
+      "feature": "Software map",
+      "detail": "The software map shows how components relate across the codebase. Reviewers can see the blast radius of a change. It is a governance feature more than a coding aid."
+    },
+    {
+      "feature": "Self-hosted deployment",
+      "detail": "Qodo offers on-premises and single-tenant deployment. Organisations that cannot send code to a shared cloud can keep it inside their environment. Enterprise options include SSO."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Qodo cost?",
+      "paragraphs": [
+        "Pro Team costs $30 per month and covers up to 30 users. It includes unlimited reviews and credits with no annual commitment. That is a simple entry point for a team. A 14-day trial provides 2,500 credits and unlimited reviews. No credit card is required to start. It is enough time to test the review quality on real repositories.",
+        "Enterprise pricing is not published. Self-hosted deployment, SSO and governance features are negotiated. Organisations with procurement rules should ask for a quote early. The $30 plan is priced for a team, not a single seat. Confirm how the 30-user cap is counted. Contractors and bots may change the number. Ask before you invite the department, because the next step is an enterprise contract. Trial credits are enough for several repositories."
+      ]
+    },
+    {
+      "heading": "What Qodo reviews",
+      "paragraphs": [
+        "The review focuses on the diff and the surrounding codebase. Multiple agents examine the change and report findings on the pull request. The aim is to catch issues before a human reviewer spends time. Rules make the review specific to your team. You can require particular patterns or block known risks. The rules lifecycle feature helps keep those definitions current.",
+        "Cross-repo review and the software map add architectural context. A change in one service can be checked against its consumers. This is where the platform differs from a simple diff reviewer. Ask for an example of a cross-repo finding during the trial.",
+        "Rules are the main lever. A vague rule produces vague comments. Write rules that point to a file or pattern. Review them quarterly so they match the codebase, and delete rules that duplicate a linter. The quality of the rules matters more than the number of agents."
+      ]
+    },
+    {
+      "heading": "Who Qodo is for",
+      "paragraphs": [
+        "Platform and quality teams in larger organisations are the main audience. They need consistent review across many repositories. Governance features matter more than a single developer's convenience. Regulated companies that require self-hosting should include Qodo in a shortlist. On-premises and single-tenant options are rare among AI review tools. Verify the deployment requirements before assuming a fit.",
+        "Individual developers may find the platform heavy. A $30 team plan is reasonable, but the value comes from shared rules and cross-repo context. A solo project rarely needs either. Engineering leaders standardising review across acquisitions benefit from one rule set. Cross-repo context helps when teams inherit unfamiliar services. The software map shortens the learning curve. That is a governance purchase rather than a developer convenience."
+      ]
+    },
+    {
+      "heading": "A Qodo workflow for a pull request",
+      "paragraphs": [
+        "Connect the repository and let Qodo review a real pull request. Start without custom rules to see the default findings. Note which comments are useful and which are noise. Add two or three rules that reflect your review checklist. Keep them narrow and testable. Broad rules tend to produce comments that reviewers learn to ignore.",
+        "For a change that touches several services, check the cross-repo view. Confirm that the related repository was included. Review the software map when the blast radius is unclear. Run the trial on a repository with active review. Compare Qodo's comments with your checklist. Keep the findings a senior reviewer would have made. Discard the rest and adjust the rules before the trial ends."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Qodo",
+      "paragraphs": [
+        "Confirm the current feature set. Qodo's site now emphasises review and governance, and test generation is no longer listed among its products. Do not buy on an old feature description. Ask how the 30-user limit is enforced and what happens above it. The next tier is enterprise, which means a sales process. Budget time for that negotiation.",
+        "Test on your noisiest repository. A reviewer that floods a large diff will be switched off. Use the trial to measure signal against noise. A quiet repository will not show the real review load, so use a busy one with several open changes.",
+        "Ask for a written feature list. Products change, and old blog posts may describe tools that no longer exist. Confirm test generation is out of scope. Then decide whether review alone justifies the price for your team. Ask for a demo on your own repository before signing. That conversation usually includes a security review and a deployment plan."
+      ]
+    }
+  ],
+  "limitations": [
+    "Test generation is not listed in Qodo's current product set.",
+    "The published $30 plan is capped at 30 users.",
+    "Enterprise self-hosting requires a sales process and internal operations.",
+    "Automated review can produce false positives on complex diffs."
+  ],
+  "faq": [
+    {
+      "question": "How much does Qodo cost?",
+      "answer": "Pro Team costs $30 per month for up to 30 users with unlimited reviews. Enterprise pricing, including self-hosted deployment, is available on request. Ask about the next tier early."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. Qodo offers a 14-day trial with 2,500 credits and unlimited reviews. No credit card is required to start. The trial covers the review workflow, not enterprise deployment."
+    },
+    {
+      "question": "Does Qodo generate tests?",
+      "answer": "Test generation is not part of Qodo's current product list. The site now focuses on code review, rules, cross-repo review and code governance. Do not buy on older descriptions."
+    },
+    {
+      "question": "Which platforms does Qodo integrate with?",
+      "answer": "Qodo works with GitHub and GitLab, plus VS Code, JetBrains IDEs and Visual Studio. It reviews pull requests inside the existing workflow. The review runs where the code lives."
+    },
+    {
+      "question": "Can Qodo run on-premises?",
+      "answer": "Yes. Qodo offers on-premises and single-tenant deployment for enterprise customers, along with SSO and governance controls. It is part of the enterprise agreement rather than the self-serve plan."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Qodo pricing",
+      "url": "https://www.qodo.ai/pricing"
+    },
+    {
+      "name": "Qodo",
+      "url": "https://www.qodo.ai"
+    },
+    {
+      "name": "Qodo documentation",
+      "url": "https://docs.qodo.ai"
+    }
+  ]
+}

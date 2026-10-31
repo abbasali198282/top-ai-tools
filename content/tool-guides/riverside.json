@@ -1,0 +1,111 @@
+{
+  "slug": "riverside",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Riverside (riverside.com) records remote interviews locally on each participant's device. That means a dropped call does not ruin the take, and the saved video can reach 4K. It is the feature the platform is known for.",
+    "The platform also edits and publishes. Transcripts, captions, clips and a text-based editor sit alongside live streaming, webinars and podcast hosting.",
+    "This guide covers the 2026 plans and the download limits that catch people out. It also follows the workflow from invite link to published episode. Prices below are the monthly figures shown on the pricing page."
+  ],
+  "highlights": [
+    {
+      "feature": "Local 4K recording",
+      "detail": "Each guest records on their own machine, so quality does not depend on their upload speed. Paid plans unlock 4K video and 48 kHz audio. Free recordings are capped at 720p."
+    },
+    {
+      "feature": "Separate tracks",
+      "detail": "Every participant gets an isolated audio and video track. That gives an editor clean control over levels and cuts. Download hours, not recording hours, are the limit to watch."
+    },
+    {
+      "feature": "Text-based editor",
+      "detail": "You edit by deleting words in the transcript, and the timeline follows. It handles filler removal, silence removal and clip creation. Complex compositing still belongs in a dedicated editor."
+    },
+    {
+      "feature": "Magic Clips",
+      "detail": "The AI picks short moments and formats them for social platforms. Captions and aspect ratios are generated with the clip. Every clip should still be checked before publishing."
+    },
+    {
+      "feature": "Live streaming and webinars",
+      "detail": "Grow adds full HD streaming to multiple destinations. Webinar adds registration, lead capture and sessions for up to 100 attendees. Both are separate from plain recording."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Riverside cost?",
+      "paragraphs": [
+        "Free costs $0 and includes two hours of multitrack recording as a one-off allowance. It caps video at 720p and audio at 44.1 kHz, and it adds a Riverside watermark. Single-track recording and editing stay unlimited. It is a real trial of the recorder, not a publishing plan.",
+        "Pro costs $29 per month, or $24 per month billed yearly at $288. It adds 4K video, 48 kHz audio, no watermark, a teleprompter and in-person multicam. You get one studio and 15 hours of separate track downloads. A 14-day trial is available.",
+        "Grow costs $39 monthly, or $34 monthly billed yearly at $408. It adds live streaming, multistreaming, social scheduling, a newsletter, two studios and 20 download hours. The Webinar plan costs $99 monthly or $79 yearly, with three studios and 25 hours.",
+        "Business is quote-only. It removes studio and download limits, adds API access, SSO, Salesforce and Marketo integrations, and supports up to 10,000 webinar registrants. Teams that need automation should start there rather than with Pro. A pilot usually starts below that level."
+      ]
+    },
+    {
+      "heading": "What can you record in Riverside?",
+      "paragraphs": [
+        "The core recorder captures each participant locally. Video goes up to 4K and audio up to 48 kHz on paid plans. Tracks are uploaded in the background while the conversation continues. A weak connection affects the live view, not the saved file.",
+        "Editing happens in the browser. The text-based editor lets you cut by deleting transcript words, and the AI agent can remove silences and filler. Captions and translations are generated from the same transcript. You can also generate show notes and social clips.",
+        "Production tools go beyond interviews. You can record in-person multicam, use a teleprompter, and stream live to several destinations. Webinar mode adds registration pages and attendee management. An AI Twin feature is listed for presenter-led content. Most shows never touch the avatar feature.",
+        "Publishing is built in. Podcast hosting, video hosting, a creator website and social scheduling are spread across the plans. An MCP integration connects meeting data to AI tools. That reduces the number of separate subscriptions a small team needs. Fewer tools means fewer logins for a small team."
+      ]
+    },
+    {
+      "heading": "Who is Riverside for?",
+      "paragraphs": [
+        "Podcasters recording remote guests are the core audience. Local capture solves the biggest quality problem in remote interviews. Separate tracks make the edit much easier, and the transcript makes the cut faster still. A weekly interview show is the natural fit.",
+        "Marketing and media teams use it for video testimonials and internal shows. Webinar and live streaming plans cover launches and events. The same recording can become clips, a podcast episode and a social post. That reuse is the main argument for the higher tiers.",
+        "Solo creators may find the higher tiers expensive. A single-host show with no guests can use the Free plan or a simpler recorder. Riverside pays off when guests, clips and publishing are all part of the weekly routine. Otherwise you are paying for unused studios."
+      ]
+    },
+    {
+      "heading": "A Riverside recording workflow",
+      "paragraphs": [
+        "Create a studio and send the guest link. Ask the guest to use headphones and a wired connection if possible. A quick sound check catches the wrong microphone before you start. Confirm that local recording is enabled for every participant.",
+        "Record the conversation. Local capture means a poor connection affects the live view, not the final file. Keep the session open until every track has finished uploading. A closing screen shows the upload status for each guest. Do not close the tab early.",
+        "Edit from the transcript. Remove filler and false starts, then check the timeline for cuts that landed badly. Add captions and let Magic Clips propose short-form moments. Review each clip rather than publishing the first suggestion. Titles and thumbnails are added after the cut.",
+        "Export or publish. Download the separate tracks if you need frame-accurate work elsewhere. Otherwise publish the episode and schedule the clips from the same project. Keep the original tracks until the episode has gone live. A backup copy is cheap insurance."
+      ]
+    },
+    {
+      "heading": "What to check before buying Riverside",
+      "paragraphs": [
+        "Count download hours, not recording hours. Pro includes 15 hours of separate track downloads per month, and Grow includes 20. A weekly multi-cam show can exhaust that faster than expected. Recording itself is not the bottleneck. Recordings do not count against that allowance.",
+        "Check the studio limit. Pro includes one studio and Grow includes two. Teams that run several shows need Webinar or Business, even if they do not need webinar features. Studios are how the plans separate concurrent productions. Downgrading later can strand a second show.",
+        "Confirm the export quality you need. Free is 720p with a watermark, which is fine for a test and poor for a client deliverable. 4K and 48 kHz audio start at Pro. Check the deliverable spec before you record. Client work usually needs 4K.",
+        "Decide whether you need the API. API access is a Business feature, not a Pro one. If your workflow depends on automation, budget for a sales conversation rather than a self-serve upgrade. The same applies to SSO and advanced security."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free recordings are capped at 720p, use 44.1 kHz audio and carry a Riverside watermark.",
+    "Separate track downloads are limited to 15 hours on Pro and 20 on Grow.",
+    "API access is only available on the quote-only Business plan.",
+    "Live streaming and webinars require Grow or Webinar, not the base Pro plan."
+  ],
+  "faq": [
+    {
+      "question": "How much does Riverside cost?",
+      "answer": "Pro is $29 per month, or $24 per month billed yearly. Grow is $39 monthly or $34 yearly, and Webinar is $99 monthly or $79 yearly. Business is quote-only."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. It includes two hours of multitrack recording as a one-off allowance, 720p video, 44.1 kHz audio, a watermark and unlimited single-track editing. The allowance is one-off, so it does not reset each month."
+    },
+    {
+      "question": "Does Riverside record in 4K?",
+      "answer": "Yes, on paid plans. Pro and above support 4K video and 48 kHz audio. The Free plan is limited to 720p and 44.1 kHz. Check the export settings before a shoot, because 4K also needs compatible source cameras."
+    },
+    {
+      "question": "Can I use Riverside for live streaming?",
+      "answer": "Yes, starting with the Grow plan. It adds full HD live streaming, multistreaming to several destinations and custom RTMP. Pro is recording and editing only."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Riverside pricing",
+      "url": "https://riverside.com/pricing"
+    },
+    {
+      "name": "Riverside",
+      "url": "https://riverside.com/"
+    }
+  ]
+}

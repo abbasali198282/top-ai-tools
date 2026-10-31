@@ -1,0 +1,108 @@
+{
+  "slug": "visily",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Visily is a wireframing and prototyping tool for teams that do not have a designer on hand. It converts prompts, screenshots and sketches into editable screens inside a browser editor.",
+    "The focus is the first draft rather than pixel-perfect design. Screens arrive quickly, then the team edits them, links them into a flow and shares a prototype for feedback.",
+    "Visily's public site redirected to its app sign-in when checked on 31 October 2026. Plan prices could not be confirmed, so this guide sticks to the product behaviour and the checks to make in the app."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to screens",
+      "detail": "A written description of an app or page produces a set of editable screens. Prompts can cover a single page or a short multi-screen sequence for a flow."
+    },
+    {
+      "feature": "Screenshot to editable mockup",
+      "detail": "An existing interface can be imported and rebuilt as editable elements. Teams use this to rework a competitor layout or a legacy screen they no longer have files for."
+    },
+    {
+      "feature": "Sketch recognition",
+      "detail": "Hand-drawn wireframes photographed from paper are converted into digital components. Buttons, fields and navigation bars are recognised from common shapes."
+    },
+    {
+      "feature": "Flow diagram generation",
+      "detail": "A written process description becomes a flow diagram. That gives workshops and documentation a diagram without anyone dragging connectors by hand."
+    },
+    {
+      "feature": "Real-time collaboration",
+      "detail": "Multiple people can work in the same file, with viewers able to comment without editing. That suits review sessions where stakeholders should not move elements around."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Visily actually does",
+      "paragraphs": [
+        "The core loop is import, generate, edit and share. You bring in text, a screenshot or a sketch. The tool returns a screen built from editable components rather than a flat image. Components stay editable, which means a generated draft can be restyled rather than rebuilt. Hotspots turn those screens into a clickable prototype. Everything runs in the browser without an install.",
+        "Editing follows familiar design conventions. Frames, text blocks, buttons, images and icons can be moved, resized and restyled. A template library covers common app and web patterns. Prototyping connects screens. Hotspots and links turn static mockups into a clickable sequence that a stakeholder can walk through on a phone or laptop. Flow diagrams sit alongside the screens. Describing a process in words produces a diagram that can be annotated and shared. Everything runs in the browser."
+      ]
+    },
+    {
+      "heading": "How Visily handles pricing",
+      "paragraphs": [
+        "Visily advertises a free plan with a monthly AI credit allowance, and paid tiers that raise credits and add controls. The exact figures are not published on a page I could load. Requesting the pricing URL returned the app login screen rather than a price table. That suggests plan details now live inside the product after sign-in.",
+        "Treat any third-party price you see as unverified. Subscription pricing for tools like this changes often, and an old figure can be badly out of date. The practical approach is to create an account and open the billing screen. Note the credit allowance, seat rules and renewal terms before committing a team.",
+        "Visily's help centre names two paid plans, Pro and Business. It also documents credit top-ups for active paid workspaces. Top-up credits do not expire, and they are consumed after the monthly quota runs out. Only owners and admins can buy a top-up. Editors with permission can request one, and the owner receives an in-app and email notification. Top-up credits stay tied to a single workspace."
+      ]
+    },
+    {
+      "heading": "Who Visily is for",
+      "paragraphs": [
+        "Product managers are the primary audience. Writing a spec as a set of screens is often faster than writing it as prose, and Visily removes the design-tool barrier. Founders and consultants use it to make an idea concrete in a client meeting. A generated draft gives the conversation something to react to.",
+        "Development teams benefit when requirements arrive as annotated screens rather than a document. The shared file becomes the reference point for scope discussions. Design teams may find it too shallow for production work. Visily produces wireframes, and the visual polish still belongs in a full design tool."
+      ]
+    },
+    {
+      "heading": "A Visily wireframe workflow",
+      "paragraphs": [
+        "Write the screen inventory first. List the pages and the key actions on each one, because the generator produces better structure when the request is specific. Generate one screen and correct it. Spacing, hierarchy and labelling are easier to fix once, then reuse across the remaining screens.",
+        "Import a screenshot when a layout already exists. Rebuilding a familiar pattern is faster than prompting for it and then removing the parts you did not want. Link the screens into a prototype and test the path. Walking the flow on a phone exposes missing states, dead ends and unclear navigation.",
+        "Keep the generated screens and the prompt text together. Regenerating from a proven description is quicker than repairing a broken screen by hand. That record also helps a new team member understand what was requested. Share with viewers for comment rather than edit access. Reviewers who cannot move elements give cleaner feedback on the structure itself."
+      ]
+    },
+    {
+      "heading": "What to check before adopting Visily",
+      "paragraphs": [
+        "Confirm the AI credit allowance. Credit limits decide how many generations a team gets each month. Running out mid-sprint is the common complaint with tools like this. Check seat and sharing rules. Some plans charge per editor, and viewers may be free, which changes the cost for a large review group.",
+        "Ask about export and handoff. If developers need specifications, confirm what the tool exports and whether the output is usable without a designer cleaning it up. Test accessibility basics on a generated screen. AI layouts often miss contrast, focus order and label associations, and those need manual correction."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pricing and credit allowances could not be verified because the public pricing page redirects to the app login.",
+    "Generated screens are wireframes, so visual polish and brand-level design still need another tool.",
+    "AI layouts frequently need manual correction for spacing, contrast and accessibility labels.",
+    "Public plan names and limits are unclear, which makes cost comparison with rivals difficult."
+  ],
+  "faq": [
+    {
+      "question": "How much does Visily cost?",
+      "answer": "Pricing could not be confirmed. The public pricing URL redirected to the Visily app login on 31 October 2026, so check the billing screen after signing up."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Visily advertises a free tier with a monthly AI credit allowance. The exact credit number is not visible without signing in."
+    },
+    {
+      "question": "Can Visily turn a screenshot into an editable design?",
+      "answer": "Yes. Screenshots and sketches are converted into editable screens made of components, which can then be rearranged and restyled."
+    },
+    {
+      "question": "Does Visily replace Figma?",
+      "answer": "No. Visily is built for wireframes and early prototypes, while a full design tool handles component systems, detailed visual design and developer handoff."
+    },
+    {
+      "question": "Can several people work in one file?",
+      "answer": "Yes. Real-time collaboration is supported, and viewers can comment without editing the file."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Visily homepage",
+      "url": "https://www.visily.ai/"
+    },
+    {
+      "name": "Visily pricing",
+      "url": "https://www.visily.ai/pricing/"
+    }
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "slug": "wispr-flow",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Wispr Flow (wisprflow.ai) turns speech into polished text inside any app. You hold a shortcut, talk, and the transcript is inserted where your cursor sits. It is designed for people who write more than they type.",
+    "The output is cleaned before it lands. Fillers are removed, punctuation is added, and the tone can shift between a Slack message and an email. It runs on Mac, Windows, iOS and Android.",
+    "This guide covers the 2026 per-user pricing and the free word limit. It also explains a new meeting Notetaker that changes what the product does."
+  ],
+  "highlights": [
+    {
+      "feature": "Dictation in any app",
+      "detail": "Flow works system-wide rather than inside one editor. It can type into Slack, Gmail, a code editor or a CRM field. The text is inserted at the cursor without copy and paste."
+    },
+    {
+      "feature": "Automatic cleanup",
+      "detail": "Filler words, false starts and missing punctuation are handled before insertion. You can speak naturally and still get a readable sentence. The cleanup is not a substitute for editing important documents."
+    },
+    {
+      "feature": "Tone and context",
+      "detail": "Flow adapts the wording to the app you are using. A chat message can read casually while an email reads formally. You can also steer the output with a written instruction."
+    },
+    {
+      "feature": "Dictionary and snippets",
+      "detail": "Names, acronyms and jargon can be added to a personal dictionary. Snippets expand a short phrase into a longer block. Paid plans share these across a team."
+    },
+    {
+      "feature": "Wispr Notetaker",
+      "detail": "A separate Notetaker records meetings and produces notes on Mac and Windows. Free users get limited access, and paid plans extend history. It is not available on mobile yet."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Wispr Flow cost?",
+      "paragraphs": [
+        "Free costs $0 and covers dictation in any app, 100 or more languages, and all four platforms. It includes a dictionary, snippets and limited Notetaker access. Dictation is capped by a weekly word limit rather than a monthly minute count. That cap is the main reason heavy users upgrade.",
+        "Pro costs $15 per user per month, or $12 per user per month on annual billing. It removes the dictation limit, extends Notetaker history and adds a shared dictionary and team workspace. Central billing, usage analytics and priority support are included. It is the plan most individuals choose.",
+        "Growth costs $23 per user per month, or $18 annually, for dictation only. Adding unlimited Notetaker raises it to $33 monthly or $26 annually. Growth adds SSO, HIPAA enforcement with a signed BAA and admin controls. It is aimed at teams rather than solo users.",
+        "Enterprise is quote-only and available annually. It adds SCIM provisioning, audit logs, managed deployment, domain capture and custom contract terms. Prices are per user, so team size drives the total. A ten-person team pays ten times the per-seat rate. Annual billing is the only way to get that rate."
+      ]
+    },
+    {
+      "heading": "What does Wispr Flow do well?",
+      "paragraphs": [
+        "The core loop is fast. You press a shortcut, speak a sentence and watch it appear. Because it works at the operating-system level, the same habit applies in every app. There is no per-app setup after the first permission grant.",
+        "Cleanup is the differentiator. Raw dictation usually needs punctuation and filler removal. Flow does that before insertion, which makes the text usable without a second pass. The result reads more like writing than transcription. The cleanup is consistent across apps.",
+        "Context awareness helps with tone. The same spoken sentence can land as a casual chat line or a formal email. That reduces the editing needed when switching between apps. You can also give a written instruction before speaking. Tone control is useful for client communication.",
+        "The dictionary handles the long tail. Product names, client names and technical terms can be taught once. Snippets cover repeated blocks such as addresses or support replies. Together they remove most of the correction work. Set them up once and forget them."
+      ]
+    },
+    {
+      "heading": "Who is Wispr Flow for?",
+      "paragraphs": [
+        "Professionals who write all day are the main audience. Email, chat and documents are the natural use cases. Anyone with wrist strain or a heavy typing load has a clear reason to try it. The free tier is enough to test the habit.",
+        "Writers and developers use it for drafting. Speaking a first draft is faster than typing for some people, especially with a structured prompt. The result still needs editing. It works best when you already know what you want to say.",
+        "Teams choose it for shared vocabulary and admin controls. A support team can standardise product names across replies. Growth and Enterprise add the controls a larger organisation expects. Solo users can stay on Pro indefinitely. Most individuals never need those controls."
+      ]
+    },
+    {
+      "heading": "A Wispr Flow dictation workflow",
+      "paragraphs": [
+        "Install the app and grant microphone and accessibility permissions. Accessibility access is what lets Flow type into other applications. Without it, dictation will not reach the cursor. Restart the app after changing permissions. Check the permission after every major OS update.",
+        "Set a shortcut you can reach without looking. Hold it, speak a complete sentence, and release. Short bursts are more accurate than long rambling paragraphs. Pause between sentences rather than filling the gap with sound. A steady pace beats speed.",
+        "Add names and acronyms to the dictionary early. Correct a mistake once and the dictionary reduces repeats. Snippets handle anything you type more than a few times a week. Review the dictionary after the first week of use. The first week is the learning curve.",
+        "Review before sending in high-stakes apps. Flow is good at cleanup, not at knowing your intent. Read the message before it goes to a client or a public channel. A quick edit is cheaper than a retraction. Set a rule for external messages."
+      ]
+    },
+    {
+      "heading": "What to check before buying Wispr Flow",
+      "paragraphs": [
+        "Measure your weekly word count. The free plan has a weekly limit, and heavy users will hit it quickly. Pro removes the cap, which is the main reason to pay. Track a normal week before choosing a tier. The app shows usage in settings.",
+        "Decide whether you need Notetaker. It is a separate capability with its own limits and platform support. If you only want dictation, the cheaper Growth option may be enough. Adding unlimited Notetaker changes the price. Compare the two totals before choosing.",
+        "Check the compliance features. SSO and HIPAA enforcement start at Growth, and SCIM starts at Enterprise. A healthcare or enterprise rollout needs those tiers, not Pro. Confirm the BAA process before a pilot. Ask for the BAA template early. Get the answer before the pilot.",
+        "Confirm the platforms you use. Dictation covers Mac, Windows, iOS and Android, but Notetaker is Mac and Windows only. Mobile users should not buy it for meeting notes. Check the release notes for new platform support. The mobile apps are for dictation only."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free dictation is capped by a weekly word limit rather than a fixed monthly allowance.",
+    "Notetaker is only available on Mac and Windows, not on iOS or Android.",
+    "SSO and HIPAA enforcement require Growth; SCIM and audit logs require Enterprise.",
+    "Flow cleans up speech but cannot verify facts or intent, so important text still needs review."
+  ],
+  "faq": [
+    {
+      "question": "How much does Wispr Flow cost?",
+      "answer": "Pro is $15 per user per month, or $12 billed annually. Growth is $23 monthly or $18 annually, and adding unlimited Notetaker raises it to $33 or $26."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. It includes dictation in any app, 100 or more languages, a dictionary, snippets and limited Notetaker access. A weekly word limit applies. The free tier is meant for trying the workflow, not for all-day use."
+    },
+    {
+      "question": "Which platforms does Wispr Flow support?",
+      "answer": "Dictation runs on Mac, Windows, iOS and Android. The Notetaker is available on Mac and Windows only, so mobile users cannot use it for meeting notes."
+    },
+    {
+      "question": "Does Wispr Flow work in every app?",
+      "answer": "It works system-wide, including Slack, email, browsers and code editors. The app needs microphone and accessibility permissions to insert text at the cursor. Without those permissions, dictation stays silent or lands nowhere."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wispr Flow pricing",
+      "url": "https://wisprflow.ai/pricing"
+    },
+    {
+      "name": "Wispr Flow",
+      "url": "https://wisprflow.ai/"
+    }
+  ]
+}

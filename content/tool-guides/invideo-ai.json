@@ -1,0 +1,114 @@
+{
+  "slug": "invideo-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "InVideo AI generates video from a written prompt or an existing script. It writes narration, picks stock footage, adds subtitles and music, and places everything on an editable timeline. Follow-up instructions let you change tone, swap a scene or cut a section.",
+    "The product now leans on editing agents as much as generation. They read the timeline, apply one instruction across many clips, and let a human take over at any frame. Plans are sold as monthly credits, with a set number of seats and guest allowances. A first-year discount was displayed at the time of writing."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt to complete video",
+      "detail": "A short brief becomes a full draft with script, voiceover, visuals and music. The agent chooses the structure, so the first result often needs pruning. Starting from a detailed prompt saves a round of edits."
+    },
+    {
+      "feature": "AI editing agent on a timeline",
+      "detail": "The editing agent watches footage and logs moments it can find later. You describe a change in plain words and it applies that change across the timeline. Every edit remains visible and reversible in a traditional editor."
+    },
+    {
+      "feature": "Script writing and voiceover",
+      "detail": "InVideo includes a script workspace with an AI co-writer. You can adjust the narration before generating scenes or after watching a draft. Synthetic voiceover is included, and the script stays editable at any point."
+    },
+    {
+      "feature": "Stock footage matching",
+      "detail": "The agent selects stock clips that fit each line of narration. Replacement is a prompt away when a shot feels generic. Teams can also bring their own media into the same timeline."
+    },
+    {
+      "feature": "Live collaboration",
+      "detail": "Multiple people can work in the same project with live cursors. Comments and edits happen in context rather than in a separate review document. That helps agencies and in-house teams share a single draft."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "InVideo AI pricing: credits and seats",
+      "paragraphs": [
+        "Basic costs $9 per seat per month, or $4 per seat per month on annual billing. It includes 190 credits each month and one seat, with no guest seats allowed. The credit allowance covers roughly 76 image generations or seven fast video clips, by the vendor's own estimate.",
+        "Pro costs $30 per seat monthly, or $15 per seat on annual billing, and raises the allowance to 1,000 credits. It adds up to ten guest seats, each with 190 free credits. Pro also includes the full timeline editor and broader model access.",
+        "Ultra costs $80 per seat monthly, or $40 per seat annually, with 3,000 credits and full access to premium models. Teams can add guest seats to Pro and Ultra but not to Basic. The site showed a 50% first-year discount at the time of writing.",
+        "Credits pay for model calls, image generation and video generation, so the cost per finished minute depends on your settings. Stock-based edits use fewer credits than generated scenes. A weekly series with AI visuals will need a larger allowance than the headline minutes suggest."
+      ]
+    },
+    {
+      "heading": "InVideo AI features beyond the prompt",
+      "paragraphs": [
+        "The timeline is a real multitrack editor rather than a black box. Clips, audio and captions can be adjusted by hand after the agent finishes. That combination is the product's main difference from simple text-to-video tools. It also makes mistakes easier to repair.",
+        "Editing agents handle repetitive work. One instruction can remove pauses across forty clips or match the colour of a sequence. The agent logs footage so you can ask for a moment by describing it. That avoids scrubbing through hours of source video.",
+        "Script tools include an AI co-writer and a shot-by-shot plan. You can review the plan before spending credits on generation. Custom agents can take roles such as cinematographer or music designer. Those roles are optional, and most drafts start with the default agent.",
+        "Collaboration features include live cursors and shared projects. The vendor also markets connections to external agents and its own editor. Export options vary by plan, so check resolution before committing to a channel. Test one export before a full series."
+      ]
+    },
+    {
+      "heading": "Who InVideo AI is for",
+      "paragraphs": [
+        "Faceless YouTube channels are the obvious use case. A host-free explainer can be produced from a script in an afternoon. The agent handles footage selection, which is the slowest part of that format. That is where most of the time saving comes from.",
+        "Social teams use it to produce multiple aspect ratios and hooks from one idea. Agencies use the seat and guest structure to let clients review without buying a full licence. Both groups benefit from the timeline when a client asks for a specific change.",
+        "It is a weaker fit for documentary work, complex motion graphics or projects needing frame-accurate sound design. Brands with strict visual guidelines will spend time replacing stock shots. Teams already fluent in a professional editor may find the agent adds little to their existing process."
+      ]
+    },
+    {
+      "heading": "An InVideo AI workflow teardown",
+      "paragraphs": [
+        "Write a brief that names the audience, the length and the channel. Include the points the video must cover and the tone it should avoid. A vague prompt produces a generic script that takes longer to fix than to write from scratch.",
+        "Review the script before generating visuals. Cut any line that repeats, and check that numbers and names are correct. The narration drives the footage search, so a tighter script produces better-matched clips. It also reduces how many stock shots the agent must sift.",
+        "Watch the first draft end to end without editing. Note the two or three changes that matter most, then issue them as clear commands. Batching instructions is faster than fixing one shot at a time, and it keeps the edit coherent.",
+        "Replace the weakest stock shots with brand footage or a screen recording, then add captions and check them on a phone. Export a vertical and a widescreen cut from the same project. Check safe areas on the vertical one when both channels matter. Keep the prompt, script and export settings with the project so a sequel starts fast."
+      ]
+    },
+    {
+      "heading": "What to check before committing to InVideo AI",
+      "paragraphs": [
+        "Confirm there is a free route before you plan a trial. The pricing page we checked began at a paid Basic seat, with no free tier listed. A short paid month is the simplest way to test the workflow before a larger commitment.",
+        "Estimate credits from your own settings, not from marketing examples. Generated scenes cost more than stock edits, and image generation draws from the same pool. Run one representative video and measure the burn against your normal output. Two test videos give a better estimate than one.",
+        "Check the seat rules. Basic includes one seat and no guests, which blocks client review. A single seat also limits how many people can edit at once. Pro adds guest seats with their own credit allowances, and that changes the maths for agencies.",
+        "Read the licence terms for stock footage and generated media. Rules differ between libraries and models, and a clip cleared for social may not be cleared for broadcast or paid advertising. Keep a record of terms for each clip. Ask how the first-year discount renews, and budget the second year at the list rate."
+      ]
+    }
+  ],
+  "limitations": [
+    "The pricing page lists a paid Basic seat, with no free tier shown.",
+    "Basic has one seat and no guest seats, so clients cannot review inside it.",
+    "Credits are shared across models, images and video, making costs hard to predict.",
+    "The advertised 50% discount applies to the first year, not renewals."
+  ],
+  "faq": [
+    {
+      "question": "How much does InVideo AI cost?",
+      "answer": "Basic costs $9 per seat monthly, or $4 on annual billing, with 190 credits. Pro costs $30 monthly, or $15 annually, with 1,000 credits. Ultra costs $80 monthly, or $40 annually."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "The pricing page we checked did not list a free plan. Basic is the entry tier at $9 per seat each month, and a first-year discount was displayed at the time."
+    },
+    {
+      "question": "Can I edit the generated video?",
+      "answer": "Yes. InVideo places the result on a multitrack timeline. You can adjust clips, audio and captions by hand or ask the editing agent to apply a change."
+    },
+    {
+      "question": "How many people can use one plan?",
+      "answer": "Basic includes one seat and does not allow guest seats. Pro and Ultra add up to ten guest seats, each with 190 free credits, so clients can review inside the project."
+    },
+    {
+      "question": "What are credits used for?",
+      "answer": "Credits pay for AI model calls, image generation and video generation. Stock-based editing uses fewer credits than generating new scenes, so usage depends on your settings."
+    }
+  ],
+  "sources": [
+    {
+      "name": "InVideo pricing",
+      "url": "https://invideo.io/pricing/"
+    },
+    {
+      "name": "InVideo",
+      "url": "https://invideo.io/"
+    }
+  ]
+}

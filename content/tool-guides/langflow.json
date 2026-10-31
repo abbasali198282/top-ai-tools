@@ -1,0 +1,118 @@
+{
+  "slug": "langflow",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Langflow is an open-source, Python-based builder for AI applications. Its visual editor connects models, data sources, tools, and agents into flows that can be tested and served through an API.",
+    "The project is MIT licensed, so self-hosting carries no licence fee. This guide explains where the free path ends, how a retrieval flow is assembled, and what to plan for before production. The visual canvas is the main workspace, and every flow can also be called as an API. Teams can start on a laptop and move the same JSON flow to a server later."
+  ],
+  "highlights": [
+    {
+      "feature": "Visual node editor",
+      "detail": "Flows are built by dragging components onto a canvas and connecting their ports. Each component represents a step, such as a model call, a prompt, or a data lookup. Ports show what each step expects."
+    },
+    {
+      "feature": "Agents and RAG",
+      "detail": "Langflow supports agents, retrieval-augmented generation, and MCP servers. The same canvas can build a chatbot, a document assistant, or a tool-using agent. Each component is a step you can inspect."
+    },
+    {
+      "feature": "Python foundation",
+      "detail": "The platform is written in Python and supports custom components. Teams can extend a flow with their own code instead of waiting for a vendor to add a connector."
+    },
+    {
+      "feature": "REST API",
+      "detail": "Every flow can be run through the Langflow API. Endpoints such as /v1/run accept inputs and runtime overrides, so an application can call a flow like any other service."
+    },
+    {
+      "feature": "Portable JSON flows",
+      "detail": "Flows export as JSON files and can be imported into another Langflow instance. That makes backup, sharing, and version control straightforward. The format is portable across versions."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Langflow cost?",
+      "paragraphs": [
+        "The open-source project is free under the MIT licence. You can run it locally or on your own servers, and there is no per-seat or per-flow fee from the project. The open-source core can be installed with pip or Docker.",
+        "The website also offers a free cloud account for trying Langflow without running infrastructure. It describes an enterprise-grade cloud platform for scaling, but publishes no price list. That cost is easy to miss in a comparison. Ask what the cloud includes before comparing it with self-hosting.",
+        "That means the paid cloud and enterprise tiers are quote-only. A buyer who needs managed hosting, support, or compliance commitments must ask the vendor directly. Production needs a database and a reverse proxy. A hosted option also shifts patching and backups to the vendor.",
+        "Self-hosting is not free in practice. You pay for compute, a database, model API usage or GPU capacity, and the engineering time to keep the deployment healthy. A sales conversation is the only route to those terms. Those costs recur every month, unlike a one-off licence."
+      ]
+    },
+    {
+      "heading": "What can you build in Langflow?",
+      "paragraphs": [
+        "A flow can start with a chat input, call a model, retrieve documents from a vector store, and return an answer. Components cover prompts, models, tools, memory, and data loaders. Each node exposes inputs and outputs that connect to other nodes.",
+        "Agents add tool use and decision-making. Langflow also supports building MCP servers, which expose tools to other AI applications through the Model Context Protocol. That makes the canvas a map of the whole application. A flow can expose one tool or a whole set of them.",
+        "The Playground lets you test a flow without building a full front end. You can run individual components to isolate a failure before testing the whole chain. A team can package its own API client as a node. That node then appears beside the built-in components.",
+        "Flows are portable. Export produces JSON, and the API can run the same flow from a script, a web app, or another service. Authentication uses an API key tied to a project. Exported JSON files can be committed to Git and reviewed like code. The same file works in the desktop app and a server install."
+      ]
+    },
+    {
+      "heading": "Who is Langflow for?",
+      "paragraphs": [
+        "It suits Python developers and data teams who want a visual starting point for agents and RAG. The canvas shortens the loop between an idea and a working prototype. Python knowledge helps when a custom component is needed. The visual layer does not remove the need to understand the model.",
+        "Teams that need to own their infrastructure benefit from the MIT licence and self-hosting. There is no vendor lock-in at the framework level, and custom components are allowed. Data teams can build a retrieval app without a front-end project. That freedom matters for teams with unusual data sources.",
+        "Non-technical users may still need engineering help for deployment and debugging. Langflow lowers the barrier to building, but production still involves servers and model operations. The open-source route shifts operations onto your team. Budget for that work before choosing the open-source path."
+      ]
+    },
+    {
+      "heading": "A Langflow RAG workflow",
+      "paragraphs": [
+        "Install Langflow locally with pip or run it from a container. Open the visual editor and create a flow with a chat input and a chat output. A retrieval flow starts with a document loader and a text splitter. Name the flow so the project list stays readable.",
+        "Add a document loader, a text splitter, an embedding model, and a vector store. Connect them so the source documents are chunked, embedded, and indexed before a question arrives. The choice of embedding model affects retrieval quality. Test retrieval before adding the prompt and the model.",
+        "Connect the chat input to a retriever and pass the retrieved context into a prompt. Point the prompt at a model, then test in the Playground with a question you can verify. The model node then produces the answer. A wrong answer can come from retrieval rather than the model.",
+        "When the answer is reliable, export the flow as JSON and run it through the API. Keep the JSON in version control so changes can be reviewed like code. Log the questions that fail so the index can improve. A small change to a prompt should be reviewed like code."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Langflow",
+      "paragraphs": [
+        "Plan the hosting model first. Local Docker is fine for a prototype, but production needs a database, authentication, backups, and a process for upgrades. Upgrades can change node behaviour, so test before rolling out. A staging copy catches most upgrade problems.",
+        "Ask for cloud and enterprise pricing in writing. The site offers a free cloud account but does not publish what a paid deployment costs. Back up flows and data together. Compare that quote with the cost of running the open-source version.",
+        "Review component versions before upgrading. A flow depends on specific component behaviour, and a version change can alter prompts, models, or output shape. Some model providers have separate terms. Pin versions in your deployment manifest. That makes a rollback possible.",
+        "Check how secrets are stored. API keys for models and data sources are part of every flow. They should not live in exported JSON that gets shared. Monitoring belongs in the deployment plan from day one. Use environment variables or a secret manager instead."
+      ]
+    }
+  ],
+  "limitations": [
+    "The vendor publishes no price for its paid cloud or enterprise platform.",
+    "Self-hosting requires compute, a database, and ongoing operational work.",
+    "Flows export as JSON rather than standalone Python applications.",
+    "Production authentication and secret management are not solved by the builder alone."
+  ],
+  "faq": [
+    {
+      "question": "Is Langflow free?",
+      "answer": "The open-source project is MIT licensed and free to self-host. The vendor also offers a free cloud account, but paid cloud and enterprise prices are not published."
+    },
+    {
+      "question": "Does Langflow require coding?",
+      "answer": "The visual editor handles most assembly, but custom components and deployment use Python. Teams usually need a developer for production work. A developer is usually needed for deployment."
+    },
+    {
+      "question": "Can Langflow build MCP servers?",
+      "answer": "Yes. Langflow supports agents, RAG pipelines, and MCP servers, and it can connect to external tools through the Model Context Protocol. The protocol is supported as a built-in option."
+    },
+    {
+      "question": "How do I deploy a Langflow flow?",
+      "answer": "Export the flow as JSON or call it through the REST API. You can also run Langflow on your own server or use the vendor's cloud."
+    },
+    {
+      "question": "Is Langflow tied to one model provider?",
+      "answer": "No. It supports multiple model providers and vector stores, and the docs describe it as not requiring a specific LLM or database. The documentation describes provider choice as flexible."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Langflow product page",
+      "url": "https://www.langflow.org/"
+    },
+    {
+      "name": "Langflow documentation",
+      "url": "https://docs.langflow.org/"
+    },
+    {
+      "name": "Langflow import and export docs",
+      "url": "https://docs.langflow.org/concepts-flows-import"
+    }
+  ]
+}

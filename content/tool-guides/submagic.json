@@ -1,0 +1,114 @@
+{
+  "slug": "submagic",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Submagic is a short-video editor built around animated captions. You upload a clip, and it transcribes the speech, styles the subtitles and removes silences. It also adds b-roll, sound effects and a hook title from the same transcript.",
+    "The product targets creators who publish Reels, Shorts and TikToks on a daily schedule. There is no free plan, but a trial runs without a credit card. Paid tiers are metered by credits, and each credit maps to a fixed number of processed videos. Every plan removes the watermark and includes caption translation."
+  ],
+  "highlights": [
+    {
+      "feature": "Animated caption templates",
+      "detail": "Captions can be styled with templates that animate words as they are spoken. The look is designed for silent viewing on social feeds. Styles can be saved as custom templates and reused across a series."
+    },
+    {
+      "feature": "Automatic b-roll and sound effects",
+      "detail": "The editor suggests b-roll, zooms and sound effects based on what is said. Suggestions can be accepted or ignored per clip. Storyblocks footage is reserved for Pro and Business."
+    },
+    {
+      "feature": "Filler and silence removal",
+      "detail": "Submagic cuts pauses, bad takes and filler words from the transcript. That tightens a loose recording without manual scrubbing. The original timing can be restored by editing the text back."
+    },
+    {
+      "feature": "Hook titles and transitions",
+      "detail": "A generated hook title sits at the start of the clip to earn the first seconds. Transitions are added at cuts to keep the pace. Both can be edited or removed before export."
+    },
+    {
+      "feature": "Caption translation",
+      "detail": "Captions can be translated into other languages, according to the vendor. That helps a creator test a clip in a second market. The audio itself is not dubbed, so the translation is a reading aid."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Submagic pricing: credits and video length",
+      "paragraphs": [
+        "Starter costs $19 per month and includes 45 credits, which the vendor equates to 15 videos. Each video can run to two minutes, and exports are 1080p at 30 frames per second. The plan removes the watermark and includes caption translation and social publishing.",
+        "Pro costs $39 per month with 120 credits, or 40 videos. The length limit rises to five minutes, and Storyblocks b-roll and audio are added. Pro also unlocks AI zooms, a brand kit and custom templates. A brand kit keeps colours and fonts consistent across episodes, and custom templates save the styling step on every new clip.",
+        "Business costs $69 per month with 300 credits, or 100 videos. It allows 30-minute videos, 4K export at 60 frames per second and three publishing profiles per platform. Priority rendering and priority support are included. That length covers interviews and webinars, though not a full live stream. Three profiles help an agency manage several clients.",
+        "Annual billing is advertised with savings of up to 41%, and the site displayed monthly prices by default. There is no free plan, only a trial without a credit card. Extra credits are not listed as a self-serve add-on on the pricing page."
+      ]
+    },
+    {
+      "heading": "Submagic features for a daily posting habit",
+      "paragraphs": [
+        "The caption engine is the reason most people subscribe. It transcribes speech, breaks lines at natural pauses and applies a style that highlights the spoken word. More than 120 languages are supported, according to the vendor. Line breaks follow the speaker's pauses rather than a fixed width, which makes captions easier to read at speed.",
+        "Magic clips repurpose a longer recording into several shorts. The tool finds candidate moments, cuts them and applies captions. That workflow suits podcasters and coaches with hours of existing footage. You can accept or reject each suggested clip, and the original recording stays untouched in the library.",
+        "Editing happens through the transcript. Deleting a sentence removes the matching video, and restoring text brings it back. This makes a clean cut possible without frame-level scrubbing. Filler words can be removed in bulk, and the transcript becomes a searchable record of the clip.",
+        "Publishing tools schedule posts and show basic analytics for connected accounts. The Business plan allows several profiles per platform, which helps agencies. Integration and API access are included for automated workflows. Connected accounts need permission before scheduling works, and the analytics are basic enough that you should keep platform dashboards too."
+      ]
+    },
+    {
+      "heading": "Who Submagic is for",
+      "paragraphs": [
+        "Creators posting several shorts a week are the best fit. The combination of captions, silence removal and b-roll covers most of the editing work. A solo creator can finish a clip in the time it takes to upload it. The trial is long enough to finish one real clip.",
+        "Agencies and media teams use the Business plan for multiple client profiles. Podcasters use Magic clips to turn interviews into vertical highlights. Coaches and course sellers use the same pipeline for promotional clips. The longer Business limit makes interviews practical, and a shared brand kit keeps client work consistent.",
+        "The product is a poor fit for long-form editing, colour grading or complex motion graphics. It also offers little for teams that need frame-accurate sound design. Anyone producing documentaries should use a full editor. Audio-first podcasts with no video need a different kind of tool."
+      ]
+    },
+    {
+      "heading": "A Submagic workflow teardown",
+      "paragraphs": [
+        "Start with a clip that already has a clear opening. Captions cannot rescue a slow first ten seconds, and the hook title only amplifies what is there. Record in a quiet room with the phone or camera at eye level.",
+        "Upload the file and check the transcript before styling. Correct names and technical terms first, because every later edit depends on the text. Then remove silences and bad takes in one pass. A transcript with errors produces captions with errors, so use headphones to catch quiet words.",
+        "Choose a caption style that matches the platform and the brand. Test two styles on the same clip and compare readability on a phone. A busy style can obscure the speaker's face. Keep a style guide for each client account, because consistency builds recognition.",
+        "Add b-roll only where it supports a point. Too many cutaways turn a personal clip into a stock montage, so keep the speaker on screen for emotional beats. A reaction shot or product close-up earns its place. Schedule the post rather than re-uploading, check the preview in the platform's own player, and keep the project for a week."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Submagic",
+      "paragraphs": [
+        "Map credits to your real output. The Starter allowance covers 15 videos, which is roughly two weeks for a daily poster. A creator publishing twice a day needs Pro or Business from the start. Check your average clip length too, because short clips and long clips do not cost the same.",
+        "Check the video length cap. Starter stops at two minutes, which rules out interviews and long takes. Pro allows five minutes, and only Business reaches 30 minutes. Short takes suit the Starter cap, but a 10-minute podcast cut needs Business.",
+        "Confirm which b-roll library your plan includes. Storyblocks footage starts on Pro, and the free b-roll set on Starter is smaller. A channel that depends on varied visuals should price Pro. Compare the library with footage you already pay for elsewhere.",
+        "Read the translation feature carefully. Captions can be translated while the audio stays in the original language, so a dubbed version needs a separate voice tool. Treat translation as a reading aid rather than a localisation strategy. Ask how the trial handles exports, because a watermark or length limit can make a test look worse than the paid product."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free plan, only a trial without a credit card.",
+    "Starter caps each video at two minutes and 1080p.",
+    "Storyblocks b-roll and audio require Pro or Business.",
+    "Caption translation does not dub the original audio."
+  ],
+  "faq": [
+    {
+      "question": "How much does Submagic cost?",
+      "answer": "Starter costs $19 per month with 45 credits and two-minute videos. Pro costs $39 with 120 credits and five-minute videos. Business costs $69 with 300 credits and 30-minute videos."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "No. Submagic offers a trial without a credit card, but there is no permanent free tier. Paid plans start at $19 per month for 15 videos."
+    },
+    {
+      "question": "What is a credit?",
+      "answer": "A credit represents one processed video. Starter includes 45 credits, which the vendor equates to 15 videos, so a single video uses about three credits."
+    },
+    {
+      "question": "Does Submagic translate captions?",
+      "answer": "Yes. Captions can be translated into other languages on paid plans. The audio is not dubbed, so viewers still hear the original language and timing."
+    },
+    {
+      "question": "Can Submagic post to social media?",
+      "answer": "Yes. It schedules and publishes to connected accounts, with basic analytics. Starter includes one publishing profile per platform and Business includes three. Check that the platform you need is supported."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Submagic pricing",
+      "url": "https://www.submagic.co/pricing"
+    },
+    {
+      "name": "Submagic",
+      "url": "https://www.submagic.co/"
+    }
+  ]
+}

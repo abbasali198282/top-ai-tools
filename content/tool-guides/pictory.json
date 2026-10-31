@@ -1,0 +1,114 @@
+{
+  "slug": "pictory",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Pictory turns written material into edited video. You can start from a blog post, a script, a slide deck, a URL, an audio file or a short brief. The platform finds footage, writes or reads narration, adds captions and assembles a timeline.",
+    "Its newer agent, Pictory 3, plans scenes and shows a preview before the final render. That makes the tool useful for marketers repurposing articles and for teams cutting highlights from webinars. Plans are sold in credits rather than fixed video counts, and the allowance covers every AI feature."
+  ],
+  "highlights": [
+    {
+      "feature": "Script and article to video",
+      "detail": "Paste an article, script or blog link and Pictory proposes scenes with matching visuals. Each sentence becomes a shot with narration and captions. The draft is editable, so the output is a starting point rather than a locked file."
+    },
+    {
+      "feature": "Conversational video agent",
+      "detail": "Pictory 3 accepts a description of the video you want, plus sources and a few setup answers. It returns a script, scene plan and preview. You refine the result by chat or in the scene editor before rendering."
+    },
+    {
+      "feature": "Automatic captions and transcription",
+      "detail": "Captions are generated from the narration or source audio. The transcript can also drive edits, which is faster than trimming on a timeline. Multilingual captions and translations are available on paid plans."
+    },
+    {
+      "feature": "Highlight extraction from long videos",
+      "detail": "Long recordings can be mined for short, postable moments. Pictory identifies candidate sections and builds clips around them. This is the part of the product most useful to podcasters and webinar hosts."
+    },
+    {
+      "feature": "Stock library and AI models",
+      "detail": "Plans include royalty-free footage from Getty Images and Storyblocks. Paid tiers also expose image and video models such as Veo 3.1 and Nano Banana. Voiceovers come from ElevenLabs, with stock or cloned avatars on higher plans."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Pictory pricing: credits, minutes and seats",
+      "paragraphs": [
+        "Starter costs $29 per month, or $25 per month when billed annually. It includes 2,000 credits each month. The vendor frames that as up to 30 minutes of video, one user and one brand kit. The stock library covers more than five million clips.",
+        "Professional costs $59 per month, or $35 per month annually. The allowance rises to 6,000 credits monthly, roughly 90 minutes of video, with cloned avatars, voice clones and five brand kits. The stock library grows to more than 18 million assets.",
+        "Teams costs $199 per month, or $119 per month annually, for 18,000 credits and up to 300 minutes each month. It adds three or more users, shared brand assets and ten brand kits. Enterprise adds single sign-on, SCORM export, quizzes and custom templates.",
+        "Credits are one shared pool for scripts, images, video generation, avatars and voices. A minute of finished video is an estimate, not a fixed exchange rate. Heavy use of generative models will consume credits faster than stock-based edits. Budget for that difference."
+      ]
+    },
+    {
+      "heading": "Pictory features that change the workflow",
+      "paragraphs": [
+        "The agent is the main interface now. You describe the goal, attach sources and answer a few questions about tone and length. It returns a plan you can argue with before spending credits on a render. The scene editor remains available for manual fixes, which most projects need.",
+        "Source options are broad. Blog URLs, PowerPoint files, PDFs, audio recordings and plain prompts all feed the same pipeline. That flexibility is why the product attracts teams with an existing content backlog. It is less useful for a team starting from nothing.",
+        "Captions are generated automatically and can be styled to match a brand. The transcript view lets you delete a sentence and remove its scene. This text-first editing model is quicker than frame scrubbing for talking-head material. It also keeps captions in sync.",
+        "Voiceover choices include realistic synthetic voices from ElevenLabs and your own recordings. Stock avatars appear on every plan, while cloned avatars sit on Professional and above. The avatar layer is optional for most marketing videos and adds a credit cost."
+      ]
+    },
+    {
+      "heading": "Who Pictory is for",
+      "paragraphs": [
+        "Content marketers are the core audience. A team with a library of blog posts can turn each article into a short video without opening an editor. The result is not cinematic, but it is publishable and on brand. Most teams accept that trade for speed.",
+        "Podcasters and webinar hosts use the highlight tools to create clips from long recordings. Training teams use the same pipeline to turn policy documents into short explainers. Both groups value speed over frame-level control, and Pictory is priced for that.",
+        "Pictory is a poor fit for projects that need precise timing, complex motion graphics or multi-camera editing. It is also weak for narrative films and ads with tight brand guidelines. Teams with a dedicated editor may prefer a full NLE with precise keyframes."
+      ]
+    },
+    {
+      "heading": "A Pictory workflow teardown",
+      "paragraphs": [
+        "Start with one strong source rather than several weak ones. A well-structured article or a clean transcript gives the agent better material than a messy recording. Remove boilerplate and internal links before pasting a URL, or the agent may use them as scenes.",
+        "Brief the agent on audience, tone and length. A 30-second clip needs different pacing from a three-minute explainer. Say which one you want. Review the proposed scenes and delete anything that repeats the same point. The agent often over-explains. Keep the brief short, and let the agent propose scenes for review.",
+        "Replace generic stock shots with brand footage where it matters. The stock library is convenient, but a product shot or a real customer scene builds more trust. Keep a folder of approved clips for reuse across a series, and note the licence for each.",
+        "Edit the transcript to tighten the narration, then check captions against the audio. Names, numbers and product terms are the usual errors, especially in accented speech. Watch the finished video on mute once to confirm the visuals carry the story without narration. Export in the aspect ratio the channel needs, then archive the project with its source link."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Pictory",
+      "paragraphs": [
+        "Translate credits into the output you actually need. Thirty minutes on Starter sounds generous until captions, avatars and generated images draw from the same pool. Track usage for a month before choosing a tier, then pick the plan above your average.",
+        "Confirm the licence for stock footage and AI-generated assets. Rules differ between the included libraries and the generative models, so read both. A clip that is fine for a social post may not be cleared for broadcast or paid ads.",
+        "Check which features require Professional. Cloned avatars, voice clones, custom fonts and the larger stock library are not on Starter. A campaign that depends on a recognisable presenter needs the higher tier from day one. Budget for that upfront. Ask sales to confirm tier features in writing.",
+        "Test transcript accuracy on your own audio before committing a series. Accents, crosstalk and technical vocabulary cause most errors, so start with your worst recording. A quick manual pass costs less than rebuilding a flawed video. Ask about annual billing too, because annual plans grant all credits upfront and a busy month can exhaust a year early."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits are shared across scripts, images, video models, avatars and voices.",
+    "Starter covers roughly 30 minutes of video per month, which limits long webinars.",
+    "Cloned avatars, voice clones and the larger stock library need Professional.",
+    "Annual plans grant credits upfront, so there is no monthly refill to correct overspend."
+  ],
+  "faq": [
+    {
+      "question": "How much does Pictory cost?",
+      "answer": "Starter costs $29 per month, or $25 per month on annual billing. Professional costs $59 monthly, or $35 on annual billing, and Teams costs $199 monthly, or $119 annually."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. Pictory offers a free trial with no credit card required. The trial lets you test the agent and editor before choosing a credit plan."
+    },
+    {
+      "question": "What can I use as a source?",
+      "answer": "You can start from text, a script, a blog URL, a PowerPoint file, a PDF, images, audio or a screen recording. The agent builds a scene plan from whichever source you supply."
+    },
+    {
+      "question": "Does Pictory add captions?",
+      "answer": "Yes. Captions are generated automatically and can be styled. The transcript also supports text-based editing, and translations are available on paid plans. Captions can be restyled to match a brand."
+    },
+    {
+      "question": "Can I use my own voice or avatar?",
+      "answer": "You can upload recorded narration on paid plans. Voice clones and cloned avatars require Professional or above, while stock avatars are available more widely. Recorded narration is the simplest option."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pictory pricing",
+      "url": "https://pictory.ai/pricing"
+    },
+    {
+      "name": "Pictory",
+      "url": "https://pictory.ai/"
+    }
+  ]
+}

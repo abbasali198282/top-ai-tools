@@ -1,0 +1,111 @@
+{
+  "slug": "pixlr",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Pixlr is a browser editing suite that has grown well beyond its retouching roots. The current site offers two photo editors, a generative canvas, video and audio tools, all inside the same account. It runs on the web, on desktop and on mobile.",
+    "The free tier still works for quick jobs, but AI features draw on monthly credits. Paid plans mainly buy credits, concurrent generations and access to the stronger image, video and audio models. The entry price is low enough to test properly.",
+    "This guide covers the published prices, the tools inside each editor and the limits worth testing first."
+  ],
+  "highlights": [
+    {
+      "feature": "Pixlr Express and Pixlr Editor",
+      "detail": "Pixlr Express handles fast crops, filters and text overlays. Pixlr Editor opens a layer-based workspace with masks, blend modes and more precise retouching controls for demanding jobs."
+    },
+    {
+      "feature": "Generative fill and expand",
+      "detail": "Select an area and describe what should appear, or extend the canvas outward. Both tools write into the existing image, which saves a round trip through a separate generator."
+    },
+    {
+      "feature": "AI Instruct Editor",
+      "detail": "Natural language instructions apply edits such as relighting or object changes. It is the fastest route in the suite when you can describe a change but cannot name the tool that performs it."
+    },
+    {
+      "feature": "Model library",
+      "detail": "The generator draws on Flux, Recraft, Kling, Veo and others. Pixlr packages them behind one interface, so you can switch models without managing separate accounts or billing details."
+    },
+    {
+      "feature": "Credit-based free tier",
+      "detail": "A free account includes limited AI credits and shows ads. That is enough to test generative fill and background removal before paying for a higher monthly allowance."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Pixlr cost?",
+      "paragraphs": [
+        "There are three paid tiers above the free plan. Plus costs $2.49 per month, or $1.99 per month when billed yearly. It includes 80 AI credits a month, ad-free editing and unlimited saves. Annual subscribers receive 960 credits valid for the year.",
+        "Premium costs $9.99 per month, or $7.99 per month yearly. The allowance rises to 1,000 credits each month. It opens every image, video and audio model in the suite. It also adds private generation, a font library and a large template catalogue.",
+        "Ultra starts at $24.99 per month, or $19.99 yearly. It offers up to 10,000 credits, eight concurrent generations, a priority queue and extended high-resolution exports. A promotional Ultra MAX option doubles credits for $49.99, discounted to $39.99 at the time of writing."
+      ]
+    },
+    {
+      "heading": "What tools ship inside Pixlr?",
+      "paragraphs": [
+        "The editing side covers expected ground. Layered documents, masks, healing, clone stamp, curves and text all live in Pixlr Editor. Express keeps the same files in a simpler layout for quick social edits. Both open from the browser without an install.",
+        "The AI side is broader than most editors. Background removal, object removal, generative fill, generative expand, an object mover and upscaling to 25 megapixels are listed as core capabilities. Most sit one click from the main canvas, with no separate app to install.",
+        "Video and audio have been added too. You can generate clips from text, animate a still, swap faces in video, produce speech, transcribe audio and generate music. A sticker maker, AI layer segmentation and collage layouts fill the remaining gaps."
+      ]
+    },
+    {
+      "heading": "Who is Pixlr for?",
+      "paragraphs": [
+        "Pixlr fits casual editors and social media creators who want capable tools without installing software. The $1.99 annual Plus rate makes it one of the cheapest entry points in this category today. One subscription covers web, desktop and mobile.",
+        "It also suits small teams that need occasional AI images, a cutout or a short clip. Everyone signs into the same account structure, so billing stays in one place and nobody needs a second licence. The free tier is generous enough for a trial week.",
+        "Heavy generative users should compare credit maths carefully. Premium's 1,000 monthly credits translate to roughly 50 fast videos, according to Pixlr's own estimate. Video work therefore outgrows the middle tier quickly, and Ultra becomes the realistic option for regular clips."
+      ]
+    },
+    {
+      "heading": "A Pixlr workflow that avoids wasted credits",
+      "paragraphs": [
+        "Open the image in Express if the job is simple, or Editor if you need layers. Do all manual cropping, straightening and colour work before touching a generative tool. Those steps cost nothing and often remove the need to generate at all, which keeps the balance intact.",
+        "When you do generate, write a specific prompt and run a small set. Each request consumes credits, and the estimate on the pricing page assumes fast models rather than premium ones. Budget for several attempts per usable image, especially with faces and hands.",
+        "Use generative expand last. It changes canvas dimensions, so any layout built earlier will need rechecking once the image grows. Export as soon as the result is right. Balances reset monthly, and unused credits do not carry over."
+      ]
+    },
+    {
+      "heading": "What to check before subscribing to Pixlr",
+      "paragraphs": [
+        "Decide whether you need video and audio at all. If you only edit photos, Plus covers the basics at a fraction of the Premium price. Its 80 monthly credits are enough for occasional generative fill and one or two background removals.",
+        "Read the fair use note on Ultra. Unlimited fast image generation is subject to fair use, and Pixlr states that AI availability can vary with demand. A busy period may slow generation even on a paid plan, so plan around peak hours.",
+        "Check the export ceiling for your plan. Extended high-resolution export is an Ultra benefit, and lower tiers may cap resolution on generated images. Test the mobile apps before committing to a year, since the interface differs from the browser version."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free accounts show ads and receive few AI credits, which makes generative tools hard to evaluate properly.",
+    "Monthly credits expire at the end of each billing period rather than rolling over.",
+    "Ultra's unlimited fast image generation is subject to fair use, and Pixlr warns that availability can vary with demand.",
+    "Some features are restricted by tier, including private generation and extended high-resolution export."
+  ],
+  "faq": [
+    {
+      "question": "How much does Pixlr cost?",
+      "answer": "Plus costs $2.49 per month or $1.99 monthly on annual billing. Premium is $9.99 or $7.99 yearly, and Ultra starts at $24.99 or $19.99 yearly with a promotional MAX option."
+    },
+    {
+      "question": "Is Pixlr free?",
+      "answer": "Yes, with ads and a limited monthly AI credit allowance. Basic editing and saving work without payment, but generative features quickly hit the cap on a free account."
+    },
+    {
+      "question": "What is the difference between Pixlr Express and Pixlr Editor?",
+      "answer": "Express is a simplified workspace for quick edits. Editor adds layers, masks, blend modes and the deeper retouching tools that professional photo work usually needs."
+    },
+    {
+      "question": "Do credits carry over?",
+      "answer": "No. Monthly credits last one month. Annual plans grant a yearly pool that stays valid for the full year and is drawn down as you generate."
+    },
+    {
+      "question": "Can I use Pixlr output commercially?",
+      "answer": "Paid plans remove ads and unlock the full model library and asset catalogue. Check the licence terms for the specific model you use before publishing client work."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pixlr pricing",
+      "url": "https://pixlr.com/pricing/"
+    },
+    {
+      "name": "Pixlr homepage",
+      "url": "https://pixlr.com/"
+    }
+  ]
+}

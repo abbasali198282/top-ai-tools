@@ -1,0 +1,114 @@
+{
+  "slug": "paperspace",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Paperspace is a GPU cloud built around browser notebooks. It is now part of DigitalOcean, and its Gradient product bundles interactive notebooks, training machines and model deployments. You can open a GPU-backed Jupyter environment without installing drivers or CUDA.",
+    "The pitch is convenience rather than the lowest hourly rate. Paperspace lists an RTX4000 instance at $0.56 per hour, and its free tier gives beginners a place to start. Teams that already like notebooks will find the workflow familiar. The product suits people who value a managed notebook more than the cheapest possible GPU hour."
+  ],
+  "highlights": [
+    {
+      "feature": "Browser-based notebooks",
+      "detail": "Gradient notebooks run in the browser with a GPU attached. You pick a machine, open Jupyter and start working. No local CUDA install or driver mismatch is required."
+    },
+    {
+      "feature": "RTX4000 from $0.56/hr",
+      "detail": "The pricing page lists an RTX4000 machine at $0.56 per hour with 30GB RAM and 8 vCPU. Other cards range from the M4000 at $0.45 to the V100 at $2.30 per hour."
+    },
+    {
+      "feature": "Free tier with limits",
+      "detail": "A free account includes public projects, 5GB of storage and basic instances. Notebooks shut down automatically after 12 hours. That is enough for lessons and small experiments, not long training."
+    },
+    {
+      "feature": "Jobs and deployments",
+      "detail": "Gradient covers more than notebooks. You can run scripted jobs and publish a model as a deployment. The same project can move from exploration to a small hosted endpoint."
+    },
+    {
+      "feature": "DigitalOcean ownership",
+      "detail": "Paperspace now sits inside DigitalOcean. Existing accounts and GPU products remain available, and the site presents Paperspace as part of the larger cloud. Billing still runs through Stripe."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Paperspace pricing: GPUs by the hour",
+      "paragraphs": [
+        "On-demand GPU rates are published per machine type. The RTX4000 is $0.56 per hour, the P4000 is $0.51, the M4000 is $0.45 and the P5000 is $0.78. The RTX5000 is $0.82, the P6000 is $1.10 and the V100 is $2.30.",
+        "High-end capacity carries a premium. H100 on-demand is listed at $5.95 per hour under a promotional rate. A three-year commitment lowers that to $2.24 per hour. The A100 commitment rate is $1.15 per hour.",
+        "Gradient platform plans sit on top of compute. The free tier includes public projects and 5GB of storage. Paid tiers add private projects, more storage and access to faster instance types. Instances outside the free tier are billed hourly.",
+        "Storage beyond your plan costs $0.29 per GB. That matters for notebooks that keep datasets and environments around. Delete old machine images and volumes before a long project turns into a storage bill."
+      ]
+    },
+    {
+      "heading": "Notebooks, jobs and deployments on Paperspace",
+      "paragraphs": [
+        "A Gradient notebook is a Jupyter environment with a chosen GPU. You can start from a common framework image or bring a custom container. The machine runs until you stop it or the auto-shutdown limit fires.",
+        "For longer work, Gradient jobs run a script on a machine without an open notebook. That is better for training runs and batch processing because it does not depend on a browser tab staying open.",
+        "Deployments publish a model behind an endpoint. This is aimed at small services and demos rather than large-scale inference. You still pay for the compute behind the deployment while it runs."
+      ]
+    },
+    {
+      "heading": "Who Paperspace is for",
+      "paragraphs": [
+        "The strongest fit is a developer who wants a GPU notebook now. Students, analysts and researchers can start from a browser and avoid a local setup. The free tier makes the first session low risk.",
+        "Small teams use Gradient to share projects and move a notebook into a scheduled job. The platform handles the machine images and storage, which saves time for people who are not infrastructure specialists.",
+        "It is less compelling for teams that need the absolute lowest cost per GPU hour. Marketplace services often list cheaper cards. Paperspace sells convenience, managed notebooks and a familiar path to deployment.",
+        "The free tier is also a useful teaching tool. An instructor can share a notebook link without asking every student to install a CUDA stack. The 12-hour shutdown keeps an idle class from running all night."
+      ]
+    },
+    {
+      "heading": "A Paperspace workflow teardown",
+      "paragraphs": [
+        "Create a project, then start a notebook and select a machine. Pick the smallest GPU that fits the model, because the hourly rate rises quickly with card class. Attach a dataset from storage or upload it into the notebook.",
+        "Work interactively until the code is stable. Then move the same script into a Gradient job so it can run without a browser. Set a maximum runtime and check the logs while it runs.",
+        "When the model is ready, create a deployment and test the endpoint. Stop the notebook and remove unused storage. The compute meter stops when the machine stops, but storage can keep charging.",
+        "Keep a small runbook for the project. Note the machine type, image tag and dataset location. When you return weeks later, that note is faster than guessing which environment produced the model."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Paperspace",
+      "paragraphs": [
+        "Confirm that your preferred GPU is available in your region. Free and mid-range instances are shared capacity, and a machine type can be temporarily full. A deadline is a bad time to discover that.",
+        "Read the commitment terms. The $2.24 H100 rate and the $1.15 A100 rate require three-year commitments. That is a very different purchase from an hourly notebook.",
+        "Check storage and shutdown settings. The free tier caps storage at 5GB and shuts notebooks down after 12 hours. Paid plans allow configurable shutdown, which helps avoid idle GPU charges.",
+        "Finally, test the export path. A model that only runs inside a Gradient notebook is hard to move later. Save weights and environment notes somewhere you control before the project grows."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier is limited to public projects, 5GB of storage and a 12-hour notebook limit.",
+    "The lowest published rates are for older cards, and faster GPUs cost substantially more.",
+    "The cheapest A100 and H100 rates require three-year commitments, not hourly use.",
+    "Storage is billed separately at $0.29 per GB when you exceed your plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Paperspace free?",
+      "answer": "There is a free Gradient tier with public projects, 5GB of storage and basic instances. Notebooks shut down after 12 hours. Paid instances and plans are billed separately."
+    },
+    {
+      "question": "How much is an RTX4000 on Paperspace?",
+      "answer": "The pricing page lists an RTX4000 instance at $0.56 per hour with 30GB RAM and 8 vCPU. That is an on-demand rate, before storage overages."
+    },
+    {
+      "question": "How much does an H100 cost?",
+      "answer": "H100 on-demand is listed at $5.95 per hour under a promotional rate. A three-year commitment is priced at $2.24 per hour. Both figures come from the Paperspace pricing page."
+    },
+    {
+      "question": "Does Paperspace include Jupyter notebooks?",
+      "answer": "Yes. Gradient notebooks are GPU-backed Jupyter environments that run in the browser. You can also move code into jobs and deployments on the same platform."
+    },
+    {
+      "question": "Is Paperspace part of DigitalOcean?",
+      "answer": "Yes. The Paperspace site identifies the company as part of DigitalOcean. GPU products and Gradient remain available under the Paperspace brand, and the pricing page carries both names."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Paperspace pricing",
+      "url": "https://www.paperspace.com/pricing"
+    },
+    {
+      "name": "Paperspace GPU cloud",
+      "url": "https://www.paperspace.com"
+    }
+  ]
+}

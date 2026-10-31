@@ -1,0 +1,115 @@
+{
+  "slug": "deepinfra",
+  "updatedAt": "2026-11-01T00:00:00Z",
+  "intro": [
+    "DeepInfra is a serverless inference provider for open models. Its catalogue covers chat and reasoning models, image generation, speech to text, text to speech, embeddings and rerankers. All sit behind one account and one key.",
+    "Language models are billed per token, while most other models are billed per second of compute. Every endpoint answers an OpenAI-compatible request, so existing client code usually works after a base URL change.",
+    "Teams that outgrow shared capacity can rent dedicated GPUs by the minute. The pitch is simple: hosted open weights at low rates, with no cluster to operate."
+  ],
+  "highlights": [
+    {
+      "feature": "OpenAI-compatible API",
+      "detail": "Chat calls use the familiar completions format, so an OpenAI client works after a base URL and key change. Streaming, tool calling, structured outputs and prompt caching are documented on the same endpoint."
+    },
+    {
+      "feature": "Per-token pricing by model",
+      "detail": "Each model carries its own input and output rate per million tokens. Small models sit at a few cents, and larger open weights cost dollars. Cached input is cheaper than fresh input on models that support it."
+    },
+    {
+      "feature": "Service tiers",
+      "detail": "Every request runs on standard, priority or flex scheduling. Priority costs 1.5 times the base rate and flex costs 0.8 times. The discount buys slower or occasionally unavailable capacity during peak demand."
+    },
+    {
+      "feature": "Dedicated GPU rental",
+      "detail": "A100, H100, H200, B200 and B300 cards are rented by the GPU-hour for custom models. Billing is per minute and invoiced weekly, which suits steady traffic better than shared capacity does."
+    },
+    {
+      "feature": "GPU instances",
+      "detail": "Separate from managed inference, DeepInfra rents container instances with one to eight B200 cards. The single-card rate is $4.89 per hour, billed by the minute with no egress fees."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How DeepInfra prices inference",
+      "paragraphs": [
+        "Token rates vary widely by model. Meta Llama 3.1 8B Turbo is listed at $0.02 per million input tokens and $0.04 per million output tokens. Gemma 3 4B is $0.05 per million input tokens and $0.10 per million output tokens. That is the cheapest published entry point.",
+        "Larger open weights cost more. DeepSeek V4 Flash 0731 is $0.06 input and $0.18 output, while Kimi K2.6 is $0.75 input and $3.50 output. DeepInfra also resells Claude and Gemini models at its own published rates rather than only hosting open weights.",
+        "Cached input is billed separately and costs meaningfully less than fresh input. On DeepSeek V4 Flash 0731 cached input is $0.015 per million tokens against $0.06 fresh. Long system prompts and fixed instructions therefore get cheaper on every repeat call.",
+        "Image, speech and embedding models follow other units. Flux images are priced per image, Voxtral transcription per minute of audio, and embeddings per million input tokens from $0.005. Check the unit before comparing two providers on headline price, since a per-image rate and a token rate are not interchangeable."
+      ]
+    },
+    {
+      "heading": "Tiers, limits and throughput",
+      "paragraphs": [
+        "The standard tier is the default and runs at the base price. Priority scheduling moves requests ahead of standard traffic for faster first tokens, and costs 1.5 times the base rate. It is enabled per request rather than per account.",
+        "Flex costs 0.8 times the base rate and suits batch work. The trade-off is slower response and occasional unavailability during peak demand. Availability of each tier varies by model, so a cheap tier is not a guarantee for every workload.",
+        "Accounts are limited to 200 concurrent requests by default. That ceiling is worth testing early. A busy agent fleet can hit it long before token spend becomes visible in a dashboard. Higher limits are available on request from the vendor."
+      ]
+    },
+    {
+      "heading": "Dedicated GPUs and custom models",
+      "paragraphs": [
+        "Custom models run on dedicated hardware rather than shared pools. The published hourly rates are $1.49 for an A100 with 80 GB, $2.90 for an H100, and $3.49 for an H200. A B200 is $4.89 and a B300 is $5.89 per GPU-hour.",
+        "Billing is per minute and invoiced weekly, and multi-GPU deployments use SXM-connected cards. That model fits a fine-tuned model with steady traffic, where per-token serverless pricing stops being predictable and a reserved card becomes cheaper. It also suits batch jobs with a known runtime.",
+        "The GPU instance product is different again. It rents a container with one to eight B200 cards at $4.89 per card per hour. A full eight-card node is therefore $39.12 per hour. Instances include local SSD storage and carry no egress charge."
+      ]
+    },
+    {
+      "heading": "A DeepInfra integration, step by step",
+      "paragraphs": [
+        "Create a key in the dashboard and point your client at the DeepInfra base URL. Model names follow an owner slash name pattern, so the model string is the only catalogue lookup you need in code. No SDK install is required beyond your existing client.",
+        "Start with a cheap model to validate the plumbing. Swap in a larger model once prompts and parsing work. Then compare output quality across a fixed set of prompts, because vendor pages describe capability rather than your own specific task.",
+        "Turn on caching for long system prompts, and use the batch API for offline jobs. Both reduce spend without changing application logic, and both are documented next to the chat endpoint. Caching helps most when many calls share the same instructions.",
+        "Set a spending limit before launch. The dashboard supports one, which caps the damage from a runaway loop or a mistyped token count during a test. Log token usage per request, and review it weekly so cost per feature stays visible."
+      ]
+    },
+    {
+      "heading": "What to check before committing to DeepInfra",
+      "paragraphs": [
+        "Budget for prepayment. The pricing page states that you must add a card or prepay before you can send your first request. There is no card-free trial, so plan a small prepaid balance before you write any of your own integration code.",
+        "Check model availability and versioning for anything in production. Open weight catalogues change, and a model you depend on can be superseded or repriced. Pin the exact model string in code, and always retest the output before switching versions or providers.",
+        "Measure latency on your own workload and region. Published prices say nothing about time to first token, and the priority tier exists because standard scheduling is best effort at peak. Run your own load test before promising a response time.",
+        "Read the privacy documentation if you handle sensitive prompts. Retention and logging terms apply to hosted inference, and a dedicated deployment changes that picture. Confirm the terms match what your customers were told. Put the answer in writing before a security review."
+      ]
+    }
+  ],
+  "limitations": [
+    "A card or prepayment is required before any request, according to the pricing page, so there is no free trial.",
+    "The model catalogue changes often, and a model used in production can be retired or repriced with little notice.",
+    "Default concurrency is capped at 200 requests per account, which large agent fleets can exhaust quickly.",
+    "Dedicated GPU rates are hourly commitments in practice, so short experiments on custom models cost more than serverless calls.",
+    "Priority scheduling costs 1.5 times the base rate, so latency-sensitive products pay a visible premium at peak."
+  ],
+  "faq": [
+    {
+      "question": "Is DeepInfra free to try?",
+      "answer": "No free tier is published. The pricing page says a card or prepayment is required before you can use the service. Usage is then billed per token or per second."
+    },
+    {
+      "question": "What is the cheapest model?",
+      "answer": "Small models carry the lowest rates. Gemma 3 4B is listed at $0.05 per million input tokens and $0.10 per million output tokens. Llama 3.1 8B Turbo is $0.02 and $0.04."
+    },
+    {
+      "question": "Can I deploy my own model?",
+      "answer": "Yes. Custom models run on dedicated A100, H100, H200, B200 or B300 GPUs, billed per GPU-hour with minute granularity. LoRA adapters are also documented for custom weights."
+    },
+    {
+      "question": "Is the API compatible with OpenAI clients?",
+      "answer": "Yes. Chat completions follow the OpenAI format, so most client libraries work after changing the base URL and key. Streaming and tool calling are supported."
+    },
+    {
+      "question": "What does priority scheduling change?",
+      "answer": "Priority requests are scheduled ahead of standard traffic for faster time to first token during peak demand. It costs 1.5 times the base token price and is enabled per request."
+    }
+  ],
+  "sources": [
+    {
+      "name": "DeepInfra pricing",
+      "url": "https://deepinfra.com/pricing"
+    },
+    {
+      "name": "DeepInfra GPU instances",
+      "url": "https://deepinfra.com/gpu-instances"
+    }
+  ]
+}

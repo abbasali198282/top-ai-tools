@@ -1,0 +1,118 @@
+{
+  "slug": "augment-code",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Augment Code has moved beyond an IDE assistant. Its current product is Cosmos, a platform for running fleets of coding agents. Those agents cover the software lifecycle, from ticket to pull request to review.",
+    "The company still sells codebase context and code review, but the framing is now a software factory. This guide explains the flat team pricing, the usage fee that sits behind it, and how a Cosmos loop is assembled. The pricing model is unusual, because it combines a flat team fee with metered usage. That structure changes how buyers compare it with per-seat tools."
+  ],
+  "highlights": [
+    {
+      "feature": "Context Engine",
+      "detail": "Augment indexes a repository and documentation so answers and edits use the team's own code. The context engine is included in every paid plan and is the basis for review and agent work."
+    },
+    {
+      "feature": "Cosmos loops",
+      "detail": "Cosmos runs recurring loops rather than one-off chats. A pull request, alert, cron job, or webhook can wake an Expert. It works in a sandbox and stops at checkpoints you define."
+    },
+    {
+      "feature": "Experts and triggers",
+      "detail": "Prebuilt Experts cover review, tickets, incidents, and verification. You can fork one, tune it to your codebase, and attach triggers so work starts without anyone typing a prompt."
+    },
+    {
+      "feature": "Prism model router",
+      "detail": "Prism routes requests across supported models, including Claude, Gemini, GPT, Grok, Kimi, GLM, and Qwen. Teams can use default routing or configure their own model choices."
+    },
+    {
+      "feature": "Flat team pricing",
+      "detail": "Standard costs $20 per month for up to 50 seats, and Business costs $100 per month for up to 50 seats. Both are flat team prices rather than per-developer subscriptions."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Augment Code cost?",
+      "paragraphs": [
+        "Standard costs $20 per month and includes $20 of usage, with up to 50 seats. Business costs $100 per month and includes $100 of usage, also with up to 50 seats. Neither plan charges per seat. The included usage is dollars, not a fixed number of requests.",
+        "Usage is measured in dollars across three things. LLM inference is billed at the provider's public list price. A flat 40% service fee applies to LLM usage, and Cosmos compute time is charged separately. A heavy agent workload can therefore cost more than the plan price.",
+        "If a team exceeds the included amount, it can buy top-ups and pay as it goes. Top-ups outside the plan remain valid for 12 months after purchase, according to the pricing FAQ. Unused included usage does not roll over, so plan for a steady monthly load.",
+        "Enterprise is custom. It adds unlimited users, bespoke usage limits, SSO, OIDC, SCIM, CMEK, ISO 42001 compliance, and dedicated support. There is no permanent free tier. Larger organisations should ask for a quote rather than assume the public caps apply to them. The cap is the main trigger for that conversation."
+      ]
+    },
+    {
+      "heading": "What is inside Augment Code's Cosmos?",
+      "paragraphs": [
+        "Cosmos is built from Experts, environments, triggers, and integrations. An Expert is an agent configured for a job. It runs in a sandboxed VM with access to the tools the job needs. Environments define the image and dependencies that sandbox starts from.",
+        "Triggers replace prompts. A new pull request, a monitoring alert, a schedule, or a webhook can start a loop. The loop can hand work to another Expert when it reaches a checkpoint. That handoff keeps each step focused on one kind of work.",
+        "The Cosmos Advisor sets up a loop from a description. It connects integrations, deploys Experts, and wires automations, which lowers the setup work for a team that is new to the platform. It is aimed at teams that have the integrations but not the time to wire them.",
+        "A CLI and cloud agents extend the same system to developers who work outside the web interface. MCP support connects external tools, including remote servers that use OAuth. MCP servers can expose internal tools to the same Experts. Remote servers are supported through OAuth, which avoids sharing static keys."
+      ]
+    },
+    {
+      "heading": "Who is Augment Code for?",
+      "paragraphs": [
+        "It fits engineering organisations with large repositories and repeatable delivery work. Code review, ticket triage, incident investigation, and migrations are the loops the vendor highlights. Small repositories may see less benefit from cross-file context. Teams with smaller repositories should test the benefit first.",
+        "The flat price is designed for teams that want to pool usage rather than track seats. A team of 40 can share one Standard plan, which is unusual among coding assistants. Check the seat cap before assuming the flat price covers everyone.",
+        "Solo developers and small teams that only want autocomplete may find the platform heavier than needed. There is no free tier to test, and the usage fee sits on top of the plan price. Teams should trial the workflow on a few tickets before a wider rollout."
+      ]
+    },
+    {
+      "heading": "An Augment Code workflow from ticket to review",
+      "paragraphs": [
+        "Connect the repository and let the Context Engine index it. Then choose or fork an Expert for the job, such as a ticket-to-PR loop or a reviewer that checks intent and architecture. The index is what lets an Expert read code outside the immediate diff.",
+        "Attach a trigger. A new ticket in your tracker or a pull request opening can start the loop. The Expert begins work in an isolated environment without a developer prompting it. Nothing runs until the trigger fires, so the loop sits idle between events.",
+        "Set checkpoints so a human reviews the plan, the diff, or the test results. Cosmos is designed to pause at the points that matter rather than run entirely unattended. A checkpoint can require approval before the agent edits more files.",
+        "When the loop opens a pull request, the review Expert adds a first pass. Engineers then check intent and risk, and the outcome feeds the next loop or a deployment step. The first pass is a draft, not a substitute for an engineer's judgement."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Augment Code",
+      "paragraphs": [
+        "Model the usage fee before you choose a plan. LLM calls are billed at list price plus 40%. A team that runs agents heavily can spend well beyond the $20 or $100 headline. Model the monthly token volume before choosing a tier.",
+        "Confirm the seat cap. Standard and Business include up to 50 seats, and larger teams need Enterprise. The flat price does not scale past that limit on the public plans. Ask what happens when the team grows past that cap.",
+        "Ask how compute is metered. Cosmos runs agents in sandboxes, and compute time is a separate line from model tokens. Both need to be in the budget. Long-running agents can accumulate compute charges quickly. Ask for a sample bill from a comparable team.",
+        "Check the compliance features you need. SSO, SCIM, CMEK, and ISO 42001 are Enterprise items, not part of the Standard or Business plans. Ask for the compliance report that covers your region. Those items are listed in the Enterprise contract."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier, so evaluation requires a paid plan.",
+    "The flat monthly price includes only a matching dollar amount of usage.",
+    "LLM usage carries an additional 40% service fee on top of provider list prices.",
+    "Standard and Business are capped at 50 seats, with enterprise controls reserved for custom contracts."
+  ],
+  "faq": [
+    {
+      "question": "How much does Augment Code cost?",
+      "answer": "Standard is $20 per month and Business is $100 per month, each covering up to 50 seats. Both include usage equal to the plan price, and Enterprise is custom."
+    },
+    {
+      "question": "Is Augment Code priced per developer?",
+      "answer": "No. The public plans are flat team prices for up to 50 seats. Usage is pooled across the team, with no per-seat charge. Enterprise removes the seat cap."
+    },
+    {
+      "question": "What is the 40% fee?",
+      "answer": "It is a flat service fee on LLM usage. Model inference is billed at the provider's public list price, and the fee is added on top of that amount."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "The pricing page does not list a free tier. Trials and beta use are mentioned in the support policy but are not presented as a permanent free plan."
+    },
+    {
+      "question": "What is Cosmos?",
+      "answer": "Cosmos is Augment's platform for running agent loops across the software lifecycle. Experts wake on triggers, work in sandboxes, and pause at human checkpoints. That design is meant to keep long jobs moving without a person watching."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Augment Code pricing",
+      "url": "https://www.augmentcode.com/pricing"
+    },
+    {
+      "name": "Augment Code product page",
+      "url": "https://www.augmentcode.com/"
+    },
+    {
+      "name": "Cosmos product page",
+      "url": "https://www.augmentcode.com/product/cosmos"
+    }
+  ]
+}

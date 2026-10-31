@@ -1,0 +1,114 @@
+{
+  "slug": "resemble-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Resemble AI (resemble.ai) has changed direction. The company no longer sells voice cloning or text-to-speech as commercial products. Its current business is deepfake detection, watermarking and voice identity checks.",
+    "That pivot matters if you are comparing voice generators. Many older reviews still describe Resemble as a cloning studio. Today the site sells detection APIs for audio, images and video, plus tools that judge whether a voice is human.",
+    "This guide covers what Resemble sells in October 2026. It explains the plans, the products and the limits. It also shows where the platform fits in a security workflow."
+  ],
+  "highlights": [
+    {
+      "feature": "Deepfake detection for audio, image and video",
+      "detail": "Resemble Detect accepts each media type through the platform or API. It returns a synthetic-or-real judgment and can also check for SynthID markers and signed C2PA records. The same models are documented publicly."
+    },
+    {
+      "feature": "Resemble Intelligence",
+      "detail": "Intelligence adds a plain-language explanation to a detection result. Security teams can read why a clip was flagged instead of receiving only a score. That context helps during investigations and customer disputes."
+    },
+    {
+      "feature": "Resemble Watermarker",
+      "detail": "The watermarker embeds an imperceptible mark in audio, image, video or text and can decode it later. Encoding and decoding are priced per API call on every plan, including Flex."
+    },
+    {
+      "feature": "Identity registration",
+      "detail": "Teams can enroll a voice or likeness and search against it later. The aim is impersonation checks, such as confirming that a caller really is the executive they claim to be. Searches are billed per call."
+    },
+    {
+      "feature": "Meetings and agent detection",
+      "detail": "Resemble Meetings screens calls for synthetic voices and faces, with a Microsoft Teams integration. Agent Detection tries to spot automated AI agents that ordinary bot checks miss, and it is billed per session."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Resemble AI cost?",
+      "paragraphs": [
+        "Flex costs $0 per month and runs on pay-as-you-go credit. You load credits, spend them on detection calls, and unused credits never expire. One team seat is included, so a single analyst can test the API without a subscription. That suits a pilot, but it is not a discounted rate.",
+        "Team costs $350 monthly, or $280 per month on annual billing. It adds lower usage rates, batch uploads, large file uploads and five seats. Business costs $1,000 monthly, or $800 annually, with 20 seats, SSO and meetings notifications. Annual billing saves 20% on both tiers.",
+        "Usage rates are published per second. Audio detection is $0.035 per second on Flex and $0.015 on paid plans. Video is $0.070 per second on Flex and $0.030 on paid plans. Image checks follow the same pattern at $0.035 and $0.015. Short clips cost little, but long calls add up.",
+        "Enterprise is a quote. Resemble lists volume pricing, custom SLAs, model training, on-premises deployment and dedicated support as Enterprise options. Buyers above the Business allowance are expected to talk to sales. Expect a procurement cycle and a security review. A pilot usually starts well below that level."
+      ]
+    },
+    {
+      "heading": "Which Resemble AI products exist today?",
+      "paragraphs": [
+        "The portfolio is built around verification. Resemble Detect handles synthetic media checks. Intelligence explains results in words. Watermarker handles provenance, and Identity handles enrollment and matching. Each product has its own usage rate in the price table. That separation keeps billing predictable.",
+        "Two packaged products sit on top. Resemble Meetings watches video calls for impersonation, with an org-wide calendar option on Business. Agent Detection is sold per 1,000 sessions and targets automated agents rather than human fraud. Both are aimed at security teams.",
+        "There is also a Chrome extension and a Microsoft Teams integration. Developers reach the same models through SDKs and the API, and the documentation, changelog and status page are public. That makes a small pilot straightforward for a team with API experience."
+      ]
+    },
+    {
+      "heading": "Who is Resemble AI for now?",
+      "paragraphs": [
+        "The buyer is a security, fraud or trust-and-safety team. Contact centers use it to screen suspicious callers. Media teams use it to check submitted audio and video before publishing. Banks and marketplaces use it for identity checks on remote customers.",
+        "It is not aimed at creators who want a synthetic narrator. Voice generation was withdrawn, and the old product page now carries a notice saying so. Teams still shopping for a voice actor replacement should look at other vendors with active voice plans.",
+        "The open voice models remain available for research and development. That keeps the technology visible, but it is not a commercial voice service with support and SLAs. Plan around detection, not narration, when you budget for the year. Ask for a sample decode before you rely on it."
+      ]
+    },
+    {
+      "heading": "A Resemble AI detection workflow, step by step",
+      "paragraphs": [
+        "Start by deciding what you are checking. A support call, a video submission and a scanned identity document take different endpoints. Mixing them wastes credits and complicates review, so map each intake channel to one product first. One channel per product keeps reports readable.",
+        "For audio, send the file or stream to Detect. The response flags likely synthesis and can include an Intelligence explanation. Analysts then compare that result with the caller's identity record and any account history. A single flag rarely settles a case.",
+        "If you also produce media, watermark it before distribution. Later, a decode call can show whether a file carries your mark. That closes the loop between content you made and content someone reused without permission. The watermark survives common edits, according to Resemble.",
+        "Finally, set a policy for ambiguous results. Detection is evidence, not a verdict. A second check, a callback or a human reviewer should decide what happens next. Write that rule down before the first false positive reaches a customer. Log the reviewer and the reason for the final call."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Resemble AI",
+      "paragraphs": [
+        "Model the per-second rate against real volume. A busy center can process thousands of minutes. The gap between Flex and Team rates then matters more than the subscription fee. Do the arithmetic on a normal week before you choose a tier.",
+        "Confirm the seat count you need. Team includes five seats and Business includes 20. Above that, you are in Enterprise territory with volume pricing and custom terms. Seat limits apply even when only a few people run checks each day.",
+        "Ask about deployment. On-premises deployment, custom model training and enterprise SLAs are listed as Enterprise options. Regulated buyers should confirm data handling, retention and audit access before a pilot starts. Get those answers in writing. That is standard for regulated deployments.",
+        "Run a sample of your own media through the free tier. Check false positives on your actual codecs, languages and call quality. Published accuracy claims are no substitute for your own test set and your own thresholds. A small labelled sample is enough to start."
+      ]
+    }
+  ],
+  "limitations": [
+    "Voice cloning and text-to-speech are no longer sold, so the old voice-generation use case is gone.",
+    "Flex is pay-as-you-go only, and audio detection costs $0.035 per second at that rate.",
+    "Team includes just five seats, so larger rollouts need Business or an Enterprise quote.",
+    "A detection result is a signal for review, not proof that a recording is authentic or fake."
+  ],
+  "faq": [
+    {
+      "question": "Does Resemble AI still offer voice cloning?",
+      "answer": "No. Resemble stopped selling voice generation as a commercial product. The old voice cloning page now states this, and the company focuses on detection, watermarking and identity instead."
+    },
+    {
+      "question": "How much does Resemble AI cost?",
+      "answer": "Flex is $0 per month with pay-as-you-go credits. Team is $350 monthly or $280 annually, and Business is $1,000 monthly or $800 annually. Enterprise pricing is quote-only."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. The Flex plan includes platform and API access with one seat and no subscription fee. You load credits and pay only for the detection calls you actually use."
+    },
+    {
+      "question": "What can Resemble Detect analyze?",
+      "answer": "It analyzes audio, images and video. It can also check for SynthID and C2PA provenance, and Resemble Intelligence adds a written explanation of the result for reviewers."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Resemble AI pricing",
+      "url": "https://www.resemble.ai/pricing/"
+    },
+    {
+      "name": "Resemble AI",
+      "url": "https://www.resemble.ai/"
+    },
+    {
+      "name": "Resemble voice cloning product notice",
+      "url": "https://www.resemble.ai/voice-cloning/"
+    }
+  ]
+}

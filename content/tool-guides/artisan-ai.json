@@ -1,0 +1,108 @@
+{
+  "slug": "artisan-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Artisan sells Ava, an AI business development representative for outbound sales. Ava finds leads, writes outreach, handles replies and books meetings on a rep's calendar.",
+    "The platform bundles prospect data, enrichment, sequencing and deliverability in one place. That removes the usual stack of a data tool, a sequencer and a copywriting assistant.",
+    "Pricing is scoped rather than listed. The public page divides plans by how many leads are contacted each month, then asks buyers to talk to sales. The distinction matters, because a plan scoped to lead volume behaves differently from a per-seat licence."
+  ],
+  "highlights": [
+    {
+      "feature": "Ava AI BDR agent",
+      "detail": "Ava runs campaigns from research through to a booked meeting. It writes the first message, follows up and answers replies. A human rep takes over once a meeting is confirmed."
+    },
+    {
+      "feature": "Built-in B2B data and enrichment",
+      "detail": "Prospect data sits inside the platform rather than a separate subscription. Contacts and companies arrive enriched, and regional data supports market-level targeting. Ava can research an account before writing."
+    },
+    {
+      "feature": "Automated email sequencing and follow-ups",
+      "detail": "Campaigns include cold outbound and follow-up sequences. Ava adjusts wording per prospect and continues until a reply arrives. Deliverability tooling is part of the same system."
+    },
+    {
+      "feature": "Calendar meeting booking",
+      "detail": "Replies that show interest turn into calendar bookings. The meeting lands with the right rep, and the CRM record reflects the activity. That closes the loop without a manual handoff."
+    },
+    {
+      "feature": "Salesforce and HubSpot sync",
+      "detail": "Both CRMs sync with the platform, and custom webhooks can bring in other data. Slack keeps the team informed about performance. Enterprise adds audit logs and advanced security controls."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Artisan pricing: leads contacted per month",
+      "paragraphs": [
+        "Artisan publishes plan names and lead allowances, but not prices. Team is built for a first serious outbound motion at roughly 2,500 leads contacted per month. Scale raises that to about 6,000. Enterprise covers custom volume. Every plan includes the full platform: all campaign types, autonomous replies and meeting booking, CRM sync, onboarding and a customer success manager.",
+        "The AI dialer is an add-on priced per seat. That detail matters for teams that sell by phone. Scale adds a dedicated CSM, CRM setup and priority support. Enterprise covers a forward-deployed strategist, full onboarding buildout, advanced security and audit logs. Prices are scoped per plan, so ask for an annual total and the overage rate."
+      ]
+    },
+    {
+      "heading": "How Artisan's Ava works",
+      "paragraphs": [
+        "Ava begins with prospect identification. It can search the built-in contact data or work from a list you supply. Enrichment fills in role, company and regional context before any message is written. That context is what makes personalisation possible at volume. The agent then drafts outreach for each prospect. Campaigns run across email and social, with calls queued for the dialer where enabled.",
+        "Replies are read and answered automatically until a meeting is booked or a person steps in. Every thread stays attached to the contact record. Activity syncs to Salesforce or HubSpot. That gives managers a record of what Ava sent, who replied and which meetings came from the work. Slack notifications keep reps aware of hot replies. The CRM becomes the single source of truth."
+      ]
+    },
+    {
+      "heading": "Who Artisan is for",
+      "paragraphs": [
+        "The best fit is a B2B team with a repeatable outbound motion and a clear ideal customer profile. Artisan suits companies that want one system for data and execution instead of stitching three tools together. It also reduces the number of vendors to manage. It is less useful for teams selling to a tiny list of named accounts.",
+        "High-touch enterprise sales need research and relationships that an autonomous agent cannot carry. Artisan can still handle early qualification. The rep keeps the relationship once a meeting is booked. Startups often need the lowest lead allowance and a tight ICP. Larger teams need the Scale allowance and CRM setup. Companies with strict security requirements should look at the Enterprise controls before a pilot."
+      ]
+    },
+    {
+      "heading": "An Artisan campaign, step by step",
+      "paragraphs": [
+        "Write the ICP and the offer first. Ava needs a segment, a pain point and a reason to write now. Teams that skip this step get fluent email that says nothing specific. Draft the first message by hand before asking the agent to scale it.",
+        "Choose the lead source and check a sample of records. Enrichment is only as good as the underlying data. Remove competitors, existing customers and anyone who has opted out. A clean list matters more than a clever prompt. Build one campaign with a short sequence.",
+        "Review the first fifty messages by hand and correct the tone. Then let replies run automatically while watching meetings booked, not opens. Open rates are a weak signal in a privacy-filtered inbox. Connect the CRM before scaling. Confirm which fields Ava may write and how meetings are attributed. Review pipeline created after a month, then decide whether to raise the lead allowance. Attribution arguments are easier to settle before launch."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Artisan",
+      "paragraphs": [
+        "Ask what a contacted lead includes. The allowance counts outreach attempts, not meetings, and a large list can consume it quickly. Get the overage price and the reset date in writing. Model a pessimistic month, not a best case. Confirm whether the AI dialer is needed.",
+        "It is a per-seat add-on, so the headline plan may not cover phone outreach. Budget for it if calls are part of your motion. Ask whether dialer minutes are metered separately. Check deliverability setup and domain strategy. Sending volume from a new domain damages reputation.",
+        "Ask how the platform warms domains and what it does when bounce rates rise. A dedicated sending domain is usually worth the setup time. Request a pilot on one segment. Results depend on list quality and offer strength, and a reference customer in another market proves little. Agree success measures before the contract starts. Define what would make you walk away."
+      ]
+    }
+  ],
+  "limitations": [
+    "Artisan publishes lead allowances but no plan prices.",
+    "The AI dialer is a per-seat add-on, not part of the base plan.",
+    "Lead allowances count contacts attempted, not meetings booked.",
+    "The platform focuses on email and social, with calls queued separately."
+  ],
+  "faq": [
+    {
+      "question": "How much does Artisan cost?",
+      "answer": "Artisan does not list prices. Team and Scale plans are scoped around roughly 2,500 and 6,000 leads contacted per month, and Enterprise is custom. You need a quote from sales."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "The current pricing page lists Team, Scale and Enterprise only. No free tier is shown, so treat older references to a free startup plan as outdated."
+    },
+    {
+      "question": "What does Ava actually do?",
+      "answer": "Ava identifies prospects, enriches their details, writes and sends outreach, answers replies and books meetings. Reps take over once a meeting is booked or a complex question appears."
+    },
+    {
+      "question": "Does Artisan work with our CRM?",
+      "answer": "Artisan syncs with Salesforce and HubSpot, and custom webhooks can bring in other data. Enterprise plans add audit logs and more advanced security controls for regulated teams."
+    },
+    {
+      "question": "How quickly can a team launch?",
+      "answer": "Artisan includes onboarding and a customer success manager on every plan. Actual launch time depends on data cleanup, domain warm-up and how quickly your team approves messaging."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Artisan pricing",
+      "url": "https://www.artisan.co/pricing"
+    },
+    {
+      "name": "Artisan",
+      "url": "https://www.artisan.co/"
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "adobe-firefly",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Adobe Firefly is Adobe's family of generative models for images, video, vectors and speech. It runs on the web and inside Creative Cloud apps such as Photoshop and Illustrator. Generations arrive as editable layers or assets, so you can keep working without switching apps.",
+    "Adobe says the models are trained on licensed and public-domain content. That is the main selling point for teams worried about the provenance of generated assets.",
+    "Four standalone plans are sold in generative credits, starting at $9.99 per month. Firefly Services offers API access for enterprise workflows."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-image and generative fill",
+      "detail": "Prompts create images on the web or inside Photoshop. Generative fill and expand add or extend content within an existing composition. Edits keep the surrounding image intact, which saves a full re-render."
+    },
+    {
+      "feature": "Video generation",
+      "detail": "Firefly can generate video from text or images according to Adobe's plans page. Video uses the same generative credit pool as images. Longer or higher-quality clips consume more."
+    },
+    {
+      "feature": "Generate Speech",
+      "detail": "Firefly includes speech generation, listed among the premium features covered by credits. That supports voiceover work without a separate service. Language and voice options should be checked per project before production."
+    },
+    {
+      "feature": "Commercially safe training",
+      "detail": "Adobe states the models are trained on licensed and public-domain content. The company positions this as safer for commercial use. Buyers should still review the current terms for their jurisdiction."
+    },
+    {
+      "feature": "Creative Cloud integration",
+      "detail": "Firefly appears inside Photoshop, Illustrator and other Creative Cloud apps. Edits stay in the same document instead of moving through a separate tool. Generated layers remain editable beside the original artwork."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Adobe Firefly pricing: generative credits",
+      "paragraphs": [
+        "Standard costs $9.99 per month and includes 2,000 generative credits. Pro costs $19.99 for 4,000 credits. Pro Plus costs $49.99 for 10,000, and Premium costs $199.99 for 50,000. Credits cover premium features such as text-to-video and Generate Speech. Standard image generation may still consume credits, depending on the feature.",
+        "The plans page lists monthly prices rather than annual totals. The plans page shows four paid tiers and no free standalone plan. Prices are listed per month with no annual discount shown. Confirm what your Adobe account already includes before adding another subscription."
+      ]
+    },
+    {
+      "heading": "What Adobe Firefly can make",
+      "paragraphs": [
+        "The core output is images from text prompts. Generative fill and expand work inside existing pictures, which is where Firefly fits professional retouching. Text effects turn type into styled artwork. Vector generation supports scalable design work. Video generation turns prompts or images into clips.",
+        "Generate Speech produces voice audio from text. Both are listed as premium features that draw on generative credits. That means a single project can consume video, speech and image credits together. Firefly Services exposes the same models through an API. Enterprises use it to run generation inside their own pipelines. That is a separate commercial arrangement from the subscription plans. Developers should ask about rate limits before designing a workflow."
+      ]
+    },
+    {
+      "heading": "Who Adobe Firefly is for",
+      "paragraphs": [
+        "Creative teams already inside Adobe apps get the least friction. Firefly appears in Photoshop and Illustrator, so retouching and asset creation stay in one document. Designers avoid exporting files between tools. The generated layer remains editable alongside the original. Brand and legal teams value the training-data position.",
+        "Licensed and public-domain training is easier to defend than an unclear dataset. That matters for regulated industries and large advertisers. The claim should still be checked against your own risk policy. Enterprise buyers should look at Firefly Services rather than individual seats. The API supports automated generation at scale. Smaller teams can start with Standard and upgrade as credits run out. Video-heavy teams should model credit use before choosing Premium."
+      ]
+    },
+    {
+      "heading": "An Adobe Firefly workflow, step by step",
+      "paragraphs": [
+        "Start in the app where the asset will live. In Photoshop, select the area to fill or expand before writing a prompt. Context makes generative fill far more predictable. A tight selection beats a long description. Generate several variations and keep the prompts.",
+        "Credit use adds up quickly during exploration, so shortlist before upscaling or animating. Save the settings that worked. A written prompt log helps a teammate reproduce the result. Move approved images into video or speech tools only when needed. Those features draw on the same credit pool, and a single clip can cost more than a batch of stills.",
+        "Sequence the work so cheap drafts come before expensive renders. Review output for artefacts and brand accuracy. Generative models can invent details that look plausible but are wrong. A human check remains part of the workflow. Export layers so another designer can correct a small area later."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Adobe Firefly",
+      "paragraphs": [
+        "Estimate credits per finished asset. Exploration, video and speech all consume from one allowance. A 2,000-credit plan can disappear during a single campaign if video is involved. Confirm how Firefly fits your existing Adobe subscription. Some accounts may already include credits, and a separate plan could duplicate access. Check the account page before checkout. Ask support to confirm what is included.",
+        "Review the commercial terms that apply to your region and use case. Adobe's training-data claims are a strong starting point, but the licence still governs distribution. Client work and resale may have extra conditions. Decide whether you need the API. Firefly Services is aimed at enterprise pipelines and is priced separately. Teams without automation needs can stay on a standard plan. Ask about rate limits and data handling before integrating.",
+        "Plan the first month as a measured trial. Log the credits behind each approved asset, then compare that figure with the plan allowance. Leave headroom for revisions, because client feedback often adds a second round. Review the tier at renewal rather than mid-project."
+      ]
+    }
+  ],
+  "limitations": [
+    "All plans are metered by generative credits.",
+    "Video and speech draw from the same credit pool as images.",
+    "No free standalone Firefly plan is listed on the plans page.",
+    "Firefly Services API is a separate enterprise arrangement."
+  ],
+  "faq": [
+    {
+      "question": "How much does Adobe Firefly cost?",
+      "answer": "Standard costs $9.99 per month for 2,000 credits. Pro costs $19.99 for 4,000 credits, Pro Plus $49.99 for 10,000 and Premium $199.99 for 50,000. Prices are listed per month."
+    },
+    {
+      "question": "Is there a free version?",
+      "answer": "The Firefly plans page lists four paid tiers and no free standalone plan. Check Adobe's current trial offers separately if you want to test the models first."
+    },
+    {
+      "question": "Can Firefly generate video and speech?",
+      "answer": "Yes. Firefly generates video from text or images and includes Generate Speech. Both use generative credits and are listed as premium features on the plans page."
+    },
+    {
+      "question": "Is Firefly safe for commercial work?",
+      "answer": "Adobe says the models are trained on licensed and public-domain content, which it positions as commercially safer. Review the current licence terms for your use case."
+    },
+    {
+      "question": "Does Firefly have an API?",
+      "answer": "Yes. Firefly Services provides API access for enterprise workflows. It is priced separately from the individual subscription plans listed on the Firefly site, so ask sales for a quote."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Adobe Firefly plans",
+      "url": "https://www.adobe.com/products/firefly/plans.html"
+    },
+    {
+      "name": "Adobe Firefly",
+      "url": "https://www.adobe.com/products/firefly.html"
+    }
+  ]
+}

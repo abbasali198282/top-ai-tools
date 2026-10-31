@@ -1,0 +1,108 @@
+{
+  "slug": "jan",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Jan is a free, open-source desktop app for running AI models on your own machine. It works on macOS, Windows and Linux and keeps chat history on the device. Because everything is local, chats, models and settings remain on your own drive.",
+    "You download open-weight models, chat with them, and connect tools through MCP. A local API server exposes an OpenAI-compatible endpoint for other software.",
+    "There is no paid plan. Jan Desktop and the separate Jan Agent are distributed as open-source software, so the real cost is hardware and your own time."
+  ],
+  "highlights": [
+    {
+      "feature": "Local models on three platforms",
+      "detail": "Jan runs on macOS, Windows and Linux and downloads models to your disk. Chat requests stay on the machine rather than going to a cloud API. That suits confidential work and offline travel."
+    },
+    {
+      "feature": "Local OpenAI-compatible API server",
+      "detail": "The desktop app can serve a local endpoint that follows the OpenAI API shape. Existing scripts and tools can point at it with a changed base URL. Requests stay on your network."
+    },
+    {
+      "feature": "MCP connectors",
+      "detail": "Jan Desktop connects to Model Context Protocol servers. That lets a local model call tools such as file or database connectors. The app acts as the client, so you control which servers run."
+    },
+    {
+      "feature": "Jan Agent for coding work",
+      "detail": "Jan Agent is a separate download for autonomous coding tasks against a local model. It supports skills and memory according to the documentation. It is not the same app as Jan Desktop."
+    },
+    {
+      "feature": "No subscription or message metering",
+      "detail": "Jan does not charge per message or per seat. The only running costs are electricity and hardware. Model licences vary, so check each download before commercial use."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Jan pricing: free software, paid in hardware",
+      "paragraphs": [
+        "Jan is free and open source, with no paid tier listed. You download the app and models without a subscription. The real cost is the machine that runs them. A capable laptop is the entry ticket. A laptop with 16GB of memory can run smaller quantised models.",
+        "Larger models need more RAM or a dedicated GPU. Those hardware limits shape what you can use far more than any licence fee. Speed matters as much as fit. Some models carry their own licences. A permissive open-weight model may allow commercial use, while another restricts it. Check the model card before putting output into client work. Jan's own licence does not cover the weights."
+      ]
+    },
+    {
+      "heading": "How Jan Desktop handles models and tools",
+      "paragraphs": [
+        "The app manages model downloads and local storage. You pick a model, and Jan loads it for chat. Conversation history stays in a local database rather than a hosted account. Switching models is a menu choice, not a new install. MCP connectors extend what the model can reach. A connector might read files, query a database or call an internal service.",
+        "You choose which servers to enable, and the app connects from your machine. Each connector widens the model's access. The local API server turns the app into a backend. Other programs send requests to the endpoint and receive model output. That is useful for testing an AI feature before paying for cloud inference. It also keeps test data local."
+      ]
+    },
+    {
+      "heading": "Who Jan is for",
+      "paragraphs": [
+        "Privacy-sensitive users are the obvious audience. Legal, medical and security teams often cannot send drafts to a cloud provider. A local model keeps the text on a controlled device. That can satisfy a policy that blocks hosted chat tools. Developers use Jan to prototype against a local endpoint. The OpenAI-compatible shape means code written for a hosted model can switch with a base URL change.",
+        "That shortens the loop when testing prompts. It also removes per-token costs during development. Hobbyists and students benefit from the zero price. The trade-off is speed and quality compared with frontier cloud models. Anyone needing the strongest reasoning should test before committing. A small local model is fine for drafting, not for hard analysis."
+      ]
+    },
+    {
+      "heading": "A Jan setup, step by step",
+      "paragraphs": [
+        "Install the desktop app and check available memory. Pick a model that fits comfortably, leaving room for the operating system and other apps. An oversized model will swap to disk and feel slow. Start smaller than you think you need.",
+        "Download the model and run a few test prompts. Compare answers on your own material rather than public benchmarks. Note the speed, because tokens per second affects whether chat feels usable. Try a long document to see how context holds up. Enable the local API server if other tools need it.",
+        "Point a test script at the local endpoint and confirm responses arrive. Keep the server bound to localhost unless you need network access. Opening it broadly creates a security risk. Add MCP connectors one at a time. Each connector widens what the model can reach, so review permissions. Log which model and connector version produced any output you keep. That record helps when you need to reproduce a result."
+      ]
+    },
+    {
+      "heading": "What to check before relying on Jan",
+      "paragraphs": [
+        "Measure performance on your own hardware first. A model that runs well in a demo may crawl on a work laptop. Test with the document lengths and languages you actually use. Note memory pressure when several apps are open. Confirm the licence for every model you download.",
+        "Jan itself is open source, but model weights have separate terms. Commercial use, attribution and redistribution rules can differ sharply. Keep a list of approved models for the team. Plan for updates and model drift. Local setups are yours to maintain, and there is no vendor support line.",
+        "Keep notes on versions so a working configuration can be restored. Back up model files if downloads are slow or restricted. Decide whether Jan Agent is needed. It is a separate product with its own install and workflow. Teams wanting a single chat app may not need the coding agent at all. Install it only when an autonomous coding task justifies the extra setup."
+      ]
+    }
+  ],
+  "limitations": [
+    "Output quality and speed depend on your own hardware.",
+    "There is no vendor support contract or uptime guarantee.",
+    "You manage model downloads, updates and disk space.",
+    "Jan Agent is a separate download from Jan Desktop."
+  ],
+  "faq": [
+    {
+      "question": "Is Jan free?",
+      "answer": "Yes. Jan is free and open source, with no paid plan listed. The costs are your hardware, electricity and the time spent managing models and updates."
+    },
+    {
+      "question": "Does Jan offer an OpenAI-compatible API?",
+      "answer": "Yes. Jan Desktop includes a local API server with an OpenAI-compatible interface. You can point scripts at it by changing the base URL rather than rewriting code."
+    },
+    {
+      "question": "Can Jan run offline?",
+      "answer": "Yes, once a model is downloaded. Chat and inference happen on the device, so an internet connection is not required for use. Cloud API integrations would need connectivity."
+    },
+    {
+      "question": "Which operating systems does Jan support?",
+      "answer": "Jan Desktop runs on macOS, Windows and Linux. The documentation lists installers for each platform, plus a command-line interface for model and server management. Download links sit on the official project site."
+    },
+    {
+      "question": "What is Jan Agent?",
+      "answer": "Jan Agent is a separate open-source agent for autonomous coding work against a local model. It supports skills and memory and is distributed separately from Jan Desktop."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Jan",
+      "url": "https://jan.ai/"
+    },
+    {
+      "name": "Jan documentation",
+      "url": "https://docs.jan.ai/"
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "slug": "uizard",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Uizard turns rough inputs into editable app and web screens. A text prompt, a hand-drawn sketch or a screenshot can each become a wireframe you can rearrange.",
+    "It is aimed at people who need a clickable draft before design resources are available. The editor stays deliberately simpler than a professional design tool.",
+    "This guide covers the published plan limits, what the AI reliably converts and the checks worth making before a team adopts it. Plan limits matter more than feature lists here. Generations drive the work, and the free tier is only a sample."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to mockup",
+      "detail": "A written description of an app or screen produces a generated layout with editable components. Prompts can specify device type and design style before generating."
+    },
+    {
+      "feature": "Sketch to screen",
+      "detail": "Photographs of paper wireframes are converted into digital screens. The tool recognises common shapes such as buttons, inputs and navigation bars."
+    },
+    {
+      "feature": "Screenshot import",
+      "detail": "Screenshots of existing apps can be rebuilt as editable screens. Teams use it to prototype changes to a product they cannot open in a design file."
+    },
+    {
+      "feature": "Theme generation",
+      "detail": "Uizard generates colour and type themes that apply across a project. That keeps a multi-screen prototype visually consistent without manual styling."
+    },
+    {
+      "feature": "Developer handoff",
+      "detail": "Pro and above include handoff output for React and CSS. Developers receive structure and styling hints instead of only a flat picture of the design."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Uizard cost?",
+      "paragraphs": [
+        "The free plan costs nothing and includes two projects, ten templates, unlimited viewers and three AI generations per month. It runs on the older Autodesigner 1.5 engine. Pro costs $12 per month on annual billing, with a toggle advertising 40 percent savings over monthly. It includes 500 AI generations, up to 100 projects and private projects.",
+        "Pro also unlocks Autodesigner 2.0 and developer handoff for React and CSS. Access to the full template library comes with the same tier. Business costs $39 per month on annual billing. It raises generation to 5,000 per month, adds faster generation, a custom brand kit, unlimited projects and priority support.",
+        "Enterprise is quoted separately and starts at 15 seats according to the pricing table, with custom terms negotiated directly. Every paid tier includes unlimited free viewers and commenters, so reviewers do not need a licence. Business removes the project cap, so larger teams can keep more work in one account. Enterprise adds design system setup, an AI data SLA and whiteglove onboarding support."
+      ]
+    },
+    {
+      "heading": "What Uizard converts into a mockup",
+      "paragraphs": [
+        "Text is the fastest input. Describe the product and the screens you need, then choose a style and let the generator assemble components into a layout. Sketches work well when the drawing is clear. Thick outlines and labelled boxes convert better than faint pencil work photographed at an angle. Screenshots are useful for competitive teardowns. Importing an existing screen lets a team annotate and restructure it rather than starting from a blank canvas.",
+        "Everything lands as editable components. Text, buttons, images and containers can be moved, restyled or replaced, which is what separates a mockup from a generated picture. Autodesigner 2.0 handles changes after the first draft. Select any component, describe the edit in plain language, and the generator applies it. New screens can be added to an existing project the same way, which keeps a flow growing without a restart."
+      ]
+    },
+    {
+      "heading": "Who Uizard is built for",
+      "paragraphs": [
+        "Product managers use Uizard to communicate an idea without waiting for design capacity. A prompt produces something concrete to discuss in the next meeting. Founders use it for pitch material and early validation. The free tier covers a two-screen concept, and Pro handles a fuller flow. Developers benefit when no designer is available. Screenshot import and handoff output shorten the gap between a rough requirement and a buildable spec.",
+        "Design teams may find the component control too coarse. Uizard is a drafting tool, not a replacement for a full design system. Agencies and consultants use Uizard in workshops. A generated draft gives the room something concrete to react to within minutes. The shared file also keeps remote stakeholders aligned before paid design work begins."
+      ]
+    },
+    {
+      "heading": "A Uizard prototype in one sitting",
+      "paragraphs": [
+        "Write the screen list before opening the tool. Knowing you need a login, a feed and a profile stops the generator from inventing structure you did not ask for. Generate one screen first and correct the layout. Fixing spacing and hierarchy on a single screen is faster than repairing five screens generated from the same flawed prompt. Link screens into a flow, then test it on a phone. Tapping through reveals navigation gaps that are invisible on a desktop canvas.",
+        "Export or hand off once the flow holds together. Keep the prompt text, because regenerating from a proven description is quicker than editing every component. Screenshot Scanner is useful for legacy products. Import an existing screen, then restructure it rather than rebuilding every component by hand. That shortcut suits teams documenting a redesign of software they cannot open in a design file."
+      ]
+    },
+    {
+      "heading": "What to check before upgrading Uizard",
+      "paragraphs": [
+        "Count your monthly generations. Three on the free plan is a trial, not a workflow, and 500 on Pro disappears quickly during a redesign. Check the billing default. The pricing page shows annual prices with a savings toggle, so confirm whether you are committing to a year. Test handoff output on a real component. React and CSS export is a starting point that developers will still need to adapt.",
+        "Confirm project limits. Pro caps projects at 100, while Business removes the cap and adds private projects and brand controls. Check whether the free plan covers your evaluation. Two projects and three generations support a single demo, not a sprint. Confirm that viewers can comment without a paid seat, because that changes the cost of a review group."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan allows only three AI generations and two projects per month, which is too little for real work.",
+    "Published prices assume annual billing, and the monthly rate is only shown through a savings toggle.",
+    "Developer handoff covers React and CSS rather than a full codebase or native mobile output.",
+    "Generated screens still need manual spacing, hierarchy and accessibility review."
+  ],
+  "faq": [
+    {
+      "question": "How much does Uizard cost?",
+      "answer": "Pro costs $12 per month billed annually and Business costs $39 per month billed annually. Enterprise is quoted separately and starts at 15 seats."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. It includes two projects, ten templates, unlimited viewers and three AI generations per month on the Autodesigner 1.5 engine."
+    },
+    {
+      "question": "Can Uizard turn a sketch into a design?",
+      "answer": "Yes. Photographs of hand-drawn wireframes are converted into editable screens, and screenshots of existing apps can be rebuilt the same way."
+    },
+    {
+      "question": "Does Uizard export code?",
+      "answer": "Pro and Business include developer handoff for React and CSS. The output gives structure and styling hints rather than a finished application."
+    },
+    {
+      "question": "How many AI generations do paid plans include?",
+      "answer": "Pro includes 500 per month and Business includes 5,000 per month. Business also generates faster and adds a custom brand kit."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Uizard pricing",
+      "url": "https://uizard.io/pricing/"
+    },
+    {
+      "name": "Uizard homepage",
+      "url": "https://uizard.io/"
+    }
+  ]
+}

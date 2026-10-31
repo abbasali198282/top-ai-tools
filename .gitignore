@@ -36,6 +36,11 @@ yarn-error.log*
 # vercel
 .vercel
 
+# local research scratch (saved pages, drafts, screenshots)
+/.tmp_research/
+/.tmp/
+/.preview/
+
 # typescript
 *.tsbuildinfo
 next-env.d.ts

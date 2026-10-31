@@ -1,0 +1,118 @@
+{
+  "slug": "litellm",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "LiteLLM is an open-source project from BerriAI that puts one OpenAI-style interface in front of many model providers. It ships as a Python library and as a proxy server. Teams use it to avoid writing a separate client for every vendor.",
+    "The core is free to self-host under the MIT license. A paid enterprise tier adds governance, security and support, and is quoted rather than listed. LiteLLM does not sell model tokens itself; you still pay each provider.",
+    "That distinction is the main thing to understand before comparing prices. The free tier is software, not a hosted service."
+  ],
+  "highlights": [
+    {
+      "feature": "One API for many providers",
+      "detail": "The SDK and proxy translate requests to more than 100 providers. Your application calls one format, and LiteLLM maps it to the chosen backend. Switching models becomes a configuration change."
+    },
+    {
+      "feature": "Self-hosted and free",
+      "detail": "The open-source gateway runs on your own infrastructure at no license fee. You pay for the server and for the model calls. There is no per-token markup from LiteLLM."
+    },
+    {
+      "feature": "Budgets and virtual keys",
+      "detail": "The proxy issues virtual keys for users, teams or projects. Each key can carry a budget, a rate limit and a model allowlist. Spend is tracked per key rather than only at the provider account level."
+    },
+    {
+      "feature": "Fallbacks and load balancing",
+      "detail": "Requests can retry against another model or deployment when one fails. The proxy supports fallback chains and load balancing across deployments. That keeps an app answering during a provider incident."
+    },
+    {
+      "feature": "Enterprise controls",
+      "detail": "The enterprise tier adds SSO and SCIM, audit logs, secret managers, role-based access and a multi-region control plane. It also includes support with SLAs and an air-gapped deployment option."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "LiteLLM pricing: free self-host, quote-only enterprise",
+      "paragraphs": [
+        "The open-source gateway is $0 and free to self-host forever. That covers the proxy, the Python SDK, virtual keys, budgets, rate limits, fallbacks and request logging. Prometheus metrics are included as well. Enterprise pricing is not published. LiteLLM says it is sized to annual gateway request capacity, deployment architecture and support needs. It is explicitly not priced per token.",
+        "That structure matters. You are buying a software licence and support, not inference. The model bill still goes to OpenAI, Anthropic, Azure, Bedrock or whichever providers you connect. There is no LiteLLM-hosted inference service in this pricing. If you want a managed gateway, run the open-source proxy on a server or container. Connect it to your provider keys.",
+        "The real cost is therefore split in two. One part is infrastructure and engineering time for the gateway. The other is the model spend that passes through to providers. A low gateway bill can still hide a large token bill."
+      ]
+    },
+    {
+      "heading": "What the LiteLLM gateway does",
+      "paragraphs": [
+        "The proxy accepts OpenAI-format requests and routes them to a configured model. It handles authentication with provider keys, so application code never holds them. It also normalises responses so callers see one shape.",
+        "Operational features sit around that routing. You can set retries, timeouts, fallbacks and load balancing across deployments. Logging and spend tracking record what each key or team used.",
+        "The Python SDK offers the same translation without a proxy. That suits scripts and notebooks. The proxy is the better fit when several services need shared keys, budgets and a central log.",
+        "Configuration lives in a YAML file. Model entries name a provider, deployment and key reference. Teams review that file like any other infrastructure change, which keeps routing visible instead of buried in application code."
+      ]
+    },
+    {
+      "heading": "Who LiteLLM is for",
+      "paragraphs": [
+        "Platform teams use it to give product groups one endpoint and one set of controls. Developers get model access without handling raw provider keys. Finance gets spend grouped by team or key.",
+        "It also suits companies that need a self-hosted layer for data or procurement reasons. The gateway can run inside a private network, and the enterprise option supports air-gapped deployments.",
+        "It is not a model provider and not a full observability product. Teams that want a hosted evaluation suite or a polished tracing UI should pair it with another tool. LiteLLM focuses on routing and control.",
+        "For a small team, that focus is useful. One proxy can replace a pile of ad hoc scripts and shared API keys. The cost is one more service to deploy, monitor and upgrade."
+      ]
+    },
+    {
+      "heading": "A LiteLLM workflow teardown",
+      "paragraphs": [
+        "Start with the proxy in a container and a config file listing your models. Add provider keys as environment variables, then create a virtual key for the first app. Send a test request through the proxy endpoint.",
+        "Add a budget and a rate limit to that key. Configure a fallback model for the primary deployment. Kill the primary in a test and confirm the request still returns an answer.",
+        "Connect logging and metrics before onboarding more teams. Review spend by key after a week and adjust budgets. Keep the config in version control so a model change is reviewable.",
+        "Add a health check that calls a cheap model through each route. A gateway that starts but cannot reach a provider is worse than no gateway. Alert on failed requests, not just on process uptime."
+      ]
+    },
+    {
+      "heading": "What to check before committing to LiteLLM",
+      "paragraphs": [
+        "Decide who operates the proxy. Self-hosting is free, but someone must patch it, watch it and rotate keys. A managed service shifts that work to a vendor.",
+        "List the enterprise features you actually need. SSO, audit logs and RBAC are in the paid tier, not the open-source core. If those are mandatory, budget for a sales conversation.",
+        "Test provider-specific behaviour. Tool calling, vision and streaming can differ between backends. A unified request format does not guarantee identical results across models."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier is software you host and operate yourself.",
+    "Enterprise pricing is quote-only and based on request capacity, not published.",
+    "SSO, audit logs and RBAC are enterprise features, not part of the open-source core.",
+    "Provider-specific features can behave differently even through one interface."
+  ],
+  "faq": [
+    {
+      "question": "Is LiteLLM free?",
+      "answer": "The open-source gateway and Python SDK are free to self-host under the MIT license. Enterprise features such as SSO, audit logs and SLAs are paid and quoted separately."
+    },
+    {
+      "question": "How much does LiteLLM Enterprise cost?",
+      "answer": "LiteLLM does not publish enterprise pricing. It says the price is based on annual gateway request capacity, deployment architecture and support needs, not on tokens."
+    },
+    {
+      "question": "Does LiteLLM host models?",
+      "answer": "No. LiteLLM is a gateway and SDK that routes requests to model providers. You still need provider accounts and pay those providers for tokens. It does not serve model weights itself."
+    },
+    {
+      "question": "Is LiteLLM open source?",
+      "answer": "The core is MIT licensed, with the enterprise directory covered by a separate licence. You can inspect the code and self-host the open-source gateway. Check the licence before redistributing a modified version."
+    },
+    {
+      "question": "Can LiteLLM fall back to another model?",
+      "answer": "Yes. The proxy supports fallbacks, retries and load balancing across deployments. That lets a request move to a backup model when the primary fails. You set the order in the proxy config."
+    }
+  ],
+  "sources": [
+    {
+      "name": "LiteLLM pricing",
+      "url": "https://www.litellm.ai/pricing"
+    },
+    {
+      "name": "LiteLLM documentation",
+      "url": "https://docs.litellm.ai/"
+    },
+    {
+      "name": "LiteLLM licence",
+      "url": "https://github.com/BerriAI/litellm/blob/main/LICENSE"
+    }
+  ]
+}

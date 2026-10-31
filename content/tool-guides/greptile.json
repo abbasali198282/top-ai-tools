@@ -1,0 +1,115 @@
+{
+  "slug": "greptile",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Greptile reviews pull requests and answers questions about a repository. It connects to GitHub or GitLab, indexes the codebase, and comments on changes with context from the wider project. The goal is to catch problems that a diff alone would hide.",
+    "The product is sold by credits rather than seats. That makes it easy to start with one developer, but it asks buyers to estimate review volume. This guide covers the credit tiers, the review workflow, and the limits worth knowing before you commit. It is aimed at teams that want control over the model and the data."
+  ],
+  "highlights": [
+    {
+      "feature": "Pull request review",
+      "detail": "Greptile posts a summary and inline comments on a pull request. It reads the changed files alongside the rest of the repository, so comments can reference code outside the diff."
+    },
+    {
+      "feature": "Custom rules",
+      "detail": "Teams write review standards in plain English and point Greptile at repository-specific context. The rules are applied on every pull request, which keeps feedback consistent as the team changes."
+    },
+    {
+      "feature": "Learning from comments",
+      "detail": "Greptile learns coding standards by reading a team's pull request comments. That feedback loop is meant to reduce repeated notes about the same patterns over time."
+    },
+    {
+      "feature": "Cross-repo context",
+      "detail": "Paid plans can use context from more than one repository. That helps when a change in a shared library affects services that live in separate repos."
+    },
+    {
+      "feature": "TREX runtime testing",
+      "detail": "TREX runs a pull request branch in a sandbox to catch bugs that appear only at runtime. It complements static review by exercising the change rather than only reading it."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Greptile cost?",
+      "paragraphs": [
+        "Starter is free for one active developer and includes 50 credits per month with unlimited repositories. It is meant for evaluation rather than team use. One developer can test review quality on real pull requests before anyone signs a contract.",
+        "Pro costs $1 per credit and has no seat fees. Developers and agents are unlimited, and credits are shared across the organisation. You pay for review volume rather than headcount, which suits a team whose load changes month to month.",
+        "A base review costs 1 credit, a plus review costs 3, and an apex review costs 10, according to the pricing FAQ. Enterprise is custom and adds self-hosting, SSO and SAML, role-based access, and enterprise code hosts. The review mix therefore sets the real monthly cost."
+      ]
+    },
+    {
+      "heading": "What does Greptile review?",
+      "paragraphs": [
+        "The core output is a pull request summary with line-level comments. Greptile reads the changed files alongside the rest of the repository, so it can flag a problem caused outside the diff. It looks for bugs and risky changes, not only style.",
+        "Custom rules let a team encode its own standards in plain English. You can describe patterns to enforce, point at examples, and adjust how picky the reviewer should be. Rules apply to every pull request, which keeps feedback steady as the team changes.",
+        "Cross-repo context lets the reviewer follow a change in a shared library into services that live in separate repositories. Jira, Linear, and Notion connections add tickets and documents. TREX runs a pull request branch in a sandbox to catch runtime faults that reading alone misses."
+      ]
+    },
+    {
+      "heading": "Who is Greptile for?",
+      "paragraphs": [
+        "It fits teams with a steady flow of pull requests and limited senior review time. The value is highest when reviewers spend too long on mechanical checks and not enough on design. A small team can start on Starter without a budget request. A trial on one repository is usually enough to judge the fit.",
+        "Platform and security teams can use custom rules to enforce patterns across many repositories. The API also supports products that need repository question answering built in. That makes Greptile a review service other tools can call. The API is documented, so integration work does not depend on the review UI.",
+        "It is not an autocomplete tool. Developers who want inline suggestions while typing should pair Greptile with an editor assistant. Buyers who expect it to replace a coding agent will be disappointed by the scope. A review bot works best as a second set of eyes."
+      ]
+    },
+    {
+      "heading": "A Greptile workflow on a pull request",
+      "paragraphs": [
+        "Install the GitHub or GitLab app and select the repositories to index. Greptile builds an understanding of the codebase before it reviews the first change. Start with one busy repository so the effect is easy to judge. Keep the first index small so the first review arrives quickly.",
+        "Open a pull request as usual. Greptile adds a summary and comments, and reviewers can reply to a comment to discuss or dismiss a finding. Replies also teach the reviewer which notes the team considers noise. Dismissed findings are recorded, so the reviewer can avoid repeating them.",
+        "Tune the rules after the first few reviews. Add repository context, describe the patterns that matter, and lower the noise level if the reviewer is too aggressive. Then watch credit use per review tier before widening access. Make one rule change at a time so you can see which one helped.",
+        "Reserve apex reviews for high-risk changes. If base reviews cover routine work, the same monthly budget reaches more pull requests. Review the credit report at the end of the first month and adjust the mix before renewing. A monthly review of the mix keeps the budget predictable."
+      ]
+    },
+    {
+      "heading": "What to check before adopting Greptile",
+      "paragraphs": [
+        "Estimate credits from your actual pull request volume. A base review is cheap, but an apex review costs ten times as much. The mix matters more than the raw count, so pull a month of repository history. Include draft and bot-authored pull requests in that history.",
+        "Run it on a busy repository before rolling it out. Review noise is the main reason teams disable a bot, and custom rules are the main lever for fixing it. Give the team a week to mark comments as useful or noisy.",
+        "Confirm which integrations you need. GitHub and GitLab are the common paths, while Bitbucket, Gitea, and Perforce support appears at the Enterprise level. Check the self-hosting option if code cannot leave your network. Ask the vendor to confirm each host in writing before the pilot."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free Starter plan is limited to one active developer and 50 credits per month.",
+    "Review cost varies by tier, from 1 credit to 10 credits per review.",
+    "Self-hosting and advanced access controls require an Enterprise contract.",
+    "Review quality depends on tuning custom rules and can produce noise if left unchecked."
+  ],
+  "faq": [
+    {
+      "question": "Is Greptile free?",
+      "answer": "Starter is free for one active developer with 50 credits per month. Teams pay $1 per credit on Pro, with no seat fees and shared credits. That plan suits a single reviewer testing the tool."
+    },
+    {
+      "question": "How much is a Greptile review?",
+      "answer": "A base review costs 1 credit, a plus review costs 3, and an apex review costs 10. Credits are shared across the organisation, so one pool covers all developers. It is not a per-seat licence."
+    },
+    {
+      "question": "Does Greptile work with GitLab?",
+      "answer": "Yes. Greptile connects to GitLab as well as GitHub. Enterprise adds GitLab self-managed and GitHub Enterprise options, plus Bitbucket Data Center and Perforce. The hosted plans support the public versions of both services."
+    },
+    {
+      "question": "Can Greptile run in our infrastructure?",
+      "answer": "Yes, on the Enterprise plan. That tier supports self-hosting, SSO and SAML, role-based access, and enterprise code hosts. Starter and Pro are hosted only. with no self-hosted option"
+    },
+    {
+      "question": "Is Greptile a coding assistant?",
+      "answer": "No. It focuses on pull request review and repository questions. Most teams use it alongside an editor assistant rather than as a replacement for one."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Greptile pricing",
+      "url": "https://www.greptile.com/pricing"
+    },
+    {
+      "name": "Greptile product page",
+      "url": "https://www.greptile.com/"
+    },
+    {
+      "name": "Greptile documentation",
+      "url": "https://www.greptile.com/docs/introduction"
+    }
+  ]
+}

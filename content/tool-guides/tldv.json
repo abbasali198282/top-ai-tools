@@ -1,0 +1,113 @@
+{
+  "slug": "tldv",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "tl;dv is an AI meeting recorder for Zoom, Google Meet and Microsoft Teams. It records calls, transcribes them in more than 30 languages and turns each conversation into a summary with action items. The name stands for too long, didn't view.",
+    "The product is built around a searchable library of calls. Sales and customer success teams use it to review what customers said, share short clips and push notes into a CRM. A free plan covers unlimited recording, with limits on AI features. Paid plans add unlimited AI notes and multi-meeting reports."
+  ],
+  "highlights": [
+    {
+      "feature": "Recording and transcription in 30+ languages",
+      "detail": "The recorder joins scheduled calls and produces a transcript in more than 30 languages. Recordings and transcripts stay in a shared library, with global search on paid plans. A free plan keeps recordings unlimited but caps AI use."
+    },
+    {
+      "feature": "AI summaries with action items",
+      "detail": "Each meeting gets a summary, key topics and action items. Templates let a team apply the same note structure to every call type, and action items can be assigned. A follow-up drafter proposes an email from the conversation."
+    },
+    {
+      "feature": "AI reports across multiple meetings",
+      "detail": "Business plans can query across many calls, not just one. Scheduled AI reports and playbook monitoring show patterns in objections, competitors and next steps. Sales managers use these views for coaching rather than note-taking."
+    },
+    {
+      "feature": "Shareable meeting clips",
+      "detail": "Highlights can be cut into short clips and shared with people who missed the call. Clips carry transcript context, so they are easier to defend than a screenshot. Teams use them for onboarding and deal reviews."
+    },
+    {
+      "feature": "CRM and 5,000+ integrations",
+      "detail": "tl;dv logs call notes and outcomes into CRM tools and connects to Slack, Notion and thousands of other apps. The Pro plan also lists an MCP server, API access and webhooks. That makes meeting data available to other systems."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What tl;dv costs",
+      "paragraphs": [
+        "The free plan costs $0 and requires no credit card. It includes unlimited recordings and transcription in more than 30 languages. AI use is capped at ten meetings with AI notes and ten Ask AI queries. That is enough to test the workflow, but not to run a team on it.",
+        "Pro costs €29 per seat per month on monthly billing, or €18 per seat per month billed annually. It removes the AI note cap and adds custom templates, action item assignment and unlimited single-meeting Ask AI. It also includes an API, webhooks and an MCP server.",
+        "Business costs €39 per seat monthly, or €29 billed annually. It adds custom vocabulary, unlimited multi-meeting insights, scheduled AI reports, playbook monitoring and objection handling. Enterprise pricing is custom and adds SSO, SCIM and privately hosted AI for larger organizations."
+      ]
+    },
+    {
+      "heading": "tl;dv's recording and note features",
+      "paragraphs": [
+        "Recording is the entry point. tl;dv joins Zoom, Google Meet and Teams calls, then produces a transcript that can be translated across supported languages. The library keeps recordings and notes together, and global transcript search is a Pro feature. The library is the product's long-term value.",
+        "AI notes follow templates. A sales team can apply a MEDDIC structure, while a product team uses a different format. Action items can be assigned to owners, and the follow-up drafter writes an email from the call. Review that draft before sending it.",
+        "Multi-meeting analysis is where the Business tier separates itself. A manager can ask which objections appeared across a month of discovery calls. Scheduled reports repeat that analysis without a manual prompt, which suits weekly pipeline reviews. The answers still need checking.",
+        "Sharing happens through clips and integrations. A short clip with transcript context can go to a colleague who missed the call. CRM sync and Slack or Notion connections move the note into the tools where follow-up happens. Clips are easier to review than a full recording."
+      ]
+    },
+    {
+      "heading": "Who tl;dv is for",
+      "paragraphs": [
+        "tl;dv fits sales teams that run discovery and demo calls all week. Recording, notes and CRM logging reduce the admin after each conversation. Managers get a library they can search when a deal stalls. That is the core use case, and it is also the most competitive.",
+        "Customer success teams use it to keep context between calls. A new account manager can read the history instead of asking the customer to repeat everything. Multilingual transcription helps when calls happen in several languages. Check the supported language list first.",
+        "Product and research teams record interviews and pull quotes. The clip and transcript tools make evidence easier to share with designers and engineers. Small teams can start on the free plan, but the AI caps arrive quickly. Budget for Pro if research is ongoing."
+      ]
+    },
+    {
+      "heading": "A workflow teardown: a sales call in tl;dv",
+      "paragraphs": [
+        "Connect the calendar and let tl;dv join scheduled calls, or start a recording from the meeting app. The bot appears as a participant, so tell the customer what it does before the call starts. Consent is part of the workflow, not an afterthought.",
+        "After the call, open the AI notes and check the summary against the transcript. Assign action items and edit the follow-up email before sending. The notes and recording stay linked in the library, and that review takes a few minutes.",
+        "Add the call to a CRM record, either through the native integration or an automation. Share a clip with the account team when a specific quote matters. The next call starts with the previous context in view. This is where the time saving appears.",
+        "Once a month, run a multi-meeting report on objections or competitor mentions. Read the underlying calls before acting on the chart. The report is a pointer, not a verdict, and the transcript is the evidence. Coaches should sample the audio too."
+      ]
+    },
+    {
+      "heading": "What to check before committing to tl;dv",
+      "paragraphs": [
+        "Confirm the language coverage for your calls. tl;dv advertises more than 30 languages, but accuracy varies by language pair and audio quality. Test a real call in each language before rolling it out. Do not assume English accuracy carries over.",
+        "Check the AI limits on the free plan. Ten meetings with AI notes and ten Ask AI queries will not last a busy week. Pro is the realistic tier for anyone who records daily, so price it per seat before committing. Annual billing lowers the rate.",
+        "Review consent and retention rules. Recording laws differ by region, and a visible bot does not replace a clear notice. Decide who can download recordings and how long they stay before the pilot begins. Put the policy in writing and tell guests.",
+        "Test the CRM mapping on a few calls. A sync that dumps every note into one field creates clutter, and fixing it later is tedious. Also confirm whether you need the Business tier for multi-meeting reports and custom vocabulary. Those are the main upgrade triggers."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free AI use is capped at ten meetings with notes and ten Ask AI queries.",
+    "Multi-meeting reports and custom vocabulary require the Business plan.",
+    "Transcription accuracy varies by language, accent and audio quality.",
+    "Enterprise security features such as SSO and SCIM are quote-only."
+  ],
+  "faq": [
+    {
+      "question": "How much does tl;dv cost?",
+      "answer": "The free plan costs $0 with no card. Pro costs €29 per seat per month, or €18 billed annually. Business costs €39 monthly, or €29 billed annually."
+    },
+    {
+      "question": "Is the free plan really unlimited?",
+      "answer": "Yes for recording and transcription in more than 30 languages. AI notes are limited to ten meetings and ten Ask AI queries, so heavy users need Pro."
+    },
+    {
+      "question": "Does tl;dv have an API?",
+      "answer": "Pro and above list API access, webhooks and an MCP server. The free plan does not include them. Business adds team-wide automation and reporting, and Enterprise adds more controls."
+    },
+    {
+      "question": "Which languages does tl;dv support?",
+      "answer": "tl;dv transcribes more than 30 languages and can translate transcripts and summaries. Accuracy depends on the language pair and call audio. Test your own calls before rollout."
+    },
+    {
+      "question": "Does tl;dv update my CRM?",
+      "answer": "Yes. tl;dv logs notes and outcomes into CRM tools and connects to Slack, Notion and thousands of other apps. Mapping is configured per team, so test it before a rollout."
+    }
+  ],
+  "sources": [
+    {
+      "name": "tl;dv pricing",
+      "url": "https://tldv.io/pricing/"
+    },
+    {
+      "name": "tl;dv",
+      "url": "https://tldv.io/"
+    }
+  ]
+}

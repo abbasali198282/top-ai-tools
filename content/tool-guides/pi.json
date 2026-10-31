@@ -1,0 +1,106 @@
+{
+  "slug": "pi",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Pi is Inflection AI's personal assistant, designed for conversation rather than command execution. It asks how you are, remembers the thread and offers a calm tone that suits thinking out loud.",
+    "Pi is free on the web, iOS and Android, with voice mode on mobile. There is no published paid plan and no developer API. It is a companion for everyday questions and decisions.",
+    "The design favours reassurance over efficiency. That makes it a poor fit for urgent factual work and a good fit for thinking aloud. Knowing that saves disappointment."
+  ],
+  "highlights": [
+    {
+      "feature": "Supportive conversational style",
+      "detail": "Pi responds with questions and reflections before advice. The tone is warmer than a productivity assistant. That style helps when you are unsure what you actually want to ask."
+    },
+    {
+      "feature": "Voice mode on mobile",
+      "detail": "The iOS and Android apps support speaking to Pi. Voice suits brainstorming while walking or cooking. It also makes the assistant feel more like a conversation partner."
+    },
+    {
+      "feature": "Everyday planning help",
+      "detail": "Pi can help with reminders, shopping and simple plans. It is not a project manager, but it handles the small tasks people mention in passing. You still confirm and act on the result."
+    },
+    {
+      "feature": "Free on web and mobile",
+      "detail": "Pi costs nothing to use and runs in a browser or an app. There is no trial clock and no credit card step. That low barrier is a large part of its appeal."
+    },
+    {
+      "feature": "Built by a public benefit corporation",
+      "detail": "Inflection AI describes itself as a public benefit corporation. That structure is part of how the company presents its priorities. It does not change what the product can do."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Pi cost?",
+      "paragraphs": [
+        "Pi is free. We found no subscription, credit system or paid tier on the Pi site. You can use it on the web, iOS and Android without a purchase. The absence of a price also means there is no contract or service-level agreement. The service can change without notice. That is normal for a free consumer assistant.",
+        "There is no API, so you cannot buy usage for an application. Pi is intended for people typing or speaking to it directly, not for building products on top. A free product can still change. Features may move behind a subscription later, as happened with other assistants. Use Pi for work you can repeat elsewhere. Do not build a process that depends on it staying free."
+      ]
+    },
+    {
+      "heading": "What Pi does well",
+      "paragraphs": [
+        "Pi is good at the opening move. If you are anxious about a conversation or unsure how to start a plan, it asks useful questions. The reply is usually gentle rather than clinical. Voice mode makes it easy to use in the middle of the day. You can talk through a decision while doing something else. The transcript remains available to continue later.",
+        "Small practical requests work too. Pi can suggest a shopping list or set out a simple schedule. It is not the tool for a complex spreadsheet or a multi-stage project. The assistant keeps a conversational thread rather than a task list. It can return to an earlier point without being reminded. That continuity is the feature people notice most. It also makes long chats feel personal, which cuts both ways."
+      ]
+    },
+    {
+      "heading": "Who should use Pi?",
+      "paragraphs": [
+        "Pi suits people who find command-style assistants cold. The conversational rhythm makes it easier to think aloud. It is also a low-pressure way to try AI for the first time. Writers and students can use it to explore an idea before drafting. A short back-and-forth often surfaces a better angle than a single prompt. The output is a starting point, not a finished piece.",
+        "Developers and operations teams should look elsewhere. Pi has no API, no admin console and no integrations for work systems. It is a personal tool, not infrastructure. People navigating a change often use Pi to rehearse conversations. A job interview or a difficult talk can be practised without an audience. The feedback is supportive, so pair it with honest human advice. That combination is more useful than either alone."
+      ]
+    },
+    {
+      "heading": "A Pi workflow for a hard decision",
+      "paragraphs": [
+        "Describe the situation in a few sentences and say what you are worried about. Do not ask for a verdict straight away. Let Pi reflect the trade-offs back to you first. Answer its follow-up questions honestly. That is where the useful details emerge, such as a constraint you had not named. Ask it to summarise the options once the picture is clearer.",
+        "Close with a small next step and, if helpful, a reminder. Pi can hold the plan in the conversation, but you still need to act. Return later and ask what you decided. Ask Pi to summarise your own words rather than give advice. A summary shows what you actually said, not what you meant. Then ask what you might be avoiding. Write the next step yourself and keep it small."
+      ]
+    },
+    {
+      "heading": "What to check before relying on Pi",
+      "paragraphs": [
+        "Treat factual answers as a draft. Pi is built for conversation, and it is not a search engine with citations. Verify names, dates and numbers elsewhere. Read the privacy policy before sharing personal details. A supportive assistant invites disclosure, so the retention rules matter more than usual. Decide what you are comfortable typing.",
+        "Check the app permissions if you use voice. Microphone access and notification settings should match what you expect. Revoke anything you do not need. Check the age requirements before sharing it with a younger user. Consumer assistants set their own rules. Also decide whether you want chat history saved. The privacy settings control that choice, and they are worth a look."
+      ]
+    }
+  ],
+  "limitations": [
+    "Pi offers no public API for developers.",
+    "It has no team administration, integrations or work controls.",
+    "Answers are conversational and may lack current sourcing.",
+    "There is no published service-level agreement for the free service."
+  ],
+  "faq": [
+    {
+      "question": "Is Pi free?",
+      "answer": "Yes. Pi is free on the web, iOS and Android. We found no paid subscription or credit system on the Pi site. No card is required."
+    },
+    {
+      "question": "Does Pi have an API?",
+      "answer": "No. Pi is a consumer assistant without a public developer API. Teams that need programmatic access should choose another product. There is no developer platform."
+    },
+    {
+      "question": "What platforms does Pi run on?",
+      "answer": "Pi runs in a web browser and through iOS and Android apps. Voice mode is available in the mobile apps. The web app needs no install."
+    },
+    {
+      "question": "Who makes Pi?",
+      "answer": "Pi is made by Inflection AI, which describes itself as a public benefit corporation. The company positions Pi as a personal intelligence partner. The company publishes the product directly."
+    },
+    {
+      "question": "Can Pi help with reminders and shopping?",
+      "answer": "Yes. Pi lists chat, shopping and reminders among its uses, alongside voice conversation. Complex project management is outside its scope. It is not a calendar replacement."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pi",
+      "url": "https://pi.ai"
+    },
+    {
+      "name": "Inflection AI",
+      "url": "https://inflection.ai"
+    }
+  ]
+}

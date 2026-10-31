@@ -1,0 +1,107 @@
+{
+  "slug": "napkin-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Napkin AI turns written text into diagrams, charts and visual explanations. You paste or import content, generate visual options and restyle the one that fits.",
+    "The tool avoids prompt engineering. It reads the text itself and proposes visuals. That suits people who know what they want to explain but not how to draw it.",
+    "This guide covers the published plans, how credits are consumed and what to check before using it for client work. Its output is meant for explanation, not decoration. Clear writing produces better diagrams than polished prompts."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to visual",
+      "detail": "Select a passage and Napkin proposes diagrams, charts and annotated graphics built from that content. You choose the option that best matches the idea."
+    },
+    {
+      "feature": "Fully editable output",
+      "detail": "Nothing in a generated visual is locked. Colours, shapes, labels and layout can all be changed, so the result can match an existing deck or document style."
+    },
+    {
+      "feature": "File imports",
+      "detail": "Text can arrive from PPT, DOC, PDF, HTML and Markdown files. That means an existing report can become diagrams without retyping the content."
+    },
+    {
+      "feature": "Multi-format export",
+      "detail": "Visuals export as PNG, PDF, PPT and SVG. PowerPoint and SVG are the useful formats for teams that need to keep editing after the file leaves Napkin."
+    },
+    {
+      "feature": "Brand Studio",
+      "detail": "Brand colours and fonts can be applied to every visual. Pro adds unlimited custom branding and font uploads, which matters when output carries a client identity."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does Napkin AI cost?",
+      "paragraphs": [
+        "The free plan costs nothing and renews weekly. It includes 500 AI credits per week, unlimited visual editing, unlimited imports and unlimited PNG and PDF export. Free output carries Napkin branding, and PowerPoint and SVG export are not included. That limits the free tier to drafts and internal documents.",
+        "Plus costs $9 per person per month and includes 10,000 credits each month. It adds premium AI image models, unlimited PPT and SVG export, three brand styles and removes the branding. Pro costs $22 per person per month with 30,000 credits, exclusive designs, unlimited custom branding, font uploads and optional credit top-ups. Annual billing saves 25 percent.",
+        "Monthly billing costs $12 for Plus and $30 for Pro. Annual billing lowers those rates to $9 and $22, a saving of 25 percent. Enterprise is quoted through a contact form rather than a published table. The free allowance refreshes weekly rather than monthly. That suits occasional use, but a single long document can consume it in one action. Paid plans reset monthly."
+      ]
+    },
+    {
+      "heading": "How text becomes a diagram",
+      "paragraphs": [
+        "Credits are charged by the word. Napkin states that roughly one credit applies per word selected for generation, though it notes this may change for complex outputs. That rate makes long documents expensive. Selecting a 2,000 word section costs about 2,000 credits, which is four weeks of the free allowance in one action. Generation returns several visual interpretations. You pick one, then edit shapes, labels and colours rather than regenerating from a new prompt.",
+        "Because edits are manual, iteration does not consume credits. The expensive step is the first generation, not the refinement that follows. Slides is in beta and turns an outline into a presentation-ready deck. Mind maps, flowcharts and data charts are listed as separate visual types. The API is aimed at teams that generate visuals inside their own workflow."
+      ]
+    },
+    {
+      "heading": "Who Napkin AI is for",
+      "paragraphs": [
+        "Consultants and analysts are the clearest fit. Turning a written finding into a diagram is a routine task that usually interrupts more valuable work. Teachers and technical writers benefit from fast visual explanations. A process described in a paragraph becomes a flow that a reader can follow. Marketing teams use it to break up long content. A blog post or report gains an infographic without a separate design request.",
+        "Designers should not expect a layout tool. Napkin produces explanatory visuals, not full page designs or brand systems. Teachers, analysts and technical writers share the same need. They understand the material but lack the time to draw it. Napkin shortens that gap without asking them to learn a design tool."
+      ]
+    },
+    {
+      "heading": "A Napkin AI workflow for a deck",
+      "paragraphs": [
+        "Draft the argument in text before opening Napkin. Clear sentences with one idea each produce better diagrams than bullet fragments. Select only the section you need visualised. Whole-document selection burns credits and returns visuals that try to cover too much. Choose the simplest option offered. Diagrams with fewer elements survive small screen sizes and printing far better than dense ones.",
+        "Restyle to the deck palette, then export as SVG or PPT. Both formats keep the visual editable once it lands in the presentation, and the source text is worth keeping for reuse later. Imports accept PPT, DOC, PDF, HTML and Markdown files. An existing report can become visuals without retyping. Long files still need trimming before generation, because credits follow the selected word count."
+      ]
+    },
+    {
+      "heading": "What to check before buying Napkin AI",
+      "paragraphs": [
+        "Estimate words rather than visuals. Since credits track word count, a heavy document workflow needs Plus or Pro even if the number of diagrams is small. Confirm the export formats your team needs. PowerPoint and SVG are paid features, and a free account cannot deliver either. Check the branding rules. Free visuals carry Napkin branding, and removing it requires Plus or above.",
+        "Review the data terms if you handle client material. Napkin states it is SOC 2 Type II compliant and ISO 27001 certified, with training preferences you can change. Seat costs apply to every member who accepts a teamspace invitation. Cancelling keeps your content, but paid editing features stop at the end of the billing period. Free accounts can opt out of having their data used for training."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits are charged at about one per word selected, so long documents consume allowances quickly.",
+    "Free visuals carry Napkin branding, and PowerPoint and SVG export require a paid plan.",
+    "The generated visual set is limited to what the tool proposes, with no blank-canvas diagramming mode described.",
+    "Per-seat pricing means a review group of occasional users still pays for every seat."
+  ],
+  "faq": [
+    {
+      "question": "How much does Napkin AI cost?",
+      "answer": "Free includes 500 credits per week. Plus costs $9 per person per month with 10,000 credits, and Pro costs $22 with 30,000 credits and full branding controls."
+    },
+    {
+      "question": "How are credits calculated?",
+      "answer": "Napkin charges roughly one credit per word selected for generation. Editing an existing visual does not consume additional credits."
+    },
+    {
+      "question": "Can I export to PowerPoint?",
+      "answer": "Yes, on Plus and Pro. The free plan exports PNG and PDF, and carries Napkin branding on the visuals it produces."
+    },
+    {
+      "question": "Does Napkin work with existing documents?",
+      "answer": "Yes. It imports PPT, DOC, PDF, HTML and Markdown files, so existing reports can be converted into visuals without retyping."
+    },
+    {
+      "question": "Is there a discount for annual billing?",
+      "answer": "Yes. Napkin states that annual plans save 25 percent compared with paying monthly. Credits are allocated by plan, and the free allowance refreshes each week."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Napkin AI pricing",
+      "url": "https://www.napkin.ai/pricing/"
+    },
+    {
+      "name": "Napkin AI homepage",
+      "url": "https://www.napkin.ai/"
+    }
+  ]
+}

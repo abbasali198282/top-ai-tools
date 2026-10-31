@@ -1,0 +1,114 @@
+{
+  "slug": "poe",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Poe is Quora's chat platform that gathers models from several labs behind one login. Instead of paying each provider separately, you spend a shared points balance across them. A free daily allowance lets you test the service before paying.",
+    "Paid subscriptions raise the points available each month. Poe's public pricing page did not show plan rates without a signed-in session, so this guide does not quote a price. The product itself is easy to try.",
+    "The app suits people who want breadth without four separate subscriptions. Bot building gives them a reason to stay once the novelty fades. Neither feature requires a technical background."
+  ],
+  "highlights": [
+    {
+      "feature": "Many frontier models in one place",
+      "detail": "Poe lists chat models from OpenAI, Anthropic, Google and other providers. You switch between them without opening separate accounts. That makes side-by-side comparison the main reason to use the app."
+    },
+    {
+      "feature": "Points shared across models",
+      "detail": "Every message draws on one points balance. Expensive models consume more points than small ones. The design keeps billing simple, but it makes cost per conversation hard to predict."
+    },
+    {
+      "feature": "Custom bots from prompts or files",
+      "detail": "You can create a bot with instructions alone or attach uploaded knowledge. Published bots appear in Poe's directory for other people to use. No coding is required for the basic route."
+    },
+    {
+      "feature": "Creator monetization",
+      "detail": "Poe runs a program that pays creators when people use their bots. Poe states that it covers the model costs behind those bots. The scheme turns a hobby bot into a possible small income stream."
+    },
+    {
+      "feature": "API for server bots",
+      "detail": "Developers can build server bots that answer through Poe's API. The bot handles requests on your own infrastructure and returns a response. This suits teams that need custom logic behind a chat interface."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Poe cost?",
+      "paragraphs": [
+        "Poe uses a points system rather than per-model billing. Free accounts receive a daily points allowance, which is enough for light use. Heavier use requires a paid subscription that adds points each month. The pricing page asked for a signed-in session in our check. We could not confirm monthly or annual rates, so no figure is quoted. Treat outside price lists as unverified until Poe shows it in your account.",
+        "Points are shared across every model and bot. A long conversation with a large model can drain a balance quickly. Before subscribing, note how many points your normal prompts consume in a week. That weekly check is more useful than the plan's headline points figure.",
+        "Billing periods also matter. An annual plan may lower the monthly equivalent, but only the checkout page shows the real total. Taxes and regional pricing can change the figure again. Confirm the renewal date and the cancellation terms before you commit to a year."
+      ]
+    },
+    {
+      "heading": "Key features that separate Poe from a single chatbot",
+      "paragraphs": [
+        "The core feature is model choice. You can send the same question to two providers and compare answers in separate chats. Poe keeps the history for each bot, which helps when you return to a topic. Bots add a layer of reuse. A bot can carry a system prompt, a tone and uploaded reference files. Once published, it gives users a consistent starting point instead of a blank chat box.",
+        "The server bot API extends this to code. Your service receives a request from Poe and returns the answer. That pattern supports retrieval, tool calls and business logic that a prompt alone cannot handle. Teams with private data can keep the logic on their own servers.",
+        "The catalogue is not fixed. Providers add, retire and rename models throughout the year. A bot pinned to one model can behave differently after an update. Check which model is active before you trust a long-running workflow, and keep a fallback in mind."
+      ]
+    },
+    {
+      "heading": "Who should use Poe?",
+      "paragraphs": [
+        "Poe suits people who compare models often. Writers, researchers and developers can test an answer across providers without managing four subscriptions. The shared balance keeps the admin work low. Bot creators are a second audience. A teacher can package a tutoring prompt, and a support team can share a narrow assistant. Publishing is quick, and the monetization program gives the work a possible return.",
+        "Teams with strict procurement needs should look elsewhere. Poe is a consumer product at heart, and it does not publish the admin controls that IT departments usually request. Individual buyers get the most value. A shared workspace feature would change that, but none is described on the site.",
+        "Teachers and support leads can package a narrow assistant for a group. The published bot becomes a shared starting point for everyone. That is more consistent than asking each person to reuse the same prompt document, and it is easier to update later."
+      ]
+    },
+    {
+      "heading": "A Poe workflow from question to published bot",
+      "paragraphs": [
+        "Start with a prompt you already know well. Send it to two or three models and read the differences in tone, length and accuracy. Keep the reply that fits your task, not the one that looks longest. Next, turn the winning prompt into a bot. Add a clear role, a few examples and any reference document the bot should follow. Test it with awkward questions before you publish.",
+        "Publishing puts the bot in front of other users. Watch which prompts arrive and refine the instructions in response. If you need private logic, move the same idea to a server bot through the API. The published bot and the server bot can share the same prompt.",
+        "Keep a short log of prompts that worked. Points disappear quickly during long comparisons, and a saved prompt lets you repeat a test without rewriting it. Review the log monthly, remove what no longer helps and fold the best instructions into your bot."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Poe",
+      "paragraphs": [
+        "Confirm the current plan price inside your account. Pricing varies by region and billing period, and the public page may not reflect your offer. Do not budget from a figure you have not seen. Estimate your points burn with real work. Run a typical week of prompts and record the balance drop. That number matters more than the headline allowance on a plan page.",
+        "Review how uploaded knowledge is stored and whether it can be removed. Also check that the models you rely on remain available, since provider catalogues change without much notice. Check how to export or delete your history. A long archive is useful, but it also holds anything sensitive you typed. Confirm the retention policy before uploading client documents, and ask whether deleted bots disappear from public listings."
+      ]
+    }
+  ],
+  "limitations": [
+    "Plan prices were not visible without an account, so we could not verify them.",
+    "Points make the cost of a long conversation difficult to forecast.",
+    "Published bot quality varies widely and depends on the creator.",
+    "The product offers few administrative controls for managed teams."
+  ],
+  "faq": [
+    {
+      "question": "Is Poe free to use?",
+      "answer": "Yes. Free accounts receive a daily points allowance that covers light chatting. Paid subscriptions add points, but Poe did not show plan prices to us without a signed-in session."
+    },
+    {
+      "question": "Which AI models are available on Poe?",
+      "answer": "Poe lists models from OpenAI, Anthropic, Google and other providers. The exact catalogue changes over time, so check the model picker in your account for the current list."
+    },
+    {
+      "question": "Can I create my own bot on Poe?",
+      "answer": "Yes. You can define a bot with a prompt or uploaded knowledge and publish it for others. More advanced server bots can be built through the developer API."
+    },
+    {
+      "question": "Does Poe have an API?",
+      "answer": "Yes. Poe documents an API for server bots, where your own service handles requests and returns answers. This is aimed at developers who need custom logic behind a bot."
+    },
+    {
+      "question": "Can bot creators earn money on Poe?",
+      "answer": "Poe operates a creator monetization program for published bots. Poe states that it covers the model costs, and creators are paid based on usage of their bots."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Poe creator platform",
+      "url": "https://creator.poe.com/"
+    },
+    {
+      "name": "Poe pricing page",
+      "url": "https://poe.com/pricing"
+    },
+    {
+      "name": "Poe",
+      "url": "https://poe.com"
+    }
+  ]
+}

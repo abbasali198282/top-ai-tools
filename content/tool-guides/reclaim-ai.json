@@ -1,0 +1,113 @@
+{
+  "slug": "reclaim-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Reclaim.ai is a calendar assistant that schedules work around your existing events. You add tasks, habits and meeting types, and Reclaim finds time for them in Google Calendar or Outlook. When a conflict appears, it moves the flexible items.",
+    "The product is aimed at people whose calendars fill with meetings before any real work is planned. It adds focus blocks, buffers and recurring one-on-ones, then adjusts them as the week changes. A free Lite plan is available, and paid plans start at $10 per user per month. The tool does not replace a task manager."
+  ],
+  "highlights": [
+    {
+      "feature": "Auto-scheduling around meetings",
+      "detail": "Tasks and habits are placed into open slots around meetings. Reclaim respects working hours, priorities and duration. Flexible items move when the calendar changes, rather than piling up at the end of the week."
+    },
+    {
+      "feature": "Focus Time and Buffer Time",
+      "detail": "Focus blocks are defended against meeting invites, and buffers add breathing room between calls. Both can be set per day or per week. The result is a calendar with fewer back-to-back stretches."
+    },
+    {
+      "feature": "Habits and recurring routines",
+      "detail": "Habits schedule recurring work such as admin, exercise or deep reading. Reclaim can keep a habit at a minimum number of sessions per week. Missed sessions are rebooked when the calendar allows."
+    },
+    {
+      "feature": "Scheduling links and Smart Meetings",
+      "detail": "Booking links expose only the times Reclaim considers available. Smart Meetings handle recurring one-on-ones and can rotate times to protect focus. Team scheduling settings apply across a group."
+    },
+    {
+      "feature": "Team workload insights",
+      "detail": "Business and Enterprise plans show how time is split across a team. Managers can see meeting load and focus time before adding another recurring call. People analytics support capacity conversations."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What Reclaim.ai costs",
+      "paragraphs": [
+        "Lite is free and includes one scheduling link, two connected calendars and a one-week scheduling range. Paid tiers start at $12 per user per month on monthly billing, or $10 billed annually. The annual discount is consistent across plans, and Lite is a trial in practice.",
+        "Starter costs $18 monthly, or $15 billed annually. It raises the scheduling range to eight weeks, allows three links and removes the calendar sync limit. Business costs $22 monthly, or $18 annually, with unlimited links and webhooks. Enterprise adds SSO and SCIM.",
+        "Enterprise costs $22 per user per month billed annually and adds SSO, SCIM provisioning, domain capture, security reviews and company onboarding. Those controls matter for larger organizations, not for a solo user. Reclaim's pricing page lists annual rates for every paid tier."
+      ]
+    },
+    {
+      "heading": "Reclaim.ai's scheduling features",
+      "paragraphs": [
+        "The planner is the control surface. Tasks, habits and meetings appear in one view, and Reclaim proposes where each flexible item should go. You can accept the plan or lock an item to a specific time. Locking is useful for routines that cannot move.",
+        "Focus Time and Buffer Time protect the working day. Focus blocks are treated as busy by scheduling links, so colleagues cannot book over them. Buffers add a gap before or after meetings, and both can vary by day. These two settings deliver most of the value.",
+        "Smart Meetings and scheduling links handle the meeting side. One-on-ones can rotate times to avoid always landing on the same slot. Links only show availability that Reclaim considers genuinely open, which reduces double booking. Team rules keep the group consistent.",
+        "Tasks and habits connect the calendar to recurring work. A task with a deadline gets scheduled backwards from that date. A habit gets a weekly target and is rebooked when life intervenes, so the plan survives a busy Tuesday. Both need honest durations to work."
+      ]
+    },
+    {
+      "heading": "Who Reclaim.ai is for",
+      "paragraphs": [
+        "Reclaim suits knowledge workers with meeting-heavy calendars. Engineering managers, consultants and founders often lose focus time to other people's scheduling. The product gives that time a defender, without requiring a new task system. It works best alongside an existing task list.",
+        "Teams use it for shared scheduling rules and workload visibility. Business and Enterprise plans add analytics and admin controls. A team that lives in Google Calendar or Outlook can adopt it without changing meeting tools. Microsoft 365 shops should confirm Outlook support.",
+        "It is less useful for people who work from a single task list all day. Reclaim schedules time, but it does not manage projects or dependencies. Teams needing Gantt charts or sprint boards should pair it with a project tool. Calendar defence is a narrow, useful job."
+      ]
+    },
+    {
+      "heading": "A workflow teardown: defending focus time with Reclaim.ai",
+      "paragraphs": [
+        "Connect Google Calendar or Outlook and set working hours. Add tasks with durations and deadlines, and mark which ones can move. Reclaim places them into open slots and shows the resulting week before you commit. Start with three or four tasks, not thirty.",
+        "Create a daily Focus Time block and a short buffer between meetings. Set both as recurring habits with a minimum number of sessions. Reclaim defends those blocks when new invitations arrive, and reschedules them when it cannot. Check the first week's result daily.",
+        "Use a scheduling link for external calls. The link reflects tasks, focus blocks and buffers, so a prospect sees fewer but better slots. Smart Meetings apply the same logic to recurring one-on-ones across a team. Shorter availability protects the work that matters.",
+        "Review the planner each Friday. Look for tasks that moved repeatedly and habits that never happened. Shorten durations or reduce the habit target, then let the next week reflect a realistic plan. The tool mirrors your estimates, so bad estimates produce a bad schedule."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Reclaim.ai",
+      "paragraphs": [
+        "Confirm which calendar you use. Reclaim supports Google Calendar and Outlook, and the free Lite plan limits connected calendars and syncs. A mixed environment needs a paid tier and a quick test of cross-calendar blocking. Check that focus blocks appear as busy everywhere.",
+        "Check the scheduling range you need. Lite looks one week ahead, Starter eight weeks and Business twelve. A consultant who books clients months ahead will need a higher tier, even if the other features are unused. Range is a quiet pricing lever.",
+        "Decide whether you need webhooks or analytics. Webhooks start on Business, and team workload views sit above Lite. If you only need personal focus time, Starter may be enough, so avoid paying for admin features you will not use. Match the tier to the workflow.",
+        "Tell colleagues how the calendar works. A focus block that nobody respects becomes a meeting slot, and a scheduling link with no explanation looks broken. Publish the rules and review them after a month. Adoption is social as much as technical, so expect an adjustment week."
+      ]
+    }
+  ],
+  "limitations": [
+    "Lite looks only one week ahead and allows one scheduling link.",
+    "Reclaim supports Google Calendar and Outlook, not every calendar provider.",
+    "No general public API is documented; integrations rely on webhooks.",
+    "Auto-scheduling quality depends on honest task durations and priorities."
+  ],
+  "faq": [
+    {
+      "question": "How much does Reclaim.ai cost?",
+      "answer": "Lite is free. Starter costs $12 per user per month, or $10 billed annually. Business costs $18 monthly, or $15 annually, and Enterprise costs $22 annually."
+    },
+    {
+      "question": "Is there a free Reclaim.ai plan?",
+      "answer": "Yes. The Lite plan is free and includes one scheduling link, two connected calendars and a one-week scheduling range. It needs no credit card and is not a trial."
+    },
+    {
+      "question": "Does Reclaim work with Google Calendar and Outlook?",
+      "answer": "Reclaim works with Google Calendar and Outlook. It can sync events between them on paid plans. Other calendar providers are not listed. Check your setup before paying."
+    },
+    {
+      "question": "Does Reclaim.ai have an API?",
+      "answer": "Reclaim does not document a general public API. Webhooks are available on Business and above, and the Enterprise plan adds SSO and SCIM provisioning. Ask support about specific integrations."
+    },
+    {
+      "question": "How do Reclaim habits work?",
+      "answer": "Habits are recurring events with a target number of sessions per week. Reclaim schedules them around meetings and rebooks missed sessions, provided the week still has room."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reclaim.ai pricing",
+      "url": "https://reclaim.ai/pricing"
+    },
+    {
+      "name": "Reclaim.ai",
+      "url": "https://reclaim.ai/"
+    }
+  ]
+}

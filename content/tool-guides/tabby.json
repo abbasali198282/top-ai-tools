@@ -1,0 +1,114 @@
+{
+  "slug": "tabby",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Tabby is a self-hosted coding assistant for teams that cannot send source code to a vendor. It runs as a server on your own infrastructure and serves completion and chat to extensions in common editors. Code and prompts stay inside the network.",
+    "The code is open source, with a free Community plan and paid Team and Enterprise options. This guide explains how the server is deployed and which models it can run. It also covers what the pricing page does and does not publish. The trade-off is hardware and staff time."
+  ],
+  "highlights": [
+    {
+      "feature": "Self-hosted server",
+      "detail": "Tabby runs inside your network and keeps code on your infrastructure. Deployment options include Docker, Homebrew, and a Hugging Face Space, with an API for integrations."
+    },
+    {
+      "feature": "Editor extensions",
+      "detail": "Extensions bring completion and chat into VS Code, JetBrains IDEs, Vim and Neovim, and Eclipse. The server does the model work, so each developer machine needs only the plugin."
+    },
+    {
+      "feature": "Open-weight models",
+      "detail": "Tabby's model registry lists StarCoder, StarCoder2, CodeLlama, and CodeGen variants. You choose a model, host it yourself, and control the hardware that serves it. The registry is not a fixed list."
+    },
+    {
+      "feature": "Repository context",
+      "detail": "The server parses code into Tree-sitter tags to build prompts from nearby context. That local indexing is how completion stays relevant without sending the repository to a third party."
+    },
+    {
+      "feature": "Community and paid plans",
+      "detail": "The Community plan is free and self-onboarded. Team and Enterprise plans add an enterprise-first setup, flexible deployment, and enhanced security support, with pricing handled through a demo. The plan adds support and deployment help. Support is included."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What does Tabby cost?",
+      "paragraphs": [
+        "The Community plan is free and self-onboarded. The code is open source under Apache 2.0, with the ee directory licensed separately. A team can run the server without paying for a licence, as long as it supplies the hardware. Ask the vendor which directory features need a commercial licence.",
+        "Team and Enterprise plans are quote-only. The pricing page asks for a demo rather than listing a monthly rate, so there is no public per-seat figure to compare. Buyers should request a written quote that covers support and deployment help.",
+        "The real cost is infrastructure. A GPU server large enough to serve a code model runs continuously, whether or not developers are typing. Add staff time for upgrades, backups, and model evaluation before comparing Tabby with a hosted assistant. Price the electricity and replacement cycle for that machine as well."
+      ]
+    },
+    {
+      "heading": "How does the Tabby server work?",
+      "paragraphs": [
+        "Tabby runs as a server inside your network. Developers install an editor extension, and the extension sends completion and chat requests to that server. Code never travels to a third-party API, which is the main reason teams choose it. Firewall rules can restrict the server to your office or VPN.",
+        "The server parses repositories into Tree-sitter tags to build prompts from nearby context. That local index is how suggestions stay relevant without uploading the whole codebase. It also lets the server find related definitions and imports. The index is built locally and refreshed as the repository changes.",
+        "Deployment options include Docker, Homebrew, and a Hugging Face Space, with an API for integrations. The model registry lists StarCoder, StarCoder2, CodeLlama, and CodeGen variants. You choose a model, host it, and control the hardware that serves it. A smaller model often answers faster on modest hardware."
+      ]
+    },
+    {
+      "heading": "Who is Tabby for?",
+      "paragraphs": [
+        "It suits organisations with a strict rule against sending source code to external services. Banks, healthcare providers, and public-sector teams often fall into that group. They need completion and chat without a vendor seeing the repository. The Community plan lets them prove the setup before a purchase.",
+        "It also fits teams with GPU capacity and platform staff. Someone must run the server, tune models, and handle upgrades. A team without that capacity may find a hosted assistant cheaper than the hardware it would need. Budget for a part-time platform owner rather than a one-off install.",
+        "Individual developers can try the Community plan, but the product is built for shared deployment. The value grows when many developers use one server and one model configuration. Small teams should weigh the setup work against the benefit. A pilot with five developers is a reasonable first step."
+      ]
+    },
+    {
+      "heading": "A Tabby deployment walkthrough",
+      "paragraphs": [
+        "Start with a machine that meets the model's memory needs. The documentation suggests a T4 for 1-3B models and a V100 or A100 for 7-13B models. Pick a model size that matches the hardware you can keep running. Check the model licence before serving it to the whole company.",
+        "Install the server with Docker or Homebrew and connect it to a model. Create an account, generate a token, and point the editor extension at the server URL. Test completion on a small repository before inviting the wider team. Keep the first index to one repository so tests stay fast.",
+        "Add repositories to the index and check that prompts include useful context. Compare a few models on your own code rather than relying on generic rankings. Then write down the upgrade and backup process so the server is not a single person's responsibility."
+      ]
+    },
+    {
+      "heading": "What to check before adopting Tabby",
+      "paragraphs": [
+        "Confirm the licence boundary. The core is Apache 2.0, but the ee directory is licensed separately, so check which features fall on the paid side. Ask the vendor for the current terms rather than assuming everything is open. The repository lists the licence files, so the split is visible.",
+        "Size the hardware for peak use, not average use. Completion requests arrive in bursts, and a server that lags interrupts typing. Measure latency with the number of developers you expect, not a single test account. A slow server shows up as pauses between keystrokes and answers.",
+        "Ask what support covers and what it costs. Team and Enterprise are quote-only, so the quote should list support hours, upgrade help, and any deployment assistance. Compare that total with the staff time you would spend without it. Ask whether the quote includes model updates or only support."
+      ]
+    }
+  ],
+  "limitations": [
+    "Team and Enterprise pricing is quote-only, with no public per-seat rate.",
+    "Running the server requires GPU hardware and ongoing platform work.",
+    "The open-source licence covers the core, but the ee directory has separate terms.",
+    "Model quality depends on the open-weight model you choose and host."
+  ],
+  "faq": [
+    {
+      "question": "Is Tabby free?",
+      "answer": "The Community plan is free and self-onboarded. The core code is Apache 2.0, though the ee directory is licensed separately. Team and Enterprise plans are quote-only."
+    },
+    {
+      "question": "Can Tabby run fully offline?",
+      "answer": "Yes. The server, model, and index can all run inside your network. Developers need network access to the server, but code does not leave your infrastructure."
+    },
+    {
+      "question": "Which models does Tabby support?",
+      "answer": "The registry lists StarCoder, StarCoder2, CodeLlama, and CodeGen variants. You host the model yourself, so quality and speed depend on the size you can serve."
+    },
+    {
+      "question": "Does Tabby work in JetBrains IDEs?",
+      "answer": "Yes. Extensions cover VS Code, JetBrains IDEs, Vim and Neovim, and Eclipse. The server does the model work, so each machine needs only the plugin."
+    },
+    {
+      "question": "What hardware does Tabby need?",
+      "answer": "The documentation suggests a T4 for 1-3B models and a V100 or A100 for 7-13B models. Size for peak completion traffic rather than a single test user."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tabby pricing",
+      "url": "https://www.tabbyml.com/pricing"
+    },
+    {
+      "name": "Tabby documentation",
+      "url": "https://tabby.tabbyml.com/docs/welcome/"
+    },
+    {
+      "name": "Tabby model registry",
+      "url": "https://tabby.tabbyml.com/docs/models/"
+    }
+  ]
+}

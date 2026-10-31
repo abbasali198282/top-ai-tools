@@ -1,0 +1,115 @@
+{
+  "slug": "helicone",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Helicone is an observability layer for LLM applications. It records each request and turns those records into dashboards for cost, latency and usage. A proxy or SDK integration does the logging, so application code changes little.",
+    "The project is open source, and the hosted service has a free Hobby plan with 10,000 requests per month. Pro is $79 per month and Team is $799. Both paid tiers add usage-based charges on top of the platform fee.",
+    "It is a practical first observability tool because it can be added without changing the application's prompt logic."
+  ],
+  "highlights": [
+    {
+      "feature": "One-line proxy logging",
+      "detail": "Point your client at the Helicone proxy and requests are recorded. You can also instrument through an SDK. That makes it possible to add observability without rewriting each model call."
+    },
+    {
+      "feature": "Cost and latency dashboards",
+      "detail": "The dashboard shows spend, token use and response time. You can group by model, user or custom property. That helps find the feature or customer driving a bill."
+    },
+    {
+      "feature": "Caching and rate limits",
+      "detail": "Helicone can cache repeated responses and apply rate limits. Caching cuts both spend and latency for identical prompts. Rate limits protect a backend from a runaway client."
+    },
+    {
+      "feature": "Prompts and experiments",
+      "detail": "Prompts can be managed and tested in the platform. Experiments compare versions against the same traffic. Results sit next to the traces that produced them."
+    },
+    {
+      "feature": "Open-source codebase",
+      "detail": "The Helicone repository is public under the Apache 2.0 licence. Teams can inspect the code or run their own deployment. The hosted service remains the easier path for most users."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Helicone pricing: free hobby, $79 pro",
+      "paragraphs": [
+        "Hobby is free and includes 10,000 requests per month, 1GB of storage and one seat. It is limited to one organisation. Pro costs $79 per month and adds unlimited seats, alerts, reports and HQL. Usage-based pricing applies, and the plan starts with a seven-day free trial.",
+        "Team costs $799 per month. It covers five organisations, SOC 2 and HIPAA compliance features and a dedicated Slack channel. Usage-based charges also apply on this tier.",
+        "Enterprise is custom. It adds a custom MSA, SAML SSO, on-premises deployment and bulk cloud discounts. The public page does not list a starting price for that tier.",
+        "The tiers differ in seats, query tools and compliance features more than in basic logging. Hobby covers the basics, Pro removes the seat limit and adds HQL and alerts, and Team adds compliance. Match the plan to your team and obligations."
+      ]
+    },
+    {
+      "heading": "How Helicone records a request",
+      "paragraphs": [
+        "The proxy sits between your app and the model provider. It forwards the request, records the response and returns it to the caller. Configuration is usually a base URL change plus a key.",
+        "The SDK path instruments calls inside the application. It is useful when a proxy hop is undesirable or when you want more control over what is captured. Both paths feed the same dashboards.",
+        "Each record can carry custom properties. A team can tag requests by feature, customer or environment. Those tags become filters, which is what turns raw logs into an answer.",
+        "Storage is the other meter. Hobby includes 1GB, and long prompts with large responses add up. Decide how much history you need before you log every request forever."
+      ]
+    },
+    {
+      "heading": "Who Helicone is for",
+      "paragraphs": [
+        "The fit is a team that has LLM calls in production and little visibility into them. They want to know which feature costs the most and which requests are slow. Helicone answers those questions quickly.",
+        "It also suits teams that want caching without building it. A cache in front of repeated prompts can cut spend with little code. Rate limits add a second layer of protection.",
+        "It is less suited to teams that need deep evaluation workflows. Helicone has prompts and experiments, but evaluation-first platforms go further on datasets and scoring. Pair the tools if both matter.",
+        "The open-source option is a real advantage for data-sensitive teams. They can keep request logs inside their own network instead of sending them to a vendor. That choice trades convenience for operational work."
+      ]
+    },
+    {
+      "heading": "A Helicone workflow teardown",
+      "paragraphs": [
+        "Create an account and generate a key. Change the base URL in a staging app to the Helicone proxy, then send a few requests. Confirm that they appear in the dashboard with the right model and token counts.",
+        "Add custom properties for feature and user tier. Let the traffic run for a day, then sort by cost and latency. Pick the most expensive feature and inspect a sample of its requests.",
+        "Enable caching for a safe, repetitive prompt and measure the hit rate. Add a rate limit for the noisiest client. Review the bill after a week before rolling the proxy into production.",
+        "Keep a rollback path. Store the original provider URL so you can bypass the proxy if it has an outage. Observability should not become a single point of failure for the product."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Helicone",
+      "paragraphs": [
+        "Count requests, not users. The free plan is capped at 10,000 requests per month, and a chatty app can pass that quickly. Paid plans also carry usage-based charges. Estimate a busy month, not a quiet one.",
+        "Decide whether the proxy hop is acceptable. It adds a network step to every call. For latency-sensitive products, test the overhead before committing. Measure p95 latency with and without it.",
+        "Check the compliance terms for your data. Team adds SOC 2 and HIPAA features, while enterprise offers on-premises deployment. A free plan is not a compliance solution. Ask for the signed agreement before handling regulated data."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free Hobby plan is capped at 10,000 requests per month and one seat.",
+    "Pro and Team both add usage-based charges beyond the platform fee.",
+    "Self-hosting the open-source project shifts patching and uptime work to your team.",
+    "The proxy adds a network hop to every model request."
+  ],
+  "faq": [
+    {
+      "question": "How much does Helicone cost?",
+      "answer": "Hobby is free with 10,000 requests per month. Pro is $79 per month and Team is $799 per month, both with usage-based pricing on top. Enterprise is custom."
+    },
+    {
+      "question": "Is Helicone open source?",
+      "answer": "Yes. The Helicone repository is public under the Apache 2.0 licence. You can inspect the code and self-host it, though the hosted service is simpler to run."
+    },
+    {
+      "question": "Does Helicone require a proxy?",
+      "answer": "A proxy is one integration path, not the only one. You can also instrument requests through an SDK. Both feed the same cost, latency and usage dashboards."
+    },
+    {
+      "question": "Can Helicone cache LLM responses?",
+      "answer": "Yes. Caching is part of the platform and can reduce repeat calls. It works best for identical or highly similar prompts where a stale answer is acceptable."
+    },
+    {
+      "question": "Does Helicone support HIPAA?",
+      "answer": "The Team plan lists SOC 2 and HIPAA compliance features. Enterprise adds on-premises deployment and a custom agreement. Confirm the details with Helicone before handling patient data."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Helicone pricing",
+      "url": "https://www.helicone.ai/pricing"
+    },
+    {
+      "name": "Helicone on GitHub",
+      "url": "https://github.com/Helicone/helicone"
+    }
+  ]
+}

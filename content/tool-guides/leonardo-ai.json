@@ -1,0 +1,109 @@
+{
+  "slug": "leonardo-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Leonardo AI is a generative media platform for images, video and design assets. It offers a large model library, custom model training and a canvas editor.",
+    "A free tier provides daily fast tokens. Paid plans start at $12 per month and add monthly tokens, private creations and more personal models.",
+    "The platform is aimed at creators who need consistent visual output at volume. A developer API is billed separately from the subscription. Most teams start on the free tier, test a style, then move to a paid plan once volume grows."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-image and image-to-image",
+      "detail": "Prompts generate images across more than eighty models on paid plans. Reference images guide style and composition. The free tier limits model access to automatic selection."
+    },
+    {
+      "feature": "Custom model training",
+      "detail": "Paid plans include personal AI models, from ten on Essential to fifty on Ultimate. Training on your own references keeps characters, products or styles consistent. Each model occupies a slot in your plan."
+    },
+    {
+      "feature": "Canvas editing and upscaling",
+      "detail": "The image editor lets you refine, extend and adjust generated work. A universal upscaler raises resolution for print and large displays. Editing uses tokens like generation does."
+    },
+    {
+      "feature": "Motion and video generation",
+      "detail": "Stills can become short video clips with motion tools. Video models appear on higher tiers, and Ultimate adds relaxed generation for selected video models. Video consumes far more tokens than images."
+    },
+    {
+      "feature": "Public API with token billing",
+      "detail": "Developers can call Leonardo models through the API. API credit is separate from subscription tokens and does not expire. That makes it easier to budget production integrations separately."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Leonardo AI pricing: fast tokens by tier",
+      "paragraphs": [
+        "Free provides 150 fast tokens per day, automatic model selection and one personal collection. Creations are public. That tier is for testing, not client work. Essential costs $12 per month for 8,500 fast tokens, access to more than eighty models and private creations.",
+        "Premium costs $30 for 25,000 tokens and adds relaxed image generation on selected models. Ultimate costs $60 per month for 60,000 tokens, fifty personal models and relaxed video generation. Team plans start at $72 per month plus $24 per seat, with shared token pools. Yearly billing saves up to 20%."
+      ]
+    },
+    {
+      "heading": "How Leonardo AI handles a generation",
+      "paragraphs": [
+        "You choose a model, write a prompt and optionally attach a reference image. Settings control aspect ratio, style and quality. Each run deducts tokens based on the model and settings used. A cheap model with more iterations often beats an expensive one. Generated images land in a personal feed and can move into the editor.",
+        "There you can extend the frame, adjust details or upscale. Editing actions also consume tokens. Keep the original so you can retry without regenerating. Video and motion tools take a still or a prompt and produce a clip. These runs cost more because they need more compute. Unused tokens roll over into a bank with a cap set by your plan. Top-up tokens behave differently again."
+      ]
+    },
+    {
+      "heading": "Who Leonardo AI is for",
+      "paragraphs": [
+        "Game studios and marketers are the stated audience. Concept art, item icons and campaign visuals benefit from custom models that hold a style. Teams can reuse a trained model across a project. That saves prompt engineering on every new asset. Designers use the canvas for iteration rather than final layout.",
+        "Output moves into another tool for typography and brand rules. The editor is strongest at generating variants quickly. Precise vector work still belongs elsewhere. Solo creators can start free and move to Essential when public creations become a problem. Agencies should look at team plans, where shared tokens cover several seats. Teams with heavy video needs should compare Ultimate with the team tiers."
+      ]
+    },
+    {
+      "heading": "A Leonardo AI workflow, step by step",
+      "paragraphs": [
+        "Start with a style reference and a written brief. Generate a small batch across two or three models. Pick the model that handles your subject best before spending tokens on refinement. Save the prompt that worked. Train a custom model once you have a consistent look.",
+        "Use clean, well-lit references and a narrow subject. A model trained on mixed styles produces mixed results. Test it on ten prompts before using it in production. Refine selected images in the editor, then upscale only the final candidates. Keep the prompt and model name beside each approved asset.",
+        "For video, animate the strongest still rather than generating from scratch. Watch the token bank near the end of a billing cycle. Rollover has a cap, and top-ups behave differently from plan tokens. Plan large batches for the start of a cycle. Review token spend per finished asset, not per run."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Leonardo AI",
+      "paragraphs": [
+        "Estimate tokens per finished asset, not per generation. Iteration, upscaling and video all add cost. A plan that looks generous for images can disappear quickly with video work. Build the estimate from your own first week. Confirm the commercial terms for your plan.",
+        "Free creations are public, and paid plans unlock private work. Check the licence terms for client deliverables before relying on any tier. Public visibility can be a deal breaker for agencies. Decide whether you need the API. API credit is separate and does not expire, which suits occasional production runs.",
+        "Subscription tokens cannot be used for API calls. Budget for both if your team creates and builds. Test custom model quality on your own references. Training slots are limited by tier, and a poor model wastes one. Start with a single well-defined subject. Expand only after the first model produces usable results.",
+        "Plan for the rollover cap before a big push. Banked tokens are capped by tier, so a quiet month cannot fund a huge launch. Schedule heavy batches early in a cycle so you can measure burn. Keep a small buffer for client revisions, which rarely arrive on schedule."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free plan creations are public, not private.",
+    "Video generation consumes tokens far faster than images.",
+    "API usage is billed separately from subscription tokens.",
+    "Custom model slots are capped by plan, from ten to fifty."
+  ],
+  "faq": [
+    {
+      "question": "Is Leonardo AI free?",
+      "answer": "Yes, there is a free tier with 150 fast tokens per day and automatic model selection. Creations are public, and paid plans start at $12 per month."
+    },
+    {
+      "question": "How much does Leonardo AI cost?",
+      "answer": "Essential costs $12 per month, Premium $30 and Ultimate $60. Team plans start at $72 per month plus $24 per seat, and yearly billing saves up to 20%."
+    },
+    {
+      "question": "Does Leonardo AI have an API?",
+      "answer": "Yes. The developer API uses separate API credit that does not expire, rather than the tokens included in a subscription plan. Budget for both if your team creates and builds."
+    },
+    {
+      "question": "Can I train my own model?",
+      "answer": "Yes, on paid plans. Essential includes ten personal models, Premium twenty and Ultimate fifty. Training uses reference images that you supply, and a clear, consistent set produces better results."
+    },
+    {
+      "question": "What happens when tokens run out?",
+      "answer": "Eligible models continue in relaxed mode on plans that include it. Other models need tokens or a top-up. Top-up tokens do not expire while your subscription stays active."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Leonardo AI pricing",
+      "url": "https://leonardo.ai/pricing"
+    },
+    {
+      "name": "Leonardo AI",
+      "url": "https://leonardo.ai/"
+    }
+  ]
+}

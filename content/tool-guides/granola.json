@@ -1,0 +1,111 @@
+{
+  "slug": "granola",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Granola (granola.ai) is a notepad that listens to your meetings. It captures audio on your device, combines the transcript with notes you type, and produces a structured summary. It is aimed at people who take notes anyway.",
+    "No bot joins the call. Other participants see nothing in the meeting roster, which is the main reason people choose Granola over a standard notetaker.",
+    "This guide covers the 2026 plans and the 30-day history limit. It also shows how notes and AI chat fit together. Basic is usable, but the archive is short."
+  ],
+  "highlights": [
+    {
+      "feature": "Bot-free capture",
+      "detail": "Granola records system audio through a desktop app instead of joining as a participant. That keeps calls private and avoids the awkward bot message. It also means capture depends on your device setup."
+    },
+    {
+      "feature": "Notes plus transcript",
+      "detail": "You type rough notes during the call, and Granola merges them with the transcript. The summary follows your structure rather than a generic template. This makes the output feel closer to your own notes."
+    },
+    {
+      "feature": "AI chat across meetings",
+      "detail": "You can ask questions about one meeting or across your history. Basic limits chat to automatic model selection, while paid tiers let you choose a model. Answers are only as good as the transcript."
+    },
+    {
+      "feature": "Templates and recipes",
+      "detail": "Custom templates shape the summary for different meeting types. Recipes automate follow-up work such as drafting an email. Both are available on the free tier."
+    },
+    {
+      "feature": "Integrations and API",
+      "detail": "Business adds Notion, HubSpot, Affinity, Attio and Zapier integrations plus API access. MCP connects notes to Claude and ChatGPT. Enterprise adds Salesforce and admin controls."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Granola cost?",
+      "paragraphs": [
+        "Basic is free for one user. It includes AI notes, shared folders, custom templates, voice typing and multi-language support. Meeting history is limited to 30 days, which is the main reason to upgrade.  It is a genuine free tier rather than a trial.",
+        "Business costs $14 per user per month. It removes the history limit, adds advanced AI models and integrations with Attio, Notion, HubSpot, Affinity and Zapier. API access and MCP are included, along with centralized billing.  That is the tier most small teams choose.",
+        "Enterprise costs $35 per user per month. It adds SSO, workspace-wide sharing controls, admin analytics, HIPAA-compliant workspaces and advanced integrations such as Salesforce. Auto-deletion policies can be set for the whole organisation.  Larger organisations should ask for a security review.",
+        "There is no annual discount listed on the pricing page. Prices are per user, so a five-person team pays five times the Business rate. The free plan needs no credit card.  Monthly billing is the only option shown. Check for regional tax at checkout."
+      ]
+    },
+    {
+      "heading": "How does Granola capture meetings?",
+      "paragraphs": [
+        "The desktop app listens to audio playing on your machine. You join the call in Zoom, Meet or Teams as usual. Granola does not need a calendar invite to record, though calendar sync helps it name the meeting.  The app needs permission to record system audio.",
+        "During the call you type notes in a simple editor. Afterward, the transcript is aligned with those notes and a summary is generated. You can edit both the notes and the summary before sharing.  The summary is a draft, not a transcript replacement.",
+        "Mobile apps extend capture to phone calls and in-person conversations. The Apple Watch app offers a quick way to start or check a recording. Not every platform supports every capture mode.  Check which devices your team uses. Not every capture mode is available everywhere.",
+        "Audio is deleted after transcription, according to the pricing page. That reduces the storage risk of keeping raw recordings. The transcript and notes remain in your history.  That is a useful default for sensitive calls. Confirm it in your workspace settings."
+      ]
+    },
+    {
+      "heading": "Who is Granola for?",
+      "paragraphs": [
+        "Founders and operators in back-to-back meetings are the core users. The notepad approach suits people who already take notes and want them enriched. It is less useful for someone who wants a fully automatic recorder.  The value shows up in the quality of the summary.",
+        "Sales and customer success teams use it to keep call context. Business integrations push notes into HubSpot or Attio, and Enterprise adds Salesforce. Teams that live in a CRM should check the integration tier carefully.  CRM hygiene improves when notes arrive automatically.",
+        "It is not a meeting bot for compliance recording. If you need a visible participant, consent prompts or call analytics, a dedicated platform may fit better. Granola is designed to stay out of the way.  Buyers who need recorded consent should look at other tools."
+      ]
+    },
+    {
+      "heading": "A Granola meeting workflow",
+      "paragraphs": [
+        "Connect your calendar and install the desktop app. Calendar sync lets Granola pre-name meetings and show the attendee list. Grant audio capture permission once, then test on a short internal call.  A test call catches permission problems early. Keep the app updated.",
+        "Type lightly during the meeting. Capture decisions, names and numbers rather than full sentences. The transcript handles the rest, and your notes steer the summary.  Do not try to transcribe by hand. The transcript already does that. Use bullets for decisions and owners.",
+        "Review the summary straight after the call. Fix names and action items while the context is fresh. Add anything that was said off-microphone.  Names are the most common error. Correct them before sharing. Add any offline context you remember. That context is often the most valuable part.",
+        "Share or sync the result. On Business, notes can flow to Notion or a CRM. On Basic, copy the summary into your own tools before the 30-day history window closes.  Copy the summary before the window closes. Or upgrade to keep the archive."
+      ]
+    },
+    {
+      "heading": "What to check before buying Granola",
+      "paragraphs": [
+        "Decide whether 30 days of history is enough. Basic keeps only a month of meetings, which is fine for testing and poor for a searchable archive. Business removes the limit.  A monthly archive is not enough for most teams. Search across quarters is the real benefit.",
+        "Confirm the integrations you need. Slack is available on Basic, while Notion, HubSpot, Affinity and Zapier require Business. Salesforce requires Enterprise, so a CRM-led rollout needs the top tier.  Plan the tier around your CRM, not the other way round. Integrations are the main functional gap.",
+        "Check how capture behaves on your setup. System audio capture can fail with some headsets or virtual audio devices. Test before relying on it for a client call.  Test with the headset you actually use. Bluetooth devices are a common culprit.",
+        "Review the privacy settings. Model-training opt-out is available per user, and Enterprise can enforce it for the workspace. Audio deletion after transcription is listed on all tiers.  Ask who can export and delete notes. Admin controls differ by tier. Get the answer before a pilot."
+      ]
+    }
+  ],
+  "limitations": [
+    "Basic keeps only 30 days of meeting history and excludes API access and most integrations.",
+    "Bot-free capture depends on device audio, so unusual headsets or virtual devices can break recording.",
+    "Salesforce integration and workspace-wide controls require the $35 Enterprise tier.",
+    "Granola is a notepad, not a compliance recorder with visible consent or call analytics."
+  ],
+  "faq": [
+    {
+      "question": "How much does Granola cost?",
+      "answer": "Basic is free, Business is $14 per user per month, and Enterprise is $35 per user per month. Business adds unlimited history, integrations and API access."
+    },
+    {
+      "question": "Does Granola join meetings as a bot?",
+      "answer": "No. It captures audio through a desktop app, so no participant appears in the meeting roster. Mobile apps extend capture to phone calls and in-person conversations."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Basic includes AI notes, templates, voice typing and 30 days of history. No credit card is required, and the limit is history rather than meeting count."
+    },
+    {
+      "question": "Does Granola have an API?",
+      "answer": "Yes, on Business and Enterprise. Business also includes MCP access, so notes can be used from Claude, ChatGPT and similar tools. The API lets teams pull summaries into their own systems."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Granola pricing",
+      "url": "https://www.granola.ai/pricing"
+    },
+    {
+      "name": "Granola",
+      "url": "https://www.granola.ai/"
+    }
+  ]
+}

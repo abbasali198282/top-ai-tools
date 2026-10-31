@@ -1,0 +1,111 @@
+{
+  "slug": "designs-ai",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Designs.ai has shifted from a bundle of single-purpose generators to an agent-based creative workspace. You describe a job once and specialist agents plan it, choose models and produce the assets.",
+    "The platform still covers logos, images, video, audio and slides, but the interface is now a brief rather than a toolbar. Credits are shared across everything the agents produce, so a video run costs far more than a single image.",
+    "This guide sets out the current plan prices and what the agents deliver. It also lists the gaps to test before committing to an annual seat. All figures come from the pricing page in October 2026."
+  ],
+  "highlights": [
+    {
+      "feature": "Specialist agents",
+      "detail": "Separate agents handle brand identity, images, storyboards, video, slides and audio. Each one takes a slice of the brief instead of forcing every request through a single chat window with no shared context."
+    },
+    {
+      "feature": "Model routing",
+      "detail": "Designs.ai routes each task to a suitable model and lets you override the choice. Claude, ChatGPT, Gemini and Grok are named as connected options inside the workspace, so one brief can use several providers."
+    },
+    {
+      "feature": "Designs Claw",
+      "detail": "Designs Claw is a chat-based assistant that drafts content and generates images, video or audio from inside a messaging app. Hosting is included, and usage is billed by the output produced."
+    },
+    {
+      "feature": "Brand consistency",
+      "detail": "The platform treats your brand as a system prompt, applying it automatically across designs, video, slides and campaigns. That reduces drift when several people brief the same agent on different days."
+    },
+    {
+      "feature": "Skills library",
+      "detail": "Prebuilt skills cover tasks beyond design, including financial summaries, contract review, data insights and job descriptions. Each skill defines the steps and output format an agent should follow."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How much does Designs.ai cost?",
+      "paragraphs": [
+        "The pricing page lists four annual plans. Go costs $9.90 per month with 500 credits, one user and a standard licence. A promotion doubles the monthly credits to 1,000. That entry tier is meant for occasional assets rather than daily production work.",
+        "Plus costs $19.50 per month, marked down from $39, and includes 2,500 credits, two users and $5,000 of indemnity. Pro costs $79 with 10,000 credits and five users. Both add cover that matters when output goes to clients rather than internal drafts.",
+        "Enterprise costs $639 per month for 100,000 credits and 30 users. It adds 24/7 support, a dedicated account manager, onboarding and $25,000 of indemnity. Credit top-ups cost $30 for 2,500, $50 for 5,000 and $80 for 10,000, and only active subscribers can buy them."
+      ]
+    },
+    {
+      "heading": "What can Designs.ai agents produce?",
+      "paragraphs": [
+        "Brand work starts with a logo and extends to a visual identity. The Brand Agent assembles marks, palettes and type choices, which the other agents then reuse as context. That shared reference is the main reason to keep a project inside one workspace rather than several tools.",
+        "Image and video agents cover production. The Image Agent creates concept visuals, the Storyboard Agent turns scenes into shot plans and the Video Agent renders the finished sequence. Slides and audio agents follow the same pattern, building a deck from an idea or generating voice for an existing cut.",
+        "The skills library adds structured tasks. A short video ad skill, for example, produces a script, storyboard, video request and rendered output in one run. Skills covering contracts or hiring produce drafts only, so a person still has to check names, figures and legal wording before use."
+      ]
+    },
+    {
+      "heading": "Who Designs.ai fits",
+      "paragraphs": [
+        "The product suits small marketing teams that produce a steady mix of assets. One brief can yield a logo direction, social visuals and a short ad without switching tools. Teams already paying for several subscriptions may find the shared credit pool simpler to budget than five separate bills.",
+        "Agencies benefit from the seat structure and indemnity cover, though the Pro plan stops at five users. Larger teams need the Enterprise tier or a custom quote. The jump from five to thirty seats is steep for a studio of eight or ten people.",
+        "Solo founders will find Go workable for occasional assets, but 500 credits disappear quickly once video enters the brief. Teams wanting tight design control may also find the agent layer indirect. Precise layout work still happens faster in a conventional editor."
+      ]
+    },
+    {
+      "heading": "A Designs.ai brief, start to finish",
+      "paragraphs": [
+        "Begin with a written brief rather than a prompt. State the audience, the channel and the deliverables, because the agent asks clarifying questions before producing anything. A one-line request like make a campaign tends to return generic assets that need several rounds of repair.",
+        "Answer those questions precisely. The system works one question at a time, and vague replies produce output that has to be regenerated later. If a detail matters, put it in the first answer. That includes the tone of a headline or a logo exclusion zone.",
+        "Review the first output as a draft. Check the brand application, then ask for revisions in plain language instead of rebuilding the brief from scratch. Export finished assets and keep the brief, because reusing a proven brief is the cheapest way to start the next campaign."
+      ]
+    },
+    {
+      "heading": "What to check before committing",
+      "paragraphs": [
+        "Reconcile the price you see. The homepage promotion showed $8.30 for Go and $12.50 for Plus, which differ from the $9.90 and $19.50 on the pricing page. Ask support which figure applies to your billing date before entering card details, since the annual total depends on it.",
+        "Confirm your credit burn rate during a trial. Video and multi-asset briefs consume far more than single images, and top-ups are non-refundable. A month of light testing will tell you more than any published credit allowance. That is especially true if your work mixes stills and motion.",
+        "Check which licence level applies to your use. Go and Plus include a standard licence, while Enterprise adds a broader one with higher indemnity. Also ask about API access if you plan to automate. The directory lists an API, but the public pricing page does not describe its terms."
+      ]
+    }
+  ],
+  "limitations": [
+    "Promotional prices on the homepage differ from the pricing page, so the amount charged may not match either figure.",
+    "Credit top-ups are restricted to active subscribers, expire after a year and cannot be refunded.",
+    "The agent workflow asks questions before producing work, which slows down simple one-image jobs.",
+    "Skills covering contracts, finance and hiring produce drafts that still need expert review."
+  ],
+  "faq": [
+    {
+      "question": "How much does Designs.ai cost?",
+      "answer": "Annual plans list Go at $9.90 per month, Plus at $19.50, Pro at $79 and Enterprise at $639. A homepage promotion showed lower figures for Go and Plus, so confirm the price at checkout."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "No free tier is published. The entry point is the Go plan, and a limited-time promotion doubles its monthly credits from 500 to 1,000. Credits remain shared across every agent."
+    },
+    {
+      "question": "What is a credit worth?",
+      "answer": "Credits are shared across agents and formats, and consumption depends on the task. Top-up packs price roughly 2,500 credits at $30, with larger packs costing less per credit."
+    },
+    {
+      "question": "Can I use Designs.ai output commercially?",
+      "answer": "Paid plans include a standard licence, and Plus and above add indemnity cover. Check the licence tier before publishing client work, especially for high-value campaigns."
+    },
+    {
+      "question": "Does Designs.ai have an API?",
+      "answer": "The directory lists API availability, but the public pricing page does not publish API terms. Confirm access, rate limits and pricing with sales before planning any automation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Designs.ai pricing",
+      "url": "https://designs.ai/pricing"
+    },
+    {
+      "name": "Designs.ai homepage",
+      "url": "https://designs.ai/"
+    }
+  ]
+}

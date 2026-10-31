@@ -1,0 +1,114 @@
+{
+  "slug": "udio",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Udio generates songs from a text description. You describe a style, mood or reference, add lyrics if you have them, and receive a finished track with vocals and instrumentation. Tracks can be extended, remixed or edited afterwards.",
+    "The product is aimed at musicians sketching ideas and creators who need original background music. A free tier provides a daily credit allowance. Paid plans raise the credit ceiling and unlock voice control, audio uploads and lyric editing. The pricing page lists monthly and annual rates for both paid plans. Generation quality varies by prompt, so expect several attempts before a keeper."
+  ],
+  "highlights": [
+    {
+      "feature": "Text to music with vocals",
+      "detail": "A prompt produces a complete song rather than an instrumental loop. Vocals, drums and harmony are generated together in the requested style. Results vary between generations, so producing several takes is normal."
+    },
+    {
+      "feature": "Style and genre control",
+      "detail": "Styles can be described in words or referenced from an existing track. Udio also offers artist styles and the ability to blend or reduce them. Premium styles are reserved for paid plans."
+    },
+    {
+      "feature": "Song extension and remixing",
+      "detail": "A short idea can be extended into a full arrangement. Remix tools change a section without starting over. Both features are available on paid plans rather than the free tier."
+    },
+    {
+      "feature": "Lyric and music editing",
+      "detail": "Lyrics can be rewritten inside an existing song and regenerated. That allows a chorus to change without rebuilding the track. Editing sits on Standard and above."
+    },
+    {
+      "feature": "Voice and audio controls",
+      "detail": "Standard unlocks voice selection and saving your own voices. You can also upload audio as a starting point or use a song as a style reference. These controls make the output more repeatable."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Udio pricing: credits, daily limits and packs",
+      "paragraphs": [
+        "Free includes 10 credits per day and 100 per month, with no rollover. It allows four songs to generate at once and three full-length songs per day. Shorter 32-second generations are available without that daily cap. The free tier is a sampler rather than a production plan.",
+        "Standard costs $10 per month, or $8 per month when billed annually at $96. It includes 2,400 credits each month, six simultaneous songs and no daily limit. Voice control, lyric editing, audio uploads and cover art are included. That mix makes Standard the first tier most creators need.",
+        "Pro costs $30 per month, or $24 per month annually at $288. It raises the allowance to 6,000 credits and allows ten songs at once. All features from the other plans are included. The higher concurrency matters when you want several takes of the same idea.",
+        "Extra credits can be bought in packs of 100 for $3 or 1,000 for $25. Purchased credits sit alongside the monthly allowance. Neither monthly nor purchased credits roll over, according to the pricing page. Budget credits around a release rather than saving them."
+      ]
+    },
+    {
+      "heading": "Udio features that shape a track",
+      "paragraphs": [
+        "The prompt describes genre, instrumentation, mood and vocal style. A reference track can steer the result more precisely than adjectives. Specific prompts produce more usable takes than broad requests. Write the prompt once, then vary one element at a time.",
+        "Songs can be extended from a short seed into a longer arrangement. Extension keeps the same style and key, which helps when a clip needs a full minute. Remixing changes a section without discarding the rest. Always check the join between the original and the extension.",
+        "Voice tools let you pick a vocal character or save your own. Uploading audio allows a hummed idea or a recorded riff to become a starting point. Style blending combines two references into something new. Each control moves the result closer to a repeatable sound.",
+        "Lyrics can be edited after generation, and the affected section is regenerated. Cover art can be generated or uploaded. These controls turn a one-off generation into a repeatable production process. They also make it easier to fix a single weak line."
+      ]
+    },
+    {
+      "heading": "Who Udio is for",
+      "paragraphs": [
+        "Musicians use Udio to sketch ideas before committing to a studio session. A demo that would take days to arrange can appear in minutes. The output is a reference rather than a final master. Share it with collaborators before booking studio time.",
+        "Video creators use it for original background tracks that avoid stock music licences. Podcasters use short instrumental beds and stings. Hobbyists use the free tier to explore styles without buying software. All three groups should check the licence before publishing.",
+        "The product is a poor fit for projects needing a specific vocalist or precise notation. It is also weak for sound design and dialogue. Anyone needing sample-level editing should finish the track in a DAW. Version control is your responsibility, so keep every take."
+      ]
+    },
+    {
+      "heading": "A Udio workflow teardown",
+      "paragraphs": [
+        "Write the prompt in layers: genre, tempo, instruments, mood and vocal type. Add a reference track if you have one that matches the target. Keep the description consistent when you generate multiple takes. Changing several variables at once makes comparison impossible.",
+        "Generate four versions and listen to the first twenty seconds of each. Choose the take with the strongest opening rather than the best overall. The opening decides whether a listener stays. Save the prompt that produced the winner. Keep the losing takes until the track is finished.",
+        "Extend the chosen track to the length you need. Check that the transition into the extension is seamless. If it is not, regenerate rather than patching with an edit. A clean join matters more than an extra verse. Short extensions usually join more cleanly than long ones.",
+        "Edit lyrics only after the structure is settled. Regenerating a verse can change the vocal tone, so compare the new section with the rest and keep the version you liked. Download the final track and finish it in a DAW if you need precise levels. Save the prompt and model version for future variations."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Udio",
+      "paragraphs": [
+        "Check the rights attached to generated tracks. Terms differ between free and paid plans, and commercial use may be restricted. Read the current licence before a client project. Keep a copy of the terms with the project files. Ask the vendor in writing if the terms are unclear.",
+        "Estimate credits per finished minute. A full song uses more credits than a short loop, and regeneration multiplies the cost. The free allowance is best treated as a sampler. Track a week of real use before buying a plan. A simple spreadsheet is enough to see the trend.",
+        "Confirm that your plan includes the editing tools you need. Voice control, audio upload and lyric editing start on Standard. The free tier is mainly for listening to what the model can do. A short trial will show whether the extra controls matter.",
+        "Test the style controls with your own reference tracks. Results vary widely, and a reference can pull the output somewhere unexpected, so generate several takes before judging the model. Judge on headphones as well as phone speakers. Keep backups of anything you like, because regenerating a section can overwrite a version you wanted."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free credits are capped at 10 per day and 100 per month.",
+    "Monthly and purchased credits do not roll over.",
+    "Voice control, audio upload and lyric editing start on Standard.",
+    "Full-length free generations are limited to three per day."
+  ],
+  "faq": [
+    {
+      "question": "How much does Udio cost?",
+      "answer": "Standard costs $10 per month, or $8 per month on annual billing at $96. Pro costs $30 monthly, or $24 monthly on annual billing at $288. A free tier offers 100 credits monthly."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. Free includes 10 credits per day and 100 per month, with four songs generated at once. Full-length songs are limited to three per day."
+    },
+    {
+      "question": "What is a credit?",
+      "answer": "Credits pay for song generations and edits. Standard includes 2,400 credits monthly and Pro includes 6,000. Extra packs cost $3 for 100 or $25 for 1,000."
+    },
+    {
+      "question": "Can I use Udio songs commercially?",
+      "answer": "That depends on your plan and the current terms. Check the licence that applies to your account before using a track in a client project or a monetised video."
+    },
+    {
+      "question": "Can I edit a song after generating it?",
+      "answer": "Yes. Paid plans allow lyric and music editing, extension and remixing. The affected section is regenerated, so the result may differ from the original take."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Udio pricing",
+      "url": "https://www.udio.com/pricing"
+    },
+    {
+      "name": "Udio",
+      "url": "https://www.udio.com/"
+    }
+  ]
+}

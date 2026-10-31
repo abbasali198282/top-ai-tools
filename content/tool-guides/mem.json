@@ -1,0 +1,108 @@
+{
+  "slug": "mem",
+  "updatedAt": "2026-10-31T00:00:00Z",
+  "intro": [
+    "Mem is a notes app built around an AI assistant rather than folders. You capture notes in chat or by voice, and Mem links related material automatically. Search runs across everything you have written, rather than only the note in front of you.",
+    "It tracks tasks and projects mentioned in your notes, then follows up through routines and reminders. A chat interface answers questions across everything stored.",
+    "The free plan is usable but capped. Paid plans start at $9 per month and scale the monthly allowance of messages, notes and open tasks."
+  ],
+  "highlights": [
+    {
+      "feature": "AI-powered capture and search",
+      "detail": "Notes can be typed, spoken or sent by email and messaging apps. Mem indexes them and answers questions in chat. You do not need to file anything before it becomes searchable."
+    },
+    {
+      "feature": "Automatic task and project tracking",
+      "detail": "Mem reviews new and edited notes to detect tasks and projects. Open items appear without a separate task manager. The tracking allowance depends on your plan."
+    },
+    {
+      "feature": "Routines for follow-through",
+      "detail": "Custom routines run scheduled background work on your notes. Pro plans include routine executions, and higher tiers add more. This is how Mem nudges work forward without manual prompts."
+    },
+    {
+      "feature": "Chat across your knowledge base",
+      "detail": "The assistant answers from your notes and connected sources. You can ask for a summary, a decision history or a list of open items. Answers cite the notes they draw from."
+    },
+    {
+      "feature": "Markdown export",
+      "detail": "Notes and collections export as Markdown files in one click. That reduces lock-in and makes archival simple. Exports are useful before downgrading or leaving the service."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "Mem pricing: messages, notes and open tasks",
+      "paragraphs": [
+        "The free plan includes 25 messages to Mem, 25 new notes per month and 15 open tasks or projects. That is enough to test the workflow, not to run a busy week. A daily note habit will exhaust it quickly. Plus costs $9 per month for 50 messages, 50 notes and 25 open tasks.",
+        "Pro costs $29 and doubles those to 100, adding 50 routine executions. Higher tiers scale to 200, 500, 1,000 and 2,000 notes. Those larger plans cost $49, $99, $149 and $199 per month. An extra usage add-on costs $50 and adds 500 notes and 250 open tasks. All allowances reset each billing period, so unused capacity does not roll over."
+      ]
+    },
+    {
+      "heading": "How Mem turns notes into follow-ups",
+      "paragraphs": [
+        "Capture is deliberately frictionless. You can push to talk, type in a floating chat, send an email or message an external channel. Mem stores the raw note and works out what it means later. That reduces the cost of writing things down. The assistant looks for tasks and projects in what you write.",
+        "It then keeps those items open until they are done or dropped. Routines run on a schedule to surface what needs attention. Pro plans include a set number of routine executions. Chat sits on top of the same material. Asking what you decided about a client returns notes rather than a generic answer. Collections group related notes when automatic linking is not enough. Export keeps the whole workspace portable."
+      ]
+    },
+    {
+      "heading": "Who Mem is for",
+      "paragraphs": [
+        "Mem suits individuals who think in notes and dislike maintaining a filing system. Consultants, founders and writers accumulate context across many conversations. Automatic linking reduces the cost of capture. The tool rewards people who write often. It is a personal tool rather than a team wiki. There is no shared workspace or admin layer in the published plans.",
+        "Teams needing permissions and shared libraries should look at a collaborative knowledge base. Mem is designed around one person's context. Heavy note takers should watch the monthly caps. Fifty new notes a month is modest for daily meeting notes. Anyone capturing several notes a day will need Pro or higher. The jump from Plus to Pro also unlocks routines."
+      ]
+    },
+    {
+      "heading": "A Mem workflow, step by step",
+      "paragraphs": [
+        "Start by capturing without organising. Send a few meeting notes and ideas through the floating chat or email. The point is to test whether retrieval finds them later. Do not spend the first week building folders. Ask chat a question that spans two notes.",
+        "If the answer misses context, add a clearer sentence to each note rather than creating folders. Mem rewards explicit writing. Names, dates and decisions should be written out in full. Turn on a routine for the items you forget. A weekly review of open tasks is a simple start.",
+        "Check that the routine output is useful before adding more. Each execution counts toward the plan allowance. Review the open task list at the end of each week. Close what is done and delete what is stale. Automatic tracking only helps if the underlying list stays clean. Export a collection as Markdown before a big change."
+      ]
+    },
+    {
+      "heading": "What to check before committing to Mem",
+      "paragraphs": [
+        "Count your actual capture rate. Look at last month's notes and meetings, then compare with the allowance. Running out mid-month disrupts the habit more than the price does. A plan that fits an average week leaves no room for a busy one.",
+        "Check how email and messaging capture works with your accounts. Each message counts against the allowance, and a message that creates a note counts twice. That adds up quickly. Forward only the messages that carry decisions. Decide whether you need an API or integrations.",
+        "Mem documents export but no public API. Teams planning automation should confirm the current options before standardising. A personal tool rarely replaces a shared database. Test retrieval on your own vocabulary. Product names, abbreviations and client codes are where automatic organisation usually fails. A week of real notes is a better test than a demo. The trial should answer that question."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan allows only 25 messages and 25 new notes a month.",
+    "There is no public API for custom integrations.",
+    "Routine executions start on the Pro plan, not Free or Plus.",
+    "Mem is a personal workspace without team permissions."
+  ],
+  "faq": [
+    {
+      "question": "Is Mem free?",
+      "answer": "Yes, there is a free plan with 25 messages, 25 new notes and 15 open tasks per month. Paid plans start at $9 per month for double those allowances."
+    },
+    {
+      "question": "How much does Mem cost?",
+      "answer": "Plus costs $9 per month and Pro costs $29. Larger tiers run from $49 to $199 per month, and an extra usage add-on costs $50 for more notes and tasks."
+    },
+    {
+      "question": "Can I send notes by email or WhatsApp?",
+      "answer": "Yes. Mem accepts notes through email and external messaging channels as well as its floating chat. Each message counts toward your monthly allowance, so forwarding has a cost."
+    },
+    {
+      "question": "Can I export my notes?",
+      "answer": "Yes. Mem supports one-click export of notes and collections as Markdown files. That keeps your material portable if you switch tools, and the format opens in most editors."
+    },
+    {
+      "question": "Does Mem have an API?",
+      "answer": "No public API is documented on the pricing page. Mem focuses on capture, chat, routines and export rather than developer integrations. Teams that need programmatic access should confirm with support before committing."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Mem pricing",
+      "url": "https://get.mem.ai/pricing"
+    },
+    {
+      "name": "Mem",
+      "url": "https://get.mem.ai/"
+    }
+  ]
+}
