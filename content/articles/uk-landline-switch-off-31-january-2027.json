@@ -1,0 +1,260 @@
+{
+  "slug": "uk-landline-switch-off-31-january-2027",
+  "title": "UK landline switch-off: what the 31 January 2027 deadline means",
+  "metaTitle": "UK landline switch-off: the 31 January 2027 deadline",
+  "metaDescription": "Openreach retires the UK's analogue phone network on 31 January 2027. About 1.2 million connections remain, including care alarms, lifts and payment terminals.",
+  "category": "World",
+  "keyword": "UK landline switch-off 2027",
+  "summary": "The UK's analogue phone network is retired on 31 January 2027, and Openreach says the date will not move again. About 1.2 million connections still need to switch, including care alarms, lift lines and payment terminals.",
+  "publishedAt": "2026-11-01T13:20:00.000Z",
+  "heroImage": "https://content.presspage.com/uploads/2430/282fe8b0-33ab-4c4f-9d41-e97b593a4ddf/cf1920_openreachcopperexchange.jpg?11872",
+  "heroImageCredit": "Openreach",
+  "heroImageSourceUrl": "https://www.openreach.com/news/openreach-warns-businesses-just-six-months-left-before-the-uks-old-phone-network-is-switched-off/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2278,
+  "readingTime": "12 min read",
+  "keyFacts": [
+    {
+      "label": "Switch-off date",
+      "value": "31 January 2027",
+      "source": "Openreach"
+    },
+    {
+      "label": "Lines still on the old network",
+      "value": "About 1.5 million, including 350,000 business premises (July 2026)",
+      "source": "Openreach"
+    },
+    {
+      "label": "Connections still to switch",
+      "value": "More than 1.2 million (15 October 2026)",
+      "source": "BBC"
+    },
+    {
+      "label": "Grouped housing care alarms still analogue",
+      "value": "About three-quarters (8 October 2026)",
+      "source": "Department of Health and Social Care"
+    },
+    {
+      "label": "Wholesale line rental increases",
+      "value": "40% in July 2026 plus another 40% in October 2026",
+      "source": "Openreach"
+    },
+    {
+      "label": "Major PSTN incidents, 2024-25",
+      "value": "More than 2,600 affecting 500 or more customers",
+      "source": "Department of Health and Social Care"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What is the UK landline switch-off?",
+      "paragraphs": [
+        "Openreach will retire the UK's public switched telephone network, known as the PSTN, on 31 January 2027. Openreach is BT Group's network arm. It runs the access lines that BT, Sky, TalkTalk, Vodafone and many smaller providers use to reach homes and businesses.",
+        "From that date, traditional phone lines stop working as they do today. Calls move onto digital services, which usually means plugging a handset into a broadband router instead of a wall socket. The copper pair that has carried a dial tone for decades is withdrawn from service.",
+        "Openreach says the date is fixed. According to The Register, it warned communications providers in a letter during the week ending 1 November. Any customers still on PSTN connections face disruption when the network is retired, the letter said.",
+        "The migration is led by the telecoms industry rather than by ministers. GOV.UK guidance states plainly that the upgrade \"is not a government programme and does not result from a government decision or policy\". Ministers publish advice and expect providers to protect vulnerable customers, but they are not running the project.",
+        "The stated reason for retirement is wear. Analogue equipment is decades old and spare parts are increasingly hard to source. Government guidance cites Ofcom's finding that 2023 brought 20% more service incidents on the PSTN than 2022. Customers also lost 60% more hours to faults.",
+        "For an ordinary household, the change can be small. If broadband is already installed, the migration may be as simple as plugging the phone into the router. The exact process depends on the provider and its equipment, according to government guidance.",
+        "Digital voice also adds features. Government guidance cites anonymous caller rejection and three-way calling as examples. Internet-based cabling is also less prone to storm damage than copper, it says."
+      ],
+      "bullets": [
+        "The PSTN is the copper phone network that predates broadband.",
+        "Openreach sets the 31 January 2027 retirement date for its network.",
+        "Digital voice runs over broadband, so it needs mains power at the premises."
+      ]
+    },
+    {
+      "heading": "How many lines are still on the old network?",
+      "paragraphs": [
+        "Openreach's most detailed public count came on 31 July 2026. It estimated that around 1.5 million lines were still running on the old copper network, including about 350,000 business premises. The company said many of those sites depend on the line for payment terminals, lift alarms and security systems.",
+        "By mid-October the backlog had shrunk. A BBC consumer explainer published on 15 October put the figure at more than 1.2 million connections still needing to be switched. The BBC piece was built around questions from viewers to consumer journalist Harry Kind.",
+        "The two numbers are not directly comparable. Openreach counts lines, the BBC counts connections, and about eleven weeks separate the two statements. Both are estimates from parties with an interest in the migration finishing on time.",
+        "Openreach is also using price to push stragglers along. Rental prices for its Wholesale Line Rental product rose 40% in July 2026, with a further 40% rise due in October. Together those steps roughly double the rental cost, according to Openreach.",
+        "Network reach is not the main obstacle for most premises. Openreach says Full Fibre is available to more than 23 million homes and businesses. The difficult cases are properties with equipment wired into the line, or where fibre installation needs landlord permission.",
+        "Being mobile-only does not settle the question either. A household can live without a landline handset and still have a home alarm or payment terminal on the copper pair. The Register notes that Openreach has planned this retirement for the best part of a decade. It also reported that public awareness of the deadline seems low.",
+        "Openreach argues the price signal now cuts both ways. It says migrating to fibre can often be cheaper than staying on legacy products. Wholesale rentals have risen, and fibre offers have been introduced alongside them."
+      ],
+      "bullets": [
+        "Around 1.5 million lines remained in July 2026, including 350,000 business sites.",
+        "More than 1.2 million connections still needed switching by 15 October 2026.",
+        "Legacy wholesale line rental roughly doubled in price during 2026."
+      ]
+    },
+    {
+      "heading": "Who is most at risk from the switch-off?",
+      "paragraphs": [
+        "Care alarms are the sharpest risk. The BBC reported in May 2024 that nearly two million people in the UK use personal alarms that rely on landlines. Those devices often dial a monitoring centre automatically when the user presses a button or a sensor triggers.",
+        "Government guidance published on 8 October 2026 adds detail for housing. The Department of Health and Social Care estimates around half a million people use grouped living scheme or warden call alarms. That is roughly a quarter of all UK telecare users. A single faulty upgrade in that setting can affect many residents at once.",
+        "That guidance also shows uneven progress. The finding draws on research with alarm receiving centres in winter 2025-26 and again in mid-2026. It says around three-quarters of grouped living scheme alarms were still analogue. For personal alarms, about one-third were still analogue.",
+        "Lifts carry a similar hazard. On 31 October 2026, the Lift and Escalator Industry Association urged building owners and facilities managers to check emergency communication lines. It set out four steps. First, ask the communications provider what is changing. Then consult the lift maintainer and choose a 4G device with battery backup. Test it before migration.",
+        "\"Lift emergency communications are an essential safety feature,\" said Micky Grover-White, LEIA's head of technical. The association also warned that 2G and 3G mobile networks are being retired. A like-for-like mobile replacement may therefore have a short working life.",
+        "Other equipment sits on the same copper. Payment terminals, security alarms, CCTV links, fax machines and health devices can all depend on the line. Openreach's July warning named payment terminals, lift alarms and security systems among the critical services at risk.",
+        "Procurement is part of the explanation. The October guidance says telecare manufacturers have stopped selling analogue devices and have developed digital replacements. Most telecare service providers are councils, which have also been working with communications providers to share data on telecare users."
+      ],
+      "bullets": [
+        "Nearly two million people use landline-dependent personal alarms, per the BBC.",
+        "About 500,000 people use grouped housing alarms, a quarter of telecare users.",
+        "LEIA recommends 4G replacements with battery backup for lift emergency lines."
+      ]
+    },
+    {
+      "heading": "What happens if you miss the 31 January 2027 deadline?",
+      "paragraphs": [
+        "Openreach's consumer guidance describes a fallback called Emergency Voice and Access Continuity, or EVAc. It is a temporary, voice-only service that may keep basic calls working for a limited period after the old network closes.",
+        "It is not a like-for-like replacement. Openreach warns that EVAc may not support the calling features a customer uses today. Its guidance tells anyone who relies on a landline or uses telecare to contact their provider well before the deadline.",
+        "The fallback has changed over time. Openreach previously told The Register that customers without fibre would likely move to SOTAP for Analogue. That product uses equipment in the local exchange to keep an old-style line working. The current consumer page describes EVAc instead, and the two services differ in scope.",
+        "Power is the deeper problem. Analogue lines carried a low voltage from the exchange, enough for a corded handset to work during a local outage. Digital lines need mains power at the premises, so they fail in a blackout unless a battery backup or generator is fitted.",
+        "BT said in 2024 that it would supply free battery back-up units and hybrid phones, the BBC reported at the time. The phones can use broadband or mobile networks. The offer depends on the provider and on whether the customer was identified as vulnerable.",
+        "There is also a scope caveat. GOV.UK guidance says not all analogue phone services will be switched off by 2027, and that requirements vary by communications provider. Customers who are unsure whether they are affected are told to ask their provider for their own date.",
+        "Rural coverage adds another variable. The BBC noted in 2024 that an outage could leave a digital landline unable to make calls. Copper lines kept working during local power cuts. Battery units help, but only where a provider has actually supplied one."
+      ],
+      "bullets": [
+        "EVAc is temporary and voice-only, not a full replacement service.",
+        "Digital lines fail in a power cut without battery backup.",
+        "Provider requirements and dates can differ from Openreach's network date."
+      ]
+    },
+    {
+      "heading": "Why has the deadline already moved once?",
+      "paragraphs": [
+        "The original target was the end of 2025. BT paused forced migrations at the end of 2023 after incidents in which telecare devices stopped working. In May 2024 it abandoned the 2025 date and set January 2027 as the new aim.",
+        "Safeguards followed the pause. Communications providers signed a charter in December 2023 covering telecare users and other vulnerable customers. A Telecare Action Board of around 30 organisations formed in January 2024, and network operators signed a second charter in March 2024.",
+        "In February 2025, the health and science departments published a Telecare National Action Plan. The October 2026 housing guidance builds on that plan. It says many housing providers still have significant work to do, despite knowing about the switch since 2017.",
+        "Not everyone thought the delay was enough. \"We feel the deadline of January 2027 is very premature,\" Silver Voices director Dennis Reed told the BBC in 2024. The campaign group wanted clearer safeguards before any forced migration resumed.",
+        "Openreach has since closed the door on a second extension. James Lilley, Openreach's director of All-IP, ruled out another extension in July 2026. \"The PSTN switch-off is now just six months away and there is no extension to the deadline,\" he said. The November letter repeated that message to providers."
+      ],
+      "bullets": [
+        "The deadline moved from the end of 2025 to 31 January 2027.",
+        "The pause followed incidents where telecare devices stopped working.",
+        "Charters, a telecare board and a national action plan followed the pause."
+      ]
+    },
+    {
+      "heading": "What should households and businesses do now?",
+      "paragraphs": [
+        "For households, the first step is to respond to the provider. GOV.UK says providers will contact customers before migration and that nobody needs to act until then. Openreach warns that any customer still on PSTN at the deadline faces disruption.",
+        "Anyone with a care alarm, a health device, a lift in the building or poor mobile coverage should say so explicitly. Providers are expected to identify at-risk customers and offer a resilient option, including battery backup where the line is essential.",
+        "Businesses have a longer checklist. Openreach says delaying makes it harder to book engineering support, because the remaining migrations are the complicated ones. A site visit for fibre, a lift integration and a payment terminal swap all take coordination.",
+        "\"The straightforward migrations have largely been completed,\" Lilley said in November, describing what remains as connections \"that underpin critical operations\". His advice was to audit remaining analogue services and agree a migration plan with the communications provider.",
+        "Testing matters as much as ordering. LEIA's guidance is to test alarms with their backup power before the line is migrated, not afterwards. A device that powers up but cannot dial out is worse than one that is obviously offline.",
+        "Communication remains the weak point. Paolo Pescatore, an analyst at PP Foresight, wanted a coordinated campaign. \"Openreach and all providers need to coordinate a much more cohesive campaign that reaches customers directly,\" he told The Register. He called for targeted letters, calls and door-to-door support for older people.",
+        "Age UK's charity director, Caroline Abrahams, made a similar point in the same article. \"Providers must not give up on people who have not responded,\" she said. Some customers may be unwell, living with dementia or worried about scams.",
+        "Landlords and councils carry a separate duty. Government guidance asks local authorities and telecare providers to share data on which lines carry alarms. That lets providers flag addresses needing extra support. Registered housing providers must also ensure landlord-supplied equipment, including alarms, is inspected or tested as safe to keep using."
+      ],
+      "bullets": [
+        "Answer provider letters and confirm whether equipment is attached to the line.",
+        "Ask about battery backup if the line supports a care alarm or health device.",
+        "Test replacement alarms on backup power before the migration date."
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        "The next deadline is already visible behind this one. The copper phone network is not the only old system being retired. Many replacement devices depend on mobile networks that are also changing.",
+        "Ofcom says 3G networks are now switched off and that operators have committed to retiring 2G by 2033 at the latest. EE will begin in May 2029 and O2 in summer 2029. VodafoneThree will switch off the Vodafone 2G network during 2030, according to regulator figures reported by Building Services Today.",
+        "That matters because care alarms, security devices and payment terminals may use 2G. A replacement that only supports 2G buys a few years of life, not a decade. LEIA recommends 4G equipment with battery backup for that reason.",
+        "Watch the housing sector most closely. The October guidance says many housing providers have significant work left. Grouped schemes can take out alarms for many residents at once. Councils and telecare providers are also being asked to share data on which lines carry alarms.",
+        "Building managers have their own paper trail to check. LEIA points owners to a Department for Science, Innovation and Technology letter circulated to building managers. It also cites earlier industry warnings about lift alarm calls.",
+        "Watch the final weeks for engineering capacity. Openreach said in July that late migrations risk missing installation slots, and it began issuing formal notifications to providers with outstanding lines. The November letter was the latest nudge in that sequence.",
+        "And watch for a revised count. The 1.5 million figure dates from July 2026 and the 1.2 million figure from October. A final pre-deadline number will show whether the last stretch of migration is closing quickly or stalling with the hardest sites left."
+      ],
+      "bullets": [
+        "2G retirement runs to 2033, with operator start dates from 2029.",
+        "Housing providers still have significant telecare work outstanding.",
+        "A final line count before January 2027 will show the real backlog."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "The Victorian Internet",
+      "author": "Tom Standage",
+      "year": "1998",
+      "link": "https://openlibrary.org/books/OL7504444M/The_Victorian_Internet",
+      "note": "A history of how the telegraph network was built, standardised and then displaced, which is a useful parallel for retiring a universal communications network."
+    },
+    {
+      "title": "The Master Switch",
+      "author": "Tim Wu",
+      "year": "2010",
+      "link": "https://openlibrary.org/works/OL15118227W/The_Master_Switch",
+      "note": "Traces how telecom and information networks tend to consolidate around a gatekeeper, the role Openreach plays in UK wholesale access."
+    },
+    {
+      "title": "Digital Divide",
+      "author": "Pippa Norris",
+      "year": "2001",
+      "link": "https://openlibrary.org/books/OL7712600M/Digital_Divide",
+      "note": "Frames who gains and who loses when access to a network changes, the question at the centre of the telecare warnings."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Openreach - Switching off PSTN across the UK",
+      "url": "https://www.openreach.com/big-switch-off"
+    },
+    {
+      "name": "Openreach - Openreach warns businesses: just six months left before the UK's old phone network is switched off",
+      "url": "https://www.openreach.com/news/openreach-warns-businesses-just-six-months-left-before-the-uks-old-phone-network-is-switched-off/"
+    },
+    {
+      "name": "GOV.UK - UK transition from analogue to digital landlines",
+      "url": "https://www.gov.uk/guidance/uk-transition-from-analogue-to-digital-landlines"
+    },
+    {
+      "name": "GOV.UK - Telecare and the digital switchover: guidance for housing providers",
+      "url": "https://www.gov.uk/government/publications/telecare-and-the-digital-switchover-guidance-for-housing-providers/telecare-and-the-digital-switchover-guidance-for-housing-providers"
+    },
+    {
+      "name": "The Register - Landline phones will switch off across Britland in 100 days, no extensions - Openreach",
+      "url": "https://www.theregister.com/networks/2026/11/01/landline-phones-will-switch-off-across-britland-in-100-days-no-extensions-openreach/5306673"
+    },
+    {
+      "name": "BBC News - BT scraps digital landline switch deadline",
+      "url": "https://www.bbc.com/news/articles/c5119g5z4q5o"
+    },
+    {
+      "name": "BBC - Helpful resources to navigate the January landline switchover",
+      "url": "https://www.bbc.co.uk/articles/cmqln29qp399o"
+    },
+    {
+      "name": "Building Services Today - LEIA tells building owners to check lift emergency lines before PSTN closes on 31 January 2027",
+      "url": "https://buildingservicestoday.co.uk/news/leia-tells-building-owners-to-check-lift-emergency-lines-before-pstn-closes-on/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "When is the UK landline switch-off?",
+      "answer": "Openreach retires the PSTN on 31 January 2027. After that date, traditional analogue lines are replaced by digital services, usually delivered through a broadband router."
+    },
+    {
+      "question": "Will the landline deadline be extended again?",
+      "answer": "Openreach says no. It moved the date once, from the end of 2025, after telecare failures, and told communications providers in November 2026 that there is no further extension."
+    },
+    {
+      "question": "Will my care alarm still work after the switch?",
+      "answer": "Only if it is compatible with a digital line or has been replaced with a 4G device and battery backup. Government guidance says about three-quarters of grouped housing alarms and a third of personal alarms were still analogue in 2026."
+    },
+    {
+      "question": "Do digital landlines work in a power cut?",
+      "answer": "Not without backup. Digital handsets and routers need mains power, unlike old corded phones that drew power from the exchange, so providers are expected to supply battery backup where someone depends on the line."
+    },
+    {
+      "question": "Is the switch-off happening everywhere in the UK?",
+      "answer": "Openreach is retiring PSTN across its network on 31 January 2027, but government guidance notes that requirements depend on the provider. Some analogue services may not move by 2027, so customers should confirm their own date."
+    },
+    {
+      "question": "What happens to a business line that is not migrated?",
+      "answer": "Openreach warns that services running on the line may stop working. It says businesses that delay risk disruption and higher costs, and legacy rental prices have already roughly doubled."
+    }
+  ],
+  "tags": [
+    "PSTN switch-off",
+    "Openreach",
+    "digital landlines",
+    "telecare",
+    "UK telecoms"
+  ]
+}
