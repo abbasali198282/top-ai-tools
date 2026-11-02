@@ -232,6 +232,21 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } else if (slug === 'adobe-podcast') {
     pageTitle = 'Adobe Podcast (podcast.adobe.com) Review, Pricing & Enhance Speech (2026) | Top AI Tools';
     pageDesc = 'Adobe Podcast review with verified free and Firefly Pro limits, Enhance Speech, Studio remote recording, transcript editing and video support.';
+  } else if (slug === 'tavily') {
+    pageTitle = 'Tavily (tavily.com) Review: Search API for AI Agents (2026) | Top AI Tools';
+    pageDesc = 'Tavily review: the search API built for AI agents. A free Researcher plan includes 1,000 monthly credits, paid credits start at $0.008, and crawl and extract endpoints are included.';
+  } else if (slug === 'deepgram') {
+    pageTitle = 'Deepgram (deepgram.com) Review: Speech API from $0.46/hr (2026) | Top AI Tools';
+    pageDesc = 'Deepgram review: transcription from $0.46 per hour and $200 in free credit for new accounts. Streaming speech-to-text, text-to-speech and voice agents in one API.';
+  } else if (slug === 'synthesia') {
+    pageTitle = 'Synthesia (synthesia.io) Review: Business AI Video (2026) | Top AI Tools';
+    pageDesc = 'Synthesia review: script-to-video with AI avatars, dubbing in 130+ languages, a free Basic tier, and what Starter, Pro and Enterprise add for teams.';
+  } else if (slug === 'weaviate') {
+    pageTitle = 'Weaviate (weaviate.io) Review: Vector Database Pricing (2026) | Top AI Tools';
+    pageDesc = 'Weaviate review: open-source vector database with hybrid search. Self-host free under the open-source licence or use managed cloud from $45 per month.';
+  } else if (slug === 'cohere') {
+    pageTitle = 'Cohere (cohere.com) Review: Enterprise LLMs & RAG (2026) | Top AI Tools';
+    pageDesc = 'Cohere review: Command, Embed and Rerank models for enterprise RAG, free trial API keys, private deployment through North, and pay-as-you-go token pricing.';
   }
 
   return {
@@ -1570,8 +1585,36 @@ export default async function ToolDetailPage(props: any) {
   const guideLimits = guide ? guide.limitations.slice(0, 2) : [];
   const screenshot = getToolScreenshot(tool.slug);
 
+  // Same-category tools for the internal-linking "keep exploring" block
+  const { data: relatedTools } = await supabase
+    .from('tools')
+    .select('slug, name, category, pricing_type, tagline')
+    .eq('category', tool.category)
+    .neq('slug', tool.slug)
+    .order('views_count', { ascending: false })
+    .limit(4);
+
+  // FAQ structured data mirrors the visible FAQ section 1:1 (no invented content)
+  const faqSchema = guide && guide.faq && guide.faq.length > 0
+    ? {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: guide.faq.map((item: { question: string; answer: string }) => ({
+          '@type': 'Question',
+          name: item.question,
+          acceptedAnswer: { '@type': 'Answer', text: item.answer },
+        })),
+      }
+    : null;
+
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <NavbarHeader />
 
       <main className="max-w-[1600px] mx-auto px-4 sm:px-6 py-8 space-y-8">
@@ -1784,6 +1827,29 @@ export default async function ToolDetailPage(props: any) {
           </div>
 
         </div>
+
+        {relatedTools && relatedTools.length > 0 && (
+          <section className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-8 shadow-lg space-y-4">
+            <h2 className="text-xl font-bold text-white tracking-tight">
+              Keep Exploring: More {tool.category} Tools
+            </h2>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+              {relatedTools.map((alt: any) => (
+                <Link
+                  key={alt.slug}
+                  href={`/tools/${alt.slug}`}
+                  className="p-4 rounded-xl bg-slate-900/50 border border-slate-800 hover:border-cyan-500/40 transition space-y-1.5 block"
+                >
+                  <div className="text-sm font-bold text-white">{alt.name}</div>
+                  <div className="text-[11px] text-slate-400 leading-snug line-clamp-2">{alt.tagline}</div>
+                  <div className="text-[10px] font-semibold text-emerald-400 uppercase tracking-wide pt-1">
+                    {alt.pricing_type || 'Freemium'}
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Community Reviews Section */}
         <section className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-8 space-y-6 shadow-lg">
