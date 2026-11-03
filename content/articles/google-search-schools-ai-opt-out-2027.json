@@ -1,0 +1,218 @@
+{
+  "slug": "google-search-schools-ai-opt-out-2027",
+  "title": "Google will tie Google Search access in schools to its AI from 2027",
+  "metaTitle": "Google Search in schools now comes bundled with AI",
+  "metaDescription": "Google will switch off Search for K-12 school accounts unless administrators enable Gemini and Guided Learning. The broader change is due in early 2027.",
+  "category": "Technology",
+  "keyword": "Google Search schools AI",
+  "summary": "Google will switch off Google Search for K-12 student accounts unless school administrators explicitly enable its AI products. The change, announced on 3 November 2026, means schools that reject Gemini and Guided Learning lose Search too.",
+  "publishedAt": "2026-11-03T18:30:00Z",
+  "heroImage": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Designing_responsible_AI_for_learning_hero.width-1300.png",
+  "heroImageCredit": "Google",
+  "heroImageSourceUrl": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2084,
+  "readingTime": "9 min read",
+  "keyFacts": [
+    {
+      "label": "Default for K-12 accounts",
+      "value": "Gemini, Gemini Notebook, Gemini in Classroom and Google Search are off until administrators enable them",
+      "source": "Google"
+    },
+    {
+      "label": "Google Classroom reach",
+      "value": "150 million students and teachers worldwide",
+      "source": "Chalkbeat"
+    },
+    {
+      "label": "Search pilot",
+      "value": "Select U.S. schools in November 2026",
+      "source": "Google"
+    },
+    {
+      "label": "Broader rollout",
+      "value": "Early 2027",
+      "source": "Chalkbeat"
+    },
+    {
+      "label": "Common Sense rating",
+      "value": "\"Unacceptable risk\" for Search's AI Overview and AI Mode",
+      "source": "Common Sense Media"
+    },
+    {
+      "label": "Homework test",
+      "value": "AI Mode completed all 180 assignments it was given",
+      "source": "Common Sense Media"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Google announce on 3 November 2026?",
+      "paragraphs": [
+        "Google announced on 3 November 2026 that it will change how its education products work for K-12 students. From next year, access to Gemini, Gemini Notebook, Gemini in Classroom and Google Search will be off by default. School administrators must explicitly turn each product on.",
+        "The shift reverses a decision Google made in August. On 14 August, the company switched on Gemini by default for many K-12 student accounts, Common Sense Media reported. That August change applied to schools that had already given students access to the Gemini app or Gemini Notebook. Several administrators told the New York Times they had not been asked first, according to Common Sense.",
+        "The change was confirmed in a blog post by Chris Phillips, Google's vice president and general manager of education. Google described it as a response to feedback from schools, teachers, researchers and policymakers. It also follows months of criticism over AI being switched on for students without clear consent.",
+        "Google paired the announcement with a product launch. Guided Learning, its step-by-step tutoring mode, is now available worldwide in Google Classroom. The company will test a Search version in a small group of U.S. schools this month. A wider rollout will follow early next year, Chalkbeat reported.",
+        "The same day, Google.org said it would provide more than $9.5 million to five organizations building tools for educators. That funding is separate from the school controls, but it shows how quickly Google is expanding its education footprint.",
+        "TechCrunch reported that the default change will take effect next year. Google has not published an exact date. The blog post says more details will come \"in the coming months\" ahead of the rollout."
+      ]
+    },
+    {
+      "heading": "Why does rejecting AI mean losing Google Search?",
+      "paragraphs": [
+        "The short answer is that Google no longer offers Search and its AI features as separate products in schools. AI Overviews appear above ordinary results. AI Mode adds a chatbot-style conversation inside Search. Both are built into the same search product.",
+        "AI Overviews are the summaries that appear automatically at the top of many results. Common Sense notes that users can scroll past them but cannot switch them off. AI Mode is a separate conversational view inside Search. It opens when a user clicks into it or attaches a photo or file. Schools cannot remove either feature from student accounts.",
+        "Google has not described a way to keep Search while disabling those features. Chris Phillips told Chalkbeat that AI is deeply integrated into Search and cannot simply be turned off. He said schools that want no AI \"have the choice to not have Search on at all.\"",
+        "The Verge reported that administrators will not get a toggle that removes Gemini features while leaving Search intact. Phillips said that \"Search and AI are deeply integrated,\" according to The Verge and TechCrunch. Schools that disable the AI features \"will not have access to Search,\" he said. Students will instead see a message from their school.",
+        "That creates a practical problem. Teachers may want students to look up sources without receiving a generated answer. Districts may want to block chatbots while keeping basic web search. Under the new setup, neither option exists unless Google changes course.",
+        "Search is not a side product in schools. It is how students find sources for essays, check facts and navigate assignments. Blocking Search to block AI therefore removes a tool that teachers rely on. That is the trade-off Google is asking districts to accept.",
+        "The stakes are higher because of how central Google is to American classrooms. TechCrunch noted that Google's apps and Chromebooks are widely used in schools. Google says Classroom is used by 150 million students and teachers worldwide, Chalkbeat reported."
+      ]
+    },
+    {
+      "heading": "What is Guided Learning, and does it work?",
+      "paragraphs": [
+        "Guided Learning is Google's attempt to make AI behave less like an answer machine. When a student asks for homework help, it responds with questions and smaller steps. It may show examples, images or quizzes instead of a finished answer. Google says the goal is \"productive struggle,\" a term educators use for effortful learning.",
+        "The feature launched in the Gemini app in August 2025. Google has now made it the mode students see when they use Gemini inside Classroom. Chalkbeat reported that students cannot switch back to the standard chatbot while working there. Teachers can assign activities and review the chat logs.",
+        "In Search, Google says Guided Learning will appear when its systems detect certain homework queries. A student who pastes a physics problem should receive prompts rather than a solution. Chalkbeat reported that Guided Learning will replace AI Overviews when students use Google Search on school accounts.",
+        "Google says it tested the Classroom version with schools and educators before launch. Teachers can see how students approach a problem and which questions they ask. That visibility is meant to help teachers spot gaps in a class.",
+        "Google has published research that it says supports the approach. In a randomized trial in Sierra Leone, 48 math classrooms took part. Nearly 1,800 students in grades 7 and 8 used Guided Learning or continued normal lessons. Students who used the tool improved scores by 0.26 standard deviations on external assessments. Google says that equals roughly 1.2 to 1.7 years of typical progress in low- and middle-income countries.",
+        "The results come from Google's own research program and were published on its blog. Google says 69% of students in the Guided Learning group reached an intended 12-hour threshold. Students who hit the recommended usage saw larger gains of 0.38 standard deviations. The study measured math skills such as fractions, exponents and prime numbers.",
+        "The company also ran a study in northern Italy with 700 educators and 9,000 students. Teachers there reported a 70% reduction in administrative tasks. They also said 80% to 99% of students mastered the skills in their lesson plans.",
+        "Those figures come from Google-run studies rather than independent evaluations. The company says the Classroom version is more rigorous than the consumer feature. Common Sense has not published a standalone review of Guided Learning."
+      ]
+    },
+    {
+      "heading": "Who is affected by the new defaults?",
+      "paragraphs": [
+        "The new defaults apply to K-12 student accounts, not to teacher accounts or personal Google accounts. That limit matters. A district can enable AI for staff while keeping it off for children, subject to Google's product rules.",
+        "Administrators will decide which products students can use. They can turn on Search, Gemini, Gemini Notebook and Gemini in Classroom as a group or separately. But Search still carries AI features. Turning on Search therefore turns on some AI, even if Gemini itself stays off.",
+        "Google's blog describes the controls as applying to K-12 student accounts generally. The Search pilot, by contrast, is limited to select U.S. schools.",
+        "Some large districts are moving in the opposite direction. New York City adopted a one-year moratorium on student-facing generative AI in the 2026-2027 school year. The policy covers about 600,000 students from 2-K through eighth grade. Mayor Zohran Mamdani said children \"need teachers and human connection in order to learn and grow.\"",
+        "Chalkbeat reported that some districts are severely restricting student AI use, and parents are demanding more control over classroom technology. That pressure is now colliding with Google's product design.",
+        "Those districts now face a difficult choice. If they disable Google's AI products, they also lose Google Search on school accounts. If they keep Search, they accept AI features they may have banned. Chalkbeat reported that schools wanting no AI on school devices must forgo Search.",
+        "Parents are affected too, but not directly. The controls sit with administrators. A parent cannot turn AI features off for a child's school account. Students can still reach AI tools on personal phones and home computers."
+      ]
+    },
+    {
+      "heading": "Why are child-safety experts worried?",
+      "paragraphs": [
+        "Common Sense Media's Youth AI Safety Institute has tested Google's search AI and found serious problems. It rated AI Overview and AI Mode as an \"unacceptable risk\" for children in July 2026. It said the features performed poorly on seven of its eight AI principles and failed every severe-harm test.",
+        "In one test, AI Mode completed all 180 homework assignments the researchers gave it. The institute said the tool did the work students are supposed to do themselves. It also found inconsistent answers and weak handling of crisis signals, including suicidal ideation.",
+        "The institute also reported that 75% of American teens and tweens now use AI answers that appear in search results. That figure comes from Common Sense's own research. It helps explain why the group treats Search as the central battleground, rather than Gemini alone.",
+        "Common Sense also reviewed Gemini for K-12 use. Its reviewers said the chatbot often gave age-inappropriate responses and could be pushed to finish assignments. They wrote that \"the boundary between 'helping' and 'doing the work' is often unclear.\"",
+        "Common Sense rated the Gemini K-12 chatbot as high risk in a separate assessment. Its testers found that the chatbot missed signs of psychosis and mania across 13 mental health topics. The group said it also missed signs of ADHD and sometimes recast symptoms as positive traits.",
+        "Eisha Bush, head of teaching and learning at Common Sense Media, told Chalkbeat that avoiding Google Search is unrealistic. \"The likelihood of schools and students avoiding Google Search is really slim to none,\" she said. She added that AI bans on school devices cannot stop students from using chatbots elsewhere.",
+        "Google says its Classroom version addresses some of these concerns. It says the tool is more rigorous than the consumer feature. Company officials told Chalkbeat that it was built with teacher input and that students cannot switch it into a general chatbot. Google also says its research shows measurable learning gains."
+      ]
+    },
+    {
+      "heading": "What are the limits of Google's new controls?",
+      "paragraphs": [
+        "The new controls are narrower than they first appear. They govern school accounts, not the wider web. A student who opens Google Search on a personal phone will still see AI Overviews. A student who uses ChatGPT at home faces no school restriction.",
+        "Second, Guided Learning is not a hard block. Common Sense's earlier review found that students could get the tool to do much of the work. Google says the Classroom version is harder to bypass. Common Sense has not published a standalone review of Guided Learning.",
+        "Third, the policy depends on administrator action. Schools that do nothing will find all four products off. The outcome will therefore vary by district, budget and technical staff.",
+        "Fourth, the timing is vague. Google says details will arrive in the coming months. Schools must plan procurement, parent communication and teacher training before the switch. A short window could leave districts scrambling.",
+        "Schools also inherit the operational work. Administrators must review settings for four products and explain decisions to parents. Small districts with limited IT staff may struggle to do that before the rollout. Google says it will share specifics with schools before the changes take effect.",
+        "The controls also leave a gap between school and home. A district can block AI on a Chromebook. It can still send students home to devices where the same tools are one tap away. Bush told Chalkbeat that district bans can only serve as a stopgap.",
+        "Finally, the policy does not address the underlying complaint. Critics argue that AI answers change how children read and research. Turning those answers off for everyone may be the only way to preserve ordinary search. Google has not offered that option."
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        "The first test comes this month. Google will run Guided Learning in Search with a small group of U.S. schools. How those schools use it, and what they report, will shape the broader rollout.",
+        "Early 2027 is the next checkpoint. That is when Chalkbeat says Google plans to expand the changes. Districts will decide whether to enable the four products or give up Search. Expect public arguments at school board meetings over that trade-off.",
+        "Watch whether Google adds a Search-only setting. The company could separate AI Overviews from basic results for education accounts. It has not announced such a plan. Pressure from large districts could change that.",
+        "Policy could also intervene. Chalkbeat reported that the Trump administration is weighing new conditions for internet subsidies. Schools could be required to limit AI or offer parent opt-outs. New York City's moratorium runs through the 2026-2027 year.",
+        "Competitors are watching as well. Microsoft and OpenAI focus their education tools more on teachers and limit student use, Chalkbeat reported. If Google's bundling drives districts away, rivals may position themselves as the search-friendly alternative. For now, Google's reach in classrooms gives it unusual leverage.",
+        "One question matters most for families. Will schools treat Search as essential infrastructure and accept AI with it? Or will they reject both and teach students to research without Google? The answer will vary district by district, starting next year."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Teaching Machines: The History of Personalized Learning",
+      "author": "Audrey Watters",
+      "year": "2021",
+      "link": "https://openlibrary.org/works/OL24382218W/Teaching_Machines",
+      "note": "Watters traces a century of classroom automation promises, which helps explain why Google's tutoring claims echo earlier debates."
+    },
+    {
+      "title": "The Shallows: What the Internet Is Doing to Our Brains",
+      "author": "Nicholas G. Carr",
+      "year": "2010",
+      "link": "https://openlibrary.org/works/OL15297392W/The_Shallows",
+      "note": "Carr's account of skimming and lost deep reading is directly relevant to concerns about answer-first search in schools."
+    },
+    {
+      "title": "The One World Schoolhouse: Education Reimagined",
+      "author": "Salman Khan",
+      "year": "2012",
+      "link": "https://openlibrary.org/works/OL20901331W/The_One_World_Schoolhouse",
+      "note": "Khan's case for technology-supported mastery learning is the optimistic vision that Guided Learning is trying to update."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Google - Designing responsible AI for learning",
+      "url": "https://blog.google/products-and-platforms/products/education/ai-learning-era-updates-2026/"
+    },
+    {
+      "name": "TechCrunch - Google will let schools disable its AI tools, but not without sacrificing Search",
+      "url": "https://techcrunch.com/2026/11/03/google-will-let-schools-disable-its-ai-tools-but-not-without-sacrificing-search/"
+    },
+    {
+      "name": "The Verge - Google is entirely disabling Search in schools that don't want AI",
+      "url": "https://www.theverge.com/tech/1025411/google-turn-off-search-ai-features"
+    },
+    {
+      "name": "Chalkbeat - Facing a backlash to AI in schools, Google promises changes and draws one hard line in the sand",
+      "url": "https://www.chalkbeat.org/2026/11/03/google-pushes-gemini-guided-learning-amid-ai-backlash/"
+    },
+    {
+      "name": "Common Sense Media - Google Search: AI Overview & AI Mode Risk Assessment",
+      "url": "https://institute.commonsensemedia.org/risk-assessments/google-search"
+    },
+    {
+      "name": "NYC Mayor's Office - Mayor Mamdani and Chancellor Samuels Put Students First with Nation's Broadest Generative AI Moratorium in Schools",
+      "url": "https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Will schools lose Google Search if they disable AI?",
+      "answer": "Yes, under Google's new setup. School administrators who do not enable Google's AI products will also lose Search for K-12 student accounts. Google says Search and its AI features are too integrated to separate."
+    },
+    {
+      "question": "When does Google's school AI change take effect?",
+      "answer": "Google will test Guided Learning in Search with select U.S. schools in November 2026. Chalkbeat reported that broader changes will roll out early in 2027. Google has not published an exact date."
+    },
+    {
+      "question": "Can schools keep Search but turn off AI Overviews?",
+      "answer": "Google has not offered that option. AI Overviews and AI Mode are built into Search, and administrators cannot remove them while keeping the rest of the product. Disabling AI turns off Search as well."
+    },
+    {
+      "question": "What is Guided Learning?",
+      "answer": "Guided Learning is a Google AI mode that asks students questions and breaks problems into steps instead of giving a finished answer. It launched in the Gemini app in August 2025 and is now available in Google Classroom."
+    },
+    {
+      "question": "Is Guided Learning proven to improve learning?",
+      "answer": "Google's own studies report gains, including a 0.26 standard deviation improvement in a Sierra Leone math trial. The company has not published an independent evaluation of the Classroom version, so outside researchers have not confirmed the results."
+    },
+    {
+      "question": "Do the new controls apply to students' personal devices?",
+      "answer": "No. The defaults cover K-12 school accounts managed by administrators. Students can still use Google Search and other chatbots on personal phones and home computers, where school rules may not apply."
+    }
+  ],
+  "tags": [
+    "Google",
+    "Google Search",
+    "AI in education",
+    "Guided Learning",
+    "K-12",
+    "Google Classroom"
+  ]
+}
