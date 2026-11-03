@@ -1,0 +1,242 @@
+{
+  "slug": "cps-ai-hallucination-nonexistent-case-high-court",
+  "title": "CPS prosecutor cited a fake case to the High Court after an AI search",
+  "metaTitle": "CPS AI hallucination: fake case cited in High Court",
+  "metaDescription": "A senior CPS prosecutor cited a nonexistent precedent three times in a High Court case about prosecuting a child. Judges called the explanation unsatisfactory.",
+  "category": "Technology",
+  "keyword": "CPS AI hallucination",
+  "summary": "A senior Crown Prosecution Service lawyer cited a nonexistent case three times while arguing to prosecute a child. The High Court called her explanation unsatisfactory, and the CPS says an internet legal search produced the error.",
+  "publishedAt": "2026-11-03T13:30:00Z",
+  "heroImage": "https://i.guim.co.uk/img/media/00c1de4ba03f6807582e6a7932fadc08aaf73c71/676_0_6659_5331/master/6659.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=693645a6f881e7761e508e95eefb4695",
+  "heroImageCredit": "The Guardian (photograph: Andy Rain/EPA)",
+  "heroImageSourceUrl": "https://www.theguardian.com/technology/2026/nov/03/a-serious-failure-cps-prosecutor-cites-imaginary-case-to-high-court-after-ai-search",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2261,
+  "readingTime": "12 min read",
+  "keyFacts": [
+    {
+      "label": "Judgment",
+      "value": "[2026] EWHC 2778 (Admin), handed down on 29 October 2026 by the Divisional Court (Holgate LJ and Wall J)",
+      "source": "The National Archives, Find Case Law"
+    },
+    {
+      "label": "Fake citation",
+      "value": "R v J [2024] EWCA Crim 3529, cited three times in the written record; both parties agreed it does not exist",
+      "source": "High Court judgment"
+    },
+    {
+      "label": "Prosecutor",
+      "value": "Ravinder Dhillon, Senior Crown Prosecutor, decided to continue the prosecution on 21 April 2026; it was confirmed on 27 April 2026",
+      "source": "High Court judgment"
+    },
+    {
+      "label": "Court's assessment",
+      "value": "The explanation in Dhillon's witness statement was 'unsatisfactory', but the error did not affect the outcome",
+      "source": "High Court judgment"
+    },
+    {
+      "label": "Trial date",
+      "value": "Listed for 6 November 2026 in the Youth Court after the judicial review challenge was dismissed",
+      "source": "High Court judgment"
+    },
+    {
+      "label": "Tracker count",
+      "value": "The LYC judgment is entry 101 in the UK AI Hallucination Cases Tracker, which includes suspected and disputed cases",
+      "source": "Natural and Artificial Law (Matthew Lee)"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What happened in the CPS fake citation case?",
+      "paragraphs": [
+        "On 29 October 2026 the High Court published a judgment that records a remarkable error. A senior Crown Prosecution Service lawyer had relied on a criminal appeal decision that does not exist. The citation, R v J [2024] EWCA Crim 3529, appears three times in the written record used to justify prosecuting a child.",
+        "The child is identified only as LYC. He was 11 at the time of the alleged offence and his sister was seven. He is now 14. The allegation is rape of a child under 13, contrary to section 5 of the Sexual Offences Act 2003.",
+        "LYC's lawyers had asked the CPS to review the charge in February 2026. They argued that prosecutors had not properly considered letters from social workers and youth professionals, or a report from a forensic psychologist. The CPS reply did not respond to those representations, the judgment records.",
+        "The prosecutor, Ravinder Dhillon, decided on 21 April 2026 that the prosecution should continue. Her decision was confirmed by the Chief Crown Prosecutor on 27 April. The written record she compiled is largely in note form, the judgment says.",
+        "The case had also been through the Youth Court. In May 2026 LYC applied to stay the prosecution as an abuse of process. A pre-action letter on 3 June asked for the written reasons behind the April decision. The CPS initially did not provide the contemporaneous record.",
+        "On 17 June the CPS replied, relying on a letter drafted by a KC who, the court was told, had taken no part in the decision. District Judge Wilkinson refused the stay on 23 June, and the judges described the letter's production as 'surprising'.",
+        "LYC issued a claim for judicial review on 9 July 2026. On 16 October the family added a ground of challenge focused on the three references to R v J. By then Dhillon had made a witness statement, dated 15 October, saying the citation was an error. She said she had meant R v JTB [2009] UKHL 20, a real House of Lords decision from 2009."
+      ],
+      "bullets": [
+        "19 March 2024: alleged offence; LYC is 11 and his sister is seven",
+        "10 October 2025: the CPS decides to charge",
+        "21 April 2026: Dhillon decides to continue the prosecution",
+        "27 April 2026: the Chief Crown Prosecutor confirms the decision",
+        "15 October 2026: Dhillon says the citation was an error",
+        "20 October 2026: the Divisional Court hears the challenge",
+        "29 October 2026: judgment is handed down",
+        "6 November 2026: trial is listed in the Youth Court"
+      ]
+    },
+    {
+      "heading": "What did the High Court actually decide?",
+      "paragraphs": [
+        "The case reached the Divisional Court, with Lord Justice Holgate and Mr Justice Wall sitting. It was a rolled-up hearing, which means the court dealt with permission and the substantive challenge together.",
+        "The judgment refuses permission on the ground built on the fake citation. It calls the explanation offered in Dhillon's witness statement 'unsatisfactory'. But it also says the error did not affect the outcome of the challenge.",
+        "The court was direct about that point. It asked whether the flawed explanation mattered for the challenge and answered: 'Our firm answer is no.'",
+        "A ground of challenge must be arguable to proceed. The court held that ground 5 did not meet that threshold. It focused instead on whether the legal propositions Dhillon drew from the authorities were wrong. Several were uncontroversial, and the court rejected the criticisms of the rest.",
+        "The court also rejected the wider challenge. It granted permission on two grounds about how the CPS handled the representations, then dismissed them. It found that the CPS had taken the relevant material into account and weighed it.",
+        "The practical result is that the prosecution continues. The trial was listed for 6 November 2026 in the Youth Court. The judgment does not order a stay, and it does not rule that the decision to charge was unlawful.",
+        "That outcome shapes how the case should be read. The court treated the fake citation as an error in the written record, not as a reason to stop the prosecution. The criticism was aimed at the explanation, not at the decision to prosecute."
+      ]
+    },
+    {
+      "heading": "Did AI really produce the fake case?",
+      "paragraphs": [
+        "The judgment never mentions artificial intelligence. It records only that the decision does not exist and that Dhillon said the citation was an error.",
+        "The Guardian, which reported the case on 3 November, says it understands the reference came from an AI response generated during an internet search. That is the newspaper's account, attributed to its reporting rather than to the court.",
+        "The CPS did not confirm that an AI tool produced the citation. A spokesperson said the service 'identified an error had occurred from conducting legal research using the internet'. The spokesperson also said case law must be cited from trusted legal sources.",
+        "The distinction matters. A general search engine's AI summary is not a legal database. It generates fluent text, including plausible-looking citations, without checking that the case exists.",
+        "Many search engines now place generated summaries above ordinary links. Those summaries are built to answer a question, not to supply a verified list of authorities. A citation can be assembled from patterns in the model's training data.",
+        "Legal research services work differently in principle. They retrieve documents from a defined corpus and link the answer to a source. That does not make them infallible, but it gives a checker something concrete to open.",
+        "The Bar Standards Board set out the mechanism in guidance that took effect in May 2026. It says generative systems produce the most likely sequence of text, and legal references usually look like numbers, letters and names. False citations are therefore a predictable failure mode, not a rare glitch.",
+        "The board adds that fake citations are 'indicative of a more general risk of accuracy'. A system can invent a supporting authority and still produce an answer that reads as confident and complete.",
+        "For a reader, the warning is simple. A citation in a document is not evidence that the case exists. It has to be checked against a maintained source."
+      ]
+    },
+    {
+      "heading": "Has the CPS made this mistake before?",
+      "paragraphs": [
+        "Yes. In a separate extradition appeal, the High Court found that two authorities relied on by the CPS were non-existent. Mr Justice Sweeting dismissed appeals by two people fighting extradition to Romania, but he set out the error in his ruling.",
+        "Legal Cheek reported the ruling in July 2026. The CPS apologised and said the errors were likely to have originated from the use of AI, while arguing that human error was the operative cause.",
+        "The service said it had reviewed nearly 80 other cases handled by the same lawyer. None raised similar issues. Sweeting J accepted that the errors were caught before the hearing and had no impact on the judgment.",
+        "He also warned about the wider trend. 'It would be naive to assume that there will not be an increasing use of artificial intelligence in legal work in future,' he said. He added that the episode 'highlights the risks of its use without appropriate oversight particularly for legal research'.",
+        "The CPS told the court that the operative cause was 'human error in the failure to verify the authorities'. That framing locates the failure in a checking step, not in the tool. The same step is required whether the draft came from a chatbot or a colleague.",
+        "The Guardian says it is only the second known case in which the CPS has cited nonexistent authorities. The earlier citations appeared in grounds of opposition and a further document drafted by junior counsel. The latest appeared in the prosecutor's own written record.",
+        "Both episodes prompted an internal review and an assurance that other cases had been checked. The earlier one also produced an apology. Neither produced a published finding that AI alone caused the error."
+      ]
+    },
+    {
+      "heading": "How common are AI hallucinations in UK courts?",
+      "paragraphs": [
+        "A public tracker maintained by Matthew Lee, a barrister at Doughty Street Chambers, lists the LYC judgment as its 101st entry. The Guardian cites the same figure.",
+        "The tracker is not a prevalence study. It includes confirmed, suspected and disputed AI-related errors, and it warns that inclusion is not proof of an AI hallucination. Some entries may involve no AI at all.",
+        "Most reported cases involve people who are not legally qualified and are representing themselves, the Guardian reports. Employment tribunals feature heavily. Published judgments capture only a fraction of first-instance decisions.",
+        "Its value lies in the detail. Each entry links to a judgment and quotes the court's response, so a reader can see what was decided rather than rely on a headline count.",
+        "Even so, the pattern is broader than one prosecutor. Errors are surfacing in tribunals, appeals and the High Court. The judicial guidance notes that unrepresented litigants often lack the skills to check citations, even when a chatbot is their only source of advice.",
+        "Lee told the Guardian that the known cases may be the 'tip of the iceberg'. He also warned that AI is creating more work for barristers, who must check the authenticity of authorities in papers prepared by others.",
+        "Brian Flanagan, an associate professor at Maynooth University who studies AI in courts, called the LYC citation 'a serious failure'. He said the fake authority had been used to argue for the prosecution of a child.",
+        "The courts have been warning about this for more than a year. In June 2025, the Guardian reports, Dame Victoria Sharp warned that AI misuse had 'serious implications for the administration of justice and public confidence'. She said lawyers could face sanctions, including contempt proceedings.",
+        "In October 2025 the judiciary issued refreshed guidance for judicial office holders. It tells judges they may ask what checks were carried out if a document appears to have been prepared with an AI chatbot.",
+        "The guidance also reminds representatives that they are responsible for the material they put before a court. The duty to verify does not move to the tool, the search engine or the client."
+      ]
+    },
+    {
+      "heading": "What do the rules require?",
+      "paragraphs": [
+        "The CPS published its AI vision in June 2025. It commits the service to a 'Human in the Loop' model and says outputs must be verified by an appropriately qualified person.",
+        "The policy adds that individuals are responsible for each use and output, just as they would be without AI. It also promises training, evaluation and transparency about which tools are used.",
+        "A CPS spokesperson told the Guardian that the service has a strict AI policy. It limits use so that AI is not used to make legal decisions, the spokesperson said, and requires human checks for accuracy.",
+        "The Bar Standards Board's May 2026 guidance goes further on research. It says barristers should verify references and conclusions through independent alternative sources. Legal-specific tools may be more reliable than general chatbots, but the board says their assurances should not be relied on in full.",
+        "It also reminds barristers of their confidentiality duties. The board says clients must be told when AI materially affects the nature or scope of the service.",
+        "The judicial guidance adds a courtroom test. Judges can ask representatives whether they have independently verified research or citations generated with an AI chatbot.",
+        "On paper, these rules address the LYC case directly. A citation should have been checked against a trusted legal source before it entered a written record. The judgment shows that the check either did not happen or did not catch the error.",
+        "The CPS says it has since shared 'learnings', including that case law must be cited from trusted legal sources. That is a process fix. It does not by itself explain how a fabricated citation survived into the written record behind a decision confirmed by the Chief Crown Prosecutor."
+      ]
+    },
+    {
+      "heading": "Who is affected, and what happens next?",
+      "paragraphs": [
+        "The immediate effects fall on the people in the case. LYC faces trial on 6 November. His sister is the complainant. Both are children; the court granted anonymity to the boy, and the judgment refers to his sister only as LYS.",
+        "The case also affects how prosecutions are prepared. Barristers say they now spend time checking authorities in case papers prepared by others, not only their own. That adds work to cases that are already slow.",
+        "For the public, the damage is subtler. A court system depends on the assumption that the authorities cited are real. When a state prosecutor cites an invented case, that assumption takes a hit.",
+        "Flanagan made a similar point to the Guardian. He said the power of the state is immense, so a professional failure by a state lawyer takes on a different aspect.",
+        "There are several things to watch. The CPS has not said whether it will publish its internal review. The trial is due to go ahead. The tracker will show whether similar citations keep surfacing in published judgments.",
+        "Regulators may also act. The Solicitors Regulation Authority and the Bar Standards Board can investigate individual lawyers, but no action has been reported in this case.",
+        "The larger question is whether verification can be made routine. Courts can ask for confirmation, and firms can require a second check. Neither step removes the risk while lawyers use general-purpose search tools for legal research.",
+        "A practical check is straightforward. Open the neutral citation in the official court database, confirm the parties and the date, and read the passage relied on. If the case cannot be found, the argument built on it cannot stand.",
+        "That check takes minutes when the source is available. The LYC case shows what happens when it is skipped in a document that carries the state's authority.",
+        "The LYC judgment does not answer that question. It records an error, rejects the challenge and leaves the prosecution on foot. The lesson is narrower and harder to ignore: a citation is a claim that must be proved, not a sentence that sounds right."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "The Rule of Law",
+      "author": "Tom Bingham",
+      "year": "2010",
+      "link": "https://openlibrary.org/books/OL24390223M/The_rule_of_law",
+      "note": "Bingham's account of legal certainty and fair access to justice explains why the authenticity of the authorities cited in court is a public interest, not a private convenience."
+    },
+    {
+      "title": "Artificial Intelligence and Legal Analytics",
+      "author": "Kevin D. Ashley",
+      "year": "2017",
+      "link": "https://openlibrary.org/works/OL21149726W",
+      "note": "Ashley explains how legal retrieval and generation systems work, including why a plausible citation can be produced without a corresponding judgment."
+    },
+    {
+      "title": "Precedent in English Law",
+      "author": "Rupert Cross",
+      "year": "1977",
+      "link": "https://openlibrary.org/books/OL19408731M/Precedent_in_English_law",
+      "note": "Cross sets out why reported authority carries legal weight in the English system, which is what makes a fabricated citation a substantive failure rather than a typo."
+    }
+  ],
+  "sources": [
+    {
+      "name": "The National Archives, Find Case Law - LYC by his litigation friend LYM v Director of Public Prosecutions [2026] EWHC 2778 (Admin)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/admin/2026/2778"
+    },
+    {
+      "name": "The Guardian - 'A serious failure': CPS prosecutor cites imaginary case to high court after AI search",
+      "url": "https://www.theguardian.com/technology/2026/nov/03/a-serious-failure-cps-prosecutor-cites-imaginary-case-to-high-court-after-ai-search"
+    },
+    {
+      "name": "Crown Prosecution Service - How the CPS will use Artificial Intelligence",
+      "url": "https://www.cps.gov.uk/how-cps-will-use-artificial-intelligence"
+    },
+    {
+      "name": "Legal Cheek - CPS caught using fake AI cases in High Court",
+      "url": "https://www.legalcheek.com/2026/07/cps-caught-using-fake-ai-cases-in-high-court/"
+    },
+    {
+      "name": "Natural and Artificial Law (Matthew Lee) - UK AI Hallucination Cases Tracker",
+      "url": "https://naturalandartificiallaw.com/uk-ai-hallucination-cases-tracker/"
+    },
+    {
+      "name": "Courts and Tribunals Judiciary - Artificial Intelligence (AI) Guidance for Judicial Office Holders, 31 October 2025 (PDF)",
+      "url": "https://www.judiciary.uk/wp-content/uploads/2025/10/Artificial-Intelligence-AI-Guidance-for-Judicial-Office-Holders-2.pdf"
+    },
+    {
+      "name": "Bar Standards Board - Guidance on the use of Artificial Intelligence and Other Technologies, May 2026 (PDF)",
+      "url": "https://www.barstandardsboard.org.uk/static/5e1baa5c-614c-4105-afae9a9ccdf8d97b/c0d1ed62-fcad-4a68-8ab810de5fa9b116/Artificial-Intelligence-Guidance-May-2026.pdf"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What case did the CPS cite that did not exist?",
+      "answer": "The prosecutor cited R v J [2024] EWCA Crim 3529 three times in a written record. Both parties agreed the decision does not exist. Dhillon later said she had meant R v JTB [2009] UKHL 20."
+    },
+    {
+      "question": "Did the High Court find that AI caused the error?",
+      "answer": "No. The judgment does not mention AI. The Guardian says it understands an AI response from an internet search produced the citation, and the CPS says an error arose from internet legal research. Neither account is a judicial finding."
+    },
+    {
+      "question": "Was the prosecution stopped because of the fake citation?",
+      "answer": "No. The Divisional Court refused permission on the ground built on the fake citation and dismissed the wider challenge. The trial remained listed for 6 November 2026 in the Youth Court."
+    },
+    {
+      "question": "Has the CPS cited fake cases before?",
+      "answer": "Yes. In a separate extradition appeal, Mr Justice Sweeting found two authorities relied on by the CPS were non-existent. The CPS apologised, said AI was likely involved and reviewed nearly 80 other cases handled by the same lawyer."
+    },
+    {
+      "question": "How many AI hallucination cases have UK courts seen?",
+      "answer": "The UK AI Hallucination Cases Tracker lists 101 entries, including the LYC judgment. The tracker includes confirmed, suspected and disputed cases, so the figure is not a measure of prevalence."
+    },
+    {
+      "question": "What does the CPS AI policy require?",
+      "answer": "The CPS says AI must be overseen by humans, with outputs verified by a qualified person. A spokesperson says the policy limits AI so it is not used to make legal decisions and requires human checks for accuracy."
+    }
+  ],
+  "tags": [
+    "CPS",
+    "AI hallucination",
+    "UK courts",
+    "legal AI",
+    "High Court",
+    "legal research"
+  ]
+}
