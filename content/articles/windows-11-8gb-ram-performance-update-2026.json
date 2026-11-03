@@ -1,0 +1,229 @@
+{
+  "slug": "windows-11-8gb-ram-performance-update-2026",
+  "title": "Windows 11 now runs better on 8GB PCs, Microsoft says: what changed",
+  "metaTitle": "Windows 11 8GB update: inside Microsoft's 20% speed claim",
+  "metaDescription": "Microsoft says Windows 11 build 26300.9818 makes 8GB PCs up to 20% more responsive and 40% faster at multitasking. Here is how it works and where it stops.",
+  "category": "Laptops",
+  "keyword": "Windows 11 8GB RAM performance",
+  "summary": "Microsoft says Windows 11 is up to 20% more responsive and 40% faster at multitasking on 8GB PCs, thanks to tighter memory compression and leaner apps. The gains need build 26300.9818 and still leave 8GB short for heavy work.",
+  "publishedAt": "2026-11-03T20:45:00Z",
+  "heroImage": "https://blogs.windows.com/wp-content/uploads/sites/2/2026/11/8-GB-Windows-Hero.png",
+  "heroImageCredit": "Microsoft",
+  "heroImageSourceUrl": "https://blogs.windows.com/windowsexperience/2026/11/03/raising-the-bar-for-8-gb-windows-11-pcs-whats-improved-and-how-to-get-it/",
+  "videoUrl": "https://www.youtube.com/embed/PyaZWAY3B08",
+  "videoTitle": "Same 8 GB PC. Faster Multitasking. See the Windows Difference.",
+  "videoCredit": "Windows (YouTube)",
+  "wordCount": 2025,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Responsiveness claim",
+      "value": "Up to 20% on 8 GB PCs",
+      "source": "Microsoft"
+    },
+    {
+      "label": "Multitasking claim",
+      "value": "Up to 40% faster in a lab test",
+      "source": "Microsoft"
+    },
+    {
+      "label": "Extra active data kept in RAM",
+      "value": "Up to 2 GB",
+      "source": "Microsoft"
+    },
+    {
+      "label": "Required build",
+      "value": "26300.9818 or later, via KB5127936 preview",
+      "source": "Microsoft Support"
+    },
+    {
+      "label": "Independent idle memory test",
+      "value": "5.3 GB on 25H2 vs 4.1 GB on 26H2",
+      "source": "Windows Central"
+    },
+    {
+      "label": "DRAM contract prices, Q4 2026",
+      "value": "Expected up about 20% quarter on quarter",
+      "source": "TrendForce"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Microsoft change for 8 GB Windows 11 PCs?",
+      "paragraphs": [
+        "Microsoft published a detailed account on 3 November 2026 of how it has tuned Windows 11 for PCs with 8 GB of memory. The post is titled “Raising the bar for 8 GB Windows 11 PCs”, and it was written by Pavan Davuluri, executive vice president of Windows and Devices.",
+        "The company frames the work in three parts. They are “making better use of the memory in every Windows 11 PC”, “protecting the interactions that need to feel instant even under load”, and ensuring key apps and Windows require less memory.",
+        "Most of the gain comes from memory compression. Windows has compressed less-active data for years so that it can stay in RAM. Microsoft says it has now tuned how much to compress, when to page data to disk, and when to fetch it back, specifically for 8 GB machines. The result is that Windows can keep up to 2 GB more active data in memory.",
+        "Background load has been trimmed too. On PCs with 8 GB or less, Widgets now loads only when you open it, which frees roughly 200 MB while it sits closed. In Edge, inactive tabs go to sleep after 15 minutes by default, down from two hours.",
+        "App memory budgets have shrunk as well. Word, PowerPoint, Excel and Outlook together use up to 360 MB less RAM. Microsoft says the platform changes also help third-party developers, and that WhatsApp reports a “double digit memory improvement” in its Windows app.",
+        "Microsoft says memory optimization became an explicit focus area in July 2026. The 3 November post is an update on that work, not a new version of Windows. The improvements ship inside Windows 11 version 26H2, which is already the current release.",
+        "The 20% responsiveness claim is not new. Microsoft's 15 October 2026 Windows blog post, written by Navjot Virk, already said the broader Windows 11 update was “up to 20% more responsive” and could keep “up to 2GB more of your active data in memory”. The 3 November post supplies the mechanisms and the build number behind those figures."
+      ]
+    },
+    {
+      "heading": "How much faster does Windows 11 feel on 8 GB now?",
+      "paragraphs": [
+        "Microsoft's headline numbers are 20% and 40%. “On 8 GB PCs, Windows is now up to 20% more responsive, and multitasking is up to 40% faster in our lab test,” the company wrote.",
+        "The responsiveness figure compares response times for Search, Start, right-click menus, Settings, Snipping Tool and File Explorer. Microsoft measured them on 8 GB systems using OS build 26300.9550 against build 26200.7628.",
+        "The 40% figure comes from one scripted workload. Testers used an HP OmniBook 3 with 8 GB of RAM and a Snapdragon X Plus 8-core processor. They opened 20 Edge tabs, played a 4K video, and launched large Word, PowerPoint and Excel files, Outlook and File Explorer.",
+        "Microsoft compared build 26200.7623 with build 26200.9445 on the same machine. Completion time was measured with automated UI checks, which confirm each step before the next one begins. The company calls the result scenario-specific and “not a benchmark”.",
+        "Two smaller claims support the pitch. Edge can open up to 33% faster when launched from Start, provided the PC runs build 26300.9818 or later and Edge 150 or later. Teams can launch up to 20% faster with Efficiency Mode turned on by default on 8 GB PCs.",
+        "Across Windows, Edge and Microsoft 365, Microsoft says committed-memory growth fell by up to 900 MB during multitasking tests in September 2026. That measures how much extra memory the system sets aside as apps open. It is not a cap on total memory use.",
+        "Committed memory is not the same as physical RAM. It is the total the system has promised to applications, including space that may live in the page file on disk. A lower commit figure means Windows is reserving less virtual space, which reduces the chance that a busy app forces another one out to disk."
+      ]
+    },
+    {
+      "heading": "Does Windows 11 26H2 actually use less RAM in real tests?",
+      "paragraphs": [
+        "Windows Central's Cale Hunt tested the claim independently on 3 November. He installed a bare Windows 11 25H2 build, 26200.7019, on an Acer Swift Air 14 with an Intel Core 5 320, 8 GB of LPDDR5x memory and a 512 GB SSD. He then upgraded the same machine to 26H2 build 26300.9711.",
+        "At idle, ten minutes after boot, the older build used 5.3 GB of RAM and left 2.3 GB available. The newer build used 4.1 GB and left 3.5 GB. Committed memory was 9.5 GB in both cases.",
+        "In a common workload, 26H2 still used less. Ten Edge tabs, Word, Slack and Spotify took 7.0 GB on 25H2 and 6.6 GB on 26H2. Committed memory fell from 12.2 GB to 10.4 GB, which leaves the system with less set aside for virtual memory.",
+        "Under a heavy load, the gap narrowed. Twenty Edge tabs plus Word, Excel, Spotify, Slack, the Microsoft Store, Photos, File Explorer and GIMP used 7.3 GB on the old build and 6.8 GB on the new one. Committed memory dropped from 15.2 GB to 10.4 GB.",
+        "Both builds still paged to disk under that load. Windows Central saw disk spikes when switching between apps and tabs, though it described them as less severe on 26H2. Its verdict was blunt: “Heavy workloads bog down any 8GB system.”",
+        "The test has limits. It used one laptop, one processor and the October build, not the 26300.9818 build Microsoft cites. It measures memory use, not the 20% and 40% response times Microsoft published."
+      ]
+    },
+    {
+      "heading": "Why do 8 GB laptops matter again in 2026?",
+      "paragraphs": [
+        "The timing is not accidental. Memory has become one of the biggest cost pressures on a budget PC. TrendForce reported on 20 October 2026 that DRAM contract prices were expected to rise about 20% quarter on quarter in the fourth quarter, after roughly 80% in the second quarter and 40% in the third.",
+        "That squeeze has pushed PC makers back toward 8 GB configurations. Windows Central notes that the shortage is forcing brands to raise prices and to reintroduce 8 GB models so they can hit lower price points.",
+        "Microsoft is leaning into the segment. Its post points buyers to an 8 GB Windows 11 PC starting at $429 at Walmart, with pricing dated 2 November 2026. The linked listing is a Lenovo V15 G6 with a Ryzen 5 150, 8 GB of RAM and a 256 GB SSD. Microsoft says deals run from 2 November to 25 December at select retailers.",
+        "The comparison in the background is macOS. Windows Central says the MacBook Neo, an 8 GB Apple laptop that shipped earlier this year, sharpened the question of whether Windows 11 could run well on the same amount of memory.",
+        "Most PC gamers are not the target. Steam's October 2026 hardware survey put 16 GB systems at 41.42% and 32 GB systems at 37.06%, according to Windows Central's summary. Those two tiers dominate, which leaves 8 GB machines outside the gaming mainstream.",
+        "The message is aimed at schools, small businesses and households buying the cheapest new PC. A machine that stutters on day one is a support problem for Microsoft and a return for the retailer. Making Windows fit 8 GB protects the low end of the market that Microsoft still wants to sell.",
+        "Windows 10 is another reason older hardware stays in use. Windows Central notes that support for Windows 10 was extended until October 2027, and that high component prices are pushing gamers to keep their current machines longer. Software efficiency is one of the few levers available to owners who are not ready to replace a working laptop."
+      ]
+    },
+    {
+      "heading": "Which build do you need, and how do you install it?",
+      "paragraphs": [
+        "The improvements are not in every Windows 11 PC yet. Microsoft says you need Windows 11 version 26H2, build 26300.9818 or later.",
+        "That build arrived through KB5127936, an optional preview update dated 28 October 2026. Microsoft's support page lists it for both 26H2 and 25H2, with builds 26300.9818 and 26200.9818, and labels it “Preview”.",
+        "Installing it takes a few steps. Open Settings, go to Windows Update, turn on “Get the latest updates as soon as they're available”, then select Check for updates.",
+        "If you skip the preview, ZDNET reports that build 26300.9711 is the current October build and is acceptable for now. To check what you have, open Settings, select System, then About. The Windows specifications section shows the version and build.",
+        "Some gains arrive through apps rather than the operating system. Microsoft says to keep Edge, Microsoft 365 and Teams updated. For Microsoft 365, open any app, choose File, then Account, then Update Options, then Update Now.",
+        "Edge 150 or later is required for the faster launch path. Microsoft also warns that rollout timing and availability can vary by device and region, so two identical laptops may update on different days.",
+        "Some of the work arrives outside Windows Update. Microsoft says a share of the improvements ships through app updates or the Microsoft Store, which is why it recommends keeping Edge, Teams and Microsoft 365 on current versions even after the OS build is installed."
+      ]
+    },
+    {
+      "heading": "What are the limits of Microsoft's 8 GB claims?",
+      "paragraphs": [
+        "The claims are real but narrow. Microsoft's footnotes describe lab tests on specific hardware, and the company says results are “specific to this scenario and configuration”.",
+        "The multitasking test used a Snapdragon X Plus device, not the Intel laptops many budget buyers will purchase. The responsiveness figure comes from telemetry, not from a stopwatch test across every PC in use.",
+        "The processor comparison is also Microsoft-commissioned. Principled Technologies tested a 2026 Dell XPS 13 with 8 GB against a 2021 8 GB model and found up to 94% faster multi-core performance in Cinebench. The 2026 machine also roughly matched a 2021 16 GB system across several tasks. Because Microsoft commissioned that report, it is marketing evidence as much as engineering evidence.",
+        "Capacity has not changed. Eight gigabytes is still eight gigabytes. Microsoft says 3D modeling, advanced video editing and large-scale data processing “benefit from 16GB of memory or more”.",
+        "Windows Central's test shows why. The newer build reduced memory pressure, but the heavy workload still pushed both systems into paging. Browsers, chat apps and games can fill 8 GB quickly, and no compression setting changes that.",
+        "Compression also has a cost. Squeezing data uses processor time, and Microsoft's post does not quantify that overhead. The company argues that the trade is worthwhile because the alternative is slower disk access.",
+        "One useful correction comes from Microsoft itself. A full Task Manager does not always mean a struggling PC. The company compares RAM to a desk, where a full desk means your work is within reach. “The real test is whether your PC stays responsive, not how much memory remains unused,” it wrote."
+      ]
+    },
+    {
+      "heading": "What should buyers watch next?",
+      "paragraphs": [
+        "The first variable is distribution. Build 26300.9818 is a preview, so the improvements should reach the general Windows Update channel later. Microsoft's post does not give a date for that broader rollout.",
+        "OEM behaviour is the second variable. Windows Central reports that Microsoft is enforcing memory budgets on low-RAM hardware, which should limit the bloatware preloaded on 8 GB machines. How strictly that is enforced will decide whether the gains survive at retail.",
+        "More memory savings are planned inside Windows itself. Search and Widgets will share one web engine, as will OneDrive and Photos. File Explorer, Notepad, Paint and the new Windows search are being built on WinUI 3 and designed to open faster and use less memory.",
+        "Hardware will keep moving too. Microsoft says it is working with PC makers and silicon partners to reduce the memory reserved for hardware, and the Dell comparison shows how much a newer processor can add to a budget machine.",
+        "The wider test is price. If DRAM costs keep climbing into 2027, 8 GB machines will stay on shelves, and Microsoft's software work will carry more of the load. If prices ease, buyers may simply move back to 16 GB.",
+        "Buyers can also judge the whole machine, not just the memory figure. Microsoft's own comparison shows a 2026 8 GB laptop beating a 2021 8 GB laptop by up to 94% on multi-core work. The processor generation matters as much as the RAM label.",
+        "For now, the practical advice is simple. Install the update if you can, keep apps current, and match the machine to the job. A tuned 8 GB laptop is better than an untuned one, but it is not a 16 GB laptop."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Windows Internals, Part 2",
+      "author": "Mark Russinovich, David Solomon, Alex Ionescu and Andrea Allievi",
+      "year": "2019",
+      "link": "https://openlibrary.org/books/OL28893823M/Windows_Internals_Part_2",
+      "note": "Explains the Windows memory manager, paging and compression that Microsoft is tuning for low-RAM machines."
+    },
+    {
+      "title": "Memory Systems: Cache, DRAM, Disk",
+      "author": "Bruce Jacob, David Wang and Spencer Ng",
+      "year": "2007",
+      "link": "https://openlibrary.org/books/OL10072105M/Memory_Systems",
+      "note": "Covers the DRAM cost and latency tradeoffs that sit behind the current memory shortage and the return of 8 GB laptops."
+    },
+    {
+      "title": "Chip War: The Fight for the World's Most Critical Technology",
+      "author": "Chris Miller",
+      "year": "2022",
+      "link": "https://openlibrary.org/works/OL27846746W",
+      "note": "Explains why memory supply is concentrated among a few manufacturers, which is why DRAM prices now shape laptop specifications."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Microsoft - Raising the bar for 8 GB Windows 11 PCs: what's improved and how to get it",
+      "url": "https://blogs.windows.com/windowsexperience/2026/11/03/raising-the-bar-for-8-gb-windows-11-pcs-whats-improved-and-how-to-get-it/"
+    },
+    {
+      "name": "Microsoft - What's new in Windows 11: Everyday experiences, reimagined",
+      "url": "https://blogs.windows.com/windowsexperience/2026/10/15/whats-new-in-windows-11-everyday-experiences-reimagined/"
+    },
+    {
+      "name": "Microsoft Support - October 28, 2026—KB5127936 (OS Builds 26300.9818 and 26200.9818) Preview",
+      "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/10/kb5127936-windows-11-25h2-26h2-update"
+    },
+    {
+      "name": "ZDNET - Windows 11 can run better on PCs with 8GB now - here's why",
+      "url": "https://www.zdnet.com/tech/windows-11-pc-8gb-ram-update-now/"
+    },
+    {
+      "name": "Windows Central - Microsoft is eager to prove Windows 11 is just as good as macOS on 8GB RAM",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/microsoft-is-eager-to-prove-windows-11-is-just-as-good-as-macos-on-8gb-ram-says-windows-is-now-20-percent-more-responsive-and-40-percent-faster-at-multitasking-compared-to-a-year-ago"
+    },
+    {
+      "name": "Windows Central - Does Windows 11 26H2 actually use less RAM? I tested to find out.",
+      "url": "https://www.windowscentral.com/microsoft/windows-11/windows-11-25h2-26h2-tested-8gb-pc"
+    },
+    {
+      "name": "Engadget - Microsoft has listed some concrete ways that Windows 11 is getting better with 8GB of RAM",
+      "url": "https://www.engadget.com/2305420/microsoft-has-listed-some-concrete-ways-that-windows-11-is-getting-better-with-8gb-of-ram/"
+    },
+    {
+      "name": "Windows Central - Windows 11 now dominates Steam, but the most popular gaming rig is more modest than you might think",
+      "url": "https://www.windowscentral.com/gaming/pc-gaming/steam-october-survey-windows-11-pc-gaming-hardware"
+    },
+    {
+      "name": "TrendForce - DRAM Prices Seen Rising 20% QoQ in 4Q26 Despite Slower Gains",
+      "url": "https://www.trendforce.com/news/2026/10/20/news-dram-prices-seen-rising-20-qoq-in-4q26-despite-slower-gains-ai-demand-tight-supply-support-outlook/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is 8 GB of RAM enough for Windows 11 in 2026?",
+      "answer": "For browsing, email, documents and video calls, Microsoft argues yes, especially with the new memory optimizations. For 3D modeling, advanced video editing and large data work, Microsoft recommends 16 GB or more."
+    },
+    {
+      "question": "How much faster is Windows 11 on 8 GB after the update?",
+      "answer": "Microsoft claims up to 20% better responsiveness and up to 40% faster multitasking in its own lab tests. Independent testing found lower memory use, but that test measured RAM rather than response times."
+    },
+    {
+      "question": "Which Windows 11 build do I need for the 8 GB improvements?",
+      "answer": "Windows 11 version 26H2, build 26300.9818 or later. That build arrived through KB5127936, an optional preview update released on 28 October 2026."
+    },
+    {
+      "question": "Does the update make an 8 GB PC as fast as a 16 GB PC?",
+      "answer": "No. It reduces memory pressure and paging, but capacity is unchanged. Microsoft still recommends 16 GB or more for demanding work, and heavy workloads still page on 8 GB."
+    },
+    {
+      "question": "Will PCs with 4 GB of RAM benefit too?",
+      "answer": "Windows Central reports that the optimizations also apply to 4 GB devices, though Microsoft's published figures focus on 8 GB. Windows 11's official minimum is 4 GB of RAM."
+    },
+    {
+      "question": "Do I need to buy a new PC to get the improvements?",
+      "answer": "No. If your PC already runs Windows 11 26H2, the gains arrive through Windows, Edge and Microsoft 365 updates. A newer processor still helps, but a new machine is not required."
+    }
+  ],
+  "tags": [
+    "Windows 11",
+    "Microsoft",
+    "laptops",
+    "RAM",
+    "PC performance"
+  ]
+}
