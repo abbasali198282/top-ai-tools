@@ -1,0 +1,274 @@
+{
+  "slug": "apple-app-store-18-plus-age-rating-ai-companions",
+  "title": "Apple App Store sets 18+ rating floor for dating and AI companion apps",
+  "metaTitle": "Apple App Store 18+ rule for dating and AI companion apps",
+  "metaDescription": "Apple adds Dating and Relationships and Shared Location descriptors on November 16, 2026, giving romantic AI companion apps a minimum 18+ rating.",
+  "category": "Websites & Internet",
+  "keyword": "Apple App Store 18+ age rating",
+  "summary": "Apple will add two App Store age-rating descriptors on November 16, 2026. Apps that enable dating or romantic and sexual virtual-companion relationships get a minimum 18+ rating, and every app must file the declaration by January 12, 2027.",
+  "publishedAt": "2026-11-03T07:40:00Z",
+  "heroImage": "https://developer.apple.com/news/images/og/app-store-connect-og.png",
+  "heroImageCredit": "Apple",
+  "heroImageSourceUrl": "https://developer.apple.com/news/?id=yxkh08us",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2175,
+  "readingTime": "11 min read",
+  "keyFacts": [
+    {
+      "label": "Effective date",
+      "value": "November 16, 2026",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "Declaration deadline",
+      "value": "January 12, 2027",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "Minimum rating for dating and romantic companion features",
+      "value": "18+",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "Brazil ratings",
+      "value": "A16 for shared location; A18 for dating and relationships",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "18+ download blocks",
+      "value": "Australia, Brazil and Singapore since February 24, 2026",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "US teens who have used an AI companion",
+      "value": "72% in a 2025 survey of 13- to 17-year-olds",
+      "source": "Common Sense Media"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What is Apple changing on November 16?",
+      "paragraphs": [
+        "Apple will add two new content descriptors to App Store Connect on November 16, 2026. The company announced the change in a developer news post on November 2. One descriptor covers shared location. The other covers dating and relationships, and it carries a hard minimum age rating of 18+.",
+        "Apple's definition covers features that enable dating or relationship connections. It also covers connections with \"a virtual companion that engages a user in sexual or romantic content.\" That wording places romantic AI companion apps in the same rating bucket as dating services. Tinder and Bumble are examples.",
+        "Developers must answer the new questions when they submit an app update or change their age rating questionnaire. Every app must complete both declarations by January 12, 2027. Apple has not said what happens to apps that miss that date.",
+        "The shared location descriptor covers sharing a real-world location with another person or group. Apple says it may not affect an app's minimum rating in some regions. Brazil is different: local rules require an A16 rating for shared location and an A18 rating for dating and relationships.",
+        "Apple's post frames the change as a way to keep ratings accurate \"in accordance with local regulations.\" The 18+ floor applies to apps that declare the dating and relationships feature, not to every app that mentions romance in passing.",
+        "The two descriptors are separate. An app can declare shared location without dating features, and Apple says that alone may not raise its minimum rating outside Brazil. An app that declares dating and relationships gets the 18+ floor regardless of other content.",
+        "Apple's announcement came two weeks before the change takes effect, leaving developers a short window to update questionnaires and plan rating changes.",
+        "Apple's post says the descriptors help ratings reflect an app's features and local rules. It does not say the change will remove apps from the store. It also does not describe a separate review for apps that declare a romantic companion."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Do AI companion apps now need an 18+ rating?",
+      "paragraphs": [
+        "Only apps that meet Apple's definition do. A customer support bot, a coding assistant or a homework helper does not fall into the category on its own. An app that lets users build a romantic partner, or that connects people for dating, does.",
+        "The rule does not ban those apps. It requires developers to declare the feature and sets an 18+ minimum that Apple says it will apply. Adults can still download and use the apps.",
+        "Several major apps already show 18+ on Apple's US storefront. Tinder and Character.AI both displayed that rating when checked on November 3, 2026. The new rule matters most for apps that previously counted on a lower rating. It also matters for apps that offer romantic companion features without declaring them.",
+        "An 18+ label also has practical weight in markets where Apple enforces age gates. Since February 24, 2026, Apple has blocked downloads of 18+ apps in Australia, Brazil and Singapore. Users there must be confirmed as adults. A rating change can therefore affect access, not just display.",
+        "Apple's 18+ definition is broader than dating. It covers frequent sexual content or nudity, frequent realistic violence, gambling and frequent references to alcohol, tobacco or drugs. The new descriptor adds dating and romantic companion features to the list of triggers. It applies even when an app's other content would not reach 18+ on its own.",
+        "Apple's change also affects how apps describe themselves. A developer may market a product as a friendship app but include romantic role-play. That developer may now need to declare the dating and relationships feature. The questionnaire, not the marketing copy, is the trigger.",
+        "The descriptor does not name specific apps or models. It applies to features, so a general-purpose chatbot that adds a romantic mode would fall under it. That is true even if most of its use is unrelated to companionship."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Why is Apple tightening age ratings now?",
+      "paragraphs": [
+        "Apple's announcement points to local regulations but does not name a single law. The timing follows a year of new rules aimed at app stores, minors and AI companions.",
+        "Brazil's ECA Digital, Law 15.211/2025, took effect on March 17, 2026. The Ministry of Justice and Public Security says the law ends self-declaration of age for restricted content. Apple's Brazil-specific A16 and A18 ratings reflect that system. Its new post tells developers they can request an official rating from the ministry.",
+        "In the United States, Texas SB 2420 led Apple to add age assurance and parental consent for minors. The changes took effect in Texas on June 4, 2026, after a court lifted an injunction. Utah's age-category sharing took effect on May 6, and Louisiana's on July 1, through Apple's Declared Age Range API.",
+        "Outside the US, Apple began blocking downloads of 18+ apps in Australia, Brazil and Singapore on February 24, 2026. Users in those markets must be confirmed as adults through what Apple calls reasonable methods.",        "AI companions face separate scrutiny. The FTC sent 6(b) orders to seven companies in September 2025 as part of an inquiry into chatbots acting as companions. Common Sense Media reported in July 2025 that 72% of US teens had used an AI companion. The survey covered ages 13 to 17.",
+        "Apple's July 2025 rating overhaul had already told developers to consider how \"AI assistants and chatbots\" affect the frequency of sensitive content. The new descriptor turns that guidance into a declaration with a fixed rating consequence.",
+        "The result is a patchwork. A rating that is mostly informational in one country can block a download in another. Apple's new questions apply across its storefronts, but the legal weight of the answer varies by market.",
+        "Apple has not linked the new descriptor to any single investigation or law. Its language is general, and the company has historically adjusted ratings region by region as regulators act. That pattern makes the January deadline a compliance milestone rather than a final rule.",
+        "The Common Sense findings help explain the political pressure. The report recommends that no one under 18 use AI companions, citing documented risks. Apple's rule does not go that far, but it makes the 18+ label explicit for romantic and sexual companion apps.",
+        "Apple's 2025 questionnaire deadline was January 31, 2026. The company warned that developers who missed it could face interruptions when submitting updates. The new January 2027 deadline follows the same compliance pattern, with a longer runway for the two new questions."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How does Apple's age rating system work?",
+      "paragraphs": [
+        "Apple uses five tiers: 4+, 9+, 13+, 16+ and 18+. The 13+, 16+ and 18+ tiers arrived in July 2025 and appear on devices running iOS 26 or later. Older systems can still show the previous 12+ and 17+ labels.",
+        "The system is self-declared. Developers answer a questionnaire about content, and Apple generates a rating from those answers. Developers can set a higher minimum age if their own policy requires it.",
+        "Ratings are assigned per country or region and can vary. Apple's 18+ definition covers frequent sexual content or nudity, frequent realistic violence, gambling and frequent references to alcohol, tobacco or drugs. The rating appears on the app's product page.",
+        "The new descriptors are metadata, not a content review. Accuracy depends on developers answering honestly and on App Review catching mismatches. Apple has not described a separate audit process for the two new questions.",
+        "Apple updated the questionnaire in 2025 with categories for in-app controls, capabilities, medical and wellness topics, and violent themes. It also told developers that ratings are assigned by region and may vary with local suitability standards. The new dating and location questions extend that same model rather than creating a new review track.",
+        "The 2025 overhaul also introduced a rule that lets developers set an age rating higher than Apple's assignment. That option remains, but the new dating descriptor sets a floor that developers cannot lower through their own policy."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What do developers have to do before January 12, 2027?",
+      "paragraphs": [
+        "Developers must declare both features in App Store Connect. They can file the declarations with their next app update or with any change to the age rating questionnaire. All apps need both declarations by January 12, 2027.",
+        "Dating apps that already carry an 18+ rating still need to declare the feature. AI companion apps need to decide whether their product enables romantic or sexual connections with a virtual companion. If it does, the 18+ floor applies.",
+        "In Brazil, developers can request an official rating from the Ministry of Justice and Public Security. They can do so if they believe a lower rating is justified. Apple gives the example of location sharing designed for parents and children.",
+        "Apple has not said whether missing the January 12 deadline will block updates. Its earlier 2025 questionnaire deadline warned that late answers could interrupt app submissions. Developers should treat the new date as a submission requirement, not a soft target.",
+        "The practical work is mostly administrative for large dating apps. It is more consequential for smaller AI companion apps. They may need to change their age rating, marketing and parental controls at the same time.",
+        "Apple's developer guidance does not list separate evidence requirements for the new declarations. The company says developers must provide the declarations when submitting an update or changing the questionnaire. It points to the same App Store Connect workflow used for other rating questions.",
+        "The declarations are separate from the rating itself. A developer can declare shared location and keep a lower rating in most regions, while a dating declaration triggers the 18+ floor. In Brazil, both declarations carry fixed A-level ratings unless the ministry grants an exception."
+      ],
+      "bullets": [
+        "November 16, 2026: the new descriptors appear in App Store Connect.",
+        "January 12, 2027: all apps must complete both declarations.",
+        "Brazil: A16 for shared location; A18 for dating and relationships."
+      ]
+    },
+    {
+      "heading": "What the new rule does not do",
+      "paragraphs": [
+        "It does not verify age. The rating is a label based on a developer's answers, not proof that every user is old enough.",
+        "It does not create a global download block. Apple's 18+ blocks apply in Australia, Brazil and Singapore. Age-category sharing applies to new accounts in Texas, Utah and Louisiana. Elsewhere, the rating is information rather than a gate.",
+        "It does not require every app to use the Declared Age Range API. That API returns an age band or category where local law requires it. Parents can revoke consent, and Apple says it will prevent the app from launching after a revocation.",
+        "It does not ban adults from using AI companions. It also does not cover non-romantic AI chat, such as study aids, coding tools or productivity bots. Those apps can still receive a lower rating if their content supports it.",
+        "It does not settle the hardest question: what counts as romantic or sexual content. Apple's definition uses those words, but the questionnaire still relies on the developer's judgment. Disputes will likely surface at App Review or in regional ratings.",
+        "The rule also does not change the underlying economics of the App Store. It adds a declaration and a rating floor, not a new content policy or a ban on any category.",
+        "The rating also does not replace a parent's judgment about which apps are appropriate.",
+        "For parents, the label is most useful when paired with device-level restrictions. For developers, it is another metadata field that must match the product. For regulators, it is a signal that Apple is willing to encode local rules into its global store.",
+        "The change matters more for AI companion apps than for established dating services. Tinder and Bumble already carried 18+ ratings, so their main task is the declaration. A smaller companion app may face a new rating, a new audience limit and a new set of storefront rules."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        "November 16 is the first checkpoint. The new questions will appear in App Store Connect, and developers will start updating ratings with their next submissions.",
+        "January 12, 2027 is the second. Watch whether Apple blocks updates from apps that have not declared the two features. The company's public post does not describe penalties.",
+        "Brazil's official rating process is the third. The Ministry of Justice can issue its own rating. The A18 rule will show how strictly regulators treat dating and companion apps.",
+        "The AI companion market is already moving. Character.AI said in October 2025 that it would remove open-ended chat for users under 18 no later than November 25, 2025. Other companion apps may add their own age gates before Apple enforces its label.",
+        "Regulators are watching too. The FTC's 6(b) inquiry is a study, not an enforcement action, but it could produce recommendations or further orders. State laws in Texas, Utah and Louisiana are already changing how Apple shares age categories with developers.",
+        "The open question is whether an 18+ label becomes a real barrier or remains a disclosure. That depends less on Apple's questionnaire than on which governments require age assurance at the point of download.",
+        "Google Play's approach is not yet clear. Apple's change may pressure other stores to add similar descriptors. It may also remain an Apple-specific response to the markets where the company already enforces age gates.",
+        "The US storefront check on November 3 showed the largest apps already at 18+. The test will be smaller developers that have not revisited their questionnaires since the 2025 overhaul."
+      ],
+      "bullets": []
+    }
+  ],
+  "books": [
+    {
+      "title": "Alone Together",
+      "author": "Sherry Turkle",
+      "year": "2011",
+      "link": "https://openlibrary.org/works/OL16095273W",
+      "note": "Turkle's study of people's attachments to sociable machines predates generative AI but frames the emotional pull of companion apps."
+    },
+    {
+      "title": "Custodians of the Internet",
+      "author": "Tarleton Gillespie",
+      "year": "2018",
+      "link": "https://openlibrary.org/works/OL19748063W",
+      "note": "Gillespie examines how platforms write and enforce rules for speech and conduct, the terrain Apple is entering with AI companions."
+    },
+    {
+      "title": "The Anxious Generation",
+      "author": "Jonathan Haidt",
+      "year": "2024",
+      "link": "https://openlibrary.org/works/OL37575384W",
+      "note": "Haidt's argument about smartphone-era childhood explains why regulators and parents are pressing app stores on age gates."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Apple Developer News - Upcoming: New age rating content descriptors in App Store Connect",
+      "url": "https://developer.apple.com/news/?id=yxkh08us"
+    },
+    {
+      "name": "Apple App Store Connect Help - Age ratings values and definitions",
+      "url": "https://developer.apple.com/help/app-store-connect/reference/app-information/age-ratings-values-and-definitions/"
+    },
+    {
+      "name": "Apple Developer News - Updated age ratings in App Store Connect",
+      "url": "https://developer.apple.com/news/?id=ks775ehf"
+    },
+    {
+      "name": "Apple Developer News - Age requirements for apps distributed in Brazil, Australia, Singapore, Utah, and Louisiana",
+      "url": "https://developer.apple.com/news/?id=f5zj08ey"
+    },
+    {
+      "name": "Apple Developer News - Update for Apps Distributed in Texas",
+      "url": "https://developer.apple.com/news/?id=sg176nne"
+    },
+    {
+      "name": "Apple Developer - Age assurance frameworks Q&A",
+      "url": "https://developer.apple.com/support/age-assurance/"
+    },
+    {
+      "name": "9to5Mac - Apple to require 18+ age ratings for dating apps and AI romantic companions",
+      "url": "https://9to5mac.com/2026/11/02/apple-to-require-18-age-ratings-for-dating-apps-and-ai-romantic-companions/"
+    },
+    {
+      "name": "MacRumors - Apple Requiring Developers to Disclose Location Sharing and Dating Features in Apps",
+      "url": "https://www.macrumors.com/2026/11/02/apple-developer-dating-app-requirement/"
+    },
+    {
+      "name": "PPC Land - Apple forces 18+ rating on dating and virtual companion apps by January 12",
+      "url": "https://ppc.land/apple-forces-18-rating-on-dating-and-virtual-companion-apps-by-january-12/"
+    },
+    {
+      "name": "TechCrunch - Apple rolls out age-verification tools worldwide to comply with growing web of child safety laws",
+      "url": "https://techcrunch.com/2026/02/24/apple-rolls-out-age-verification-tools-worldwide-to-comply-with-growing-web-of-child-safety-laws/"
+    },
+    {
+      "name": "CNBC - Alphabet, Meta, OpenAI, xAI and Snap face FTC probe over AI chatbot safety for kids",
+      "url": "https://www.cnbc.com/2025/09/11/alphabet-meta-openai-x-ai-chatbot-ftc.html"
+    },
+    {
+      "name": "Common Sense Media - Talk, Trust and Trade-Offs: How and Why Teens Use AI Companions",
+      "url": "https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions"
+    },
+    {
+      "name": "Character.AI - Taking Bold Steps to Keep Teen Users Safe on Character.AI",
+      "url": "https://blog.character.ai/u18-chat-announcement/"
+    },
+    {
+      "name": "Ministerio da Justica e Seguranca Publica (Brazil) - ECA Digital",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/sua-protecao/sedigi/eca-digital/eca-digital-1"
+    },
+    {
+      "name": "Apple App Store - Tinder listing",
+      "url": "https://apps.apple.com/us/app/tinder-dating-app-date-chat/id547702041"
+    },
+    {
+      "name": "Apple App Store - Character.AI listing",
+      "url": "https://apps.apple.com/us/app/character-ai-chat-talk-text/id1671705818"
+    }
+  ],
+  "faq": [
+    {
+      "question": "When does Apple's 18+ rating rule take effect?",
+      "answer": "The new descriptors appear in App Store Connect on November 16, 2026. All apps must complete both declarations by January 12, 2027."
+    },
+    {
+      "question": "Which apps get the 18+ rating?",
+      "answer": "Apps that include Apple's Dating and Relationships feature, which covers dating connections between real people and romantic or sexual virtual companions. Shared location alone does not automatically trigger 18+ outside Brazil."
+    },
+    {
+      "question": "Does the rule apply in every country?",
+      "answer": "The 18+ minimum applies across Apple's storefronts, but regional ratings can differ. Brazil uses A16 for shared location and A18 for dating and relationships."
+    },
+    {
+      "question": "Does Apple verify a user's age before download?",
+      "answer": "Not universally. Apple blocks downloads of 18+ apps in Australia, Brazil and Singapore unless a user is confirmed as an adult, and shares age categories for new accounts in Texas, Utah and Louisiana."
+    },
+    {
+      "question": "Are AI chatbots like Character.AI affected?",
+      "answer": "They are affected if they enable romantic or sexual connections with a virtual companion. Character.AI already displays an 18+ rating on the US App Store, and any app with the feature must declare it."
+    },
+    {
+      "question": "What happens if a developer misses January 12, 2027?",
+      "answer": "Apple has not described specific penalties. It says all apps must complete the declarations, and its earlier 2025 questionnaire deadline warned that late answers could interrupt app submissions."
+    }
+  ],
+  "tags": [
+    "Apple",
+    "App Store",
+    "AI companions",
+    "age ratings",
+    "child safety"
+  ]
+}
