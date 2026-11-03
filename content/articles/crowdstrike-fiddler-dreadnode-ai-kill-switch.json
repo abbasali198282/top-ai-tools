@@ -1,0 +1,215 @@
+{
+  "slug": "crowdstrike-fiddler-dreadnode-ai-kill-switch",
+  "title": "CrowdStrike buys Fiddler and Dreadnode to secure AI agents",
+  "metaTitle": "CrowdStrike Fiddler acquisition: AI agent security",
+  "metaDescription": "CrowdStrike agreed to buy Fiddler AI and Dreadnode and launched an AI Kill Switch, betting that observability and testing decide whether agents scale.",
+  "category": "Technology",
+  "keyword": "CrowdStrike Fiddler acquisition",
+  "summary": "CrowdStrike signed deals to acquire Fiddler AI and Dreadnode and launched an AI Kill Switch, betting that testing and observability will decide whether enterprises deploy AI agents at scale.",
+  "publishedAt": "2026-11-03T16:30:00Z",
+  "heroImage": "https://www.securityweek.com/wp-content/uploads/2026/02/MA-merger-acquisition.webp",
+  "heroImageCredit": "SecurityWeek",
+  "heroImageSourceUrl": "https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2195,
+  "readingTime": "11 min read",
+  "keyFacts": [
+    {
+      "label": "Reported deal value",
+      "value": "About $495 million combined, according to The Wall Street Journal; CrowdStrike has not disclosed the terms",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "label": "Fiddler price",
+      "value": "Roughly $400 million, mostly in cash",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "label": "Dreadnode price",
+      "value": "About $95 million, mostly in cash",
+      "source": "The Wall Street Journal"
+    },
+    {
+      "label": "Expected closing",
+      "value": "CrowdStrike's fourth quarter of fiscal 2027, which ends on 31 January 2027",
+      "source": "CrowdStrike"
+    },
+    {
+      "label": "Product availability",
+      "value": "Falcon Observe and Automated AI Security Testing are expected to be generally available in Q4 FY27; the AI Kill Switch is available today",
+      "source": "CrowdStrike"
+    },
+    {
+      "label": "Fiddler funding",
+      "value": "$30 million Series C in January 2026, bringing total funding to $100 million",
+      "source": "SecurityWeek"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did CrowdStrike announce?",
+      "paragraphs": [
+        "CrowdStrike used its Fal.Con Europe 2026 conference in Barcelona to announce two acquisitions and a new security control on the same day. The company said on 3 November 2026 that it had signed definitive agreements for two purchases. It will buy Fiddler AI, an AI agent observability company, and Dreadnode, which sells automated AI security testing. It also introduced an AI Kill Switch inside Falcon Guardian.",
+        "The financial terms were not included in any of the three press releases. The Wall Street Journal reported the deal values ahead of the official announcements. According to the newspaper, CrowdStrike will pay roughly $400 million for Fiddler. It will pay about $95 million for Dreadnode, or around $495 million combined. CrowdStrike confirmed only that the price would be paid mostly in cash, with a portion in stock subject to vesting conditions.",
+        "The deals are expected to close in CrowdStrike's fourth quarter of fiscal 2027, which ends on 31 January 2027. That timing matters for customers, because the new products depend on the acquisitions closing. Fiddler's technology will be sold as Falcon Observe. Both Falcon Observe and Automated AI Security Testing are slated for general availability in the same quarter. The Kill Switch does not depend on either deal and is available now.",
+        "Together, the three announcements describe a single argument. CrowdStrike wants to test an AI agent before deployment. It also wants to observe what the agent does in production and stop it at runtime if it misbehaves. That is a broader claim than selling another dashboard. It positions agent control as a platform feature rather than a standalone tool."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What is AI agent observability, and why buy Fiddler?",
+      "paragraphs": [
+        "AI agents differ from ordinary software because they pursue goals rather than follow a fixed script. CrowdStrike's release makes the security consequence explicit. An agent can hold valid credentials and approved tools and still make unsupported decisions, ignore instructions, or claim work it never completed. It does not need to be compromised to create risk.",
+        "Observability addresses the question that follows: what did the agent actually do, and why? Fiddler's software evaluates agents before deployment and traces their reasoning and tool calls. Once an agent is running, it watches for behavioral drift and hallucinations. It also keeps records for audits and tracks token usage and spending.",
+        "CrowdStrike plans to package those capabilities as Falcon Observe. The release describes evaluation before deployment across prompts, models and configurations. It also covers tracing across the agent hierarchy, plus detection of drift and unintended actions in production. Audit evidence spans first-party, third-party and coding agents. Token and cost tracking sit alongside correlation with Falcon's identity, cloud and runtime telemetry.",
+        "Falcon already gives CrowdStrike a place to anchor that data. The company says it can establish agents as trusted identities tied to the human behind them. It can also grant access based on real-time risk and secure agents at runtime. Falcon Observe would add the behavioral record on top of those controls. That combination is the part a standalone observability vendor cannot easily copy.",
+        "Plain logs are not enough for this job. A log can show that an agent called a tool, but not why it chose that tool over another. Tracing tries to rebuild the chain: instructions, plan, tool call and result. That is the difference between knowing an agent sent an email and showing which instruction led it to do so.",
+        "The product supports instrumentation through OpenTelemetry. It lists support for LangGraph, Amazon Bedrock, AWS Strands and Google ADK. CrowdStrike also claims customers can cut evaluation costs by up to 98% using purpose-built models without external LLM calls. That figure is a vendor claim. The release does not explain the baseline or the test conditions behind it.",
+        "Fiddler was founded in 2018 and is based in Palo Alto, California. It raised a $30 million Series C in January 2026, bringing total funding to $100 million, according to SecurityWeek. Its co-founder and chief executive, Krishna Gade, framed the deal around trust rather than tooling. \"We started Fiddler to help enterprises answer a fundamental question: can I trust what my AI agents are doing?\" he said in the announcement.",
+        "George Kurtz, CrowdStrike's chief executive and founder, used a simpler metaphor. He described Fiddler as \"the flight recorder for every agent\". The phrase captures the commercial pitch. When a regulator or a board asks what an agent did, the company argues, pointing at the model is not an answer. A recorded trace is."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What does Dreadnode add to the platform?",
+      "paragraphs": [
+        "If Fiddler watches agents after they are built, Dreadnode attacks them before they reach production. CrowdStrike describes the startup's product as automated AI security testing. An operator describes what to test in plain language. The platform then runs more than 100 known AI attack strategies. Those tests target models, agent reasoning loops, applications and MCP servers.",
+        "Those strategies include jailbreaks, prompt injection, and multi-turn or agent-specific attacks. Dreadnode ranks the findings by severity and maps them to established frameworks. These include the OWASP Top 10 for LLMs, MITRE ATLAS and the NIST AI Risk Management Framework. The list also covers the OWASP Agentic Security categories, ASI01 to ASI10. The platform produces exportable reports intended to support go or no-go decisions before deployment.",
+        "The acquisition is designed to feed the rest of CrowdStrike's stack. Findings become policy recommendations inside Falcon Guardian, so a weakness found during testing can strengthen runtime protection. Dreadnode's testing data will also be used to sharpen CrowdStrike's SafeMind models, which measure the security and cyber capabilities of frontier models.",
+        "Dreadnode's team, led by chief executive Brad Palm, will join CrowdStrike's Cyber Superintelligence Lab. \"AI fails in ways traditional testing was never designed to catch,\" Palm said in the announcement. Dreadnode was founded in 2023 and raised a $14 million Series A in early 2025, according to SecurityWeek.",
+        "The strategic logic is straightforward. Conventional security testing assumes software behaves the same way every time. Probabilistic models and agents do not. CrowdStrike argues that weaknesses now live inside the model and the agent's reasoning loop. Code scanners were never built to inspect that layer. Buying a specialist is faster than building that capability from scratch."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How does the AI Kill Switch work?",
+      "paragraphs": [
+        "The AI Kill Switch is the most concrete part of the announcement because customers can use it now. It is built into Falcon Guardian. That product already discovers AI agents, enforces policy on what they can do, and detects attacks against them. The Kill Switch adds a manual override for an agent that has broken out of its intended behavior.",
+        "An authorized administrator can take three actions. The Falcon sensor stops the agent from executing, first at the Gateway and soon on the endpoint. Falcon Guardian policy then prevents the agent from relaunching on the targeted host or host group. Finally, the agent loses its enterprise network access. Every action is recorded in the audit trail.",
+        "The sequence matters. Stopping a process without blocking a restart leaves a loop open. Blocking a restart without cutting the network leaves an agent that may still reach external services. CrowdStrike is selling the combination as a single decision made by a named human. It is not an automated response that security teams cannot explain later.",
+        "Rick Orloff, chief information security officer at Everpure, described the appeal in customer terms. \"If one goes off course, the AI Kill Switch gives our security team the final say,\" he said in the release. He added that it runs on the Falcon sensor the company already deploys, which is what lets his team approve more agents.",
+        "That detail is also a limitation. The Kill Switch works through Falcon's sensor and gateway, so its reach depends on where CrowdStrike is already installed. The release says endpoint termination is coming soon, which means the current capability starts at the Gateway. Buyers should check coverage for hosted agents and cloud workloads before treating it as universal."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Why does AI agent security matter now?",
+      "paragraphs": [
+        "CrowdStrike's case rests on how agents are deployed. They work with system-level access across endpoints, cloud services and SaaS applications. They chain steps together, route around obstacles, and can take actions nobody explicitly authorized. The company notes that this can happen without any adversary involved, which is a different threat model from malware or phishing.",
+        "That distinction changes what security teams need. Detection alone is not enough if the agent had permission to act. Enterprises need a record of intent, a test of behavior before release, and a way to intervene during an incident. The three announcements map onto those needs in that order, and the shared theme is control rather than blocking adoption.",
+        "The deals also fit a pattern. CrowdStrike announced plans in January to buy identity security firm SGNL for $740 million. It also moved for browser security company Seraphic, at a reported $420 million. A separate agreement to acquire AI security firm Pangea followed in September 2025. Each purchase adds a control point around identities, browsers or AI, rather than a separate product line.",
+        "For buyers, consolidation cuts both ways. A single platform can correlate agent behavior with identity and runtime data, which point tools struggle to do. It also increases dependence on one vendor for testing, observability and enforcement. The reported $495 million outlay is smaller than the SGNL price. The strategic bet is larger. CrowdStrike is wagering that agent security becomes a platform category rather than a feature.",
+        "CrowdStrike frames the market as AI Detection and Response. Rival security vendors and observability companies are moving toward the same territory from different starting points. The contest is not only about detecting attacks. It is about who owns the evidence of what an autonomous system did, and who is trusted to stop it."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What are the open questions and limits?",
+      "paragraphs": [
+        "The first open question is price. CrowdStrike has not confirmed the figures reported by The Wall Street Journal, and the final consideration could change before closing. The cash-and-vesting-stock structure also means the headline number is not a simple cash outlay. Treat the $495 million total as reported, not audited.",
+        "The second is timing. Both acquisitions still need to close, and the new products are scheduled for the same fiscal quarter. Integration work, customer migrations and sales training all sit between the announcement and general availability. CrowdStrike has completed several acquisitions, but each one carries execution risk that a press release cannot settle.",
+        "The third is coverage. Dreadnode tests against more than 100 known strategies, which is useful and finite. Novel attacks, combinations of techniques, and failures caused by ordinary model updates may fall outside that library. Observability can reveal drift after it happens. It does not prevent an agent from taking a harmful action in the first place.",
+        "The fourth is the human factor. A kill switch is only as good as the decision to use it. Administrators need clear authority, low false-positive rates and confidence that stopping an agent will not break a business process. The audit trail helps after the fact, but it does not remove the judgement call during an incident.",
+        "Finally, there is the data question. Agent traces can include prompts, tool outputs and business context. Logging all of that improves accountability, but it also creates a sensitive record that must be governed. CrowdStrike's release does not detail retention policies or data residency options for Falcon Observe, which enterprises will want to review.",
+        "None of these concerns makes the acquisitions a poor bet. They define what a buyer should test. The strongest claim in the announcement is also the easiest to check: whether an agent's recorded trace matches what actually happened. A pilot on a handful of agents would reveal more than a polished demonstration."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What should enterprises watch next?",
+      "paragraphs": [
+        "The clearest milestone is the close of both deals by 31 January 2027. After that, watch whether Falcon Observe and Automated AI Security Testing ship on schedule in Q4 FY27. General availability dates in security press releases often slip. The first customer references will show whether the integrated product matches the demo.",
+        "The second milestone is endpoint coverage for the AI Kill Switch. The release says termination starts at the Gateway and will come to the endpoint soon. Until that ships, buyers should map which agents run where, and whether the Gateway covers the paths they care about. A control that works for some agents is still useful, but it is not the same as a universal stop button.",
+        "The third is pricing and packaging. CrowdStrike has not said how Falcon Observe or the Dreadnode testing capability will be sold, or whether they require new tiers. Existing customers should ask how the modules attach to current contracts, and whether testing consumes Falcon credits or a separate budget.",
+        "The fourth is competitive response. Observability vendors, AI security startups and cloud providers all sell pieces of this stack. If CrowdStrike bundles testing, tracing and enforcement into Falcon, rivals will need a clear answer on integration and evidence. The reported deal values suggest the market expects agent security to be worth paying for, but not yet how much.",
+        "For now, the announcement is a statement of intent. CrowdStrike argues that scale depends on proof. Enterprises will deploy agents widely only when they can show what those agents did and stop them when they cannot. The acquisitions supply the proof and the brake. Whether customers buy the whole package is the question the next two quarters will answer."
+      ],
+      "bullets": []
+    }
+  ],
+  "books": [
+    {
+      "title": "Normal Accidents",
+      "author": "Charles Perrow",
+      "year": "1984",
+      "link": "https://openlibrary.org/works/OL4468929W",
+      "note": "Perrow's study of tightly coupled systems explains why failures emerge from interactions rather than a single broken part, which is the core argument for observing AI agents rather than only scanning them."
+    },
+    {
+      "title": "The Alignment Problem",
+      "author": "Brian Christian",
+      "year": "2020",
+      "link": "https://openlibrary.org/works/OL20781447W",
+      "note": "Christian traces how machines learn goals that differ from what their operators intended, the behavioural drift that agent observability tools are designed to catch."
+    },
+    {
+      "title": "Security Engineering",
+      "author": "Ross J. Anderson",
+      "year": "2001",
+      "link": "https://openlibrary.org/works/OL8229364W",
+      "note": "Anderson's account of defence in depth and human factors shows why a kill switch, audit logging and pre-deployment testing are complementary controls rather than substitutes."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CrowdStrike - CrowdStrike to Acquire Fiddler to Deliver Agent Observability for AI Trust",
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-fiddler-to-deliver-agent-observability/"
+    },
+    {
+      "name": "CrowdStrike - CrowdStrike to Acquire Dreadnode for Automated AI Security Testing",
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-to-acquire-dreadnode-advance-ai-trust/"
+    },
+    {
+      "name": "CrowdStrike - CrowdStrike Introduces the AI Kill Switch for AI Safety",
+      "url": "https://www.crowdstrike.com/en-us/press-releases/crowdstrike-introduces-ai-kill-switch-for-ai-safety/"
+    },
+    {
+      "name": "SecurityWeek - CrowdStrike Reportedly Paying $495 Million for AI Security Firms Fiddler, Dreadnode",
+      "url": "https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/"
+    },
+    {
+      "name": "The Wall Street Journal - CrowdStrike to Buy Two AI Security Startups for $495 Million",
+      "url": "https://www.wsj.com/pro/cybersecurity/crowdstrike-to-buy-two-ai-security-startups-for-495-million-b0ef6a9e"
+    },
+    {
+      "name": "Seeking Alpha via TradingView - CrowdStrike to buy two AI security startups",
+      "url": "https://www.tradingview.com/news/seekingalpha:734af20e8094b:0-crowdstrike-to-buy-two-ai-security-startups/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much is CrowdStrike paying for Fiddler and Dreadnode?",
+      "answer": "The Wall Street Journal reported roughly $400 million for Fiddler and about $95 million for Dreadnode, around $495 million in total. CrowdStrike has not disclosed the terms and says only that the price will be paid mostly in cash, with some stock subject to vesting."
+    },
+    {
+      "question": "What is Falcon Observe?",
+      "answer": "Falcon Observe is the name CrowdStrike will use for Fiddler's agent observability technology inside the Falcon platform. It is expected to be generally available in the fourth quarter of CrowdStrike's fiscal 2027, which ends on 31 January 2027."
+    },
+    {
+      "question": "Is the CrowdStrike AI Kill Switch available now?",
+      "answer": "Yes. CrowdStrike says the AI Kill Switch is available today inside Falcon Guardian. It lets an authorized administrator stop an agent, block it from relaunching and cut its network access, with every action written to an audit trail."
+    },
+    {
+      "question": "What does Dreadnode actually do?",
+      "answer": "Dreadnode runs automated security tests against AI models, applications, agent reasoning loops and MCP servers. It uses more than 100 known attack strategies, ranks the findings and maps them to frameworks including the OWASP Top 10 for LLMs, MITRE ATLAS and the NIST AI Risk Management Framework."
+    },
+    {
+      "question": "When will the acquisitions close?",
+      "answer": "CrowdStrike expects both deals to close in the fourth quarter of its fiscal 2027, which ends on 31 January 2027. The agreements remain subject to customary closing conditions, so the date is a target rather than a guarantee."
+    },
+    {
+      "question": "Who founded Fiddler and Dreadnode?",
+      "answer": "Krishna Gade is chief executive and co-founder of Fiddler, which was founded in 2018 and is based in Palo Alto. Brad Palm is chief executive of Dreadnode, which was founded in 2023 and will join CrowdStrike's Cyber Superintelligence Lab."
+    }
+  ],
+  "tags": [
+    "CrowdStrike",
+    "Fiddler AI",
+    "Dreadnode",
+    "AI agent security",
+    "AI observability",
+    "cybersecurity acquisitions"
+  ]
+}
