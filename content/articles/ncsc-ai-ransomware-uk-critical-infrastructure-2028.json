@@ -1,0 +1,224 @@
+{
+  "slug": "ncsc-ai-ransomware-uk-critical-infrastructure-2028",
+  "title": "NCSC warns AI-powered ransomware on UK critical infrastructure is 'highly likely' by 2028",
+  "metaTitle": "NCSC: AI ransomware on UK infrastructure likely by 2028",
+  "metaDescription": "The NCSC's State of the Cyber Nation report says AI-powered malware will very likely hit UK critical infrastructure by 2028, blaming years of underinvestment.",
+  "category": "Websites & Internet",
+  "keyword": "NCSC AI ransomware warning",
+  "summary": "The UK's NCSC judges it 'highly likely' that AI-powered malware will be used in a ransomware attack on critical national infrastructure by 2028. Its State of the Cyber Nation report says AI is scaling old weaknesses, not inventing new ones.",
+  "publishedAt": "2026-11-03T11:35:00Z",
+  "heroImage": "https://i.guim.co.uk/img/media/107178ded18463015d20aa92a1ff25a038c7ea31/0_0_4994_3996/master/4994.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dd08c5027a73a8a76ad369f6870be69d",
+  "heroImageCredit": "The Guardian",
+  "heroImageSourceUrl": "https://www.theguardian.com/technology/2026/nov/03/ai-powered-malware-artificial-intelligence-hacking-critical-uk-infrastructure",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2023,
+  "readingTime": "11 min read",
+  "keyFacts": [
+    {
+      "label": "Report",
+      "value": "NCSC Annual Review 2026, 'The State of the Cyber Nation', published 3 November 2026 and covering 1 September 2025 to 31 August 2026",
+      "source": "NCSC"
+    },
+    {
+      "label": "Core judgement",
+      "value": "Highly likely that AI-powered malware will have been used in a ransomware attack on UK critical national infrastructure between now and 2028",
+      "source": "NCSC"
+    },
+    {
+      "label": "Annual cost",
+      "value": "About £14.7 billion a year in malicious cyber activity affecting UK organisations, per government research cited in the report",
+      "source": "NCSC"
+    },
+    {
+      "label": "Jaguar Land Rover",
+      "value": "About £196 million in direct cyber-related costs from its 2025 incident",
+      "source": "NCSC"
+    },
+    {
+      "label": "Incident load",
+      "value": "1,831 reports, 337 incidents requiring support, 80 nationally significant, and 8,500 early warnings issued",
+      "source": "NCSC"
+    },
+    {
+      "label": "New spending",
+      "value": "£60 million for Cyber Shield phase one and £70 million for a National Exposure and Real-Time Vulnerability Centre",
+      "source": "NCSC"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did the NCSC actually warn about?",
+      "paragraphs": [
+        "The National Cyber Security Centre published its annual assessment, State of the Cyber Nation, on 3 November 2026. The report reviews the agency's tenth year, covering 1 September 2025 to 31 August 2026. Its most consequential judgement concerns the two years ahead.",
+        "The NCSC says it is 'highly likely' that between now and 2028, AI-powered malware will have been used in a ransomware attack on UK critical national infrastructure. Under the UK definition, CNI covers energy, transport, defence, food, health and finance. The agency's warning puts power stations, airports and hospitals in scope.",
+        "Richard Horne, the NCSC's chief executive, framed the finding as the product of neglect rather than a sudden leap in attacker skill. 'For decades, we have collectively got away with doing tech on the cheap,' he said in remarks released with the report. He also warned of 'a real prospect of an unprecedented rise in the number of cyber incidents' in the coming months.",
+        "The wording matters. The report does not identify a target, a date or an attacker. It sets a two-year window and a confidence level, then locates the cause in underinvestment and ageing technology.",
+        "The NCSC is part of GCHQ, the UK's signals intelligence agency, and its assessments use a standard probability scale. That makes this a policy document as much as a technical one, written for boards and operators of essential services as well as security teams.",
+        "The same scale is used throughout. The report applies 'highly likely' both to the 2028 malware judgement and to its assessment that China is best positioned to use AI against critical infrastructure.",
+        "The launch release also lists the government's response: new funding for a Cyber Shield and a vulnerability centre, a security bill and a national action plan. Those measures are discussed below, alongside what the report says about their limits."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Is AI creating new attacks, or speeding up old ones?",
+      "paragraphs": [
+        "The report's answer is mostly the second. AI is 'unlikely to fundamentally change the goals of hostile actors', it says, but 'highly likely to increase the speed, scale and efficiency' of their operations.",
+        "The NCSC describes AI as a force multiplier across the attack lifecycle, including reconnaissance, social engineering, vulnerability discovery and coding for exploit development. The biggest impact is expected to come from accelerating existing tactics rather than inventing new attack vectors.",
+        "Adoption is uneven. Skilled operators gain most from models, while weaker actors gain less. Human operators 'highly likely remain essential' for directing, validating and adapting attacks, and the report says losing control of an agentic system would probably hinder a threat actor rather than help it.",
+        "The report is blunt about how most attacks still work. For large organisations, 88% of the incidents the NCSC handled came from four initial access routes: public-facing applications, phishing, misuse of valid accounts and external remote services. Known vulnerabilities and stolen passwords remain the main way in.",
+        "That continuity is the report's central irony. It compares 2026 with 2015, when Sandworm attacked Ukraine's power grid, the US government suffered the Office of Personnel Management breach and TalkTalk was hacked. The adversaries and their basic methods have not changed as much as the technology around them.",
+        "The report warns against both complacency and tunnel vision. 'We cannot spend our time obsessing about the latest AI-driven threat, but equally we can no longer remain complacent,' it says. Attacks on programmable logic controllers are cited as evidence that the gap between modernised and lagging organisations is widening."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "Why does the report single out China, Russia and Iran?",
+      "paragraphs": [
+        "China is described as 'the most sophisticated and sustained cyber challenge facing the UK'. The report says China highly likely has both the intent and the best position to use AI for operations against critical infrastructure and other strategic targets. Its frontier model programmes are expected to sharpen vulnerability identification and targeting.",
+        "The report also references sanctions. In December 2025, the UK sanctioned two Chinese technology companies, i-Soon and Integrity Technology Group, over malicious cyber activity. Integrity was also assessed by the FBI to be responsible for activity attributed to the Flax Typhoon group.",
+        "Russia is labelled the 'most audacious' cyber threat. The NCSC says Russian campaigns deliberately fall below the threshold of armed conflict. It cites an attack on Poland's energy grid in December 2025, attributed to Russia's FSB, which could have left 500,000 people without electricity.",
+        "The report points to joint advisories as evidence of coordination. In April 2026, the NCSC and 15 international partners published guidance on tactics used by China-linked actors. In July 2026, it and 18 partners published methods used by FSB Centre 16, which was exploiting vulnerable routers.",
+        "Iran-linked groups are cited for a different reason: a willingness to cause indiscriminate disruption at scale. The common thread is not one campaign but shared access to commercial intrusion tools and similar routes into poorly maintained systems.",
+        "For UK organisations, the practical implication is that the threat is not only criminal. State actors and ransomware gangs often exploit the same unpatched services, even when their goals differ."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What would an AI-assisted ransomware attack look like?",
+      "paragraphs": [
+        "Ransomware already follows a familiar sequence: gain access, encrypt systems, demand cryptocurrency and threaten to leak stolen data. The NCSC expects AI to lower the cost and raise the volume of each stage, particularly for criminals targeting less resilient organisations.",
+        "The report also warns that open-source AI tools built for security researchers are likely to be repurposed by criminals. That, it says, would cut operating costs while increasing attack volumes against weaker targets.",
+        "The refrigeration incidents show how digital access becomes physical disruption. On Monday 2 November, supermarkets in Ireland, Sweden, Estonia, Belgium and other European countries reported fridge units being warmed remotely. The Guardian reported temperatures above 50C in affected units.",
+        "The pattern is not new. In early October, hundreds of French supermarkets were hit overnight, spoiling fresh and frozen food estimated to be worth millions of euros. The BBC reported that the attacks exploited flaws in remote refrigeration controls that researchers had flagged months earlier.",
+        "The UK was not untouched. Horne told BBC Radio 4's Today programme that the NCSC knew of 'a couple of instances where vulnerable technology had been exploited in the UK', and that staff had worked through the night to alert organisations. The BBC reported that some members of the British Association of Independent Meat Suppliers had been affected as collateral.",
+        "Horne's wider point is that the same exposure applies to electricity switching, sluice gates, dam operations, manufacturing lines and heating controls, as the Associated Press reported. A compromised IT system is no longer only a data problem.",
+        "That said, the report's own evidence suggests most ransomware still succeeds through ordinary weaknesses. Its case studies describe known vulnerabilities, stolen credentials and social engineering rather than autonomous AI campaigns. Sophistication tends to appear after initial access, not before it."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "What has cybercrime cost the UK so far?",
+      "paragraphs": [
+        "The report estimates that malicious cyber activity costs UK organisations about £14.7 billion a year, based on government research. It notes that the figure is roughly equivalent to the size of the UK's cyber security sector.",
+        "Jaguar Land Rover's 2025 incident is the case study. The carmaker reported about £196 million in direct cyber-related costs, with disruption spreading to suppliers and retail operations. Suppliers reported operational and workforce pressure as production schedules slipped. The report links the fallout to UK GDP growing just 0.1% in the third quarter of 2025.",
+        "The agency's incident figures give a sense of the workload:",
+        "Those numbers cover only what was reported. The report cautions that incident reporting does not follow a clean year-on-year trend, and that many events never reach the agency.",
+        "Ransomware remains 'highly disruptive', the report says, with extortion, data theft, operational disruption and long recovery timelines often arriving together. Preparation, particularly logging and incident response planning, is said to determine outcomes."
+      ],
+      "bullets": [
+        "1,831 reports of cyber attacks affecting organisations",
+        "337 incidents that required NCSC support",
+        "80 incidents classed as nationally significant",
+        "8,500 organisations notified of suspected compromises through the Early Warning service"
+      ]
+    },
+    {
+      "heading": "What is the government doing about it?",
+      "paragraphs": [
+        "The NCSC's launch release lists measures announced by the chancellor the previous week. They include £60 million for the first phase of a national Cyber Shield, £70 million for a National Exposure and Real-Time Vulnerability Centre, and an AI Cyber Security Centre of Excellence in Manchester run by the NCSC.",
+        "Cyber Shield is the most concrete. It is jointly delivered by the NCSC and the Department for Digital, Culture, Media and Sport, and aims to build a national agentic cyber defence ecosystem over five years. The first operating stage focuses on detection and blocking, which the report says is more amenable to automation than autonomous remediation.",
+        "Project DROMOS shows what that looks like in practice. A four-week pilot used frontier models to review government code repositories; the programme then expanded to selected environments and surfaced hundreds of potential issues, including critical vulnerabilities, with human oversight. It is the defensive mirror of the AI-assisted vulnerability discovery the report warns about.",
+        "Two policy vehicles are still in progress: the Cyber Security and Resilience Bill and a National Cyber Action Plan. Security minister Dan Jarvis said the annual report shows 'cyber threats are growing more sophisticated', and pointed to the Cyber Shield and AI centre as the response.",
+        "Supply chains are part of the plan. The government's Cyber Resilience Pledge includes a commitment to roll out Cyber Essentials across supply chains, on the reasoning that a weak supplier can expose the organisations that depend on it.",
+        "Horne's asks of organisations are less dramatic. He wants proper investment in technology, systems taken off the internet when they do not need to be connected, and Cyber Essentials treated as a floor rather than a finish line. Leaders who skip those steps may have to explain 'when food isn't on shelves, lights aren't on, businesses have gone under'. He told the BBC that the NCSC intervenes where it can, but that organisations ultimately have to make the choice themselves.",
+        "Defenders also need access to frontier models, according to Alan Woodward, professor of cybersecurity at the University of Surrey. He told The Guardian that AI can help find and patch flaws, but that defenders will lose the race without access.",
+        "The sums are modest against the damage. The £130 million in new funding is a fraction of the £14.7 billion annual cost estimate, although the two measure different things: capital for specific capabilities versus an economy-wide loss. The ratio still explains why the report treats the problem as an investment gap."
+      ],
+      "bullets": []
+    },
+    {
+      "heading": "How strong is the warning, and what should you watch next?",
+      "paragraphs": [
+        "The confidence language is deliberately calibrated. 'Highly likely' sits below 'almost certain' in the NCSC's scale, and the assessment is a judgement about probability rather than a schedule. The agency is not saying a specific plant will be hit in a specific month.",
+        "The claim is also hard to test. The report does not define 'AI-powered malware', and attributing AI involvement after an attack is difficult. It notes that proxies and commercially available tools complicate attribution. A future incident could be described as AI-assisted without public evidence either way.",
+        "The scenario chapter is explicit about its status. It imagines a 2028 in which frontier AI is widely available, attribution is harder and an automated actor operates beyond its owner's control. The report says the purpose is not to predict the future but to show the cost of inaction.",
+        "It also concedes that the picture is incomplete. In that scenario analysis, it says the situation is likely to be worse than currently known, with many variables still to be discovered.",
+        "Three things are worth watching. First, whether the Cyber Security and Resilience Bill and the National Cyber Action Plan turn the assessment into duties and deadlines. Second, whether the NERV Centre and Cyber Shield become operating services rather than funding lines. Third, whether AI-assisted vulnerability discovery produces a patch wave that smaller organisations cannot absorb.",
+        "The international picture matters too. The report argues that no country can secure the digital future alone, and treats the Five Eyes partnership as the cornerstone of UK cooperation on standards, attribution and joint guidance.",
+        "For organisations, the checklist is unchanged and unglamorous: patch known flaws, remove unnecessary internet exposure, limit administrator rights, keep offline backups and adopt passkeys or multi-factor authentication. The report's argument is that these basics, not exotic AI defences, will decide how much damage the next incident causes."
+      ],
+      "bullets": []
+    }
+  ],
+  "books": [
+    {
+      "title": "This Is How They Tell Me the World Ends",
+      "author": "Nicole Perlroth",
+      "year": "2021",
+      "link": "https://openlibrary.org/works/OL24175346W",
+      "note": "Traces the growth of the zero-day market and explains why unpatched, well-known flaws remain the most reliable route into critical systems."
+    },
+    {
+      "title": "Sandworm",
+      "author": "Andy Greenberg",
+      "year": "2019",
+      "link": "https://openlibrary.org/works/OL20806093W",
+      "note": "Documents Russian state hacking against Ukraine's power grid, the precedent the NCSC cites for attacks that stop short of armed conflict."
+    },
+    {
+      "title": "The Ransomware Hunting Team",
+      "author": "Renee Dudley and Daniel Golden",
+      "year": "2022",
+      "link": "https://openlibrary.org/works/OL27172720W",
+      "note": "Shows how ransomware crews operate and why recovery often depends on preparation rather than on the sophistication of the initial intrusion."
+    }
+  ],
+  "sources": [
+    {
+      "name": "National Cyber Security Centre - Cyber chief: UK facing AI-powered attacks on critical infrastructure in two years",
+      "url": "https://www.ncsc.gov.uk/news/cyber-chief-uk-facing-ai-powered-attacks-on-critical-infrastructure-in-two-years"
+    },
+    {
+      "name": "National Cyber Security Centre - NCSC Annual Review 2026: The State of the Cyber Nation (PDF)",
+      "url": "https://www.ncsc.gov.uk/sites/default/files/2026-11/ncsc-annual-review-2026.pdf"
+    },
+    {
+      "name": "The Guardian - AI-powered malware 'highly likely' to be used to hack UK infrastructure by 2028",
+      "url": "https://www.theguardian.com/technology/2026/nov/03/ai-powered-malware-artificial-intelligence-hacking-critical-uk-infrastructure"
+    },
+    {
+      "name": "Associated Press (via Southeast Missourian) - UK cyber chief says the UK will face AI cyberattacks on critical infrastructure by 2028",
+      "url": "https://www.semissourian.com/business/uk-cyber-chief-says-the-uk-will-face-ai-cyberattacks-on-critical-infrastructure-by-2028-8289750e"
+    },
+    {
+      "name": "BBC News - UK food supply chain affected by European freezer hack, cyber chief says",
+      "url": "https://www.bbc.com/news/articles/ckq6ndq8l6v0o"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Has an AI-powered ransomware attack already happened in the UK?",
+      "answer": "The report does not describe a confirmed UK incident involving AI-powered malware. Instead it sets a two-year window, judging it highly likely that such an attack will have occurred by 2028."
+    },
+    {
+      "question": "What does 'highly likely' mean in an NCSC report?",
+      "answer": "It is a confidence band on the NCSC's probability scale. It sits below 'almost certain' and above 'likely', so it signals a strong judgement rather than certainty."
+    },
+    {
+      "question": "Which sectors count as critical national infrastructure?",
+      "answer": "The UK definition covers energy, transport, defence, food, health and finance, among other essential services. The NCSC's warning highlights power stations, airports and hospitals as examples."
+    },
+    {
+      "question": "Is AI creating new kinds of cyber attacks?",
+      "answer": "Not yet in the main. The report says the greatest impact of AI is accelerating existing tactics such as phishing, vulnerability discovery and exploit coding, rather than inventing new attack vectors."
+    },
+    {
+      "question": "What should organisations do now?",
+      "answer": "The NCSC points to patching known flaws, removing unnecessary internet exposure, limiting administrator rights, keeping offline backups and using passkeys or multi-factor authentication. It describes Cyber Essentials as a starting point, not a finish line."
+    },
+    {
+      "question": "How much does cybercrime cost the UK each year?",
+      "answer": "The report cites government research estimating about £14.7 billion a year in costs to UK organisations from malicious cyber activity."
+    }
+  ],
+  "tags": [
+    "NCSC",
+    "ransomware",
+    "AI security",
+    "critical infrastructure",
+    "UK cyber policy",
+    "State of the Cyber Nation"
+  ]
+}
