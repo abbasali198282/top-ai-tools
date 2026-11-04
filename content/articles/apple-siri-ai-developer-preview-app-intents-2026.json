@@ -1,0 +1,223 @@
+{
+  "slug": "apple-siri-ai-developer-preview-app-intents-2026",
+  "title": "Apple opens Siri AI to every developer, but EU iPhones remain locked out",
+  "metaTitle": "Siri AI opens to all developers in iOS 27.3 beta",
+  "metaDescription": "Any developer can now build Siri AI actions in the iOS 27.3 beta, but Apple still blocks Siri AI on iPhone in the EU and caps free server usage.",
+  "category": "New Technology",
+  "keyword": "Siri AI developers",
+  "summary": "Apple's iOS 27.3 beta now lets any app add Siri AI actions and multi-step skills through App Intents, with App Store submissions opening in spring. Siri AI remains beta, capped by usage limits and unavailable on iPhone in the EU.",
+  "publishedAt": "2026-11-04T07:25:00Z",
+  "heroImage": "https://www.apple.com/newsroom/images/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/tile/Apple-Siri-AI-hero-video-lp.jpg.og.jpg?202610310037",
+  "heroImageCredit": "Apple",
+  "heroImageSourceUrl": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2109,
+  "readingTime": "9 min read",
+  "keyFacts": [
+    {
+      "label": "Developer preview start",
+      "value": "November 3, 2026",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "Beta releases",
+      "value": "iOS 27.3, iPadOS 27.3, macOS 27.3, watchOS 27.3 and visionOS 27.3",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "Siri AI languages",
+      "value": "English, French, Japanese, Korean, Portuguese and Spanish, with four more planned",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "EU availability",
+      "value": "Not on iPhone, iPad or Apple Watch; available on Mac and Apple Vision Pro",
+      "source": "Apple Newsroom"
+    },
+    {
+      "label": "App Store submissions",
+      "value": "Open in the spring, Apple says",
+      "source": "Apple Developer News"
+    },
+    {
+      "label": "EU population affected",
+      "value": "452.0 million on 1 January 2026",
+      "source": "Eurostat"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Apple announce on November 3?",
+      "paragraphs": [
+        "Apple opened Siri AI to outside app makers on November 3, 2026. The change ends a period when only a narrow set of app actions could reach its rebuilt assistant. Apple announced it in a developer post titled \"Siri AI is now open to all developers\".",
+        "The Developer Preview arrived with the first 27.3 betas for iOS, iPadOS, macOS, watchOS and visionOS. Apple says the preview \"enables any developer to integrate their app with Siri AI\". Apps must use App Intents, Apple's framework for exposing actions and content to system features.",
+        "This is not a finished public interface. Apple calls it a sneak peek and says it offers early access before the experiences ship to customers \"in a few months\". App Store submissions for Siri AI experiences will open in the spring.",
+        "Apple also promised more detail later. It will publish terms and usage policies for Siri AI experiences. It scheduled Apple Intelligence Group Labs on November 4 and 5 for developer questions.",
+        "The timing fits a steady rollout. Apple unveiled Siri AI at WWDC on June 8, 2026. It released iOS 27 publicly on September 14 with Siri AI in beta and English only. iOS 27.2 arrived on October 26 with five more languages. The first iOS 27.3 beta landed on November 3 with the developer preview.",
+        "The change in scope matters more than the version number. According to 9to5Mac, the first Siri AI releases were limited to a much smaller set of supported schemas. App Intents and the new skills system replace that narrow list with a general mechanism."
+      ]
+    },
+    {
+      "heading": "What can third-party apps actually do with Siri AI?",
+      "paragraphs": [
+        "Apple describes three layers of integration. The first is a custom action. A developer declares something the app can do, and Siri AI can carry it out after a natural-language request. Apple's examples include checking a delivery, booking a reservation and placing an order.",
+        "The second is a skill. Skills let a developer teach Siri AI to combine several actions into a single experience. A flight-tracking app can map a request about a departure gate to the right sequence of app intents.",
+        "The third is content discovery. Siri AI can now surface any entity in the Spotlight semantic index, not just entities that fit an existing schema. An app can expose its own content types without waiting for Apple to define a matching shape.",
+        "Siri AI also draws on personal context and onscreen awareness. A user can ask about something visible on the display. They can also refer to people and plans mentioned in messages and email. Apple says the assistant can then act across apps to complete the request.",
+        "9to5Mac highlighted a concrete example from Apple's documentation. A user asks Siri to send favourite sneakers to a partner. Siri finds the saved sneakers, identifies the partner in Contacts and passes the information to a messaging app. In another example, an active ride-hailing Live Activity lets a request to \"change the ride address\" reach the right app.",
+        "Apple's own apps show the intended pattern. In Mail, Siri can unsubscribe from mailing lists and undo recently sent messages. In Safari, it can clear history, manage tabs and windows, save articles to a Reading List and close duplicate tabs. In Files, it can organise content or delete files that have not been opened for a set period.",
+        "For users, the practical change is that the app name becomes optional in many situations. For developers, the work is still substantial. An app must define intents, entities and parameters, then test how Siri AI resolves ambiguous requests. Apple's documentation and the Group Labs exist because that mapping is not automatic."
+      ]
+    },
+    {
+      "heading": "Which devices and languages get Siri AI, and when?",
+      "paragraphs": [
+        "Siri AI requires an Apple Intelligence-capable device set to a supported language. Apple's compatibility list includes iPhone 16 models and later, plus iPhone 15 Pro and iPhone 15 Pro Max. It also includes iPad mini with A17 Pro, iPads with M1 or later and Macs with M1 or later. The list adds MacBook Neo with A18 Pro and Apple Vision Pro. Apple Watch Series 9 or later, Ultra 2 or later and SE 3 also work when paired with a compatible iPhone.",
+        "The assistant is currently available in English, French, Japanese, Korean, Portuguese and Spanish. Apple says Traditional Chinese, Norwegian, Turkish and Vietnamese are coming. Macworld reports those four are due by the end of 2026.",
+        "Apple has not announced a public release date for iOS 27.3. The November 3 software is a developer beta. Siri AI itself remains a beta feature even on shipping devices. Apple's wording separates the developer preview from the customer launch \"in a few months\".",
+        "Some features need newer hardware than the base Siri AI requirement. Expressive voices and the most advanced dictation rely on Apple's AFM Core Advanced on-device model. Apple lists iPhone Duo, iPhone 18 Pro and Pro Max, iPhone Air, iPhone 17 Pro and Pro Max. It also requires iPad with M4 or later and at least 12GB of memory. Macs need M3 or later and 12GB, and Vision Pro needs the M5 chip.",
+        "Geography is the bigger constraint. Siri AI is unavailable in China while Apple works through regulatory requirements. It is also missing on iPhone, iPad and Apple Watch in the European Union. Apple has maintained that restriction since the September launch. Siri AI is not available to users under 13."
+      ]
+    },
+    {
+      "heading": "Why is Siri AI still unavailable on iPhone in the EU?",
+      "paragraphs": [
+        "The blocker is the Digital Markets Act. The EU competition law forces large platforms to open parts of their systems to rivals. Apple says the law would require it to give other assistants deep access to user data. It would also let them control other apps. Apple has chosen to withhold Siri AI on iPhone, iPad and Apple Watch rather than accept those terms.",
+        "The exclusion covers a market of 452.0 million people, according to Eurostat's estimate for 1 January 2026. EU users can still reach Siri AI on macOS 27 and visionOS 27. Developers located in the EU can build for those platforms. Apple says they cannot test the new Siri AI features on iOS, iPadOS or watchOS.",
+        "Apple set out its position in a June 8 newsroom post. Craig Federighi, senior vice president of software engineering, said the company was \"deeply disappointed\". He said regulators had rejected its proposed safeguards. Apple also said there is currently no timeline for Siri AI on iPhone and iPad in the EU.",
+        "Apple proposed an intermediary called Trusted System Agent. It would give rival assistants comparable access under Apple's rules. Apple asked for an 18-month, gradually rolling implementation. The European Commission rejected that plan and Apple's other proposals.",
+        "Brussels disputes the framing. European Commission spokesperson Ricardo Cardoso rejected Apple's account. He told The Verge: \"Nothing in the DMA prohibits Apple from introducing new products and services in the EU\". He also said Apple had not developed compliant interoperability proposals.",
+        "Apple's Greg Joswiak rejected that account. He said Apple supports interoperability but that the Commission's reading would grant rivals \"unfettered access\" to the device. He called that irresponsible. He added that Apple does not currently have a solution it can engineer for.",
+        "Competition lawyers and digital-rights advocates are split. Michael Veale of University College London told The Verge that Apple's privacy model is \"built like a Jenga tower\". He said it depends on extreme vertical control by the firm. Friso Bostoen of Tilburg University questioned why Apple needs 18 months for a requirement it could anticipate. EDRi's Jan Penfrat called the campaign a lobbying tactic.",
+        "The dispute has precedent. The Verge notes that Apple previously blamed DMA rules for withheld AirPods live translation, iPhone mirroring and some Maps features. The pattern is familiar."
+      ]
+    },
+    {
+      "heading": "What are the limits for users and developers?",
+      "paragraphs": [
+        "The most consequential limit is cost. Apple says server-side Apple Intelligence features, including Siri AI, are subject to daily usage limits. \"Expanded access to such features will be available for a fee in the future,\" the company states. It gave no prices or thresholds.",
+        "That makes the current beta a preview of a metered product, not a permanent free tier. Developers cannot yet promise customers unlimited use. Apple controls the underlying quota and has not published the terms.",
+        "The privacy architecture is the second constraint. Siri AI runs on a mix of on-device models and Private Cloud Compute, Apple's cloud system for sensitive requests. Apple says personal data is not stored or made accessible to Apple or anyone else when Private Cloud Compute handles a request. The company still controls the orchestration layer.",
+        "Apple's foundation models were built in collaboration with Google and its Gemini models. Apple disclosed that in its September launch release. The arrangement gives Apple access to frontier model capability. It keeps the user-facing assistant inside Apple's privacy and review rules.",
+        "For developers, the open question is governance. Apple has not published the terms for Siri AI experiences or the App Review criteria that will apply. It has also not explained how it will rank competing apps when several can fulfil the same request. Siri AI chooses among candidates, and that choice shapes discovery.",
+        "Regional fragmentation adds cost. An EU developer can build a Siri AI integration for Mac and Vision Pro. They cannot test the iPhone version, which is likely to be the largest audience. A US developer faces no such gap, so smaller teams may delay work on the EU market.",
+        "There is also an age limit and a beta label. Siri AI is not available to users under 13, and Apple still describes it as beta. Features can change, quotas can move and terms can arrive after developers have invested in an integration."
+      ]
+    },
+    {
+      "heading": "Why does opening Siri to apps matter beyond one update?",
+      "paragraphs": [
+        "Voice assistants have long promised to become a layer between users and apps. The limiting factor was never speech recognition alone. It was the absence of a reliable way for an assistant to understand what an app can do. Executing a multi-step request without breaking something was also hard.",
+        "App Intents plus skills are Apple's answer to that problem. They give the assistant a typed description of app actions and a way to chain them. If the model works in practice, Siri becomes a distribution channel. Users can reach an app's core action without opening the app or searching the store.",
+        "That shifts competition. Apps will compete to be the service Siri picks for a request, not only to rank in search results. Platform economics suggests the owner of the interface captures disproportionate influence over discovery. Apple's review rules and ranking logic will matter as much as the API.",
+        "The arrangement also concentrates risk. Developers depend on Apple's model quality, latency, quotas and policy decisions. A change to Siri's selection logic or a new fee can alter an app's reach overnight. There is no alternative assistant on iOS with the same system-level access.",
+        "For users, the benefit is convenience and the risk is permission creep. An assistant that can read messages, see the screen and act across apps needs broad access. Apple argues its on-device processing and Private Cloud Compute make that safer than handing the same access to an outside AI provider.",
+        "Regulators are watching that argument closely. The EU case is essentially a dispute over whether Apple's security model can justify keeping rivals out. If Brussels prevails, the same App Intents layer could become a gateway for competing assistants, not just for apps."
+      ]
+    },
+    {
+      "heading": "What should developers and users watch next?",
+      "paragraphs": [
+        "The first milestone is the public release of iOS 27.3 and its counterparts. Apple has not given a date. Until then, the Siri AI developer preview is limited to beta devices, and behaviour can change between builds.",
+        "The second is the terms. Apple has promised usage policies and commercial details but has not published them. Developers need to know the quota, the price of expanded access and who pays.",
+        "The third is App Review. Apple says submissions for Siri AI experiences open in the spring. How it treats apps that compete with Apple's own services will determine how open the platform really is. Its stance on server-side Siri use will matter too.",
+        "The EU standoff is the wildcard. Apple says it is working constructively with regulators, but neither side has described a compromise. A change in DMA enforcement, a court ruling or a new Apple proposal could reopen iPhone access. Without one, the exclusion continues.",
+        "China is the other large gap. Apple has tied Siri AI's absence there to regulatory requirements and has not given a date. Language coverage is moving faster. Apple says four more languages are coming, and Macworld reports they are due by the end of 2026.",
+        "Beyond 27.3, Apple's roadmap includes Siri Recap on Apple Watch. That beta feature is promised for late 2026. The larger question is whether developers treat Siri AI as a serious channel or a checkbox integration. Their answer will show up in the apps that ship next spring."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Talk to Me: How Voice Computing Will Transform the Way We Live, Work, and Think",
+      "author": "James Vlahos",
+      "year": "2019",
+      "link": "https://openlibrary.org/works/OL20821916W",
+      "note": "Explains why voice interfaces are hard to design well and why assistant platforms rise or stall on user trust."
+    },
+    {
+      "title": "Platform Revolution",
+      "author": "Geoffrey G. Parker, Marshall W. Van Alstyne and Sangeet Paul Choudary",
+      "year": "2016",
+      "link": "https://openlibrary.org/works/OL20029923W",
+      "note": "Provides the platform-economics frame for understanding why control of app discovery and interfaces matters."
+    },
+    {
+      "title": "The Age of Surveillance Capitalism",
+      "author": "Shoshana Zuboff",
+      "year": "2018",
+      "link": "https://openlibrary.org/works/OL18201749W",
+      "note": "Frames the privacy stakes when a personal assistant gains access to messages, screen content and app activity."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Apple Developer News - Siri AI is now open to all developers",
+      "url": "https://developer.apple.com/news/?id=gdk2umrf"
+    },
+    {
+      "name": "Apple Newsroom - Siri AI, a profoundly more capable and personal assistant, is here",
+      "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/"
+    },
+    {
+      "name": "Apple Newsroom - Due to DMA, Siri AI delayed in EU for iOS 27 and iPadOS 27",
+      "url": "https://www.apple.com/newsroom/2026/06/due-to-dma-siri-ai-delayed-in-eu-for-ios-27-and-ipados-27/"
+    },
+    {
+      "name": "MacRumors - Siri AI Gets More Capable in iOS 27.3",
+      "url": "https://www.macrumors.com/2026/11/03/ios-27-3-siri-ai/"
+    },
+    {
+      "name": "9to5Mac - Developers can now create advanced 'app skills' for Siri AI",
+      "url": "https://9to5mac.com/2026/11/03/developers-can-now-create-advanced-app-skills-for-siri-ai/"
+    },
+    {
+      "name": "The Verge - Apple wants Europe to blink",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/947051/apple-europe-dma-siri-ai"
+    },
+    {
+      "name": "Macworld - iOS 27: What's new, what's in the latest beta and what's coming",
+      "url": "https://www.macworld.com/article/2986799/ios-27-features-compatiblity-siri-ai-updates.html"
+    },
+    {
+      "name": "Eurostat - Population and population change statistics",
+      "url": "https://ec.europa.eu/eurostat/statistics-explained/index.php?title=Population_and_population_change_statistics"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Siri AI available to all developers now?",
+      "answer": "Yes, in a developer preview. Apple opened the Siri AI Developer Preview to any app with the iOS 27.3, iPadOS 27.3, macOS 27.3, watchOS 27.3 and visionOS 27.3 betas on November 3, 2026. App Store submissions will open in the spring."
+    },
+    {
+      "question": "Can third-party apps add actions to Siri AI?",
+      "answer": "Yes. Developers use App Intents to expose actions and content, and new skills let them combine several actions into one request. Siri AI can also surface any entity in the Spotlight semantic index, not just predefined schema types."
+    },
+    {
+      "question": "Why can't I use Siri AI on my iPhone in the EU?",
+      "answer": "Apple has withheld Siri AI on iPhone, iPad and Apple Watch in the EU because of its dispute with the European Commission over Digital Markets Act interoperability. EU users can still use Siri AI on macOS 27 and visionOS 27."
+    },
+    {
+      "question": "Is Siri AI free to use?",
+      "answer": "Siri AI is currently in beta and server-side Apple Intelligence features have daily usage limits. Apple says expanded access will be available for a fee in the future, but it has not published prices or quota details."
+    },
+    {
+      "question": "Which iPhones support Siri AI?",
+      "answer": "Siri AI requires an Apple Intelligence-capable device. The list includes iPhone 15 Pro and iPhone 15 Pro Max, all iPhone 16 models and later, plus compatible iPads, Macs, Apple Watch models and Apple Vision Pro."
+    },
+    {
+      "question": "When will Siri AI app integrations reach users?",
+      "answer": "Apple says the developer preview comes before the experiences ship to customers in a few months, with App Store submissions opening in the spring. Apple has not announced a public release date for iOS 27.3."
+    }
+  ],
+  "tags": [
+    "Siri AI",
+    "Apple Intelligence",
+    "App Intents",
+    "iOS 27.3",
+    "EU Digital Markets Act",
+    "Apple developers"
+  ]
+}
