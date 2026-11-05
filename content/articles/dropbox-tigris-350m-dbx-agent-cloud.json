@@ -1,0 +1,246 @@
+{
+  "slug": "dropbox-tigris-350m-dbx-agent-cloud",
+  "title": "Dropbox Tigris deal: $350M and a new AI storage cloud",
+  "metaTitle": "Dropbox Tigris deal: $350M for AI-agent storage",
+  "metaDescription": "Dropbox agreed to buy Tigris Data for about $350 million and will launch DBX Agent Cloud, an S3-compatible object-storage service for AI apps and agents.",
+  "category": "Websites & Internet",
+  "keyword": "Dropbox Tigris acquisition",
+  "summary": "Dropbox agreed on 3 November 2026 to buy Tigris Data for about $350 million in cash. It also unveiled DBX Agent Cloud, an S3-compatible object-storage service for AI applications and agents, with the deal expected to close in the fourth quarter of 2026.",
+  "publishedAt": "2026-11-05T16:25:06Z",
+  "heroImage": "https://aem.dropbox.com/cms/content/dam/dropbox/blog/files/2026/november/product-blog/1200x628.png/_jcr_content/renditions/1200x628.og.png",
+  "heroImageCredit": "Dropbox",
+  "heroImageSourceUrl": "https://blog.dropbox.com/topics/company/fall-launch-2026-put-ai-to-work-in-dropbox",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2006,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Deal value",
+      "value": "About $350 million in cash, subject to customary purchase price adjustments",
+      "source": "Dropbox Form 8-K"
+    },
+    {
+      "label": "Agreement date",
+      "value": "3 November 2026; announced 5 November 2026",
+      "source": "Dropbox Form 8-K"
+    },
+    {
+      "label": "Expected close",
+      "value": "Fourth quarter of 2026, subject to customary closing conditions",
+      "source": "Dropbox Form 8-K"
+    },
+    {
+      "label": "New service",
+      "value": "DBX Agent Cloud, starting with standalone S3-compatible object storage",
+      "source": "Dropbox"
+    },
+    {
+      "label": "AI rollout",
+      "value": "More than 70,000 teams on the new Dropbox AI experience",
+      "source": "Dropbox"
+    },
+    {
+      "label": "Tigris footprint",
+      "value": "11 regions running on its own hardware, with no egress fees",
+      "source": "Tigris"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Dropbox announce on 5 November 2026?",
+      "paragraphs": [
+        "Dropbox has agreed to buy Tigris Data, a storage startup built for AI workloads, for about $350 million in cash. The company announced the deal on 5 November 2026, two days after signing a definitive agreement on 3 November.",
+        "The deal still has to satisfy customary closing conditions. Dropbox expects it to close in the fourth quarter of 2026, its Form 8-K says. Tigris is described in the filing as a globally distributed object storage platform built for AI workloads.",
+        "Dropbox also unveiled DBX Agent Cloud, a storage and data service for companies building AI applications and agents. It will start with standalone object storage that developers can buy separately. The service is compatible with Amazon S3 tools.",
+        "The third piece is a new AI layer inside Dropbox itself. The company says the experience has reached more than 70,000 teams. It lets users ask for an outcome rather than a set of search results.",
+        "Crunchbase News reported that Dropbox described the purchase as its largest acquisition since it was founded in 2007. Earlier deals included HelloSign at $230 million, DocSend at $165 million and FormSwift at $95 million.",
+        "Webster framed the two sides as separate bets. He told Crunchbase News that DBX Agent Cloud opens a new developer market. AI inside Dropbox, he said, is meant to deepen engagement and retention among existing customers."
+      ],
+      "bullets": [
+        "Deal: about $350 million in cash for Tigris Data",
+        "Signed: 3 November 2026, announced 5 November 2026",
+        "Closing: expected in the fourth quarter of 2026",
+        "Product: DBX Agent Cloud, starting with S3-compatible object storage"
+      ]
+    },
+    {
+      "heading": "Why is Dropbox buying Tigris instead of building?",
+      "paragraphs": [
+        "Dropbox is not new to running storage at scale. The New Stack notes that from 2015 the company moved over 90% of user data off Amazon S3. The data went onto an in-house system called Magic Pocket.",
+        "That history explains why Dropbox believes it can sell infrastructure. It does not explain why the company is paying for a startup instead of extending Magic Pocket to outside developers.",
+        "Eric Webster, Dropbox's chief business officer, drew a line between the two jobs. He told Crunchbase News that Tigris brings a product already running in production. He also cited its experienced team and established relationships with AI developers.",
+        "Tigris sells S3-compatible object storage spread across 11 regions on its own hardware. It does not charge egress fees, the charges cloud providers apply when data leaves their networks.",
+        "Those fees matter for AI teams that train or run models across several compute providers. TechCrunch reported in October 2025 that egress costs once accounted for the majority of cloud spending at Fal.ai, a Tigris customer.",
+        "Tigris had more than 4,000 customers at that point, mostly generative AI startups with large, latency-sensitive datasets. It raised a $25 million Series A led by Spark Capital, with Andreessen Horowitz participating. Crunchbase data puts its total funding at about $31.9 million.",
+        "The purchase price is far above those earlier Dropbox deals. It reflects what Dropbox will pay for a developer business with a product, customers and a team already in place.",
+        "Dropbox has made 35 known acquisitions, according to Crunchbase, including 23 publicly reported deals between 2012 and 2015. It made four across 2024 and 2025, among them Reclaim.ai, Nira, Promoted.ai and Mobius Labs.",
+        "The Tigris deal is larger than all of them and points at a different customer: developers rather than productivity users. That shift is the clearest sign that Dropbox sees its next phase as infrastructure as well as software.",
+        "Tigris was founded by former members of Uber's storage team, including CEO Ovais Tariq, CTO Himank Chaudhary and chief architect Yevgeniy Firsov. Its pitch is that AI workloads need storage that follows compute across clouds, not storage tied to one provider's data centres.",
+        "Tariq told TechCrunch that \"without storage, compute is nothing.\" The line captures the gap Tigris is trying to fill between rented GPUs and the data those GPUs need to read."
+      ]
+    },
+    {
+      "heading": "What is DBX Agent Cloud, and who is it for?",
+      "paragraphs": [
+        "DBX Agent Cloud is aimed at a different customer from Dropbox's file-sharing base. It targets companies that need somewhere to put training data, model artifacts, images, video and other content their AI systems produce.",
+        "Dropbox describes it as a storage and data layer. It is designed to work alongside the clouds and compute providers a customer already uses. The first product is object storage sold on its own.",
+        "Because it speaks the S3 API, developers can keep using familiar tools such as boto3, the AWS SDK, rclone and Terraform. The New Stack reports that Tigris already serves customers including Railway, Runpod and Replicate.",
+        "Dropbox plans to add filesystem and content-processing capabilities next. A filesystem would give agents a persistent place to manage files between tasks. Content processing would turn documents, images, audio and video into inputs that models can use.",
+        "Several important details are missing. Dropbox has not announced a launch date or pricing for DBX Agent Cloud. It has also not explained how the two companies' technology will be integrated. Dropbox told The New Stack it will share more as plans develop.",
+        "Existing Tigris customers will not need to migrate or change how they use the service when the deal closes, Dropbox says. They will continue to receive support for the Tigris product.",
+        "That pledge covers the immediate transition. It does not settle what happens once Dropbox layers its own filesystem and content-processing products on top.",
+        "AI workloads put different demands on storage than document sync does. Training jobs read large datasets repeatedly, inference services need low latency, and agents expect files to persist between sessions.",
+        "Tariq says the platform supports billions of small files and keeps data close to the GPUs that need it. Those claims come from the company and its chief executive, not from an independent benchmark.",
+        "The multi-cloud point is central. A team may store data with one provider while renting GPUs from another, which can trigger transfer fees and delays. Tigris avoids both by keeping data near compute and charging no egress.",
+        "Whether that advantage survives inside Dropbox is untested. Dropbox has run storage for its own product. Selling it to outside developers, however, requires pricing, support and reliability commitments the company has not had to offer before."
+      ]
+    },
+    {
+      "heading": "What changes for Dropbox users?",
+      "paragraphs": [
+        "The AI features inside Dropbox follow a separate track from the infrastructure bet, but they share the same logic. Dropbox wants AI to work on files where they already live, rather than in a chat window that requires uploading them again.",
+        "Users can now describe a task and Dropbox will find relevant files, propose a plan and carry out supported actions after approval. The actions include summarising folders, comparing versions, editing PDFs and images, transcribing recordings and trimming video.",
+        "Dropbox says the system works within existing permissions, keeps a record of actions and lets users undo supported changes. Those controls matter because the software is changing business files, not just answering questions about them.",
+        "The rollout is limited. More than 70,000 teams have the new experience. The initial release covers eligible Standard and Advanced plans in the United States, the United Kingdom and Australia, in English. Broader availability is planned for 2027.",
+        "The limits are practical as well as technical. Dropbox has not said when other markets and plans will get the features.",
+        "Customers can switch between supported models during a session, according to Dropbox. They do not need a separate account or paid subscription from the AI provider. Files can also be used inside ChatGPT, Claude, Gemini, Muse, Cursor and Copilot, with results returning to Dropbox.",
+        "Dropbox published two customer examples. Intelligent Communities Group said Dropbox sorted a folder of 1,200 images in about 10 minutes. Creative agency YYES said it reorganised about 100 files in two or three minutes, against 15 to 20 minutes by hand.",
+        "These are company-supplied anecdotes, not independent benchmarks. They show the intended workflow, but they do not establish accuracy across messy real-world folders."
+      ]
+    },
+    {
+      "heading": "How does the deal fit Dropbox's finances?",
+      "paragraphs": [
+        "The acquisition lands against a mixed financial picture. Dropbox reported second-quarter 2026 revenue of $631.5 million, up 0.9% from a year earlier. Annual recurring revenue was $2.566 billion, up 1.0%.",
+        "Paying users stood at 18.19 million, an increase of 96,000 from the prior quarter. GAAP net income was $95.8 million, and the company held $1.114 billion in cash, cash equivalents and short-term investments.",
+        "At about $350 million, the Tigris purchase would use roughly a third of that cash pile. Dropbox can afford it, but the deal is large enough to matter on its balance sheet.",
+        "The price is small relative to $2.566 billion in annual recurring revenue. It is large relative to Dropbox's recent deal history. It also equals more than half the revenue the company reported in the second quarter.",
+        "The company is also cutting costs. On 28 October it said it would eliminate about 200 roles. That is roughly 9% of its global workforce, across engineering, product, design and administrative teams. It estimated $27 million to $33 million in cash costs.",
+        "Chief technology officer Ali Dasdan is leaving on 18 November. The job cuts and the acquisition were announced eight days apart, and Dropbox's filings treat them as separate events.",
+        "The strategic logic is easier to see against slow core growth. A file-sync business growing at about 1% needs a new market, and AI infrastructure is one where Dropbox's storage experience is relevant."
+      ]
+    },
+    {
+      "heading": "What are the risks and limitations?",
+      "paragraphs": [
+        "The first limitation is timing. The deal has been signed but not completed. It has not yet cleared the customary closing conditions. Dropbox has warned that the transaction may not close on the expected schedule, or at all.",
+        "The second is product uncertainty. DBX Agent Cloud has no public launch date, no published pricing and no technical integration plan. Developers cannot evaluate a service that is still being assembled.",
+        "The third is competition. Tigris sells against Amazon S3, Google Cloud Storage and Microsoft Azure, which offer deep integration with their own compute. Dropbox will need to convince AI teams that portability and zero egress are worth switching for.",
+        "Tigris already has a developer customer base, which reduces that risk. Dropbox's challenge is to keep those customers while turning a startup product into a larger platform.",
+        "The no-migration pledge gives Dropbox time, but it does not guarantee retention once the product changes. The startup's customers include GPU and model-hosting companies that can move workloads if pricing or performance shifts.",
+        "The AI features carry their own risks. Giving software permission to move, rename and edit business files raises questions about errors, audit trails and model behaviour. Dropbox's approval step and undo function address some of this, but enterprises will test them.",
+        "The financial risk is modest relative to Dropbox's cash, but not relative to its growth. AI infrastructure demand may cool, and Tigris customers may leave. In that case, Dropbox will have spent a large sum on a business whose revenue has not been disclosed.",
+        "Dropbox has not said whether Tigris is profitable or how much revenue it generates. Without those figures, the price is hard to judge against the business being bought."
+      ]
+    },
+    {
+      "heading": "What should you watch next?",
+      "paragraphs": [
+        "Dropbox had scheduled its third-quarter 2026 results for 5 November, the same day as the announcement. The report was expected to show whether the 0.9% growth rate reported in the second quarter had changed.",
+        "The next milestone is the closing of the Tigris deal, expected in the fourth quarter. Watch whether Dropbox discloses the acquisition's effect on revenue and costs.",
+        "Developers should watch for DBX Agent Cloud pricing and availability. The first test will be whether existing Tigris customers stay and whether new AI teams adopt it for training and inference data.",
+        "Pricing will matter for adoption. Without published rates, it is impossible to compare DBX Agent Cloud with Amazon S3 or with specialist storage providers on cost.",
+        "Dropbox also needs to deliver the promised filesystem and content-processing features. Those are the pieces that would make DBX Agent Cloud more than a resold object store.",
+        "The 2027 expansion will show whether Dropbox can move the AI experience beyond 70,000 teams and three English-speaking markets.",
+        "Finally, watch the technology leadership transition. Ali Dasdan leaves on 18 November, while Dropbox works to close and integrate a storage startup and build a new infrastructure business."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "year": "2017",
+      "link": "https://openlibrary.org/works/OL19293745W",
+      "note": "Explains the replication, consistency and storage trade-offs that determine whether a distributed object store can serve AI workloads reliably."
+    },
+    {
+      "title": "The Everything Store",
+      "author": "Brad Stone",
+      "year": "2013",
+      "link": "https://openlibrary.org/works/OL16808249W",
+      "note": "Traces how Amazon turned internal infrastructure into AWS, the business Dropbox is now challenging with S3-compatible storage."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dropbox Blog - Dropbox's next chapter: moving your work forward with AI in Dropbox",
+      "url": "https://blog.dropbox.com/topics/company/dropboxs-next-chapter"
+    },
+    {
+      "name": "Dropbox Blog - From storage to action: put AI to work in Dropbox",
+      "url": "https://blog.dropbox.com/topics/company/fall-launch-2026-put-ai-to-work-in-dropbox"
+    },
+    {
+      "name": "Dropbox, Inc. Form 8-K (SEC) - Tigris acquisition and DBX Agent Cloud",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000056/dbx-20261103.htm"
+    },
+    {
+      "name": "Dropbox, Inc. Form 8-K (SEC) - Workforce reduction and leadership change",
+      "url": "https://www.sec.gov/Archives/edgar/data/1467623/000146762326000052/dbx-20261028.htm"
+    },
+    {
+      "name": "Dropbox Blog - An update on organizational changes",
+      "url": "https://blog.dropbox.com/topics/company/an-update-on-organizational-changes-2026"
+    },
+    {
+      "name": "Crunchbase News - Dropbox Plans $350M AI Infrastructure Deal With Tigris Buy",
+      "url": "https://news.crunchbase.com/ma/dbx-ai-infrastructure-deal-tigris-acquisition/"
+    },
+    {
+      "name": "The Next Web - Dropbox to buy Tigris Data for $350M and launch DBX Agent Cloud",
+      "url": "https://thenextweb.com/news/dropbox-tigris-data-350m-acquisition"
+    },
+    {
+      "name": "The New Stack - Dropbox ditched AWS S3 for its own in-house system. Now it's buying Tigris",
+      "url": "https://thenewstack.io/dropbox-acquires-tigris-s3-alternative/"
+    },
+    {
+      "name": "TechCrunch - This distributed data storage startup wants to take on Big Cloud",
+      "url": "https://techcrunch.com/2025/10/09/this-distributed-data-storage-startup-wants-to-take-on-big-cloud/"
+    },
+    {
+      "name": "Tigris - About",
+      "url": "https://www.tigrisdata.com/about/"
+    },
+    {
+      "name": "Dropbox Investor Relations - Dropbox Announces Second Quarter 2026 Results",
+      "url": "https://investors.dropbox.com/news-releases/news-release-details/dropbox-announces-second-quarter-2026-results"
+    }
+  ],
+  "faq": [
+    {
+      "question": "How much is Dropbox paying for Tigris Data?",
+      "answer": "Dropbox agreed to pay about $350 million in cash, subject to customary purchase price adjustments, according to its Form 8-K."
+    },
+    {
+      "question": "When will the Tigris acquisition close?",
+      "answer": "Dropbox expects the deal to close in the fourth quarter of 2026. It remains subject to customary closing conditions and had not closed when the deal was announced."
+    },
+    {
+      "question": "What is DBX Agent Cloud?",
+      "answer": "DBX Agent Cloud is Dropbox's new storage and data infrastructure offering for companies building AI applications and agents. It starts with standalone S3-compatible object storage, with filesystem and content-processing features planned next."
+    },
+    {
+      "question": "Is DBX Agent Cloud available now?",
+      "answer": "No. Dropbox has not announced a launch date or pricing for DBX Agent Cloud, and it has not detailed how Tigris technology will be integrated."
+    },
+    {
+      "question": "What happens to existing Tigris customers?",
+      "answer": "Dropbox says they will not need to migrate or change how they use the service when the deal closes, and they will continue to receive support for the Tigris product."
+    },
+    {
+      "question": "Which Dropbox plans get the new AI features?",
+      "answer": "The initial rollout covers eligible Standard and Advanced plans in the United States, the United Kingdom and Australia, in English. Dropbox plans broader availability in 2027."
+    }
+  ],
+  "tags": [
+    "Dropbox",
+    "Tigris Data",
+    "AI infrastructure",
+    "cloud storage",
+    "DBX Agent Cloud"
+  ]
+}
