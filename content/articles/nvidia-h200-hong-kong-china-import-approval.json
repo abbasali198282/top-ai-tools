@@ -1,0 +1,232 @@
+{
+  "slug": "nvidia-h200-hong-kong-china-import-approval",
+  "title": "Why 600,000 Nvidia H200 chips are waiting in Hong Kong for China's approval",
+  "metaTitle": "Nvidia H200 China: 600,000 chips wait in Hong Kong",
+  "metaDescription": "About 600,000 Nvidia H200 chips are stuck in Hong Kong while Beijing withholds large-scale import approval. Here is why, what China permits and what comes next.",
+  "category": "World",
+  "keyword": "Nvidia H200 China import approval",
+  "summary": "About 600,000 Nvidia H200 chips are stored in Hong Kong because Beijing has not approved large-volume imports, even though Washington now licenses sales. Chinese firms receive small batches as Beijing promotes domestic chips.",
+  "publishedAt": "2026-11-06T01:30:00Z",
+  "heroImage": "https://image.hkstandard.com.hk/f/1200p0/0x0/100/none/faaa20c79f187937da96b1ed4343993e/2026-07/2026-07-23T214412Z_318762580_RC2QRLAUQ9PE_RTRMADP_3_AMKOR-TECHNOLOGY-NVIDIA.JPG",
+  "heroImageCredit": "Reuters via The Standard",
+  "heroImageSourceUrl": "https://www.thestandard.com.hk/innovation/article/347673/Nvidia-chips-pile-up-in-Hong-Kong-as-China-withholds-import-approval",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2029,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Chips stored in Hong Kong",
+      "value": "About 600,000 Nvidia H200 AI chips awaiting shipment to mainland China",
+      "source": "Reuters via The Standard, 5 November 2026"
+    },
+    {
+      "label": "Recent inflow per buyer",
+      "value": "Several major Chinese internet companies each obtained about 10,000 H200 chips in recent months",
+      "source": "Reuters via The Standard, 5 November 2026"
+    },
+    {
+      "label": "Gray-market server price",
+      "value": "More than 6 million yuan (about $900,000) for an eight-card H200 server at the end of October, roughly three times the price a year earlier",
+      "source": "Reuters via The Standard, 5 November 2026"
+    },
+    {
+      "label": "US licence ceiling",
+      "value": "Up to 75,000 chips per approved Chinese customer under US licensing terms",
+      "source": "Reuters via CNBC, 14 May 2026"
+    },
+    {
+      "label": "China's first-batch approval",
+      "value": "More than 400,000 H200 chips for ByteDance, Alibaba and Tencent, reported on 28 January 2026",
+      "source": "Reuters via The Business Times"
+    },
+    {
+      "label": "Nvidia guidance",
+      "value": "$108.0 billion revenue forecast for the quarter to October 2026, assuming no China data centre compute revenue",
+      "source": "Nvidia, second-quarter fiscal 2027 results"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What is happening with Nvidia's H200 chips in Hong Kong?",
+      "paragraphs": [
+        "About 600,000 Nvidia H200 chips are sitting in Hong Kong, waiting for permission to enter mainland China. Reuters reported the figure on 5 November 2026, citing two people familiar with the matter. The size of the stockpile had not been reported before.",
+        "Beijing has not approved large-scale imports of the chip, even though Chinese technology companies want it. Nvidia, Alibaba, ByteDance, DeepSeek and Tencent did not respond to requests for comment, and neither did two Chinese ministries. That leaves the figure resting on unnamed sources rather than an official disclosure.",
+        "If the figure is accurate, hundreds of thousands of chips are parked within a short drive of the mainland border rather than installed in Chinese data centres.",
+        "The H200 is not Nvidia's newest processor. It is a Hopper-generation data centre GPU with 141GB of HBM3e memory and 4.8TB/s of bandwidth, according to Nvidia. Blackwell chips are newer, and Nvidia's roadmap has moved on. Even so, the H200 remains useful for training large AI models, especially when paired with Nvidia's software.",
+        "Hong Kong is a free port with its own customs system, which makes it a convenient holding point for goods destined for the mainland. Some H200s have entered China in recent months. Several large internet companies have each received about 10,000 chips, one source told Reuters. Smaller quantities also arrived through intermediaries and indirect routes."
+      ]
+    },
+    {
+      "heading": "Why is Beijing holding back large-scale H200 imports?",
+      "paragraphs": [
+        "The delay is not a simple ban. It reflects a conflict between China's need for computing power and its wish to reduce dependence on American technology. Reuters describes the stockpile as a sign of that reluctance.",
+        "Demand is not imaginary. Chinese internet companies are spending billions of dollars on data centres to build AI services and compete with US rivals, Reuters reported. That spending explains why the same government that limits imports also faces pressure to keep its AI labs supplied.",
+        "US Commerce Secretary Howard Lutnick described the dynamic at a Senate hearing in April 2026. Beijing “has not let them, as of yet, buy the chips,” he said. Officials were “trying to keep their investment focused on their own domestic industry.”",
+        "Security concerns add friction. Chinese authorities have worried about tampering or hidden vulnerabilities in imported hardware, Reuters reported in May. The State Council also issued two supply chain security regulations, prompting a government-wide effort to identify foreign dependencies in critical technology infrastructure.",
+        "Beijing has discussed requiring companies to buy a quota of domestic chips before approving foreign imports, Reuters reported. The Information reported in July that officials wanted Chinese processors used for inference, the work of running trained models. Imported H200s would be reserved for training.",
+        "That split has a practical logic. Training a frontier model requires thousands of chips working together for weeks. Inference can run on smaller clusters and is easier to shift to domestic hardware. Officials could therefore allow a limited number of H200s for training while pushing inference toward Huawei.",
+        "No public rule sets out volumes, eligibility or timelines. Companies apply, wait and receive little explanation. That opacity helps explain why reported approval totals and actual shipments have diverged so sharply."
+      ]
+    },
+    {
+      "heading": "How many H200 chips has China actually let in?",
+      "paragraphs": [
+        "The paper trail runs from Washington to Beijing and back. The H200 became the test case because it is far more capable than the H20, the previous Nvidia chip cleared for China. Huawei now sells products that rival the H20, Reuters reported. Reuters put the H200 at roughly six times the H20's performance. Washington had barred H200 exports before Trump's December 2025 reversal, which followed US-China trade negotiations.",
+        "On 8 December 2025, President Donald Trump said the US would allow H200 sales to approved customers in China. The Commerce Department's Bureau of Industry and Security then issued a case-by-case licensing rule on 13 January 2026.",
+        "That rule requires buyers to show export compliance procedures, including customer screening. It also requires the hardware to undergo independent, third-party testing in the United States. Nvidia must certify that US customers will not lose production capacity. Reporting by Reuters described two further conditions: buyers must demonstrate sufficient security procedures and not use the chips for military purposes. The US takes a 25% share of revenue, and chips must pass through US territory, Reuters reported.",
+        "Beijing moved next. On 28 January 2026, China approved a first batch covering more than 400,000 H200 chips for ByteDance, Alibaba and Tencent, Reuters reported. The approval came during a visit by Nvidia chief executive Jensen Huang. Chinese firms had placed orders for more than two million H200s, far above Nvidia's available inventory.",
+        "Deliveries did not follow at that scale. By 14 May, the US had cleared about ten Chinese buyers, each allowed up to 75,000 chips, but not a single delivery had been made, Reuters reported. Lenovo and Foxconn were approved as distributors.",
+        "The timing was delicate. Huang joined Trump's delegation to Beijing that month after an invitation from the president, Reuters reported. The trip raised hopes that talks with Xi Jinping could unlock the stalled sales. It did not produce large deliveries.",
+        "In July, Under Secretary of Commerce Jeffrey Kessler told Congress that “very few shipments against licenses for H200s and equivalents have taken place.” “It's a very small quantity of chips,” he added. By November, major companies had still received only about 10,000 chips each. Beijing had not approved large-volume imports.",
+        "The numbers are hard to reconcile because they measure different things. An approval is not a customs clearance, a purchase order is not a delivery, and a licensed shipment is not an installed server. The figure of 600,000 chips in Hong Kong is the clearest measure of the gap between demand and permission."
+      ]
+    },
+    {
+      "heading": "What do gray-market prices say about demand?",
+      "paragraphs": [
+        "Where official channels are slow, informal ones fill the gap. An eight-card H200 server was offered for more than 6 million yuan, about $900,000, in mainland China at the end of October. That was roughly three times its price a year earlier, one person told Reuters.",
+        "Servers built around Nvidia's newer Blackwell chips were offered for more than 20 million yuan each. Those chips remain subject to US export controls. The price gap shows how much buyers will pay to skip the queue.",
+        "Demand is not limited to H200s. In October, ByteDance, Alibaba and Tencent ordered more than three million Nvidia RTX Pro 5500 graphics cards. The product is less powerful than the H200 but complies with US export rules. The combined sticker price exceeded $35 billion, Reuters reported.",
+        "Those orders are due to ship from the first quarter of 2027, and Reuters reported that supply would be limited. For Chinese AI labs, the queue matters as much as the chip. Training runs are planned months ahead, and a delayed cluster can slip a model release.",
+        "The workaround has limits. The RTX Pro 5500 is a less powerful product, and Chinese buyers still want H200s for the largest training jobs. The two order books tell different stories: one shows demand being redirected, the other shows demand being deferred.",
+        "Gray-market purchases carry their own risks. Buyers may get no warranty, no vendor support and no certainty about the hardware's history. Reuters reported that some chips arrived through intermediaries and indirect routes, without saying how many."
+      ]
+    },
+    {
+      "heading": "Can Huawei's Ascend chips replace the H200?",
+      "paragraphs": [
+        "Beijing's restrictions only make sense if domestic alternatives can carry more of the load. Huawei is the most important supplier. At its Connect event in September 2025, the company published a three-year Ascend roadmap.",
+        "The Ascend 950PR was scheduled for the first quarter of 2026, aimed at prefill and recommendation workloads. The 950DT is due in the fourth quarter of 2026, with 144GB of memory and 4TB/s of bandwidth for decode and training. The 960 is planned for late 2027, and the 970 for late 2028.",
+        "Huawei is also selling systems rather than standalone chips. Its Atlas 900 A3 SuperPoD links up to 384 Ascend 910C chips and delivers up to 300 PFLOPS, the company says. The 950 series raises interconnect bandwidth to 2 TB/s, which Huawei says is 2.5 times the 910C. That approach trades per-chip efficiency for scale, which can work for large training clusters if the software keeps up.",
+        "On paper, the 950DT's memory figures sit close to the H200's 141GB and 4.8TB/s. Raw capacity does not settle performance, though. Benchmark results depend on software, networking and how well a model is tuned for the hardware.",
+        "Software is the harder gap. Nvidia's CUDA ecosystem is mature, and Reuters notes that the H200's value comes partly from that stack. Huawei is opening its CANN software to outside developers. It said CANN interfaces would be open-sourced by 31 December 2025.",
+        "Chinese AI companies are testing the alternatives. DeepSeek and others have increasingly highlighted their use of domestic chips, Reuters reported. The H200 still has capabilities that Chinese chips have not matched, particularly for training, according to the same reporting.",
+        "The practical result is a split workload. Inference may move to domestic silicon first, because it is more tolerant of software gaps and easier to scale across many small jobs. Training stays on Nvidia where possible, because a failed run wastes weeks and millions of dollars."
+      ]
+    },
+    {
+      "heading": "What does the standoff cost Nvidia?",
+      "paragraphs": [
+        "Less than the headlines suggest, at least in the near term. Nvidia's results for the quarter ended 26 July 2026 showed revenue of $96.2 billion and data centre revenue of $89.0 billion. For the following quarter, it guided to $108.0 billion and assumed no data centre compute revenue from China.",
+        "That guidance choice matters. It means the 600,000 chips in Hong Kong are not baked into Nvidia's forecast. Any large approvals would be upside, not a rescue. It also means investors get little direct read on Chinese demand from the company's numbers.",
+        "The longer-term picture is worse. Before US curbs tightened, Nvidia held about 95% of China's advanced chip market. China accounted for 13% of its revenue. Huang has said the company's share of AI accelerators in China has effectively fallen to zero.",
+        "Huang estimated in May that China's AI market would be worth $50 billion in 2026. The same month, he told investors to “expect nothing” from Chinese sales. Some China hawks in Washington argue that any resumption helps Beijing close the gap. “Any deal that allows Nvidia to sell more chips to China means fewer Nvidia chips for U.S. firms,” said Chris McGuire of the Council on Foreign Relations, who warns of a smaller US lead in AI.",
+        "Holding inventory abroad is not free. The chips tie up working capital, and they age as newer products ship. The H200 is already a generation behind Blackwell. The 25% revenue share to the US government also trims the economics of each licensed sale.",
+        "Nvidia's next quarterly report is scheduled for 17 November 2026, according to Wall Street Horizon's earnings calendar. Analysts will listen for any change in the China language, even if the guidance excludes the market."
+      ]
+    },
+    {
+      "heading": "What should you watch next?",
+      "paragraphs": [
+        "The first signal is whether Beijing approves a large batch. Reuters' reporting suggests the decision is political, not technical. A published quota, or a formal rule on domestic-chip conditions, would end much of the guesswork.",
+        "The second is Huawei's 950DT. Huawei has said it will ship in the fourth quarter of 2026. If volumes arrive on schedule, Chinese buyers gain a credible alternative for some workloads. If they slip, pressure to allow H200 imports will grow.",
+        "The third is enforcement. US rules require third-party testing and end-use checks. Reports of indirect routes invite tighter controls, which could slow gray-market supply and raise prices further.",
+        "The fourth is Nvidia's results on 17 November. The company has told investors to expect nothing from China. Any hint that licences are turning into revenue would change that baseline.",
+        "Customs data and distributor disclosures are worth tracking too. Lenovo has confirmed that it is approved to sell H200s in China, which gives the market a public signal when shipments move.",
+        "A large approval would change prices quickly. Gray-market premiums would fall as licensed supply reached buyers, and Nvidia would convert inventory into revenue. A continued freeze would do the opposite, pushing more buyers toward Huawei and toward indirect routes.",
+        "For technology buyers outside China, the standoff is a reminder that AI capacity is allocated politically. Server prices, delivery dates and even model release schedules can move with a customs decision in Beijing or a licensing decision in Washington."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Chip War: The Fight for the World's Most Critical Technology",
+      "author": "Chris Miller",
+      "year": "2022",
+      "link": "https://openlibrary.org/works/OL27846746W",
+      "note": "Traces how export controls and manufacturing chokepoints turned semiconductors into instruments of statecraft, the backdrop to the H200 licensing regime."
+    },
+    {
+      "title": "AI Superpowers: China, Silicon Valley, and the New World Order",
+      "author": "Kai-Fu Lee",
+      "year": "2018",
+      "link": "https://openlibrary.org/works/OL17994504W",
+      "note": "Explains the US-China competition over AI talent and data that shapes Beijing's push for domestic compute."
+    },
+    {
+      "title": "The Coming Wave: Technology, Power, and the Twenty-First Century's Greatest Dilemma",
+      "author": "Mustafa Suleyman",
+      "year": "2023",
+      "link": "https://openlibrary.org/works/OL36525720W",
+      "note": "Frames the tension between spreading powerful AI technology and trying to contain it, which is the core dilemma behind both countries' chip policies."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Reuters via The Standard - Nvidia chips pile up in Hong Kong as China withholds import approval",
+      "url": "https://www.thestandard.com.hk/innovation/article/347673/Nvidia-chips-pile-up-in-Hong-Kong-as-China-withholds-import-approval"
+    },
+    {
+      "name": "Reuters via The Business Times - China approves first batch of Nvidia H200 chip imports: sources",
+      "url": "https://www.businesstimes.com.sg/international/global/china-approves-first-batch-nvidia-h200-chip-imports-sources"
+    },
+    {
+      "name": "Reuters via CNBC - U.S. clears H200 chip sales to 10 China firms as Nvidia CEO looks for breakthrough",
+      "url": "https://www.cnbc.com/2026/05/14/us-clears-h200-chip-sales-to-10-china-firms-as-nvidia-ceo-looks-for-breakthrough.html"
+    },
+    {
+      "name": "CNBC - U.S. trade official says 'very few' Nvidia H200 AI chips have been shipped to China",
+      "url": "https://www.cnbc.com/2026/07/14/nvidia-h200-ai-chips-china.html"
+    },
+    {
+      "name": "U.S. Bureau of Industry and Security - Department of Commerce Revises License Review Policy for Semiconductors Exported to China",
+      "url": "https://www.bis.gov/press-release/department-commerce-revises-license-review-policy-semiconductors-exported-china"
+    },
+    {
+      "name": "Nvidia - NVIDIA Announces Financial Results for Second Quarter Fiscal 2027",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-second-quarter-fiscal-2027"
+    },
+    {
+      "name": "Nvidia - NVIDIA H200 Tensor Core GPU",
+      "url": "https://www.nvidia.com/en-us/data-center/h200/"
+    },
+    {
+      "name": "Huawei - Groundbreaking SuperPoD Interconnect: Leading a New Computing Era",
+      "url": "https://www.huawei.com/en/news/2025/9/hc-xu-keynote-speech"
+    },
+    {
+      "name": "Reuters via BNN Bloomberg - ByteDance, Alibaba, Tencent place over $35 billion worth of Nvidia chip orders",
+      "url": "https://www.bnnbloomberg.ca/business/company-news/2026/10/20/bytedance-alibaba-tencent-place-over-us35-billion-worth-of-nvidia-chip-orders-reuters-exclusive/"
+    },
+    {
+      "name": "Wall Street Horizon - Nvidia earnings date calendar",
+      "url": "https://www.wallstreethorizon.com/nvidia-earnings-calendar"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Are Nvidia H200 chips banned in China?",
+      "answer": "No public Chinese ban has been published. The US now licenses H200 sales to approved Chinese buyers, and Beijing controls whether those shipments clear customs. China has allowed small batches while withholding approval for large-volume imports."
+    },
+    {
+      "question": "How many H200 chips are stored in Hong Kong?",
+      "answer": "About 600,000, according to Reuters, which cited two people familiar with the matter on 5 November 2026. Nvidia and the relevant Chinese ministries did not comment, so the figure has not been officially confirmed."
+    },
+    {
+      "question": "Why is Beijing limiting H200 imports?",
+      "answer": "Beijing wants Chinese companies to have enough computing power while avoiding deeper dependence on US technology. It is also trying to build a domestic chip industry, and officials have raised security concerns about imported hardware."
+    },
+    {
+      "question": "Can Chinese companies legally buy H200 chips?",
+      "answer": "Yes, if they hold a US licence and Chinese clearance. The US approved about ten Chinese buyers by May 2026, each able to purchase up to 75,000 chips, with Lenovo and Foxconn acting as approved distributors. Chinese customs approval is a separate step."
+    },
+    {
+      "question": "What is the Nvidia H200?",
+      "answer": "The H200 is a Hopper-generation data centre GPU with 141GB of HBM3e memory and 4.8TB/s of bandwidth. It is older than Nvidia's Blackwell chips but still valuable for training AI models, partly because it works with Nvidia's CUDA software."
+    },
+    {
+      "question": "What happens next for Nvidia and Chinese buyers?",
+      "answer": "Watch whether Beijing approves a large batch, whether Huawei ships its Ascend 950DT in the fourth quarter of 2026, and what Nvidia says at its next results on 17 November 2026. Any of those events could change the balance of supply."
+    }
+  ],
+  "tags": [
+    "Nvidia",
+    "H200",
+    "China",
+    "Semiconductors",
+    "Export controls",
+    "Hong Kong"
+  ]
+}
