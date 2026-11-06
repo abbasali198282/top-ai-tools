@@ -149,6 +149,11 @@ export default function ExitReviewGuard() {
   const allowedRef = useRef(false);
   const armedRef = useRef(false);
   const unloadPendingRef = useRef(0);
+  const openRef = useRef(false);
+
+  useEffect(() => {
+    openRef.current = open;
+  }, [open]);
 
   const update = <K extends keyof Answers>(key: K, value: Answers[K]) => {
     setAnswers((prev) => ({ ...prev, [key]: value }));
@@ -228,6 +233,35 @@ export default function ExitReviewGuard() {
       window.removeEventListener('popstate', onPopState);
       document.removeEventListener('visibilitychange', maybeOpenAfterCancel);
       window.removeEventListener('tat:open-review', onOpenRequest as EventListener);
+    };
+  }, []);
+
+  // Exit intent: the tab's X lives above the viewport, so a cursor leaving
+  // through the top edge is the closest detectable signal that a visitor is
+  // about to close the tab. Open the review page at that moment.
+  useEffect(() => {
+    let armed = false;
+    let fired = false;
+
+    const arm = window.setTimeout(() => {
+      if (!suppressed()) armed = true;
+    }, 1500);
+
+    const onMouseOut = (event: MouseEvent) => {
+      if (!armed || fired) return;
+      if (event.clientY > 12) return;
+      if (event.relatedTarget !== null) return;
+      if (suppressed() || openRef.current || allowedRef.current) return;
+      fired = true;
+      setPhase('form');
+      setOpen(true);
+    };
+
+    document.addEventListener('mouseout', onMouseOut);
+
+    return () => {
+      window.clearTimeout(arm);
+      document.removeEventListener('mouseout', onMouseOut);
     };
   }, []);
 
