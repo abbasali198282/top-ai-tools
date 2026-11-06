@@ -4,6 +4,7 @@ import Link from 'next/link';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import LiveNewsTicker from '@/components/LiveNewsTicker';
 import { FALLBACK_TOOL_COUNT, getIndexedToolCount } from '@/lib/site-stats';
+import { getSiteReviewStats } from '@/lib/site-reviews';
 
 export const dynamic = 'force-dynamic';
 
@@ -116,6 +117,8 @@ export default async function HomePage(props: HomePageProps) {
   const freeTierCount = uniqueMasterList.filter((t: any) =>
     ['Free', 'Freemium', 'Open Source'].includes(((t.pricing_type || t.pricing_model) || '').trim())
   ).length;
+
+  const reviewStats = await getSiteReviewStats();
 
   const visiblePages: number[] = [];
   const startPage = Math.max(1, currentPage - 2);
@@ -258,44 +261,81 @@ export default async function HomePage(props: HomePageProps) {
               })}
             </div>
 
-            {freeTierCount > 0 ? (
+            <div className="flex flex-wrap items-center justify-center gap-2">
+              {freeTierCount > 0 ? (
+                <Link
+                  href="/free-ai-tools"
+                  className="xl:hidden inline-flex items-center gap-2 rounded-2xl border border-emerald-300 bg-white px-4 py-2.5 text-xs font-black text-slate-900 shadow-lg transition hover:border-emerald-400"
+                >
+                  <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-emerald-600">Free tier</span>
+                  Free AI Tools 2026 — {freeTierCount} tools
+                  <span aria-hidden>→</span>
+                </Link>
+              ) : null}
               <Link
-                href="/free-ai-tools"
-                className="xl:hidden inline-flex items-center gap-2 rounded-2xl border border-emerald-300 bg-white px-4 py-2.5 text-xs font-black text-slate-900 shadow-lg transition hover:border-emerald-400"
+                href="/reviews"
+                className="xl:hidden inline-flex items-center gap-2 rounded-2xl border border-indigo-300 bg-white px-4 py-2.5 text-xs font-black text-slate-900 shadow-lg transition hover:border-indigo-400"
               >
-                <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-emerald-600">Free tier</span>
-                Free AI Tools 2026 — {freeTierCount} tools
+                <span className="rounded-full bg-indigo-500/10 px-2 py-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600">User reviews</span>
+                {reviewStats.count > 0 ? `${reviewStats.count} visitor reviews` : 'Tell us what you think'}
                 <span aria-hidden>→</span>
               </Link>
-            ) : null}
+            </div>
           </div>
         </section>
 
-        {freeTierCount > 0 ? (
+        <div className="absolute right-0 top-2 hidden w-80 flex-col gap-4 xl:flex">
+          {freeTierCount > 0 ? (
+            <Link
+              href="/free-ai-tools"
+              className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-2xl shadow-black/40 transition hover:border-emerald-300"
+            >
+              <div className="flex items-center justify-between">
+                <span className="rounded-full border border-emerald-200 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-emerald-600">
+                  Free tier
+                </span>
+                <span className="text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-emerald-500" aria-hidden>
+                  →
+                </span>
+              </div>
+              <h2 className="mt-3 text-xl font-black leading-tight tracking-tight text-slate-900">
+                Free AI Tools 2026
+              </h2>
+              <p className="mt-1.5 text-xs leading-relaxed text-slate-500">
+                {freeTierCount} verified tools that are free, open source or offer a real free tier —
+                sorted by rating, with no invented scores.
+              </p>
+              <span className="mt-3 text-xs font-black text-emerald-600">
+                Browse all {freeTierCount} tools →
+              </span>
+            </Link>
+          ) : null}
+
           <Link
-            href="/free-ai-tools"
-            className="group absolute right-0 top-2 hidden w-80 flex-col rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-2xl shadow-black/40 transition hover:border-emerald-300 xl:flex"
+            href="/reviews"
+            className="group flex flex-col rounded-2xl border border-slate-200 bg-white p-5 text-left shadow-2xl shadow-black/40 transition hover:border-indigo-300"
           >
             <div className="flex items-center justify-between">
-              <span className="rounded-full border border-emerald-200 bg-emerald-500/10 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-emerald-600">
-                Free tier
+              <span className="rounded-full border border-indigo-200 bg-indigo-500/10 px-2.5 py-0.5 text-[10px] font-black uppercase tracking-wider text-indigo-600">
+                User reviews
               </span>
-              <span className="text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-emerald-500" aria-hidden>
+              <span className="text-slate-400 transition group-hover:translate-x-0.5 group-hover:text-indigo-500" aria-hidden>
                 →
               </span>
             </div>
             <h2 className="mt-3 text-xl font-black leading-tight tracking-tight text-slate-900">
-              Free AI Tools 2026
+              User Reviews
             </h2>
             <p className="mt-1.5 text-xs leading-relaxed text-slate-500">
-              {freeTierCount} verified tools that are free, open source or offer a real free tier —
-              sorted by rating, with no invented scores.
+              {reviewStats.count > 0
+                ? `${reviewStats.count} visitor ${reviewStats.count === 1 ? 'review' : 'reviews'} — average recommendation ${reviewStats.averageRecommend}/10. Published exactly as submitted.`
+                : 'No reviews yet. Tell us what you think when you leave the site — it publishes instantly.'}
             </p>
-            <span className="mt-3 text-xs font-black text-emerald-600">
-              Browse all {freeTierCount} tools →
+            <span className="mt-3 text-xs font-black text-indigo-600">
+              {reviewStats.count > 0 ? 'Read all reviews →' : 'Write the first review →'}
             </span>
           </Link>
-        ) : null}
+        </div>
         </div>
 
         <section className="space-y-6 pt-4">
