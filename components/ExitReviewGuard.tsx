@@ -169,6 +169,14 @@ export default function ExitReviewGuard() {
       unloadPendingRef.current = Date.now();
       event.preventDefault();
       event.returnValue = '';
+      // The native dialog blocks timers while it is open. If the page is still
+      // alive shortly after it closes, the visitor chose to stay: show the form.
+      window.setTimeout(() => {
+        if (document.visibilityState === 'visible' && !suppressed()) {
+          setPhase('form');
+          setOpen(true);
+        }
+      }, 600);
     };
 
     const maybeOpenAfterCancel = () => {
