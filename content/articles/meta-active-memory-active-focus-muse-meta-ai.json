@@ -1,0 +1,215 @@
+{
+  "slug": "meta-active-memory-active-focus-muse-meta-ai",
+  "title": "Meta brings Active Memory and Active Focus to all Muse and Meta AI users",
+  "metaTitle": "Meta Active Memory and Active Focus reach all users",
+  "metaDescription": "Meta is rolling out Muse Wonder-trained models to Muse and Meta AI users, adding Active Memory and Active Focus. Here is what Meta claims and what is unproven.",
+  "category": "Technology",
+  "keyword": "Meta Active Memory",
+  "summary": "Meta is rolling out specialized models trained with Muse Wonder to everyone using Muse and Meta AI. The company says the new models use critical context correctly in 90% of tasks, up from 76%.",
+  "publishedAt": "2026-11-07T07:05:00.000Z",
+  "heroImage": "https://research.meta.ai/articles/powering-a-more-intelligent-capable-muse/images/social-v2.jpg",
+  "heroImageCredit": "Meta AI Research",
+  "heroImageSourceUrl": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2038,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Rollout date",
+      "value": "November 6, 2026, to all Muse and Meta AI users",
+      "source": "Meta AI Research"
+    },
+    {
+      "label": "Active Memory evaluation",
+      "value": "90% of tasks used critical context correctly, up from 76%",
+      "source": "Meta AI Research"
+    },
+    {
+      "label": "Forgetting reduction",
+      "value": "2.4x fewer losses of critical information in Muse",
+      "source": "Meta AI Research"
+    },
+    {
+      "label": "Active Focus improvement",
+      "value": "67% better completion when unexpected issues arise",
+      "source": "Meta AI Research"
+    },
+    {
+      "label": "Personal Superintelligence Index",
+      "value": "47% for the current Muse model, up from 38%",
+      "source": "Meta AI Research"
+    },
+    {
+      "label": "Muse users",
+      "value": "More than 10 million as of October 21, 2026",
+      "source": "TechCrunch"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Meta announce on November 6, 2026?",
+      "paragraphs": [
+        "Meta published a research post on November 6, 2026. It said it had built specialized versions of the models behind Muse and Meta AI. The new models were trained using Muse Wonder, Meta's frontier model released in October. Meta said it was rolling them out to people who use both products.",
+        "The models do not have public names. Meta calls them specialized versions of its existing models and says they were tuned for behaviors that matter in a consumer assistant. The New Stack noted that the company did not disclose the training method.",
+        "Muse is Meta's personal agent app, while Meta AI is the assistant embedded across its social apps. One update therefore reaches several products at once.",
+        "The two headline features are Active Memory and Active Focus. Meta first introduced both with Muse Wonder and Muse Wonder Full on October 12. TechCrunch described the pair as Meta's first attempt at a frontier model, and Wonder Full remained limited to Muse Code subscribers.",
+        "The November update moves both features from the frontier models into the versions most users reach. Meta says subscribers still get Muse Wonder itself for harder tasks, while everyone else gets the new specialized models.",
+        "That distinction matters because of scale. Muse launched on September 8, 2026, and had more than 10 million users by Meta's third-quarter earnings call on October 21. Meta AI is distributed inside WhatsApp, Instagram, Facebook and Messenger, according to The New Stack.",
+        "Muse also has a free tier, which gives this rollout a much lower barrier to entry than a paid-only product. Meta frames the change as part of its push toward what it calls personal superintelligence for a broad audience."
+      ]
+    },
+    {
+      "heading": "What is Active Memory, and how well does it work?",
+      "paragraphs": [
+        "Active Memory is Meta's name for a model's ability to carry useful context from earlier conversations into a new task. The company says it trained the models to separate temporary details from permanent ones. It also trained them to reason across time and to tell fresh information from stale information.",
+        "Meta says the goal is to recognize when earlier information becomes relevant. The models should also distinguish between what is still relevant and what has become stale.",
+        "Meta reports three numbers. On Meta's internal Active Memory evaluation, the current Muse model used critical context correctly in 90% of tasks. The previous model scored 76%. Meta also claims a 2.4x reduction in forgetting information needed to reach a user's goals. On its Personal Superintelligence Index, the current Muse model scored 47%, compared with 38% before.",
+        "Those figures describe behavior, not architecture. Meta's post does not explain how memory is stored or how long it is kept. It also does not say how users can inspect or delete it. The New Stack reported that Meta did not detail how Wonder trained the smaller models either.",
+        "Memory is not the same as a long context window. A context window holds text for a single session. A memory system decides what to keep and when to bring it back. Meta's description focuses on that second job: relevance over time.",
+        "The practical test is mundane. An assistant that remembers a dietary preference, a recurring meeting or a half-finished booking can avoid asking the same questions again. An assistant that remembers the wrong detail can be worse than one with no memory. The same goes for an assistant that keeps using an outdated fact. Meta says its training targets that failure mode, but the evidence so far is the company's own evaluation."
+      ]
+    },
+    {
+      "heading": "What is Active Focus?",
+      "paragraphs": [
+        "Active Focus is about persistence. Meta says the models were trained on a variety of real-world bottlenecks. The aim is to let them try harder, recover from setbacks or find alternatives on the user's behalf.",
+        "In practice, that means an agent should keep working when a website changes, a form fails or a step returns an error. It should also know when to stop and ask the user for clarification. Meta says the new models are better at deciding when to act alone and when to check in.",
+        "Browser tasks show why this is hard. A booking site can change its layout or time out, and the agent must notice the failure and choose another route. That takes more than a fixed script.",
+        "Meta reports a 67% improvement in completing everyday tasks where unexpected issues arise. The company did not share the baseline for that figure, according to The New Stack, so the absolute success rate is unknown.",
+        "The models were also tuned to accept corrections in the middle of a task without losing track. Meta says they can take a steer or a clarification and keep going. They should not confuse the new instruction with the old goal.",
+        "Meta introduced two evaluations with Muse Wonder: FocusBench for focus and SWE-Marathon for long-running software work. The November post does not publish scores for the new specialized models on either test.",
+        "That omission leaves a gap between the launch material and the rollout. The October benchmarks described the frontier models. The November claims describe the consumer models, but they arrive as percentages rather than as test-by-test results."
+      ]
+    },
+    {
+      "heading": "Why does memory matter so much for consumer AI agents?",
+      "paragraphs": [
+        "Consumer agents are judged on tasks that unfold over time. Booking travel, managing an inbox or comparing purchases can take many steps across several days. Without memory, the user has to restate the context at every turn.",
+        "Muse's usage data shows why Meta cares. More than 10 million people had set up the app by October 21, according to TechCrunch. About 25% of them used it daily. Meta also said more than a quarter of engaged users who shopped through Muse had an average purchase size above $200.",
+        "Those shopping tasks rely on a Plaid connector that links the agent to payment accounts. That is a strong signal of trust, and a strong reason for Meta to get memory right. A wrong recollection in a shopping flow is more costly than a wrong answer in a chat.",
+        "The business logic is equally important. Meta has said Muse is compute-intensive to run. On the October earnings call, Mark Zuckerberg said Meta expected to improve cost efficiency by more than 10x in the next year. He also said the company was building capacity to serve more than a billion people.",
+        "Serving a frontier model to every free user would be expensive. Training smaller models with a frontier model is a common way to spread frontier-like behavior at lower cost. The New Stack made that point directly, while noting that Meta has not explained its method.",
+        "Meta's monetization plan also points toward cheaper models. TechCrunch reported that Meta intends to keep Muse free for most users. It plans to take a percentage of commerce, with paid tiers for power users. Lower inference costs make that mix easier to sustain.",
+        "Distribution is another differentiator. The New Stack noted that Muse has a free tier. By contrast, OpenAI's Dots and Anthropic's Duet are limited to top-tier subscribers, the publication reported."
+      ]
+    },
+    {
+      "heading": "What are the limits of Meta's claims?",
+      "paragraphs": [
+        "Every performance number in the November post comes from Meta's internal testing. None of it has been independently replicated or published with a methodology that outsiders can check.",
+        "The 67% Active Focus figure is a relative improvement, and Meta did not disclose the baseline. The 2.4x forgetting reduction is also relative, with no absolute error rate attached. The 90% memory score is a share of tasks on Meta's own evaluation.",
+        "The Personal Superintelligence Index is Meta's own measure, not an external leaderboard. The post gives scores for the current and previous Muse models but does not describe how the index is built.",
+        "The gains are also unevenly documented. Meta's post gives numerical improvements for Muse, then describes the Meta AI changes in qualitative terms. It publishes no separate score for Meta AI, so the two products' results are not directly comparable.",
+        "Meta has not named the new models, so there is no version string to check in the app or the API. The New Stack reported that the company also declined to explain how Muse Wonder trained them. That makes it hard to tell whether the new models are distilled, fine-tuned or trained with another method.",
+        "Specialization has trade-offs. A model tuned for consumer tasks may be narrower than a frontier model, even if it performs better on the target workload. The November post does not compare what the specialized models give up against Wonder.",
+        "There is a safety gap as well. When Meta launched Muse Wonder in October, it said a full report with additional safety evaluations would be available soon. The November post does not give a publication date for that report.",
+        "Benchmarks also compress many behaviors into one number. A model can score well on a memory test and still fail on a messy task with conflicting details. Meta says the models were trained on realistic bottlenecks, but training examples are not independent test cases.",
+        "None of this means the claims are wrong. It means they are unverified. For a feature that decides what an assistant remembers about a person, independent testing matters more than a launch-day chart."
+      ]
+    },
+    {
+      "heading": "What does persistent memory mean for privacy?",
+      "paragraphs": [
+        "A memory feature turns an assistant into a store of personal context. Meta acknowledged the stakes in its October post. It said a personal agent may handle messages, calendars and private documents. That level of access demands discretion with private information, Meta said.",
+        "Meta says it trained the Wonder family to resist misuse and to handle private data carefully. It also says Wonder has its strongest safeguards to date against chemical, biological, radiological, nuclear and cyber misuse. Those are company claims, and the promised detailed report is not yet public.",
+        "On the product side, Meta has built isolation into Muse. TechCrunch reported that Muse uses a Muse Secure VM to protect user data. Zuckerberg also said a forthcoming Muse Confidential VM would prevent even Meta from seeing users' content.",
+        "The November announcement does not answer the operational questions. It does not say how long memories are retained, whether users can review them, or how deletion works. It also does not say whether memory carries across Meta AI inside WhatsApp, Instagram and Messenger.",
+        "Those gaps matter because memory is cumulative. A single session can be discarded; a profile that persists for months is a different kind of asset. Viktor Mayer-Schonberger made this point in Delete, his 2009 book on the virtue of forgetting in a digital age.",
+        "Meta's commercial incentives point toward more memory, not less. Personalization improves retention and shopping conversion, which are the metrics Zuckerberg highlighted on the earnings call. The open question is how much control users get over what the system keeps."
+      ]
+    },
+    {
+      "heading": "What should we watch next?",
+      "paragraphs": [
+        "The first test is independent evaluation. Third-party researchers can probe whether the new models use old context correctly. They can also test whether the models stop using details that go stale.",
+        "The second is user control. Meta has not yet detailed memory review, editing or deletion. Watch for settings that show what the assistant remembers and let people correct it.",
+        "The third is the safety report. Meta promised more detail on Muse Wonder's evaluations in October. Its publication would give outsiders a better basis for judging the memory and agent-safety claims.",
+        "The fourth is availability. Muse Wonder costs $4 per million input tokens and $20 per million output tokens through the Meta Model API, according to TechCrunch. Wonder Full is limited to Muse Code subscribers and is not served through the API. Meta has not said whether the new specialized models will reach the API.",
+        "Developers have a stake too. Meta has published API pricing for Muse Wonder, but not for the new specialized models.",
+        "The fifth is scope. If memory works across Meta's apps, it becomes a profile of a person's life rather than a feature inside one app. If it stays inside Muse, the privacy surface is narrower. Meta's next set of product notes should make that clear.",
+        "Meta has also teased a Muse network in which users' agents talk to friends' and family members' agents, according to TechCrunch. That would raise the stakes for memory accuracy and consent.",
+        "For now, the November 6 update is best read as a distribution story. Meta is taking capabilities it showed on a frontier model and pushing them to a much larger audience. The memory and focus claims are promising, but they remain the company's own numbers."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Delete: The Virtue of Forgetting in the Digital Age",
+      "author": "Viktor Mayer-Schonberger",
+      "year": "2009",
+      "link": "https://openlibrary.org/works/OL9056957W",
+      "note": "Argues that digital systems make remembering the default and forgetting the exception, the core tension behind any assistant that stores personal context."
+    },
+    {
+      "title": "Human Compatible: Artificial Intelligence and the Problem of Control",
+      "author": "Stuart Russell",
+      "year": "2019",
+      "link": "https://openlibrary.org/works/OL20492448W",
+      "note": "Explains why agents that pursue goals on a person's behalf need clear limits and deference to human preferences."
+    },
+    {
+      "title": "The Alignment Problem: Machine Learning and Human Values",
+      "author": "Brian Christian",
+      "year": "2020",
+      "link": "https://openlibrary.org/works/OL20781447W",
+      "note": "Traces how machine-learning systems acquire behavior from training data, which is the approach Meta says it used for its specialized models."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Meta AI Research - Bringing Specialized Models to Muse and Meta AI",
+      "url": "https://research.meta.ai/blog/specialized-models-for-muse-and-metaai"
+    },
+    {
+      "name": "The New Stack - Meta's best AI model now trains the one most of its users get",
+      "url": "https://thenewstack.io/meta-muse-specialized-models/"
+    },
+    {
+      "name": "TechCrunch - Meta says Muse has over 10M users, with shopping a top activity",
+      "url": "https://techcrunch.com/2026/10/21/meta-says-muse-has-over-10m-users-with-shopping-a-top-activity/"
+    },
+    {
+      "name": "TechCrunch - Meta releases its first frontier model, Muse Wonder",
+      "url": "https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/"
+    },
+    {
+      "name": "Meta AI Research - Muse Wonder: A Frontier Model For Personal & Professional AI Agents",
+      "url": "https://research.meta.ai/blog/muse-wonder"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What did Meta change on November 6, 2026?",
+      "answer": "Meta began rolling out specialized versions of the models behind Muse and Meta AI. The new models were trained using Muse Wonder, and they bring Active Memory and Active Focus to all users of both products."
+    },
+    {
+      "question": "Is Active Memory free for Muse users?",
+      "answer": "Meta says it is rolling the new models out to people who use Muse and Meta AI. Muse has a free tier, and The New Stack reports that all Muse users get the new models while subscribers still get Muse Wonder itself for harder tasks."
+    },
+    {
+      "question": "Did Meta name the new models?",
+      "answer": "No. Meta calls them specialized versions of its existing models and has not published version names. The New Stack also reported that Meta did not explain the training method."
+    },
+    {
+      "question": "Have Meta's memory claims been independently verified?",
+      "answer": "No. The 90% memory score, the 2.4x forgetting reduction and the 67% Active Focus improvement all come from Meta's internal evaluations. The company has not published a full methodology or independent replication."
+    },
+    {
+      "question": "Does Active Memory work across WhatsApp, Instagram and Facebook?",
+      "answer": "Meta has not said. Meta AI runs inside those apps, but the November post does not explain whether memory carries across them or stays within each product."
+    },
+    {
+      "question": "How much does Muse Wonder cost?",
+      "answer": "Muse Wonder costs $4 per million input tokens and $20 per million output tokens through the Meta Model API, according to TechCrunch. Muse Wonder Full is limited to Muse Code subscribers and is not offered through the API."
+    }
+  ],
+  "tags": [
+    "Meta AI",
+    "Muse",
+    "AI memory",
+    "AI agents",
+    "Meta"
+  ]
+}
