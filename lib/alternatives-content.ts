@@ -869,12 +869,12 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
     checkedDate: '7 November 2026',
     publishedIso: '2026-11-07',
     hero: {
-      src: '/images/alternatives/chatgpt-alternatives-claude-plans.png',
+      src: '/images/alternatives/chatgpt-alternatives-claude-plans-crop.png',
       width: 1440,
-      height: 1000,
-      alt: 'Claude pricing page showing four individual plan cards: Free at $0, Pro at $17 per month with annual billing, Max at $100 per month and Ultra at $200 per month',
+      height: 660,
+      alt: 'Claude pricing page cropped to four individual plan cards: Free at $0, Pro at $17 per month with annual billing, Max at $100 per month and Ultra at $200 per month',
       caption:
-        'Claude’s individual plans on claude.com/pricing, captured 7 November 2026. Pro is $17 per month on annual billing ($200 up front) or $20 billed monthly. Max is $100 per month and Ultra is $200. Claude is the first alternative in the table below.',
+        'Claude’s individual plans on claude.com/pricing, captured 7 November 2026 and cropped to the plan cards. Pro is $17 per month on annual billing ($200 up front) or $20 billed monthly. Max is $100 per month and Ultra is $200. Claude is the first alternative in the table below.',
       sourceLabel: 'claude.com/pricing',
       sourceUrl: 'https://claude.com/pricing',
     },
