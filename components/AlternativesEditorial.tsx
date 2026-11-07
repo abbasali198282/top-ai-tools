@@ -35,6 +35,8 @@ function Figure({ figure, priority = false }: { figure: MediaFigure; priority?: 
 
 export default function AlternativesEditorial({ entry }: { entry: AlternativesEntry }) {
   const url = `https://www.topai-tools.org/alternatives/${entry.slug}`;
+  const checkedDate = entry.checkedDate ?? '29 October 2026';
+  const publishedIso = entry.publishedIso ?? '2026-10-29';
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -44,8 +46,8 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
         headline: entry.h1,
         description: entry.metaDescription,
         image: [`https://www.topai-tools.org${entry.hero.src}`],
-        datePublished: '2026-10-29',
-        dateModified: '2026-10-29',
+        datePublished: publishedIso,
+        dateModified: publishedIso,
         mainEntityOfPage: { '@type': 'WebPage', '@id': url },
         author: { '@type': 'Organization', name: 'Top AI Tools', url: 'https://www.topai-tools.org' },
         publisher: {
@@ -104,7 +106,7 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
 
         <header className="space-y-5 border-b border-slate-800 pb-8">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/30 text-indigo-300 text-xs font-bold uppercase tracking-wider">
-            Verified pricing · checked 29 October 2026
+            Verified pricing · checked {checkedDate}
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight leading-tight">
             {entry.h1}
@@ -171,8 +173,8 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
         <section className="space-y-5">
           <h2 className="text-2xl font-bold text-white tracking-tight">Watch these explained</h2>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed max-w-3xl">
-            Two public videos that walk through {entry.name} in practice. The player only loads from
-            YouTube once you press play, so nothing is fetched from YouTube while you read.
+            {entry.videosIntro ??
+              `Two public videos that walk through ${entry.name} in practice. The player only loads from YouTube once you press play, so nothing is fetched from YouTube while you read.`}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
             {entry.videos.map((video) => (
@@ -180,7 +182,7 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
             ))}
           </div>
           <p className="text-xs text-slate-500 leading-relaxed">
-            Titles and channels were confirmed through YouTube’s oEmbed endpoint on 29 October 2026.
+            Titles and channels were confirmed through YouTube’s oEmbed endpoint on {checkedDate}.
             Each video is hosted and owned by its creator, not by Top AI Tools.
           </p>
         </section>
@@ -282,7 +284,7 @@ export default function AlternativesEditorial({ entry }: { entry: AlternativesEn
         <section className="space-y-3 border-t border-slate-800 pt-8">
           <h2 className="text-sm font-bold text-white uppercase tracking-wider">Sources</h2>
           <p className="text-xs text-slate-500">
-            Every price on this page was read from these pages on 29 October 2026. Vendors change
+            Every price on this page was read from these pages on {checkedDate}. Vendors change
             prices without notice.
           </p>
           <ul className="space-y-1.5 text-xs">

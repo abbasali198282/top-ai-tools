@@ -9,12 +9,12 @@ const BASE_URL = 'https://www.topai-tools.org';
 export const metadata: Metadata = {
   title: { absolute: 'AI Tool Alternatives 2026: Real Prices From Vendor Pages | Top AI Tools' },
   description:
-    'Sourced comparisons of AI search, answer and retrieval APIs. Every price is read from the vendor’s own pricing page on 29 October 2026 and shown with a dated screenshot.',
+    'Sourced comparisons of AI search, answer, retrieval and assistant products. Every price is read from the vendor’s own pricing page and shown with a dated screenshot.',
   alternates: { canonical: `${BASE_URL}/alternatives` },
   openGraph: {
     title: 'AI Tool Alternatives 2026: Real Prices From Vendor Pages',
     description:
-      'Sourced comparisons of AI search, answer and retrieval APIs, with dated screenshots of each vendor’s pricing page.',
+      'Sourced comparisons of AI search, answer, retrieval and assistant products, with dated screenshots of each vendor’s pricing page.',
     url: `${BASE_URL}/alternatives`,
     type: 'website',
   },
@@ -22,7 +22,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'AI Tool Alternatives 2026: Real Prices From Vendor Pages',
     description:
-      'Sourced comparisons of AI search, answer and retrieval APIs, with dated screenshots of each vendor’s pricing page.',
+      'Sourced comparisons of AI search, answer, retrieval and assistant products, with dated screenshots of each vendor’s pricing page.',
   },
 };
 
@@ -69,10 +69,9 @@ export default function AlternativesHubPage() {
             AI Tool Alternatives 2026: Real Prices, Read From Vendor Pages
           </h1>
           <p className="text-sm sm:text-base text-slate-400 max-w-3xl leading-relaxed">
-            Each comparison below starts from the vendor&rsquo;s own pricing page, opened on
-            29&nbsp;October&nbsp;2026 with no account signed in. Prices are copied in the vendor&rsquo;s
-            units, converted per 1,000 units with the arithmetic shown, and captured in a dated
-            screenshot you can check yourself.
+            Each comparison below starts from the vendor&rsquo;s own pricing page, opened with no
+            account signed in. Prices are copied in the vendor&rsquo;s units, any conversion is shown
+            in the arithmetic, and every page carries a dated screenshot you can check yourself.
           </p>
         </header>
 
@@ -82,7 +81,7 @@ export default function AlternativesHubPage() {
               Published comparisons
             </h2>
             <span className="text-xs text-slate-500 font-mono">
-              {entries.length} pages • checked 29 October 2026
+              {entries.length} pages • each dated
             </span>
           </div>
 
@@ -126,8 +125,8 @@ export default function AlternativesHubPage() {
           <ul className="space-y-3 text-sm text-slate-400 leading-relaxed">
             <li>
               <strong className="text-slate-200">Screenshots are real and dated.</strong> Every image is
-              a capture of the vendor&rsquo;s live pricing page from 29&nbsp;October&nbsp;2026. The
-              caption states what is visible in the frame and links to the page it came from.
+              a capture of the vendor&rsquo;s live pricing page, and its caption states the date and
+              what is visible in the frame, with a link to the page it came from.
             </li>
             <li>
               <strong className="text-slate-200">Arithmetic is shown, not assumed.</strong> Where a

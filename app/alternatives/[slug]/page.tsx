@@ -19,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   const curated = getAlternativesEntry(slug);
   if (curated) {
+    const published = `${curated.publishedIso ?? '2026-10-29'}T00:00:00.000Z`;
     return {
       title: { absolute: curated.metaTitle },
       description: curated.metaDescription,
@@ -28,8 +29,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
         description: curated.metaDescription,
         url: `https://www.topai-tools.org/alternatives/${curated.slug}`,
         type: 'article',
-        publishedTime: '2026-10-29T00:00:00.000Z',
-        modifiedTime: '2026-10-29T00:00:00.000Z',
+        publishedTime: published,
+        modifiedTime: published,
         images: [
           {
             url: curated.hero.src,

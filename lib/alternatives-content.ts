@@ -57,6 +57,9 @@ export type AlternativesEntry = {
   methodology: string[];
   sources: { label: string; url: string; accessed: string }[];
   related: { label: string; href: string }[];
+  checkedDate?: string;
+  publishedIso?: string;
+  videosIntro?: string;
 };
 
 const ACCESSED = '29 October 2026';
@@ -850,6 +853,279 @@ export const ALTERNATIVES_CONTENT: Record<string, AlternativesEntry> = {
       { label: 'Perplexity API alternatives', href: '/alternatives/perplexity-api' },
       { label: 'Groq review', href: '/tools/groq' },
       { label: 'AI guides and pricing', href: '/guides' },
+    ],
+  },
+
+  chatgpt: {
+    slug: 'chatgpt',
+    name: 'ChatGPT',
+    domain: 'chatgpt.com',
+    metaTitle: 'ChatGPT Alternatives 2026: 5 Rivals and Their Published Prices',
+    metaDescription:
+      'Five ChatGPT alternatives priced from vendor pages: Claude, Google Gemini, Perplexity, Grok and Mistral, with dated screenshots and sources.',
+    h1: 'ChatGPT Alternatives: Five Assistants Compared on Published Prices',
+    standfirst:
+      'Every price below was read from the vendor’s own pricing page on 7 November 2026. Where a vendor sells only through a quote, this page says so instead of inventing a number.',
+    checkedDate: '7 November 2026',
+    publishedIso: '2026-11-07',
+    hero: {
+      src: '/images/alternatives/chatgpt-alternatives-claude-plans.png',
+      width: 1440,
+      height: 1000,
+      alt: 'Claude pricing page showing four individual plan cards: Free at $0, Pro at $17 per month with annual billing, Max at $100 per month and Ultra at $200 per month',
+      caption:
+        'Claude’s individual plans on claude.com/pricing, captured 7 November 2026. Pro is $17 per month on annual billing ($200 up front) or $20 billed monthly. Max is $100 per month and Ultra is $200. Claude is the first alternative in the table below.',
+      sourceLabel: 'claude.com/pricing',
+      sourceUrl: 'https://claude.com/pricing',
+    },
+    intro: [
+      'ChatGPT now sells four personal plans. Free costs $0, Go costs $8 per month, Plus costs $20 per month, and Pro starts at $100 per month. OpenAI lists Pro as “From $100” because buyers choose one of three usage tiers. Each price is per user, per month, as printed on chatgpt.com/pricing.',
+      'The rivals are not arranged the same way. Grok publishes five personal tiers between $0 and $200. Claude publishes four between $0 and $200. Perplexity sells two paid plans, both quoted with annual billing. Google folds its AI plans into Google One storage subscriptions, and Mistral leads with an agent called Vibe.',
+      'That makes a straight price comparison misleading. A $20 plan can include a terabyte of storage, an API credit allowance, or nothing but chat. This page puts the five ladders side by side, states which unit each vendor uses, and leaves blank anything a vendor does not publish.',
+    ],
+    baselineHeading: 'What ChatGPT charges today',
+    baselineNote:
+      'Taken from chatgpt.com/pricing on 7 November 2026. Pro is listed as “From $100 per month” because OpenAI offers three usage tiers. Business and Enterprise plans sit on a separate tab of the pricing page and are not quoted here.',
+    baseline: [
+      {
+        vendor: 'ChatGPT',
+        plan: 'Free',
+        price: '$0 per month',
+        detail:
+          'Unlimited text chats with GPT-6, subject to abuse guardrails. Web, iOS and Android apps with unlimited chat history.',
+      },
+      {
+        vendor: 'ChatGPT',
+        plan: 'Go',
+        price: '$8 per month',
+        detail:
+          'Everything in Free plus more messages with tools. OpenAI’s own note says this plan may include ads.',
+      },
+      {
+        vendor: 'ChatGPT',
+        plan: 'Plus',
+        price: '$20 per month',
+        detail:
+          'Adds advanced reasoning models, expanded memory and context, projects, scheduled tasks, custom GPTs and expanded Codex usage.',
+      },
+      {
+        vendor: 'ChatGPT',
+        plan: 'Pro',
+        price: 'From $100 per month',
+        detail:
+          'A choice of three usage tiers, Pro reasoning on GPT-6 Astra, longer Codex and Work sessions, and up to $500 in monthly API credits.',
+      },
+    ],
+    baselineSource: 'https://chatgpt.com/pricing/',
+    videos: [
+      {
+        id: 'qan82QT8Ql4',
+        title: 'Gemini vs. ChatGPT vs. Claude vs. Grok vs. Perplexity! (The Best Way To Use Each One)',
+        channel: 'Paul J Lipsky',
+        thumbnail: '/images/alternatives/yt-qan82QT8Ql4.jpg',
+      },
+      {
+        id: 'nvX2ML8IPwg',
+        title: 'Claude vs ChatGPT vs Gemini vs Perplexity: The BEST AI for Research?',
+        channel: 'Andy Stapleton',
+        thumbnail: '/images/alternatives/yt-nvX2ML8IPwg.jpg',
+      },
+    ],
+    videosIntro:
+      'Two public videos that put ChatGPT against the assistants on this page. The player only loads from YouTube once you press play, so nothing is fetched from YouTube while you read.',
+    comparisonHeading: 'Five alternatives and their published prices',
+    comparisonIntro:
+      'Each card summarises the vendor’s own plan ladder as it appeared on 7 November 2026. Prices are in US dollars and exclude tax unless the vendor says otherwise.',
+    competitors: [
+      {
+        name: 'Claude',
+        domain: 'claude.com',
+        url: 'https://claude.com/pricing',
+        bestFor: 'Long writing and coding sessions, with four paid tiers from $17 to $200 a month.',
+        priceSummary:
+          'Free $0. Pro $17/mo with annual billing ($200 up front) or $20 monthly. Max $100/mo. Ultra $200/mo.',
+        strengths: [
+          'Pro costs $17 per month on annual billing, $3 below ChatGPT Plus.',
+          'Max includes $100 a month in API credits; Ultra doubles that to $200.',
+          'The free plan covers chat, web search, file creation, code, memory and Artifacts.',
+        ],
+        limits: [
+          'Usage limits apply per five-hour and weekly window on every tier.',
+          'Ultra costs ten times Pro and is aimed at the longest tasks.',
+        ],
+        source: 'https://claude.com/pricing',
+      },
+      {
+        name: 'Google Gemini',
+        domain: 'gemini.google.com',
+        url: 'https://one.google.com/about/plans',
+        bestFor:
+          'Anyone already paying for Google storage who wants Gemini inside Gmail, Docs and the Gemini app.',
+        priceSummary:
+          'Google AI Plus $9.99/mo with 2 TB. Google AI Pro $19.99/mo with 5 TB. Annual billing saves up to 16%.',
+        strengths: [
+          'Google AI Plus is the cheapest paid AI tier on this page at $9.99 a month.',
+          'Storage can be shared with up to five other people on either plan.',
+          'AI Pro bundles YouTube Premium Lite and Google Home Premium Standard.',
+        ],
+        limits: [
+          'The AI plans are sold as Google One storage subscriptions, not as standalone chatbots.',
+          'The $1.99 Basic plan adds 100 GB of storage and no AI features.',
+        ],
+        source: 'https://one.google.com/about/plans',
+      },
+      {
+        name: 'Perplexity',
+        domain: 'perplexity.ai',
+        url: 'https://www.perplexity.ai/pro',
+        bestFor: 'Research with cited sources rather than open-ended chat.',
+        priceSummary:
+          'Pro $17/mo when billed annually. Max $167/mo when billed annually. A free tier is listed but not priced on the page.',
+        strengths: [
+          'Pro is $17 a month on annual billing, $3 below ChatGPT Plus.',
+          'Pro adds deep research and access to several top third-party models.',
+          'Max raises the monthly credit allowance to 10,000 plus 35,000 bonus credits.',
+        ],
+        limits: [
+          'Both paid prices shown require annual billing; no monthly rate appeared on the page.',
+          'Max at $167 a month is the most expensive research-focused plan here.',
+        ],
+        source: 'https://www.perplexity.ai/pro',
+      },
+      {
+        name: 'Grok',
+        domain: 'grok.com',
+        url: 'https://x.ai/pricing',
+        bestFor: 'X users who want chat, image and video generation bundled with X features.',
+        priceSummary:
+          'Free $0. Plus $8/mo. Premium $30/mo. Super $100/mo. Ultra $200/mo. Teams from $30/user/mo.',
+        strengths: [
+          'Plus matches ChatGPT Go at $8 a month and adds Grok API access and Cursor.',
+          'Premium adds 4x Plus usage, image and video generation, code hosting and cloud agents.',
+          'Ultra offers 50x the Plus usage pool for $200 a month.',
+        ],
+        limits: [
+          'Five consumer tiers make the ladder harder to compare than ChatGPT’s four.',
+          'Third-party models used through Cursor are billed separately.',
+        ],
+        source: 'https://x.ai/pricing',
+      },
+      {
+        name: 'Mistral',
+        domain: 'mistral.ai',
+        url: 'https://mistral.ai/pricing',
+        bestFor: 'European buyers who want open-weight models and a low-cost agent plan.',
+        priceSummary:
+          'Free $0. Pro $14.99/mo, or $5.99 for verified students. Team $24.99/user/mo. Enterprise by quote.',
+        strengths: [
+          'Pro at $14.99 undercuts ChatGPT Plus by $5.01 a month.',
+          'The pricing FAQ lists a $5.99 monthly rate for verified students.',
+          'The FAQ states that open-weight models can be self-hosted by customers.',
+        ],
+        limits: [
+          'Paid plans are described around Vibe, Mistral’s agent, rather than a plain chat product.',
+          'Prices are marked as excluding taxes, and the Team plan is billed per user.',
+        ],
+        source: 'https://mistral.ai/pricing',
+      },
+    ],
+    inlineFigure: {
+      src: '/images/alternatives/chatgpt-alternatives-mistral-plans.png',
+      width: 1440,
+      height: 900,
+      alt: 'Mistral pricing page in US dollars showing four plan cards: Free, Pro at $14.99 per month, Team at $24.99 per user per month and Enterprise by quote',
+      caption:
+        'Mistral’s plan cards on mistral.ai/pricing, captured 7 November 2026 in US dollars. Pro is $14.99 per month excluding taxes, Team is $24.99 per user per month, and Enterprise is sold through a quote. The page’s FAQ lists a $5.99 student rate for Pro.',
+      sourceLabel: 'mistral.ai/pricing',
+      sourceUrl: 'https://mistral.ai/pricing',
+    },
+    sections: [
+      {
+        heading: 'Why do people look for ChatGPT alternatives?',
+        paragraphs: [
+          'The first reason is advertising. OpenAI’s pricing page states that the $8 Go plan may include ads. None of the five alternative pricing pages shown here mentions ads inside a paid chat product; Grok’s ad reductions apply to the X timeline. That distinction matters to anyone who uses an assistant for work or study.',
+          'The second is the shape of the price ladder. ChatGPT jumps from $20 to a $100 starting point. Claude fills the gap with Max at $100 and then Ultra at $200. Grok spreads five tiers across the same range, and Google starts at $9.99. A buyer with a $10 budget has more options outside ChatGPT.',
+          'The third is bundling. Google AI plans carry 2 TB or 5 TB of shared storage. Grok bundles X Premium features such as a checkmark and reduced ads. Claude attaches API credits to its top tiers. ChatGPT attaches credits only to its personal Pro plan.',
+          'The fourth is model choice. Perplexity’s page says subscribers can select between top AI models. ChatGPT routes requests across its own GPT-6 family. Neither approach is better in every case, but researchers often prefer to pick the model themselves.',
+        ],
+      },
+      {
+        heading: 'What the cheapest paid tier actually buys',
+        paragraphs: [
+          'Two plans cost $8 a month: ChatGPT Go and Grok Plus. Go adds more messages with tools and may show ads. Grok Plus adds a shared usage pool, Grok API access, Cursor and X perks. The sticker price is identical, and the contents are not.',
+          'Between $9.99 and $20 the field widens. Google AI Plus costs $9.99 with 2 TB of storage. Mistral Pro costs $14.99 and includes $25.50 a month in API credits. Claude Pro and Perplexity Pro both cost $17 on annual billing, while ChatGPT Plus costs $20.',
+          'Claude’s annual price deserves a closer look. Pro is $17 per month only if you pay $200 up front for a year. Billed monthly, the same plan is $20. Perplexity’s page quoted annual rates for both Pro and Max and showed no monthly figure.',
+          'The right comparison is what you already pay for. If you buy Google storage, AI Plus or AI Pro replaces part of that bill. If you write code against an API, Mistral’s credit allowance has real value. If you only chat, the cheapest tier that clears your usage limit is the rational buy.',
+        ],
+      },
+      {
+        heading: 'The $100-and-up tier: what changes',
+        paragraphs: [
+          'At this level the plans stop competing on chat and start competing on capacity. ChatGPT Pro starts at $100 and lets buyers pick one of three usage tiers. It also includes up to $500 a month in API credits, which is the largest credit allowance on this page.',
+          'Claude Max costs $100 and includes $100 a month in API credits. Claude Ultra costs $200 and doubles that to $200, while removing the five-hour limit for verified accounts. Grok Super costs $100 and advertises 15 times the Plus usage pool; Grok Ultra costs $200 for 50 times that pool.',
+          'Perplexity Max is the odd one out at $167 a month on annual billing. It sells research capacity rather than model access: 10,000 monthly credits, 35,000 bonus credits and what the page calls maximum Computer usage. No API credit allowance is listed for it.',
+          'A simple rule applies here. If you chat, buy the cheaper tier and upgrade when you hit limits. If you build, compare the credit allowances, because the $500 allowance on ChatGPT Pro is five times Claude’s Max allowance at the same starting price.',
+        ],
+      },
+      {
+        heading: 'What to check before you switch',
+        paragraphs: [
+          'Check the billing period first. Claude Pro is $17 a month only with a $200 annual payment. Perplexity quoted annual prices for both plans. Google says annual billing saves up to 16 percent. A monthly price and an annual price are not the same number.',
+          'Check what the price excludes. Mistral marks its prices as excluding taxes. Grok says its prices exclude applicable taxes and fees such as VAT. Claude says prices do not include applicable tax. Add your local rate before you compare two plans.',
+          'Check how usage limits are counted. Claude counts usage in five-hour and weekly windows. Grok multiplies a shared pool, so Premium is four times Plus and Super is fifteen times. ChatGPT Pro offers three tiers without publishing a multiplier on the pricing page.',
+          'Finally, assume nothing moves with you. None of the five pricing pages described a way to import ChatGPT history or memory. Export the conversations you need, keep your prompts in a document, and expect a new assistant to start without your old context.',
+        ],
+      },
+    ],
+    faq: [
+      {
+        q: 'What is the cheapest ChatGPT alternative?',
+        a: 'Grok Plus costs $8 a month, the same as ChatGPT Go. Google AI Plus costs $9.99, Mistral Pro costs $14.99, and Claude Pro and Perplexity Pro cost $17 a month on annual billing.',
+      },
+      {
+        q: 'Is Claude cheaper than ChatGPT Plus?',
+        a: 'Claude Pro is $17 per month when you pay $200 for a year, or $20 when billed monthly. ChatGPT Plus is $20 a month. On annual billing Claude is cheaper; month to month the two cost the same.',
+      },
+      {
+        q: 'Do any of these alternatives have a free plan?',
+        a: 'Yes. Claude and Grok both publish a $0 plan, and Mistral lists a Free plan. Perplexity’s page says its paid plans build on a free tier. Google sells its AI features through Google One, where the AI plans start at $9.99.',
+      },
+      {
+        q: 'How much is ChatGPT Pro?',
+        a: 'OpenAI lists Pro as “From $100 per month” because buyers choose one of three usage tiers. It includes up to $500 in monthly API credits, longer Codex sessions and Pro reasoning on GPT-6 Astra.',
+      },
+      {
+        q: 'Which alternative gives the most API credits?',
+        a: 'ChatGPT Pro lists up to $500 a month, the highest on this page. Claude Ultra includes $200 a month, Claude Max includes $100, and Mistral Pro includes $25.50. Perplexity lists Computer credits rather than an API allowance.',
+      },
+      {
+        q: 'Do these prices include tax?',
+        a: 'Mistral and Grok state that their prices exclude taxes, and Claude states that prices do not include applicable tax. Add your local rate before comparing two plans at different list prices.',
+      },
+    ],
+    methodology: [
+      'The ChatGPT, Claude, Google One, Perplexity, Grok and Mistral pricing pages were read on 7 November 2026 with no account signed in. Prices are the subscription prices shown for individual buyers in US dollars, and annual-only rates are labelled as such.',
+      'OpenAI and xAI block automated page capture, so their plan text was read through a read-only text renderer on the same day. No screenshot from either site appears on this page. The two screenshots shown were captured directly from claude.com/pricing and mistral.ai/pricing on 7 November 2026.',
+      'Storage allowances, API credits and bundled subscriptions are quoted exactly as each vendor describes them. Where a vendor sells a plan only through a quote, the page says so and shows no figure. No answer quality, speed or uptime test was run for this article, and no vendor reviewed it.',
+    ],
+    sources: [
+      { label: 'ChatGPT pricing', url: 'https://chatgpt.com/pricing/', accessed: '7 November 2026' },
+      { label: 'Claude pricing', url: 'https://claude.com/pricing', accessed: '7 November 2026' },
+      {
+        label: 'Google One plans and pricing',
+        url: 'https://one.google.com/about/plans',
+        accessed: '7 November 2026',
+      },
+      { label: 'Perplexity Pro plans', url: 'https://www.perplexity.ai/pro', accessed: '7 November 2026' },
+      { label: 'Grok pricing', url: 'https://x.ai/pricing', accessed: '7 November 2026' },
+      { label: 'Mistral pricing', url: 'https://mistral.ai/pricing', accessed: '7 November 2026' },
+    ],
+    related: [
+      { label: 'ChatGPT review', href: '/tools/chatgpt' },
+      { label: 'Claude review', href: '/tools/claude-3-5-sonnet' },
+      { label: 'Perplexity AI review', href: '/tools/perplexity' },
+      { label: 'Grok review', href: '/tools/grok' },
+      { label: 'Tavily alternatives compared', href: '/alternatives/tavily' },
     ],
   },
 };
