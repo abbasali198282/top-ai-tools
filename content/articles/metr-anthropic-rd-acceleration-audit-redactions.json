@@ -1,0 +1,246 @@
+{
+  "slug": "metr-anthropic-rd-acceleration-audit-redactions",
+  "title": "METR audit: Anthropic's models now improve twice as fast, but key evidence is redacted",
+  "metaTitle": "METR audit: Anthropic AI R&D is accelerating about 2x",
+  "metaDescription": "METR's 11-week audit found Anthropic's models improving about 1.9 times faster than before, with most of the gain tied to AI. Anthropic redacted key evidence.",
+  "category": "New Technology",
+  "keyword": "METR Anthropic audit",
+  "summary": "METR's 11-week independent audit found Anthropic's models improving about twice as fast as before October 2025, with a majority of the acceleration likely caused by AI. Anthropic redacted much of the most informative evidence, and METR says the public must now lean on its judgment.",
+  "publishedAt": "2026-11-08T00:25:41Z",
+  "heroImage": "https://metr.org/assets/images/ai-rd-acceleration-assessment/home-card.png",
+  "heroImageCredit": "METR.org",
+  "heroImageSourceUrl": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2132,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Acceleration",
+      "value": "1.9x the pre-October 2025 rate, with a 95% confidence interval of 1.5 to 2.8x",
+      "source": "METR"
+    },
+    {
+      "label": "AI's share",
+      "value": "A majority of the current acceleration, perhaps about 80%, according to METR's uncertain estimate",
+      "source": "METR"
+    },
+    {
+      "label": "Audit window",
+      "value": "12 August to 29 October 2026, about eleven weeks and 2.5 full-time staff",
+      "source": "METR"
+    },
+    {
+      "label": "Redactions",
+      "value": "Anthropic removed a majority of the evidence METR found most informative",
+      "source": "METR"
+    },
+    {
+      "label": "Self-reported uplift",
+      "value": "Slack polls of Anthropic staff reached about 12x in October 2026",
+      "source": "METR"
+    },
+    {
+      "label": "Warning threshold",
+      "value": "METR says it is plausible Anthropic crossed its 2x early-warning threshold by 15 July 2026",
+      "source": "METR"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did METR find inside Anthropic?",
+      "paragraphs": [
+        "METR, a nonprofit that evaluates frontier AI models, published an independent assessment of Anthropic on 5 November 2026. The evaluation ran from 12 August to 29 October, about eleven weeks. It used 2.5 full-time METR staff and roughly fifteen interviews with Anthropic researchers.",
+        "The assessment had three questions. Has Anthropic's rate of capability improvement accelerated? How much of any acceleration comes from AI? Do bottlenecks look likely to slow it down?",
+        "The headline finding is a rate, not a single capability. Anthropic's internal benchmark scores grew about 1.9 times faster after October 2025 than before it. METR gives a 95% confidence interval of 1.5 to 2.8.",
+        "Put another way, Anthropic made roughly two years of historical progress in the past year. METR compares that span to the distance from Claude 2.1 to Sonnet 4.5.",
+        "The report rules out one simple explanation. METR says it is confident the acceleration was not caused by faster growth in training compute. That matters because more compute has been the industry's default path to better models.",
+        "Attribution is less certain. METR guesses that a majority of the current acceleration, perhaps about 80%, comes from Anthropic's use of AI in research and development. It describes that estimate as uncertain. Non-AI factors likely drove much of the earlier acceleration in late 2025.",
+        "Internal surveys point in the same direction, though METR calls them loose evidence. Slack polls where staff rate their own speedup reached about 12 times in October 2026. The Verge reported that this was roughly double what staff had reported a few months earlier while using Mythos 5.",
+        "METR also saw three unreleased models. Model 2 finished training in July 2026, Model 3 in August or September, and Model 4 in September or October. An older unreleased model from 2022 was included for comparison.",
+        "None of this shows a lab running itself. METR says AI still assists human researchers more than it replaces them. It also reports some signs that fully autonomous contributions could grow soon."
+      ]
+    },
+    {
+      "heading": "How did METR measure AI accelerating AI research?",
+      "paragraphs": [
+        "METR did not invent a new leaderboard. It used AECI, Anthropic's version of the Epoch Capabilities Index, which combines benchmark results into a single capability score.",
+        "The method fits two straight lines to the score history and estimates where the slope changes. METR places the breakpoint at 7 October 2025.",
+        "The estimate depends on modelling choices. Across different link functions, the measured acceleration ranges from 1.1 to 2.9. Varying snapshots or benchmarks moves it between 1.9 and 2.2.",
+        "METR calls the result approximate. Its staff would not be surprised if the true rate were closer to 1.3 or 3 times the historical pace.",
+        "The counterfactual is the hardest part. METR can observe historical and current growth, but not what would have happened without AI. It pieces that view together from interviews, surveys, code counts, experiment usage and compute records.",
+        "The evidence has known gaps. Benchmarks reward well-specified tasks that can be graded automatically. Messy research work is harder to score and may improve at a different rate.",
+        "Saturation is a concern too. Model 4 scored above 50% on every AECI benchmark it was tested on. METR says the acceleration looks reasonably robust to that problem, but it cannot fully rule it out.",
+        "The data also arrive late. A model's effect on research appears only after training finishes, so the newest acceleration may not be visible yet.",
+        "METR checked other explanations. It found no clear bottlenecks in algorithms, training compute, experiment compute or data for the next twelve months. It also said its view of those bottlenecks changed several times.",
+        "One comparison helps. Anthropic's Haiku 5.5 system card reported a 1.7 times acceleration. METR's higher figure comes mostly from including newer, unreleased models.",
+        "A baseline problem works the other way. Before late 2025, Anthropic's models grew more slowly on AECI than the wider industry frontier. METR says that unusually low starting rate could make the acceleration look larger than it is."
+      ]
+    },
+    {
+      "heading": "Why did Anthropic redact the report?",
+      "paragraphs": [
+        "The public report is shorter than the work behind it. METR submitted a roughly 100-page full report to Anthropic on 22 October. The public version appeared on 5 November.",
+        "Under the agreement, Anthropic had unilateral rights to redact non-public information. METR could disclose that redactions happened and whether its conclusions depended on them.",
+        "METR says Anthropic removed a majority of the evidence it found most informative. Its public table shows what survived. Benchmark scores were shared and described. Intermediate capability measures, algorithmic progress estimates and most R&D inputs were shared but not described.",
+        "Bottleneck analysis and forecasts were partly shared but not published. Interviews were published only in part. METR says some redactions were hard to describe without revealing the withheld material itself.",
+        "Anthropic gave a reason. It said the redactions were “aimed at removing confidential information that could accelerate other AI developers.” METR told The Verge that most of the withheld material was very high-level, though it did not judge whether the commercial argument was justified.",
+        "The effect is a trust problem. METR writes that readers cannot reconcile the evidence with other sources or reach their own conclusions. “The public has to rely on METR's judgment much more than would be ideal,” the report says.",
+        "Anthropic cofounder Sam McCandlish responded on X. “We redacted a lot, and I accept that this makes it harder for others to check METR's work,” he wrote. He argued that sharing what drives the speedup would be commercially sensitive and would hand rivals a roadmap.",
+        "McCandlish said Anthropic made the right call and would publish its own report on AI progress in the coming weeks. Anthropic declined to answer The Verge's questions and pointed to that post.",
+        "One planned part of the audit was dropped. Anthropic cancelled a verification of how much compute it allocates to capabilities versus safety. METR says the company wanted to keep the engagement focused on risk assessment and would revisit the question later."
+      ]
+    },
+    {
+      "heading": "Did Anthropic already cross its own warning threshold?",
+      "paragraphs": [
+        "A second METR document examines Anthropic's own safety case. It reviews the “Risks from automated R&D” section of the company's August 2026 Risk Report. METR saw both the public report and a private version during the wider assessment.",
+        "Anthropic's Responsible Scaling Policy sets two thresholds for automated R&D. The Full Substitution Threshold asks whether a model could replace the entire research staff at a cost within a factor of five. The 2x Acceleration Threshold asks whether progress has doubled for reasons linked to automation.",
+        "Anthropic's public report said the second threshold had not been crossed. It described leading indicators showing acceleration “by less than a factor of 2.” It also attributed the 2025 acceleration mostly to non-AI factors.",
+        "METR agrees that models deployed internally by 15 July 2026 posed low risk of directly automating key R&D or causing acute catastrophic harm. It is less comfortable with the threshold call. METR says it is plausible that the early-warning threshold had already been crossed.",
+        "Both METR's researchers and Anthropic's staff lean toward “not crossed,” according to the review. METR still argues that the public report relies on contestable judgment calls and understates the acceleration.",
+        "The distinction matters. Anthropic frames the threshold as an early warning, not proof that harm has occurred. A company can therefore cross it and still describe overall risk as low.",
+        "METR's main audit puts current acceleration near 2x. Its separate review says the warning line may have been reached months before the public knew. Neither document claims that a dangerous system exists today."
+      ]
+    },
+    {
+      "heading": "What are the limits of an 11-week audit?",
+      "paragraphs": [
+        "The audit was unusually deep for the industry, but it was not unrestricted. METR worked on Anthropic devices for the duration and received free tokens for analysis. It did not take payment.",
+        "Access exceeded expectations in some areas. METR says Anthropic shared more than the project initially scoped. It provided internal benchmarks, compute metrics, code statistics, survey data and documents on autonomous research.",
+        "Access was still narrow. METR could request information, but Anthropic could approve or reject each request. A small number were denied, and METR did not request or receive access to sample from non-public models.",
+        "The team also lacked staff-level access. METR says reading documents on demand and observing internal debate would have produced a richer picture. It changed its interpretation of key data several times as context arrived.",
+        "Redactions compound the problem. Outside researchers cannot test METR's reasoning against the withheld evidence. That makes the report an expert judgment, not a reproducible measurement.",
+        "The estimate could be too high. Non-AI factors might explain more of the gain, the benchmarks may overstate real-world progress, and Anthropic's earlier growth rate may have been unusually low.",
+        "It could be too low. Growth might be accelerating continuously, automation might arrive sooner than METR assumes, and benchmark scores may lag real-world impact.",
+        "Scope is another limit. This is one company over one period. It says little about OpenAI, Google DeepMind or Chinese labs, except that similar methods could be applied to them.",
+        "METR draws a line between this project and Anthropic's embedded evaluator programme. The 15 October programme gives six METR employees employee-like access. The November report came from a separate, smaller engagement.",
+        "That programme followed a public commitment. Anthropic says it signed the White House Accord on Super Intelligence, a voluntary pledge to work with outside auditors, before announcing the deeper access."
+      ]
+    },
+    {
+      "heading": "Who is affected by the findings?",
+      "paragraphs": [
+        "Anthropic is preparing to go public while arguing that frontier development should slow down. A report showing faster internal progress cuts against that message.",
+        "Investors now have an outside estimate of research velocity. They also have a reminder that key evidence sits behind a redaction agreement. Both facts are likely to surface in IPO scrutiny.",
+        "Safety researchers are split between alarm and calibration. Marius Hobbhahn, chief executive of Apollo Research, told The Verge the pace looks faster than the AI 2027 scenario forecast. His advice was to “brace for craziness.”",
+        "Alan Chan of GovAI said the findings should make sceptics reconsider how quickly AI can accelerate AI work. METR researcher Ryan Greenblatt wrote that he “was seriously wrong about RSI speed up.”",
+        "Critics focused on consistency. Daniel Kokotajlo of the AI Futures Project accused Anthropic of “recklessly gambling with our lives.” He argued it was inconsistent to cite rivals' progress as a reason to hide evidence.",
+        "Brianna Rosen of the Institute for AI Policy and Strategy tied the issue to democratic oversight. She said evaluators need freedom to explain their conclusions and that the report was not transparent enough about its evidence.",
+        "Politicians are starting to respond. New York Assemblyman Alex Bores called on Congress to ban recursive self-improvement, according to The Verge. Many Democrats elected this month campaigned against AI companies.",
+        "Other labs face a precedent question. If Anthropic can commission an outside audit and redact the core evidence, rivals can copy the model. If METR's criticism sticks, they may need to offer stronger publication rights.",
+        "Buyers who rely on system cards and voluntary evaluations now have a clearer view of their limits. The report shows how much supporting evidence can remain private.",
+        "The dispute also lands inside a wider argument about disclosure. Anthropic's own measurement post says labs should publish how much R&D AI performs, how agents are overseen and how compute is allocated. The METR episode shows how hard that is when the evidence is commercially sensitive."
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        "The next data point is Anthropic's own report. McCandlish said it will describe the speed of AI progress and new safety steps. The timing matters because it will either confirm or dispute METR's estimate.",
+        "Watch whether Anthropic publishes verifiable metrics. Its measurement post says that, as of August 2026, Claude was not fully autonomous for any measured R&D task. It says Claude “leads” 26% of the work and that more than 90% sits at or above “collaborates.”",
+        "Those numbers give outsiders a baseline. If the share of autonomous work rises while the redaction policy stays, the gap between public claims and public evidence will widen.",
+        "Watch the IPO filings. A prospectus that cites outside audits will invite questions about what those auditors could not publish.",
+        "Watch how the RSP thresholds are interpreted. METR notes that Anthropic does not publish a precise risk level that would indicate high risk. Its review describes the 2x threshold as an early warning rather than proof of danger.",
+        "Watch the embedded evaluator programme. Anthropic has said it cannot veto publication but can require redactions in that arrangement. Whether the programme produces checkable findings will test whether access alone improves oversight.",
+        "Watch other labs. OpenAI said in September it is making strong progress toward an AI researcher that can advance deep learning and alignment by March 2028. If that work accelerates, independent measurement will matter more than another benchmark chart.",
+        "The near-term question is simpler. METR says the acceleration is probably real, uncertain in size and only partly inspectable. The next year will show whether that combination becomes the industry norm or a warning that was ignored."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Superintelligence: Paths, Dangers, Strategies",
+      "author": "Nick Bostrom",
+      "year": "2014",
+      "link": "https://openlibrary.org/works/OL17319280W",
+      "note": "Bostrom's account of recursive self-improvement explains why a measured change in the rate of AI research, rather than a single benchmark score, is the number safety researchers watch."
+    },
+    {
+      "title": "The Alignment Problem",
+      "author": "Brian Christian",
+      "year": "2020",
+      "link": "https://openlibrary.org/works/OL20781447W",
+      "note": "Christian's history of evaluation and human feedback shows how hard it is to judge a system's real capability from scores that only sample the tasks people know how to grade."
+    },
+    {
+      "title": "The Precipice",
+      "author": "Toby Ord",
+      "year": "2020",
+      "link": "https://openlibrary.org/works/OL20670327W/The_Precipice",
+      "note": "Ord's framework for existential risk explains why an early-warning threshold can justify scrutiny even when the probability of immediate harm remains low."
+    }
+  ],
+  "sources": [
+    {
+      "name": "METR - Independent Assessment of AI R&D Acceleration at Anthropic in October 2026",
+      "url": "https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/"
+    },
+    {
+      "name": "METR - Review of the \"Risks from automated R&D\" section in Anthropic's Risk Report (August 2026)",
+      "url": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/"
+    },
+    {
+      "name": "The Verge - Why a new report on Anthropic automating AI development is alarming researchers",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1029126/anthropic-metr-report-accelerating-ai-development"
+    },
+    {
+      "name": "Reuters - Anthropic's models improving nearly twice as fast with help of AI, study finds",
+      "url": "https://www.reuters.com/technology/anthropics-models-improving-nearly-twice-fast-with-help-ai-study-finds-2026-11-05/"
+    },
+    {
+      "name": "The Information - Anthropic's R&D Speed May Have Doubled Due to AI, Researchers Find",
+      "url": "https://www.theinformation.com/briefings/anthropics-r-d-speed-may-doubled-due-ai-researchers-find"
+    },
+    {
+      "name": "Anthropic - An update on independent evaluators",
+      "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators"
+    },
+    {
+      "name": "Anthropic - Measurements for understanding the pace of AI development inside frontier labs",
+      "url": "https://www.anthropic.com/institute/measuring-pace-of-ai-development"
+    },
+    {
+      "name": "Anthropic - Redacted Risk Report, August 2026",
+      "url": "https://www-cdn.anthropic.com/f61d49fa5596956a5dec75fea0e973bf6a6a8378/Redacted%20Risk%20Report%20August%202026%20.pdf"
+    },
+    {
+      "name": "Anthropic - Responsible Scaling Policy",
+      "url": "https://www.anthropic.com/responsible-scaling-policy"
+    }
+  ],
+  "faq": [
+    {
+      "question": "What did METR conclude about Anthropic?",
+      "answer": "METR found that Anthropic's internal benchmark scores have been growing about 1.9 times faster since October 2025. It estimates that a majority of the acceleration, perhaps 80%, comes from AI use, but puts wide uncertainty on both figures."
+    },
+    {
+      "question": "Is Anthropic's AI improving itself without humans?",
+      "answer": "Not yet. METR says AI still assists researchers more than it replaces them, though it saw signs that autonomous contributions could grow. Anthropic's own measurement post says no measured R&D task was fully autonomous as of August 2026."
+    },
+    {
+      "question": "Why did Anthropic redact the METR report?",
+      "answer": "Anthropic said the withheld material was confidential information that could help rival developers accelerate. Cofounder Sam McCandlish said publishing what drives the speedup would hand competitors a roadmap."
+    },
+    {
+      "question": "Did Anthropic cross its 2x acceleration threshold?",
+      "answer": "METR says it is plausible that the threshold was crossed by 15 July 2026, though its researchers and Anthropic's staff both lean toward it not having been crossed. METR argues the public Risk Report understates the acceleration."
+    },
+    {
+      "question": "How reliable is the 2x figure?",
+      "answer": "METR calls it a best estimate with high uncertainty. Alternative modelling choices produce values from 1.1 to 2.9, and METR says the true rate could be closer to 1.3 or 3 times the historical pace."
+    },
+    {
+      "question": "What happens next?",
+      "answer": "Anthropic says it will publish its own report on AI progress in the coming weeks. Its IPO filings and the results of its embedded evaluator programme will also show whether outside audits lead to more checkable evidence."
+    }
+  ],
+  "tags": [
+    "METR",
+    "Anthropic",
+    "AI safety",
+    "AI evaluation",
+    "recursive self-improvement",
+    "Claude"
+  ]
+}
