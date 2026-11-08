@@ -37,6 +37,7 @@ const CATEGORY_GROUPS: Record<string, string[]> = {
   'LLMs & Chat Assistant': ['LLMs & Reasoning', 'LLMs', 'Entertainment & Chat'],
   'Image & Design': ['Image Generation', 'Design'],
   'Video Generation': ['Video Generation', 'Video', 'Photo & Video'],
+  'Script to Video': ['Script to Video'],
   'Audio & Voice': ['Audio & Voice', 'Audio'],
   'Agents & Automations': ['Agents', 'Workflow Automation', 'Automation'],
   'Search & Data': ['Search', 'Data Extraction', 'Vector Databases'],
