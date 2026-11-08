@@ -1,7 +1,7 @@
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
-import { fetchLiveNewsFeed } from '@/lib/news-engine';
+import { getCachedLiveNewsFeed } from '@/lib/news-engine';
 
 export const revalidate = 300; // Auto-refresh every 5 minutes
 
@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 };
 
 export default async function NewsIndexPage() {
-  const stories = await fetchLiveNewsFeed();
+  const stories = await getCachedLiveNewsFeed();
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">

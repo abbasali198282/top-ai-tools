@@ -1,3 +1,6 @@
+import { cache } from 'react';
+import { unstable_cache } from 'next/cache';
+
 export interface NewsComment {
   id: string;
   author: string;
@@ -560,8 +563,20 @@ export async function fetchLiveNewsFeed(): Promise<NewsStory[]> {
   );
 }
 
-export async function getNewsStoryById(id: string): Promise<NewsStory | null> {
-  const stories = await fetchLiveNewsFeed();
+/**
+ * Shared five-minute cache for the feed. The ticker, the news index and the
+ * sitemap all read through this so a burst of requests parses the desks once.
+ */
+export const getCachedLiveNewsFeed = unstable_cache(
+  async () => fetchLiveNewsFeed(),
+  ['live-news-feed'],
+  { revalidate: 300, tags: ['live-news'] }
+);
+
+// The page and its generateMetadata both ask for the same story, so the
+// per-request memo keeps the publisher enrichment from running twice.
+export const getNewsStoryById = cache(async (id: string): Promise<NewsStory | null> => {
+  const stories = await getCachedLiveNewsFeed();
   const story = stories.find((item) => item.id === id) ?? null;
   return story ? enrichStoryFromSource(story) : null;
-}
+});

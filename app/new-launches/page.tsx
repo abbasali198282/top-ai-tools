@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: 'Newly Launched AI Tools (2026) | Top AI Tools',

@@ -15,8 +15,10 @@ interface TickerItem {
 // so the ticker never shows an invented story. The module-level cache keeps the
 // last real headlines visible when the ticker remounts during client navigation.
 let cachedStories: TickerItem[] = [];
+let lastFetchedAt = 0;
 
 const SCROLL_SPEED_PX_PER_SECOND = 65;
+const REFRESH_INTERVAL_MS = 5 * 60 * 1000;
 
 /** Round-robin across desks so the bar never opens with five stories from one feed. */
 function interleaveByCategory(stories: TickerItem[]): TickerItem[] {
@@ -53,12 +55,11 @@ export default function LiveNewsTicker() {
 
   async function loadLatestNews() {
     try {
-      const res = await fetch(`/api/cron/news-sync?t=${Date.now()}`, {
-        cache: 'no-store',
-      });
+      const res = await fetch('/api/news/latest');
       const data = await res.json();
       if (data?.stories && Array.isArray(data.stories) && data.stories.length > 0) {
         cachedStories = interleaveByCategory(data.stories);
+        lastFetchedAt = Date.now();
         setItems(cachedStories);
         setLastSync(
           new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
@@ -69,11 +70,17 @@ export default function LiveNewsTicker() {
     }
   }
 
-  // Fetch immediately and refresh every 5 minutes (300,000 ms)
+  // Reuse the module cache while it is under five minutes old, so navigating
+  // between pages does not re-request headlines the browser just fetched.
   useEffect(() => {
-    loadLatestNews();
-    const refreshTimer = setInterval(loadLatestNews, 5 * 60 * 1000);
-    return () => clearInterval(refreshTimer);
+    const initialFetch = window.setTimeout(() => {
+      if (Date.now() - lastFetchedAt > REFRESH_INTERVAL_MS) loadLatestNews();
+    }, 0);
+    const refreshTimer = window.setInterval(loadLatestNews, REFRESH_INTERVAL_MS);
+    return () => {
+      window.clearTimeout(initialFetch);
+      window.clearInterval(refreshTimer);
+    };
   }, []);
 
   // Keep a constant scroll speed: the CSS animation slides the track by exactly

@@ -1,6 +1,6 @@
 ﻿import { MetadataRoute } from 'next';
 import { createClient } from '@supabase/supabase-js';
-import { fetchLiveNewsFeed } from '@/lib/news-engine';
+import { getCachedLiveNewsFeed } from '@/lib/news-engine';
 import { getAllArticles } from '@/lib/article-store';
 import { getAlternativesSlugs } from '@/lib/alternatives-content';
 
@@ -11,7 +11,7 @@ const supabase = createClient(
 
 const BASE_URL = 'https://www.topai-tools.org';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 1. Static Core Pages & High-Intent Guides
@@ -106,7 +106,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     }));
 
   // 3. Live sourced stories — only pages that actually resolve today.
-  const liveStories = await fetchLiveNewsFeed();
+  const liveStories = await getCachedLiveNewsFeed();
 
   const newsRoutes: MetadataRoute.Sitemap = liveStories.map((story) => ({
     url: `${BASE_URL}/news/${story.id}`,

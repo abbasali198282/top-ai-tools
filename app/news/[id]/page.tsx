@@ -3,9 +3,16 @@ import Link from 'next/link';
 import { redirect } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import NewsComments from '@/components/NewsComments';
-import { getNewsStoryById } from '@/lib/news-engine';
+import { getCachedLiveNewsFeed, getNewsStoryById } from '@/lib/news-engine';
 
 export const revalidate = 300;
+
+// Prerender the stories on the wire at build; stories that arrive later are
+// generated on their first request and cached the same way.
+export async function generateStaticParams() {
+  const stories = await getCachedLiveNewsFeed();
+  return stories.map((story) => ({ id: story.id }));
+}
 
 interface PageProps {
   params: Promise<{ id: string }>;

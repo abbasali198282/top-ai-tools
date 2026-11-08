@@ -6,7 +6,7 @@ import DirectoryToolCard from '@/components/DirectoryToolCard';
 
 const BASE_URL = 'https://www.topai-tools.org';
 
-export const dynamic = 'force-dynamic';
+export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: {

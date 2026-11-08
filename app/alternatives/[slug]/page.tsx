@@ -3,12 +3,28 @@ import { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import AlternativesEditorial from '@/components/AlternativesEditorial';
-import { getAlternativesEntry } from '@/lib/alternatives-content';
+import { getAlternativesEntry, getAlternativesSlugs } from '@/lib/alternatives-content';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
+
+// Editorial pages change only when a review is edited, so an hour at the CDN.
+export const revalidate = 3600;
+
+export async function generateStaticParams() {
+  const curated = getAlternativesSlugs();
+  const known = new Set(curated);
+  const { data } = await supabase.from('tools').select('slug');
+  const toolSlugs = (data ?? [])
+    .map((tool: { slug?: string | null }) => tool.slug ?? null)
+    .filter((slug): slug is string => {
+      if (!slug) return false;
+      return !/-\d+$/.test(slug) && !known.has(slug);
+    });
+  return [...curated, ...toolSlugs].map((slug) => ({ slug }));
+}
 
 interface Props {
   params: Promise<{ slug: string }>;

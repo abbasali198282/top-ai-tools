@@ -1,12 +1,12 @@
 import { NextResponse } from 'next/server';
-import { fetchLiveNewsFeed } from '@/lib/news-engine';
+import { getCachedLiveNewsFeed } from '@/lib/news-engine';
 
 export const dynamic = 'force-dynamic';
 export const revalidate = 0;
 
 export async function GET() {
   try {
-    const stories = await fetchLiveNewsFeed();
+    const stories = await getCachedLiveNewsFeed();
     return NextResponse.json(
       {
         ok: true,
