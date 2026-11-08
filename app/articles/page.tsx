@@ -3,8 +3,6 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import { getAllArticles } from '@/lib/article-store';
 
-export const revalidate = 3600;
-
 export const metadata: Metadata = {
   title: 'AI, Tech & World Research Articles 2026',
   description:

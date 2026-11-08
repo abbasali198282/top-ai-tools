@@ -4,8 +4,8 @@ import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import { getAllArticles, getArticleBySlug, getRelatedArticles } from '@/lib/article-store';
 
-export const revalidate = 300;
-
+// Articles are immutable once committed, so they ship as static pages and
+// refresh with the hourly deploy instead of writing to the ISR cache.
 interface PageProps {
   params: Promise<{ slug: string }>;
 }

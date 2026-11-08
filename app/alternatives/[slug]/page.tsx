@@ -10,9 +10,7 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-// Editorial pages change only when a review is edited, so an hour at the CDN.
-export const revalidate = 3600;
-
+// Editorial pages change only when a review is edited, so they ship static.
 export async function generateStaticParams() {
   const curated = getAlternativesSlugs();
   const known = new Set(curated);

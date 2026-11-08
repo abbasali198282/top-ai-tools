@@ -28,7 +28,10 @@ const fetchIndexedToolCount = unstable_cache(
     }
   },
   ['indexed-tool-count'],
-  { revalidate: 3600, tags: ['tool-count'] }
+  // Cached for the life of the deployment: every hourly deploy recounts, and a
+  // timed revalidation here would turn every page that renders the badge into
+  // an ISR page that rewrites itself every hour.
+  { revalidate: false, tags: ['tool-count'] }
 );
 
 export const getIndexedToolCount = cache(fetchIndexedToolCount);

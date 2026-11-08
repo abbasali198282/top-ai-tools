@@ -5,10 +5,8 @@ import NavbarHeader from '@/components/NavbarHeader';
 import NewsComments from '@/components/NewsComments';
 import { getCachedLiveNewsFeed, getNewsStoryById } from '@/lib/news-engine';
 
-export const revalidate = 300;
-
-// Prerender the stories on the wire at build; stories that arrive later are
-// generated on their first request and cached the same way.
+// Prerender the stories on the wire at build. A published story does not change,
+// so the page ships static and the hourly deploy refreshes the set.
 export async function generateStaticParams() {
   const stories = await getCachedLiveNewsFeed();
   return stories.map((story) => ({ id: story.id }));

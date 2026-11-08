@@ -11,7 +11,6 @@ const supabase = createClient(
 
 const BASE_URL = 'https://www.topai-tools.org';
 
-export const revalidate = 3600;
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // 1. Static Core Pages & High-Intent Guides

@@ -3,7 +3,6 @@ import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
 import Top50Card from '@/components/Top50Card';
 
-export const revalidate = 300;
 
 export const metadata: Metadata = {
   title: 'Best AI Tools 2026: Top 50 Ranked',

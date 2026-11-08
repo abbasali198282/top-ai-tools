@@ -6,8 +6,6 @@ import DirectoryToolCard from '@/components/DirectoryToolCard';
 
 const BASE_URL = 'https://www.topai-tools.org';
 
-export const revalidate = 300;
-
 export const metadata: Metadata = {
   title: {
     absolute: 'Free AI Tools 2026: Every AI Tool With a Free Tier | Top AI Tools',

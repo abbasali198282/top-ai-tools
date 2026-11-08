@@ -16,10 +16,8 @@ const supabase = createClient(
   process.env.SUPABASE_SERVICE_ROLE_KEY || process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
 );
 
-// Prerendered at build, then held at the CDN for five minutes. Crawlers asking
-// for dozens of tool pages no longer each trigger three Supabase queries.
-export const revalidate = 300;
-
+// Prerendered at build and served statically, so crawlers never trigger the
+// three Supabase queries behind each page. Each hourly deploy refreshes them.
 export async function generateStaticParams() {
   const { data } = await supabase.from('tools').select('slug');
   return (data ?? [])

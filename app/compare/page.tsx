@@ -6,8 +6,6 @@ import ComparisonBuilder, { type CompareTool } from '@/components/ComparisonBuil
 
 const BASE_URL = 'https://www.topai-tools.org';
 
-export const revalidate = 300;
-
 export const metadata: Metadata = {
   title: {
     absolute: 'AI Tool Comparison 2026: Compare 2–4 Tools Side by Side | Top AI Tools',
