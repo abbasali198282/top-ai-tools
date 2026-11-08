@@ -1,0 +1,258 @@
+{
+  "slug": "microsoft-ai-frontiers-over-john-langford-mai-reorg",
+  "title": "Microsoft AI Frontiers is over, founder John Langford says after MAI reorg",
+  "metaTitle": "Microsoft AI Frontiers is over, founder Langford says",
+  "metaDescription": "John Langford says Microsoft's AI Frontiers group is over after its September move into Microsoft AI. Microsoft says the agent research continues under MAI.",
+  "category": "New Technology",
+  "keyword": "Microsoft AI Frontiers",
+  "summary": "John Langford, who helped found Microsoft Research's AI Frontiers group, says the roughly 50-person lab is over after its September 2026 move into Microsoft AI. Microsoft's lab page says the group's agent research continues inside MAI, so the formal status of the unit remains unclear.",
+  "publishedAt": "2026-11-08T09:45:00Z",
+  "heroImage": "https://www.microsoft.com/en-us/research/wp-content/uploads/2024/01/aif_social_banner.png",
+  "heroImageCredit": "Microsoft Research",
+  "heroImageSourceUrl": "https://www.microsoft.com/en-us/research/lab/ai-frontiers/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2112,
+  "readingTime": "11 min read",
+  "keyFacts": [
+    {
+      "label": "Group size",
+      "value": "About 50 people, according to its founder",
+      "source": "John Langford, The End of AI Frontiers"
+    },
+    {
+      "label": "Founded",
+      "value": "2023, inside Microsoft Research, after ChatGPT's release",
+      "source": "John Langford, The End of AI Frontiers"
+    },
+    {
+      "label": "Reorganisation",
+      "value": "Moved into Microsoft AI in early September 2026; the lab page was updated on 14 September",
+      "source": "Microsoft Research"
+    },
+    {
+      "label": "Founder exit",
+      "value": "John Langford announced his departure on 6 November 2026",
+      "source": "John Langford, The End of AI Frontiers"
+    },
+    {
+      "label": "Microsoft AI formed",
+      "value": "March 2024, led by Mustafa Suleyman, an Inflection AI co-founder",
+      "source": "Microsoft"
+    },
+    {
+      "label": "Flagship output",
+      "value": "AutoGen, Magentic-One and the Fara computer-use models",
+      "source": "Microsoft Research"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What happened at Microsoft AI Frontiers?",
+      "paragraphs": [
+        "John Langford published a post titled \"The End of AI Frontiers\" on his blog, Machine Learning (Theory), on 6 November 2026. In it, the Microsoft Research partner researcher said the group he helped create in 2023 no longer exists as a research organisation.",
+        "The trigger, as he describes it, was a reorganisation. AI Frontiers moved out of Microsoft Research and into Microsoft AI in early September 2026. Microsoft's own lab page confirms the move. An update dated 14 September 2026 reads: \"Microsoft Research AI Frontiers is now part of Microsoft AI!\"",
+        "Langford says he placed his team as well as he could and then left. His announcement on X called the situation \"a bit of a train wreck\" that was painful to express. He also said there would be no internships with the group in the coming year.",
+        "The story spread quickly. India Today, NewsBytes and Business Examiner published accounts on 7 November, all of them built on Langford's post. Digg had summarised it a day earlier. None of those accounts included a Microsoft statement about his departure.",
+        "The result is a dispute about language as much as substance. Langford writes that the group is over. Microsoft's page says its work continues inside a larger division. Both can be true if the unit was absorbed rather than closed.",
+        "That distinction matters for anyone trying to read Microsoft's research strategy. A closure removes a team and its agenda. An absorption keeps the people but hands control of the agenda to a product organisation. Langford's account describes the second outcome, even as he uses the language of the first."
+      ]
+    },
+    {
+      "heading": "What did AI Frontiers build in three years?",
+      "paragraphs": [
+        "Langford started AI Frontiers inside Microsoft Research in 2023, after ChatGPT's release changed the pace of the field. His argument was organisational. A single researcher with a clever idea would arrive late. One person could not assemble baselines strong enough to prove the idea mattered.",
+        "The group grew to about 50 people and concentrated on agents. Its best-known output is AutoGen, an open-source framework for coordinating multiple AI agents. Microsoft says Magentic-One, a generalist agent system published in November 2024, was built on AutoGen.",
+        "Magentic-One used an orchestrator agent to direct four specialists: a browser agent, a file agent, a coding agent and a terminal agent. Microsoft's write-up says the default model was GPT-4o, though the design was model-agnostic. It was evaluated on GAIA, AssistantBench and WebArena.",
+        "A second line of work was computer use. Microsoft Research announced Fara-7B in November 2025 as its first agentic small language model built for computer use. The 7-billion-parameter model was open-weight and small enough to run directly on a device.",
+        "Langford also describes work that was further from products. Researchers in New York pursued the Next Latent objective, an optimiser called Dion3 and a Full Bandwidth Transformer that uses recursion. He says the group built a shared monorepo for Microsoft Research and an edge-scale pretraining codebase.",
+        "Microsoft's lab page lists recent projects including Memento, verifiers for computer-use agents, agent red-teaming and Magentic Marketplace. It names Ece Kamar as CVP and lab director. That page is still live and still presents AI Frontiers as an active lab.",
+        "The group's output was not only papers. Microsoft credits the lab with the Phi family of small models, AgentInstruct and the Fara portfolio, alongside AutoGen and the Magentic tools. Those projects reached Microsoft's AI platform and the open-source community, which is why the reorganisation has an audience beyond Microsoft."
+      ]
+    },
+    {
+      "heading": "Why did John Langford leave Microsoft?",
+      "paragraphs": [
+        "Langford's complaint is not that Microsoft scales models. It is that scaling became the only priority. He describes the leadership of Microsoft AI as holding a philosophy of \"scaling, and aggressively not research\".",
+        "The dispute is easier to understand with Langford's background in view. Microsoft's profile describes him as a partner researcher in the Machine Learning group at Microsoft Research New York City. It also calls him a reinforcement learning specialist. He is known for work on contextual bandits and for Vowpal Wabbit, a machine-learning library used well beyond Microsoft.",
+        "In that environment, he writes, the main work is getting, making and refining data. That is a long way from new architectures and training objectives. He adds that there was \"plenty of evidence that they just did not really want us\".",
+        "He concedes the business case. Bigger models tend to produce better predictions, and returns to scale are easier to forecast than returns to research. His objection is to treating the two as substitutes rather than complements.",
+        "He offers one example of what research returns. Experiments at ByteDance, he writes, suggest a variant of the Full Bandwidth Transformer could match a model twice its size. If that held up, it would cut training and inference costs for the same capability.",
+        "The second reason is career logic. Langford says he could not get his group's innovations used, or even seriously considered, inside Microsoft AI. Returning to Microsoft Research held little appeal because he doubted the path from research to product there.",
+        "He also questions a basic bargain at Microsoft Research: \"do good work and good things happen\". In his view, the group did good work and was reorganised against its wishes. That is a claim about culture, not a measurable result, and Microsoft has not answered it publicly.",
+        "He writes that every other founding member of the AI Frontiers leadership team seems to have reached a similar conclusion. That claim is his own. It has not been independently confirmed, and Microsoft's page still lists a lab director.",
+        "His post ends with a blunt line: \"So AI Frontiers is over.\" He wishes the colleagues he leaves behind well. He says he is looking for a place where research has a path to real use."
+      ]
+    },
+    {
+      "heading": "What does Microsoft say about AI Frontiers?",
+      "paragraphs": [
+        "Microsoft's public account is more optimistic and less specific. The lab page says the group will pursue its \"same goal of frontier and cutting edge agentic and model research\" at Microsoft AI.",
+        "The page frames MAI as a natural home. It cites MAI's focus on \"humanist superintelligence\" and on systems built for real problems. It promises \"more exciting news on this transition soon\", without giving a date or a description of the new structure.",
+        "The contrast in framing is stark. Microsoft describes an expansion: a small lab joining a larger division that builds Copilot and MAI models. Langford describes a research agenda being taken over by a team focused on data and scale. Both descriptions can coexist, because they answer different questions about the same event.",
+        "Context matters here. Microsoft AI was created in March 2024, when Satya Nadella appointed Mustafa Suleyman as executive vice president and CEO. Suleyman co-founded Inflection AI, and Karén Simonyan, another Inflection co-founder, became chief scientist.",
+        "That is the leadership Langford describes as scaling-first. Microsoft's own language is different. It presents MAI as a division focused on Copilot and consumer AI products, with research as one input among several.",
+        "MAI now ships its own models. Microsoft AI's site lists MAI-Thinking-1, MAI-Code-1.1-Flash, MAI-Voice-2.1, MAI-Transcribe-2 and MAI-Cyber-1.1-Flash. A recent post promotes MAI Image 2.7.",
+        "What the company has not published is a response to Langford. The lab page does not mention him or any departures. It still lists Kamar as lab director and still describes the lab in the present tense.",
+        "That silence is normal during reorganisations. It is also a gap in the record. Readers have a detailed personal account from a founder and a short corporate update from September, with nothing in between."
+      ]
+    },
+    {
+      "heading": "Was AI Frontiers shut down or absorbed?",
+      "paragraphs": [
+        "The honest answer is that the public record does not settle it. Langford says the group is over. Microsoft says it is part of MAI. Business Examiner notes that his account does not detail the group's formal status or where remaining staff were assigned.",
+        "Digg's summary makes the same point. It reports that he declared AI Frontiers over, but that his post does not spell out the group's formal disposition.",
+        "There are three plausible readings. The unit could be dissolved, with staff scattered across MAI. It could survive as a named team inside MAI, with its founder gone. Or it could be a brand that remains on a web page while its research agenda changes.",
+        "Langford's language points to the first. Microsoft's page points to the second. The third is common in large companies, where a lab's name outlives the organisation that earned it.",
+        "One detail supports the gloomier reading. AutoGen's README now carries a caution that the project is \"archived and no longer maintained\". The same README names Microsoft Agent Framework as the \"enterprise-ready successor\".",
+        "That transition is separate from the reorganisation and is not evidence that MAI caused it. It does show that AI Frontiers' open-source legacy is already being consolidated into product engineering.",
+        "What would settle the question? A new org chart, a named AI Frontiers team inside MAI, a public research plan, or a farewell post from the lab. None of those exists yet. In their absence, readers should treat the lab page as a statement of intent, not proof of continuity.",
+        "A formal closure would usually bring an announcement, a headcount or a farewell post from the lab. None of those has appeared. Until one does, \"over\" is best read as the founder's description of the group's research culture, not a confirmed corporate action."
+      ]
+    },
+    {
+      "heading": "Who is affected by the reorganisation?",
+      "paragraphs": [
+        "The first group is the roughly 50 researchers and engineers in AI Frontiers. Langford says he placed his people as well as he could. Their new assignments, reporting lines and project ownership are not public.",
+        "Students are affected too. Langford says there will be no internships with the group in the coming year. For a lab that trained people on agents and model training, that removes a pipeline into Microsoft's research ranks.",
+        "Open-source developers are a third group. AutoGen has more than 61,000 GitHub stars. Its README now directs new users to Microsoft Agent Framework and offers a migration guide. Teams that built on AutoGen face a maintenance decision.",
+        "Fara users face a different question. Fara-7B was released as an experimental open-weight model. Microsoft's page lists a Fara portfolio, but it has not said how that portfolio will be developed inside MAI.",
+        "Developer dependency is easy to underestimate. Magentic-One and AutoGen were research artefacts, but teams used them to prototype multi-agent workflows. When a framework moves to a product organisation, support, security patches and roadmap decisions change hands. That is a practical change for anyone running agents in production.",
+        "Enterprise customers of Microsoft's agent stack are affected indirectly. The Agent Framework is the supported successor, and its roadmap now sits with the product organisation rather than a research lab.",
+        "Microsoft's research organisation is affected most of all. AI Frontiers was a bet that organised research could compete with scale. Its absorption tests whether a product division can keep that bet alive.",
+        "The wider labour context is relevant but separate. India Today reported in October that Microsoft offered money to resign to 60,000 employees. Senior leaders have also left, including Eric Boyd, who joined Anthropic in April 2026.",
+        "Competitors have an opening. A founder who wants research to reach use is a recruitment target. So are the researchers who followed him into AI Frontiers. The next few months will show whether the group's expertise disperses or stays inside Microsoft."
+      ]
+    },
+    {
+      "heading": "What should we watch next?",
+      "paragraphs": [
+        "The first signal is Microsoft's promised update on the transition. The lab page says more news will come. Its content, timing and author will show whether AI Frontiers survives as a named unit.",
+        "The second is staffing. If key researchers follow Langford, the group's research capacity leaves with them. If most stay and publish under MAI, the reorganisation will look more like a merger than a closure.",
+        "The third is output. AI Frontiers published on agent memory, verifiers, red-teaming and market simulations. A drop in that work, or a shift toward product evaluations, would support Langford's account.",
+        "The fourth is open source. Watch whether Microsoft Agent Framework absorbs the ideas behind AutoGen and Fara, and whether the older repositories receive security fixes.",
+        "There is also an industry pattern to watch. Microsoft hired Inflection's leadership and several of its staff in 2024. It is now folding a research lab into the division those leaders run. Whether other labs follow the same path will depend on how this one is judged inside Microsoft.",
+        "The fifth is Langford's next move. He says he wants a place where research has a path to use. Where he lands, and whom he takes with him, will be a test of how deep the disagreement runs."
+      ],
+      "bullets": [
+        "Microsoft's next public statement on the AI Frontiers transition.",
+        "Whether Ece Kamar remains lab director and whether the lab page is rewritten.",
+        "Publication cadence from AI Frontiers staff now inside MAI.",
+        "Maintenance and migration guidance for AutoGen and Fara.",
+        "Langford's next role and any new research organisation."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "The Idea Factory: Bell Labs and the Great Age of American Innovation",
+      "author": "Jon Gertner",
+      "year": "2012",
+      "link": "https://openlibrary.org/works/OL16184356W",
+      "note": "Gertner's history of Bell Labs shows how much of a corporate research lab's output depends on leaders who tolerate open-ended work."
+    },
+    {
+      "title": "Genius Makers: The Mavericks Who Brought AI to Google, Facebook, and the World",
+      "author": "Cade Metz",
+      "year": "2021",
+      "link": "https://openlibrary.org/works/OL24233014W",
+      "note": "Metz traces the shift of AI research from academic and corporate labs into product-driven companies, the backdrop for MAI's absorption of AI Frontiers."
+    },
+    {
+      "title": "Organizing Genius: The Secrets of Creative Collaboration",
+      "author": "Warren Bennis",
+      "year": "1997",
+      "link": "https://openlibrary.org/works/OL1883432W",
+      "note": "Bennis's case studies of highly productive groups examine what happens when a sponsoring organisation stops protecting the group's mission."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Machine Learning (Theory) - The End of AI Frontiers",
+      "url": "https://hunch.net/?p=13764006"
+    },
+    {
+      "name": "Microsoft Research - Microsoft Research AI Frontiers",
+      "url": "https://www.microsoft.com/en-us/research/lab/ai-frontiers/"
+    },
+    {
+      "name": "India Today - Microsoft AI research clash: John Langford quits, declares AI Frontiers over",
+      "url": "https://www.indiatoday.in/technology/news/story/microsoft-ai-research-clash-john-langford-quits-declares-ai-frontiers-over-3034334-2026-11-07"
+    },
+    {
+      "name": "NewsBytes - Microsoft's AI research head resigns, calls situation a 'train wreck'",
+      "url": "https://www.newsbytesapp.com/news/business/microsoft-ai-research-faces-turmoil-as-leader-john-langford-departs/story"
+    },
+    {
+      "name": "Business Examiner - Microsoft Researcher John Langford Exits as AI Frontiers Group Is Declared Finished",
+      "url": "https://businessexaminer.ca/victoria-articles/item/microsoft-researcher-john-langford-exits-as-ai-frontiers-group-is-declared/"
+    },
+    {
+      "name": "Digg - John Langford announces Microsoft exit and declares AI Frontiers over",
+      "url": "https://digg.com/ai/knmglebe"
+    },
+    {
+      "name": "Microsoft - Mustafa Suleyman, DeepMind and Inflection Co-founder, joins Microsoft to lead Copilot",
+      "url": "https://blogs.microsoft.com/blog/2024/03/19/mustafa-suleyman-deepmind-and-inflection-co-founder-joins-microsoft-to-lead-copilot/"
+    },
+    {
+      "name": "Microsoft AI - About",
+      "url": "https://microsoft.ai/about/"
+    },
+    {
+      "name": "Microsoft Research - Magentic-One: A Generalist Multi-Agent System for Solving Complex Tasks",
+      "url": "https://www.microsoft.com/en-us/research/articles/magentic-one-a-generalist-multi-agent-system-for-solving-complex-tasks/"
+    },
+    {
+      "name": "Microsoft Research - Fara-7B: An Efficient Agentic Model for Computer Use",
+      "url": "https://www.microsoft.com/en-us/research/blog/fara-7b-an-efficient-agentic-model-for-computer-use/"
+    },
+    {
+      "name": "GitHub - microsoft/autogen README",
+      "url": "https://github.com/microsoft/autogen"
+    },
+    {
+      "name": "India Today - Microsoft offers 60,000 employees money to resign but expects only 3,000 to take the deal",
+      "url": "https://www.indiatoday.in/technology/news/story/microsoft-offers-60000-employees-money-to-resign-but-expects-only-3000-to-take-the-deal-3027528-2026-10-29"
+    },
+    {
+      "name": "Microsoft Research - John Langford",
+      "url": "https://www.microsoft.com/en-us/research/people/jcl/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Microsoft AI Frontiers shutting down?",
+      "answer": "John Langford, who helped found the group, says it is over and that its founding leadership has left. Microsoft's lab page says AI Frontiers is now part of Microsoft AI and that its research continues there. No formal closure has been announced."
+    },
+    {
+      "question": "Who is John Langford?",
+      "answer": "Langford is a partner researcher in the Machine Learning group at Microsoft Research New York City and a reinforcement learning specialist. He helped create AI Frontiers in 2023 and is known for work on contextual bandits and the Vowpal Wabbit library."
+    },
+    {
+      "question": "What did AI Frontiers build?",
+      "answer": "Microsoft credits the group with AutoGen, Magentic-One, the Fara computer-use models, AgentInstruct and work on the Phi family. It also published research on agent memory, verifiers, red-teaming and market simulations."
+    },
+    {
+      "question": "Did Microsoft respond to Langford's post?",
+      "answer": "Microsoft has not published a statement on his departure. The AI Frontiers lab page still describes the group as part of Microsoft AI and does not mention him or any departures."
+    },
+    {
+      "question": "What is Microsoft AI?",
+      "answer": "Microsoft AI, or MAI, is the division formed in March 2024 to advance Copilot and Microsoft's consumer AI products. Mustafa Suleyman, an Inflection AI co-founder, leads it as executive vice president and CEO."
+    },
+    {
+      "question": "What happens to AutoGen now?",
+      "answer": "AutoGen's README says the project is no longer maintained and directs users to Microsoft Agent Framework, which it calls the enterprise-ready successor. A migration guide is available for teams that built on AutoGen."
+    }
+  ],
+  "tags": [
+    "Microsoft",
+    "AI research",
+    "John Langford",
+    "Microsoft AI",
+    "AutoGen",
+    "AI agents"
+  ]
+}
