@@ -1,0 +1,233 @@
+{
+  "slug": "medium-tk-private-ai-writing-app-launch",
+  "title": "Medium launches TK, a private AI writing app built for a Google-less web",
+  "metaTitle": "Medium TK launch: private AI writing app explained",
+  "metaDescription": "Medium's TK app launched on 9 November 2026 with an in-editor AI assistant and private libraries. Here is what it does, what it costs and where it falls short.",
+  "category": "Websites & Internet",
+  "keyword": "Medium TK app",
+  "summary": "Medium launched TK on 9 November 2026, a free note-taking and private blogging app with an in-editor AI assistant. It is Medium's first major product since 2017 and a bet that writing is moving away from Google traffic.",
+  "publishedAt": "2026-11-09T17:22:05Z",
+  "heroImage": "https://miro.medium.com/v2/resize:fit:1200/1*5NaZKgof4DH_aM3UEQUN2A.jpeg",
+  "heroImageCredit": "Medium",
+  "heroImageSourceUrl": "https://medium.com/blog/tk-a-new-private-notebook-app-from-medium-13d3d6efdce1",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2090,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Launch date",
+      "value": "9 November 2026",
+      "source": "Medium"
+    },
+    {
+      "label": "Price",
+      "value": "Free with a Medium account",
+      "source": "Medium and TechCrunch"
+    },
+    {
+      "label": "Platforms at launch",
+      "value": "Web, iOS and Android; desktop planned",
+      "source": "The Verge"
+    },
+    {
+      "label": "AI assistant trigger",
+      "value": "Type @TK inside the editor",
+      "source": "Medium"
+    },
+    {
+      "label": "Beta testers",
+      "value": "More than 1,000 by September 2026",
+      "source": "Medium"
+    },
+    {
+      "label": "Google Search referrals",
+      "value": "Down 40.2% year over year to July 2026",
+      "source": "Chartbeat via Search Engine Journal"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What is TK, and what does Medium's new app actually do?",
+      "paragraphs": [
+        "Medium launched TK on 9 November 2026 as a free app for anyone with a Medium account. The company called it a private notebook for writing that compounds into deep thinking. The launch is Medium's first major new product in almost a decade.",
+        "TK is not a replacement for Medium's public publishing tool. It is a writing app with daily notes, longer drafts and a private social layer. The Verge described it as \"Google Docs meets group chats, meets blogging,\" which captures the mix of documents, conversation and drafts.",
+        "The basic editor is deliberately plain. Users capture notes, journal entries and article drafts, then invite other people into shared spaces called Libraries. Those libraries have no public page and no pageview counter.",
+        "The name comes from newsroom practice. In publishing, TK is a stand-in for information still to come. The letters use a K because the pairing is rare in English, which makes the marker stand out in a draft. Medium borrowed the convention for its assistant shortcut.",
+        "Medium says TK ships with a mobile app and widgets for voice and text capture. It can also import everything a writer has published on Medium, plus vaults from Bear and Obsidian. A native desktop app is planned.",
+        "The Verge reports that TK is available on the web, Android and iOS at launch. TechCrunch, covering the same launch, describes web availability first and a desktop app on the roadmap.",
+        "That small difference matters for anyone planning to adopt TK today. The mobile app is central to Medium's pitch, because the company wants people to capture ideas away from a desk. Writers who work mainly on laptops will wait for the desktop version."
+      ]
+    },
+    {
+      "heading": "Why is Medium betting on private writing now?",
+      "paragraphs": [
+        "Medium's public business depends heavily on Google referrals, and that traffic is shrinking fast. Chartbeat's 2026 Publisher Playbook recorded a 40.2% year-over-year decline in Google Search referrals. The drop covered its publisher network from July 2025 to July 2026.",
+        "The previous year's decline was 21.9%, so the fall is accelerating. Google Discover referrals dropped 34.3% over the same period. Google Search's share of pageviews across the network also slipped from about 9% to 5% in two years.",
+        "Search Engine Journal, which reported the figures, notes that Chartbeat's network leans toward news and media publishers. The playbook also does not say whether yearly declines measure pageviews or channel share. The numbers are best read as directional, not exact.",
+        "Chartbeat found something else that supports Medium's plan. Loyal readers generated roughly the same monthly pageviews in 2024 and 2026, even as new readers fell. That pattern favors publishers with a direct relationship to readers, which is the audience TK is built to serve.",
+        "AI tools are not replacing that lost traffic yet. Chartbeat says AI referrals grew eightfold over two years but still made up only 0.01% of traffic. Chatbots are not sending publishers enough clicks to offset what search no longer delivers.",
+        "Medium CEO Tony Stubblebine has framed TK as a response to that dependence. He told The Verge that Google's traffic cuts left him with a blunt warning for the company. He would \"switch to private blogging\" and \"take everything underground.\"",
+        "That would be a sharp turn for a company built on public essays. Medium launched in 2012, and in 2017 it abandoned advertising for subscriptions. Then-CEO Ev Williams wrote that \"the broken system is ad-driven media on the internet.\"",
+        "Stubblebine told The Verge that nothing important had launched since that pivot. Medium now says it reaches more than 100 million people a month. It also says it has over a million members, and TechCrunch reports the company is profitable."
+      ]
+    },
+    {
+      "heading": "How does the @TK assistant work inside the editor?",
+      "paragraphs": [
+        "The assistant is summoned by typing @TK in a note, followed by a request. Medium's examples include asking whether September has 30 or 31 days. Another example asks the app to pull in a paragraph written the day before.",
+        "The design goal is to keep writers inside the editor. A writer can call the model mid-sentence instead of opening a new tab. That keeps the draft and the research in one place, which Medium says protects focus and reduces the pull of distractions.",
+        "The assistant can also draw on earlier drafts. If a writer asks for a paragraph written yesterday, TK searches the archive rather than the open web. That design reflects Medium's claim that personal writing is the most useful context for AI.",
+        "Medium ships specific skills for editorial feedback and headline feedback. TK can compare a draft against the style guide of a Medium publication. It can also flag when a set of notes might work as a book.",
+        "TK organizes what a writer has already stored. Writing prompts draw on past notes, and any search, topic, tag or library can become a wiki-style summary page. That page lists the main themes and links back to the original notes.",
+        "The app connects to external agents through an MCP server and a Claude skill. Medium describes this as letting an agent know a writer's positions, projects and unfinished thoughts. It is the part of TK that treats personal writing as context for AI work elsewhere.",
+        "Medium also builds in provenance. Writers can attach notes explaining how AI was used, and the beta version displayed AI-assisted text in blue. Medium wants provenance to be \"clear, transparent, and inspectable,\" according to a company statement quoted by TechCrunch.",
+        "That is a different approach from blocking AI outright. TK assumes writers will use these tools and tries to make the use visible. Whether readers trust voluntary labels is a separate question, and one the launch does not answer.",
+        "The main capabilities at launch fall into four groups."
+      ],
+      "bullets": [
+        "Write and capture: notes, journals, drafts, plus voice and text widgets on mobile.",
+        "Organize: prompts, wiki-style summaries and imports from Medium, Bear and Obsidian.",
+        "Collaborate: private Libraries with comments and emoji reactions.",
+        "Connect: an MCP server and Claude skill so outside agents can read a writer's archive."
+      ]
+    },
+    {
+      "heading": "Who does TK affect, and who is it competing with?",
+      "paragraphs": [
+        "The most direct effect is on Medium's own writers. TK is free, imports their archive and adds a private audience. It also removes the metrics that reward publishing, since there are no pageviews to chase.",
+        "The Verge notes that TK does not reward authors for traffic. Stubblebine described the appeal as a community that gives feedback and encouragement. That is a gentler loop than a public feed, and it may suit writers who stalled on Medium.",
+        "TK lands in a crowded note-taking market. Medium itself says it drew on Evernote, Bear and Obsidian. The app also overlaps with Notion, Apple Notes, Google Docs and journaling tools such as Day One.",
+        "Its differentiators are the writing-first design, the private social libraries and the agent connection. A Google Doc can be shared, but it does not summarize a writer's archive or feed an AI agent by design. TK is trying to own that layer.",
+        "TK differs from a public feed by making the default audience tiny and invitation-based. That reduces the pressure to perform, but it also limits discovery for writers who want new readers.",
+        "The competitive context includes Substack, which has pushed AI detection for writers. Stubblebine published a post in July 2026 arguing that AI detectors do not work and can smear real writers. He prefers human curation, which he calls a \"human firewall.\"",
+        "Medium's own survey data explains why the AI question is sensitive. Its 2026 State of Writing Report covered more than 1,100 writers and was conducted with the Harris Poll. It found that 71% had used AI tools somewhere in the writing process.",
+        "The same survey found that a third of writers believe most writing online is AI-generated. Half said their writing was getting better, and 42% felt more positive than negative about writing. TK is aimed at that hopeful group rather than at writers who reject AI."
+      ]
+    },
+    {
+      "heading": "What are the limits and risks of TK?",
+      "paragraphs": [
+        "Privacy is the first limitation. TechCrunch reports that writing in TK is not encrypted, because the app is built for collaboration. Users can set access permissions, but a private notebook is not the same as a secure vault.",
+        "That distinction matters for anyone treating TK as a diary. The app is designed to share drafts, gather feedback and connect to agents. Sensitive personal writing may belong somewhere with stronger guarantees.",
+        "The AI is a writing coach, not an oracle. It can look things up, summarize notes and suggest edits, but language models still produce confident errors. Medium's framing puts the writer in charge of the thinking, which is also a limit on what the tool can promise.",
+        "Provenance depends on disclosure. Authors can label AI use, but nothing forces them to, and AI detectors remain unreliable. Readers still have to trust the writer, which is the problem TK claims to address rather than solve.",
+        "Portability is partly addressed. TK imports and exports Markdown, though it is not a Markdown-native app. Whether Libraries, comments and the social graph can leave with a user is not clear from the launch material.",
+        "The business model is unsettled. TK is free for account holders, and Medium has not announced pricing for private libraries or agent access. Free can change once usage grows and infrastructure costs arrive.",
+        "The agent connection also deserves scrutiny. An MCP server lets outside tools read a writer's archive, which is useful only if permissions are narrow and visible. The launch material emphasizes control, not audit trails.",
+        "The mobile-first launch has a practical cost. Long essays are still easier to write on a laptop, and the desktop app has no date. Until it ships, TK is better at capturing ideas than at finishing them."
+      ]
+    },
+    {
+      "heading": "Is TK free, and how can Medium make money from private writing?",
+      "paragraphs": [
+        "Yes. Anyone with a Medium account can join, and TechCrunch reports TK is a free tool for account holders. That is a change from June 2026, when Stubblebine described TK as an \"early paid beta\" at tk.xyz.",
+        "Medium says the beta reached more than 1,000 testers by September 2026. The company says those testers used features such as the writing streak counter, custom prompts and the Claude integration. A staff post credits the beta with proving that a smaller audience can help people write more.",
+        "Free does not mean uncommercial. Medium already earns money from memberships, and it says more than a million members support the platform. TK gives those members another reason to stay inside Medium's products instead of scattering notes across several apps.",
+        "Membership economics also shape the product. Members already expect access to stories, and TK gives them a tool rather than more reading. That is a retention play, not a new subscription tier, at least for now.",
+        "Stubblebine has floated other ideas. He told The Verge that Medium could charge for access to valuable libraries, or license the best writing to AI agents. Those are possibilities, not announced products, and no prices have been published.",
+        "The strategic logic is audience ownership. Chartbeat's data shows direct, internal and dark social traffic growing while search referrals shrink. Dark social, which includes links shared in messages, rose from 7.1% of pageviews to 11.3% over two years.",
+        "A private app with loyal users fits that shift better than a pageview business. There is a tension, though. Medium's public essays still depend on discovery, and a private product does not replace that reach. TK may deepen engagement without solving the traffic problem."
+      ]
+    },
+    {
+      "heading": "What to watch next",
+      "paragraphs": [
+        "The first test is adoption. Medium has not published user targets. The beta figure of 1,000 is small against its stated audience of 100 million monthly readers. A free launch removes the price barrier, but not the habit barrier.",
+        "The second is product scope. The Verge reports that TK features are coming to the broader Medium platform. Medium has also promised a desktop app, which would make TK a daily writing tool rather than a mobile companion.",
+        "The third is money. Watch whether libraries become paid products, whether agent access is metered, and whether TK remains free as usage grows. Medium's profitability gives it room to experiment, but not unlimited room.",
+        "The fourth is provenance. If AI labels become standard on Medium, they could influence how other publishers handle disclosure. If they stay voluntary, they will mainly serve writers who already care about the issue.",
+        "Private libraries also raise moderation questions that the launch material does not address. Medium has not described how content in a closed library would be reviewed or reported. Private does not mean invisible to the platform.",
+        "The fifth is the public web. If more writing moves into private libraries, the open internet loses material that search engines and AI models rely on. That is the bet Stubblebine is making, and its cost to public knowledge is not yet counted."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Building a Second Brain",
+      "author": "Tiago Forte",
+      "year": "2022",
+      "link": "https://openlibrary.org/works/OL26417584W",
+      "note": "Forte's method for capturing and organizing notes explains the personal knowledge base that TK is trying to become."
+    },
+    {
+      "title": "Deep Work",
+      "author": "Cal Newport",
+      "year": "2016",
+      "link": "https://openlibrary.org/works/OL17713267W",
+      "note": "Newport's case for sustained concentration is the rationale behind TK's in-editor assistant and its war on tab-switching."
+    },
+    {
+      "title": "The Shallows",
+      "author": "Nicholas Carr",
+      "year": "2010",
+      "link": "https://openlibrary.org/works/OL15297392W",
+      "note": "Carr's study of how the internet reshapes attention provides the backdrop for Medium's claim that writing apps can protect focus."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Medium - TK: A new private notebook app from Medium",
+      "url": "https://medium.com/blog/tk-a-new-private-notebook-app-from-medium-13d3d6efdce1"
+    },
+    {
+      "name": "The Verge - Medium is launching a new note-taking app called TK",
+      "url": "https://www.theverge.com/tech/1029676/medium-tk-notes-app"
+    },
+    {
+      "name": "TechCrunch - Medium's new TK app brings AI assistance directly into the writing process",
+      "url": "https://techcrunch.com/2026/11/09/mediums-new-tk-app-brings-ai-assistance-directly-into-the-writing-process/"
+    },
+    {
+      "name": "Medium - What we learned from the first 1,000 beta users in TK",
+      "url": "https://medium.com/blog/what-we-learned-from-the-first-1-000-beta-users-in-tk-e33759ced93d"
+    },
+    {
+      "name": "Medium - Writers distrust AI, but love using it",
+      "url": "https://medium.com/blog/writers-distrust-ai-but-love-using-it-9c0c7830f435"
+    },
+    {
+      "name": "Medium - About Medium",
+      "url": "https://medium.com/about"
+    },
+    {
+      "name": "Search Engine Journal - Google Search Decline Steepened To 40% YoY For Publishers",
+      "url": "https://www.searchenginejournal.com/google-search-decline-publishers-chartbeat/590681/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Medium's TK app free?",
+      "answer": "Yes. Anyone with a Medium account can join, and TechCrunch reports TK is a free tool for account holders. Medium has not published prices for future paid features such as private libraries or agent access."
+    },
+    {
+      "question": "What platforms does TK run on?",
+      "answer": "The Verge reports TK is available on the web, Android and iOS at launch. Medium says a native desktop app is planned but has not given a release date."
+    },
+    {
+      "question": "How is TK different from Medium itself?",
+      "answer": "Medium is a public publishing platform built around stories and readers. TK is a private notebook with shared Libraries that have no public page and do not track pageviews."
+    },
+    {
+      "question": "Does TK write for you?",
+      "answer": "TK adds an assistant inside the editor, summoned by typing @TK. It can look up facts, pull in earlier notes, summarize an archive and give editorial or headline feedback. Medium describes it as a coach rather than a generator."
+    },
+    {
+      "question": "Can I import my existing notes into TK?",
+      "answer": "Yes. TK can import everything a writer has published on Medium, plus vaults from Bear and Obsidian. It also supports Markdown import and export, though it is not a Markdown-native app."
+    },
+    {
+      "question": "Is writing in TK encrypted?",
+      "answer": "No. TechCrunch reports that writing in TK is not encrypted because the app is designed for collaboration. Users can set access permissions on their work, but should not treat TK as a secure vault."
+    }
+  ],
+  "tags": [
+    "Medium",
+    "AI writing",
+    "note-taking apps",
+    "publishing",
+    "Google traffic",
+    "TK"
+  ]
+}
