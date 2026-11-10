@@ -1,0 +1,216 @@
+{
+  "slug": "bios-locked-thinkpad-10-dollar-programmer-unlock",
+  "title": "A $10 programmer is unlocking BIOS-locked ThinkPads and reviving cheap laptops",
+  "metaTitle": "How a $10 programmer unlocks BIOS-locked ThinkPads",
+  "metaDescription": "A free script and a cheap CH341A programmer can remove supervisor passwords from older ThinkPads. Here is what the technique does and where it stops.",
+  "category": "Laptops",
+  "keyword": "BIOS-locked ThinkPad",
+  "summary": "A viral tutorial shows how a $10 CH341A programmer and a free script can remove supervisor passwords from 4th- to 8th-generation Intel ThinkPads. The method dates to 2020 and does not work on newer models.",
+  "publishedAt": "2026-11-10T13:30:00Z",
+  "heroImage": "https://i.ytimg.com/vi/3_ON_tEWO1Q/maxresdefault.jpg",
+  "heroImageCredit": "Rebooted by Hileeq / YouTube",
+  "heroImageSourceUrl": "https://www.youtube.com/watch?v=3_ON_tEWO1Q",
+  "videoUrl": "https://www.youtube.com/embed/3_ON_tEWO1Q",
+  "videoTitle": "Секрет ПЕРЕКУПІВ ноутбуків: ЗЛИВ інфи, де брати ДЕШЕВІ ноути! Bios PASSWORD?!",
+  "videoCredit": "Rebooted by Hileeq (YouTube)",
+  "wordCount": 2166,
+  "readingTime": "11 min read",
+  "keyFacts": [
+    {
+      "label": "Tool cost",
+      "value": "About $10 for a CH341A programmer",
+      "source": "Tom's Hardware"
+    },
+    {
+      "label": "Supported models",
+      "value": "ThinkPads with 4th- to 8th-generation Intel Core processors",
+      "source": "Tom's Hardware and Radboud University thesis"
+    },
+    {
+      "label": "Free patcher first posted",
+      "value": "August 13, 2020, on the Badcaps repair forum",
+      "source": "Badcaps forum"
+    },
+    {
+      "label": "Academic analysis",
+      "value": "Mark Juvan's MSc thesis, Radboud University Nijmegen, August 2024",
+      "source": "Radboud University"
+    },
+    {
+      "label": "Video reach",
+      "value": "576,893 views as of November 10, 2026",
+      "source": "YouTube"
+    },
+    {
+      "label": "Global e-waste",
+      "value": "62 million tonnes generated in 2022; 22.3% documented as collected and recycled",
+      "source": "UNITAR and ITU"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did the viral ThinkPad unlock video show?",
+      "paragraphs": [
+        "On November 10, Tom's Hardware reported on a YouTube tutorial that revives cheap Lenovo ThinkPads with locked firmware. The video comes from Rebooted by Hileeq, a channel devoted to repairing budget laptops found on marketplaces such as eBay. It was uploaded on October 13, 2026, and had 576,893 views when this article was written.",
+        "The demonstration uses a ThinkPad T470 that arrived with a supervisor password already set. The presenter connects a CH341A programmer to the firmware chip, reads the chip with a free utility called NeoProgrammer, and patches the resulting dump with a free script. After flashing the patched image and restoring the original, the laptop boots without the password prompt.",
+        "Tom's Hardware describes the technique as \"niche, known mostly by technicians.\" The report credits the channel with giving the bypass mass attention through an easy-to-follow tutorial. That framing is fair: the same method has circulated in repair forums for years, but it has rarely reached a general audience.",
+        "The history matters. A Badcaps forum user named Knucklegrumble published a free Python auto-patcher for the same task on August 13, 2020. Mark Juvan, a security researcher, reverse-engineered a commercial version of the exploit for his master's thesis at Radboud University Nijmegen in August 2024. Neither source is new.",
+        "The report frames the method as a way to keep laptops that would otherwise be broken up for parts. That is the practical appeal: the repair cost is low, and retired corporate fleets are a large source of supply.",
+        "What is new is the reach. A tutorial with more than half a million views changes how buyers view locked laptops. It also gives sellers a reason to advertise a locked machine as repairable rather than scrap. That shift is small, but it is the kind of change that moves prices in the second-hand market."
+      ]
+    },
+    {
+      "heading": "How does the supervisor password bypass work?",
+      "paragraphs": [
+        "A supervisor password is a firmware-level lock. It protects settings such as boot order, security options, and network configuration. Companies use it to stop employees from changing the installed operating system or disabling security features. Without the password, a user can change only basic settings such as language and time.",
+        "The password is not stored inside Windows or another operating system. It sits in the laptop's embedded controller, a separate chip that handles low-level system tasks. The firmware treats part of that controller as EEPROM memory. That design choice is the opening the exploit uses.",
+        "The firmware itself lives on a SPI flash chip on the motherboard. The CH341A is a low-cost USB programmer that can read, write, and erase such chips. A clip connects the programmer to the chip, so the chip does not need to be desoldered. The video uses this clip method, which keeps the repair within reach of careful hobbyists.",
+        "The workflow is dump, patch, flash, and restore. NeoProgrammer saves a copy of the firmware. The free script replaces two DXE drivers with modified versions that interrupt password verification during boot. The patched image runs long enough to clear the stored password. The original firmware is then flashed back, and the laptop starts normally.",
+        "Juvan's thesis explains why the patched drivers run at all. Intel Boot Guard verifies the earliest boot phases, but Lenovo is responsible for checking later DXE code. On the T460 he tested, the verification did not properly cover the modified region. Lenovo's own EmulatedEepromDxe driver also exposes read and write access to the memory where the password sits.",
+        "The modified drivers matter because DXE is the stage where the firmware loads most of its services. A driver that runs there can change how the boot process behaves before Windows or Linux starts. Replacing two of those drivers gives the patched firmware control over the password prompt itself, rather than over the data on the disk.",
+        "The process carries real risk. A corrupted dump can leave the laptop unusable, and the original copy is the only reliable recovery path. The Badcaps author warns that the script is free, intended for education, and used at the owner's risk. An anti-tamper switch can also block flashing unless it is held down during the procedure."
+      ]
+    },
+    {
+      "heading": "Which ThinkPads can be unlocked, and which cannot?",
+      "paragraphs": [
+        "The documented method covers ThinkPads with 4th- to 8th-generation Intel Core processors. The Badcaps author reported success on 8 to 10 different models in that range. The video demonstrates a T470, which falls inside the supported group. Buyers should check the processor generation before assuming a listing is repairable.",
+        "A locked machine gives the owner very little room to work. The BIOS asks for the supervisor password before it will open the boot menu or change security settings. A buyer who cannot supply the password may still be able to use the installed drive, but cannot prepare a new one without another computer.",
+        "Newer ThinkPads are a different story. Juvan's thesis states that \"this exact exploit does not work on newer ThinkPads as the SVP is stored elsewhere.\" Lenovo changed where the password lives, so the old patcher has nothing to overwrite. A newer machine can still be locked, but this specific technique will not free it.",
+        "There is a partial workaround for some newer laptops. A second video from the same channel, posted on October 23, 2026, shows a locked machine with a 13th-generation Core i7-1355U processor. The presenter removes its SSD, installs Windows on that drive using a donor ThinkPad T470, runs Sysprep, and moves the drive back. The laptop then boots with 16GB of RAM.",
+        "That is not an unlock. The firmware password remains in place, so boot order and security settings stay restricted. The method works only because the storage is removable and another computer is available. It solves the immediate problem of using the laptop, not the underlying lock.",
+        "No public evidence surfaced of a working supervisor-password removal for 9th-generation or newer ThinkPads. Lenovo's official guidance points in a different direction: a service provider replaces the system board. That repair adds parts and labour to the cost of an older laptop, which is why many locked units are sold for parts.",
+        "The practical rule is simple. A 4th- to 8th-generation ThinkPad is a candidate for the programmer method. A newer model is a candidate for the drive-swap workaround at best. Neither category is automatically a bargain, because condition, battery health, and screen quality still matter."
+      ]
+    },
+    {
+      "heading": "Why are BIOS-locked ThinkPads so cheap?",
+      "paragraphs": [
+        "Large organisations buy ThinkPads in bulk and lock the firmware before handing them out. The password keeps workers from changing the boot order or installing another operating system. When the machines are retired, the storage is often removed or destroyed, but the supervisor password is rarely documented for the next owner.",
+        "A locked laptop cannot easily boot from a USB drive or change its boot order. Many buyers see a parts machine, and sellers price accordingly. Tom's Hardware describes these laptops as \"incredibly cheap\" because of the lack of access. The discount reflects uncertainty as much as the lock itself.",
+        "The video frames locked units as a reseller opportunity: buy low, unlock, clean, and resell. That model depends on volume and skill. A failed flash can turn a cheap laptop into a dead board, and not every locked listing is otherwise healthy. The margin disappears when the repair fails or the battery is worn out.",
+        "The environmental case is straightforward. The UN's Global E-waste Monitor recorded 62 million tonnes of electronic waste in 2022, up 82% from 2010. Only 22.3% of that mass was documented as properly collected and recycled. The report expects annual generation to reach 82 million tonnes by 2030.",
+        "A ThinkPad that needs a new system board may be scrapped. A ThinkPad that needs a firmware patch can return to service. That difference is tiny at the scale of global e-waste, but it is real for each machine and each buyer. Repair knowledge is one of the few levers that extends a laptop's useful life without new manufacturing."
+      ]
+    },
+    {
+      "heading": "Is this a security problem for companies?",
+      "paragraphs": [
+        "The supervisor password is a configuration control, not a data-protection feature. It stops someone from changing boot settings or installing another operating system. It does not encrypt the drive or protect files once the operating system is running. Companies should not treat it as a substitute for disk encryption.",
+        "Once an attacker has physical access, the threat model changes. Juvan notes that Secure Boot does not help when someone can reflash the firmware chip. Secure Boot checks software signatures, but it is not designed to stop hardware tampering. A person with the right tools can work around it.",
+        "Intel Boot Guard raises the bar, but it does not close the gap on these models. The thesis found that the DXE region was not properly verified on the T460. The anti-tamper switch could also be taped down during flashing, and the test laptop lacked a hardware write-protect jumper. Each control had a weakness that compounded the others.",
+        "For IT teams, the lesson is not that ThinkPads are uniquely weak. It is that a firmware password is a speed bump, not a vault. Data protection still depends on storage encryption, account controls, and a clean disposal process. A locked BIOS does not sanitise a drive, and it does not make a lost laptop safe.",
+        "Lenovo's public position is blunt. Its user guide states: \"If you forget your supervisor password, there is no service procedure to remove the password.\" The documented fix is a system-board replacement, with parts and labour charged. That guidance is written for the owner who has lost the password, not for a refurbisher with a programmer.",
+        "The physical requirement cuts both ways. It means the bypass is not a remote attack, and it leaves evidence such as an opened chassis or a broken seal. Companies that care about tamper detection can use labels and asset checks, but those measures do not make the firmware password stronger.",
+        "The free patcher contradicts that guidance for older models. Companies should assume that a determined owner of the hardware can remove the lock. They should also remove the password themselves before resale, rather than leave the problem to the next buyer. Only work on hardware you own or are authorised to repair."
+      ]
+    },
+    {
+      "heading": "What should buyers and IT teams do?",
+      "paragraphs": [
+        "Buyers should check the processor generation before bidding. A 4th- to 8th-generation ThinkPad is a candidate for the documented method. A 9th-generation or newer machine is not, unless the plan is the drive-swap workaround. Ask for a photo of the BIOS prompt and the exact model number before paying.",
+        "Confirm which password is set. A supervisor password locks firmware settings, while a power-on password blocks startup. The method described here targets the supervisor password. A seller may not know the difference, so a photo of the prompt is more useful than a verbal description.",
+        "Budget for more than the programmer. A CH341A costs about $10, but a reliable repair also needs a clip, a second computer, and time. A corrupted firmware dump can turn a cheap laptop into a dead board. The Badcaps thread now runs to 236 pages, which shows how much trial and error the process can involve.",
+        "Check the rest of the machine before valuing the repair. A worn battery, a failing screen, or a missing power adapter can cost more than the laptop is worth. A return policy matters when the seller cannot confirm the password status.",
+        "IT teams should record supervisor passwords in the asset database. Before disposal, remove the password, wipe the storage, and confirm the firmware is at factory defaults. A resale partner should sign off on both steps. The alternative is a machine that leaves the building with a lock nobody can open.",
+        "Keep the security layers separate. Use firmware passwords to protect configuration, full-disk encryption to protect data, and tamper-evident seals to detect opening. No single control covers all three. The ThinkPad case shows what happens when a configuration lock is mistaken for a data-protection measure."
+      ]
+    },
+    {
+      "heading": "What happens next for locked-laptop resale?",
+      "paragraphs": [
+        "The immediate effect is attention. A tutorial with more than half a million views can move prices for locked 4th- to 8th-generation ThinkPads. Resellers may bid more aggressively now that the recipe is easy to find. Buyers who already own a programmer may find fewer bargains.",
+        "The longer-term effect is research. Juvan's thesis suggests checking whether Lenovo's code verification is also flawed on newer models. If it is, the next generation of locked laptops could become repairable too. That would be a bigger story than the current tutorial, because it would affect machines still in corporate use.",
+        "A firmware fix for these older machines would be difficult to deploy on hardware that is out of warranty. The practical fix is process: clear passwords before disposal and document what was done. That costs far less than a board replacement and avoids the resale problem entirely.",
+        "For buyers, the lesson is to separate a cheap laptop from a usable one. A locked ThinkPad is only a bargain if the lock can be removed safely, or if the drive can be prepared elsewhere. The technique is old, the reporting is new, and the result is a small correction to the resale market. It does not make every locked laptop a good deal."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "The Hardware Hacking Handbook",
+      "author": "Jasper van Woudenberg and Colin O'Flynn",
+      "year": "2021",
+      "link": "https://openlibrary.org/works/OL27740875W",
+      "note": "Explains how physical access and debug interfaces undermine device security, which is the premise behind SPI flash attacks."
+    },
+    {
+      "title": "Rootkits and Bootkits",
+      "author": "Alex Matrosov, Eugene Rodionov, and Sergey Bratus",
+      "year": "2019",
+      "link": "https://openlibrary.org/works/OL20154227W",
+      "note": "Covers UEFI boot phases and firmware implants, useful for understanding why DXE drivers matter in this bypass."
+    },
+    {
+      "title": "Repair Revolution",
+      "author": "John Wackman and Elizabeth Knight",
+      "year": "2020",
+      "link": "https://openlibrary.org/works/OL21876350W",
+      "note": "Documents the repair movement and the case for reusing devices instead of scrapping them."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tom's Hardware - $10 programmer saves BIOS-locked Lenovo ThinkPads from the dump",
+      "url": "https://www.tomshardware.com/laptops/usd10-programmer-saves-bios-locked-lenovo-thinkpads-from-the-dump-exploit-bypasses-supervisor-passwords-to-save-4th-to-8th-gen-intel-models-from-e-waste"
+    },
+    {
+      "name": "Radboud University - Bypassing the BIOS supervisor password (MSc thesis)",
+      "url": "https://www.cs.ru.nl/masters-theses/2024/M_Juvan___Bypassing_the_BIOS_supervisor_password.pdf"
+    },
+    {
+      "name": "Badcaps - LENOVO BIOS AUTO-PATCHER for Supervisor Password Removal",
+      "url": "https://www.badcaps.net/forum/troubleshooting-hardware-devices-and-electronics-theory/troubleshooting-laptops-tablets-and-mobile-devices/bios-requests-only/78215-lenovo-bios-auto-patcher-for-supervisor-password-removal"
+    },
+    {
+      "name": "YouTube - Rebooted by Hileeq: the $10 ThinkPad BIOS unlock tutorial",
+      "url": "https://www.youtube.com/watch?v=3_ON_tEWO1Q"
+    },
+    {
+      "name": "YouTube - Rebooted by Hileeq: the drive-swap workaround for a newer locked laptop",
+      "url": "https://www.youtube.com/watch?v=FFF-AJyTJKM"
+    },
+    {
+      "name": "Lenovo - Set, change, and remove a password (ThinkPad user guide)",
+      "url": "https://download.lenovo.com/pccbbs/pubs/tp_t16_p16s_t14_p14s/ug/html_en/en/Set,_change,_and_remove_a_password.html"
+    },
+    {
+      "name": "UNITAR - Global e-Waste Monitor 2024",
+      "url": "https://unitar.org/about/news-stories/press/global-e-waste-monitor-2024-electronic-waste-rising-five-times-faster-documented-e-waste-recycling"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I unlock a BIOS-locked ThinkPad with a $10 programmer?",
+      "answer": "For many ThinkPads with 4th- to 8th-generation Intel processors, yes. The method needs a CH341A programmer, a clip, a second computer, and the free patcher. It also carries a real risk of bricking the laptop if the firmware dump is bad."
+    },
+    {
+      "question": "Does the trick work on 9th-generation or newer ThinkPads?",
+      "answer": "No documented method removes the supervisor password on newer ThinkPads, because the password is stored elsewhere. A drive-swap workaround can make some newer locked laptops usable, but the firmware password remains in place."
+    },
+    {
+      "question": "Is a supervisor password the same as disk encryption?",
+      "answer": "No. A supervisor password protects firmware settings such as boot order and security options. It does not encrypt the drive or protect files once the operating system is running."
+    },
+    {
+      "question": "Why do companies set a supervisor password?",
+      "answer": "It keeps employees from changing the boot order, booting another operating system, or disabling security settings. It is a configuration control for corporate fleets, not a data-protection tool."
+    },
+    {
+      "question": "What does Lenovo say about a forgotten supervisor password?",
+      "answer": "Lenovo's user guide says there is no service procedure to remove the password. The documented fix is to have a Lenovo authorised service provider replace the system board, with parts and labour charged."
+    },
+    {
+      "question": "Is removing a BIOS password legal?",
+      "answer": "Only attempt it on hardware you own or are authorised to repair. Removing a firmware password from someone else's machine can breach policy or law, even when the technique is publicly documented."
+    }
+  ],
+  "tags": [
+    "ThinkPad",
+    "Lenovo",
+    "BIOS security",
+    "right to repair",
+    "e-waste",
+    "hardware hacking"
+  ]
+}
