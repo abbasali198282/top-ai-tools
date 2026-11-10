@@ -1,0 +1,221 @@
+{
+  "slug": "businesses-in-chatgpt-profiles-business-agents",
+  "title": "OpenAI opens Businesses in ChatGPT: claim a profile, build a Business Agent",
+  "metaTitle": "Businesses in ChatGPT: profiles and Business Agents explained",
+  "metaDescription": "OpenAI's Businesses in ChatGPT beta lets merchants claim profiles, track mentions and launch labelled Business Agents. Here is what it does and does not do.",
+  "category": "Websites & Internet",
+  "keyword": "Businesses in ChatGPT",
+  "summary": "OpenAI opened Businesses in ChatGPT in beta on 10 November 2026. Firms can claim a verified Business Hub profile, see mentions and clicks, and eligible US ecommerce businesses can launch a labelled agent. Visibility is not guaranteed and agents cannot take payments.",
+  "publishedAt": "2026-11-11T01:55:00Z",
+  "heroImage": "https://images.ctfassets.net/kftzwdyauwt9/7Eicp7g84HA3PCzyVJTfbT/d423890d5a1a863bf69a57bcbbbf6e99/business-agents-blog-social.png?w=1600&h=900&fit=fill",
+  "heroImageCredit": "OpenAI",
+  "heroImageSourceUrl": "https://openai.com/index/introducing-businesses-chatgpt/",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2026,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Launch date",
+      "value": "10 November 2026, in beta",
+      "source": "OpenAI"
+    },
+    {
+      "label": "Weekly ChatGPT users cited",
+      "value": "1.2 billion",
+      "source": "OpenAI"
+    },
+    {
+      "label": "Business Agents availability",
+      "value": "Eligible ecommerce and online service businesses in the US",
+      "source": "OpenAI"
+    },
+    {
+      "label": "Verification for the blue check",
+      "value": "Persona identity check",
+      "source": "OpenAI Help Center"
+    },
+    {
+      "label": "Insights reporting window",
+      "value": "Past 28 days, aggregated",
+      "source": "OpenAI Help Center"
+    },
+    {
+      "label": "Agent transaction limits",
+      "value": "No purchases, bookings or order checks",
+      "source": "OpenAI Help Center"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did OpenAI launch inside ChatGPT?",
+      "paragraphs": [
+        "OpenAI opened a beta called Businesses in ChatGPT on 10 November 2026. It adds claimable company profiles, an analytics dashboard and, for some US merchants, AI agents that answer questions on a business's behalf. OpenAI says ChatGPT reaches 1.2 billion people each week.",
+        "The launch has two main parts. Business Hub is a management console where a company claims its listing, corrects its details and connects a product feed with prices and availability. Business Agents are separate, labelled chats that speak for a business when a shopper asks for more detail.",
+        "Business Hub sits in the ChatGPT sidebar. A verified business can update its description, category, logo, cover image, delivery policy and return policy. It can also upload a CSV product feed or connect a Shopify store, which OpenAI says helps ChatGPT work from fresher information.",
+        "Agents are narrower. OpenAI limits them to eligible ecommerce and online service businesses in the United States. A shopper meets one when a business appears in a ChatGPT answer and chooses to open the profile, then starts a conversation.",
+        "OpenAI presents the release as groundwork rather than a finished marketplace. \"Today's announcement is an early step in bringing businesses more deeply into ChatGPT,\" the company wrote in its blog post. It said people turn to AI to discover products, compare options and make decisions, and that it plans to add markets, categories and tools for larger organisations."
+      ],
+      "bullets": [
+        "Business Hub: claim, verify and edit a profile, with product feeds from Shopify or CSV.",
+        "Business Agents: labelled chats for eligible US ecommerce and online service businesses.",
+        "Insights: aggregated mentions, website clicks and discovery topics.",
+        "Ads link: businesses can sponsor an agent and use it as a destination for ChatGPT Ads."
+      ]
+    },
+    {
+      "heading": "How do you claim a business profile in ChatGPT?",
+      "paragraphs": [
+        "Claiming starts inside ChatGPT. The owner or an authorised representative opens Business Hub from the sidebar, searches for the business and selects the matching listing. If the business is not listed, some eligible online businesses can add it.",
+        "OpenAI offers four verification routes: a code by text or automated call to the business phone, a code to a business email address, a DNS TXT record on the website domain, or a Shopify store connection. Enterprise customers and advertisers can work through their OpenAI representative instead.",
+        "A successful claim is not the same as a blue check. To publish changes, connect a feed, view insights or create an agent, the claimant must complete an identity check with Persona. OpenAI says it may ask for a government-issued ID, business registration information and proof of authority.",
+        "OpenAI reviews each claim and emails a decision or a request for more information. The blue badge appears only after the Persona check is approved. Claimants can invite teammates or an agency, but each person needs their own ChatGPT account.",
+        "Coverage is uneven at launch. OpenAI says eligible businesses can claim a profile wherever ChatGPT is available. Local stores and restaurants can currently claim only an existing US listing, so many smaller outlets are shut out for now.",
+        "A product feed is optional and separate from an agent. OpenAI says connecting a feed does not publish an agent or guarantee that ChatGPT recommends those products. Feed entries must follow OpenAI's commerce policies and a required file specification.",
+        "Control has limits too. Each brand is managed separately, and OpenAI says central management across a parent company's brands and locations is not available. Only unpublished drafts can be deleted. Support cannot unpublish or hide a published profile, according to the help centre.",
+        "OpenAI also warns that edits may take time to appear. Its reviewers publish changes, and ChatGPT can still draw on other sources when answering a question about the business.",
+        "That makes verification more than a formality. A profile can shape what ChatGPT says about a business, but OpenAI says profiles may pull from other sources. A merchant should expect a gradual correction, not an instant rewrite of every answer."
+      ]
+    },
+    {
+      "heading": "What can a ChatGPT Business Agent do, and what can it not do?",
+      "paragraphs": [
+        "An agent is built from instructions and business context supplied by the company. It can explain what a business sells, compare two products and answer follow-up questions about policies. The Verge describes it as a way to handle comparison shopping inside ChatGPT.",
+        "OpenAI positions the agent as the free, organic route into a conversation that it also sells as advertising. \"Think of the business agent as the organic experience,\" Benji Shomair, OpenAI's vice president of monetisation, said at a press briefing. \"The sponsored agent is the paid experience, but the agent that sits behind it should be the same.\"",
+        "Every agent chat is labelled and kept separate from the user's original ChatGPT thread. OpenAI says the agent's answers are distinct from ChatGPT's own. Businesses cannot read those conversations. They receive aggregate themes instead, and OpenAI does not let them plug in an outside agent.",
+        "OpenAI's help centre lists firm limits. An agent cannot complete a purchase, make a booking or check a customer's order. It can explain products and policies and link to the business's website, where the transaction happens. A separate ChatGPT plugin's data is not used by the agent.",
+        "The agent also inherits the eligibility rules. A business needs a website, must operate in the US and must fit a category that OpenAI accepts. Some businesses can manage a profile without qualifying for an agent. OpenAI reviews an agent before publication, and its profile policy lets it remove content or profiles that break the rules.",
+        "When no agent is available, people can still see the profile and any information OpenAI has gathered. ChatGPT continues to make independent recommendations and comparisons. The agent is an opt-in extra layer, not a replacement for the main answer."
+      ]
+    },
+    {
+      "heading": "What do the new ChatGPT insights actually measure?",
+      "paragraphs": [
+        "Business Hub includes an Insights tab with three main measures. Mentions count times ChatGPT references the business's website, or shows a local result for its location. Website clicks count clicks on links from supported ChatGPT surfaces. Discovery topics group themes from answers that cited the business.",
+        "Mentions and clicks are aggregated over the past 28 days, according to OpenAI's help centre. OpenAI hides data when volumes fall below a reporting threshold. A blank metric does not prove zero activity; it may mean the threshold was not met or reporting is unavailable.",
+        "For a small merchant, a month of activity may be too thin to clear that threshold. The dashboard can stay empty even when ChatGPT mentions the brand. OpenAI says a blank count is not evidence of no activity.",
+        "The definitions matter. For an online business, a mention requires a reference to the website, not just the brand name. Clicks are not completed visits or purchases. Discovery topics do not expose prompts. An OpenAI spokesperson told Digiday that share of voice is not part of the beta.",
+        "This is new information for an industry built on estimates. Agencies have used tools such as Peec.ai, Otterly.AI and Semrush to guess how brands appear in AI answers. Those products infer visibility from search data, traffic panels and modelling rather than OpenAI's logs.",
+        "Farhad Divecha, group chief executive of Accuracast, told Digiday that access to first-party data could show how far off those estimates were. \"If their estimation data was wildly erroneous, that will make us rethink paying for those tools,\" he said. Debra Aho Williamson of Sonata Insights said OpenAI's move \"will take some of the power away from the third-party companies\".",
+        "OpenAI still sets the terms. It decides what counts, what is withheld and how far back the numbers go. Digiday reported that an advertising executive with access saw a chart covering seven or 28 days, while OpenAI declined to say how long mentions are tracked."
+      ]
+    },
+    {
+      "heading": "Is this just advertising with extra steps?",
+      "paragraphs": [
+        "The agent itself is free to claim and publish. But OpenAI also sells sponsored agents, and a Business Agent can serve as the landing point for a ChatGPT ad. Sponsored placements are labelled and separated from ChatGPT's answers, the company says.",
+        "Digiday reported in September that OpenAI had begun testing sponsored agents as a paid format. Shomair said early tests showed promising results, especially in the depth of conversations between consumers and businesses. He described shoppers working through size, colour and price before moving to a related purchase.",
+        "OpenAI insists that money does not buy a better answer. Its help centre says advertising does not influence ChatGPT's independent answers. It also says claiming a business does not guarantee more visibility. Shomair told Digiday that the core product must stay objective.",
+        "The commercial logic is straightforward. If a shopper starts with an agent, the business gets a chance to answer objections before the sale. OpenAI gets a format it can sell, while keeping the conversation inside its product.",
+        "Those two promises will be tested in practice. The same agent can appear organically or behind a paid placement, so the label becomes the main signal that separates them. If users cannot tell the difference, trust in the answers suffers.",
+        "OpenAI has not committed to keeping the tools free. Shomair declined to give a broader rollout timeline and did not rule out a paid model in future, Digiday reported. For now, there is no published price for a profile or a standard agent."
+      ]
+    },
+    {
+      "heading": "What are the biggest limitations and risks?",
+      "paragraphs": [
+        "The blue check confirms identity, not accuracy. OpenAI's policy says profiles may include information from other sources. The company does not verify every detail or resolve every factual dispute, and businesses remain responsible for what they submit.",
+        "Eligibility is also narrow. Agents are US-only and limited to ecommerce and online services. Local shops and restaurants can only claim an existing US listing. Claiming a parent brand does not claim its locations, and there is no central dashboard for a multi-brand group.",
+        "Then there is the data gap. Businesses can see that people clicked, but not what they asked or whether they bought. Low-volume counts are withheld. That limits how far a merchant can attribute sales to ChatGPT, and it leaves room for misleading claims by agencies selling AI visibility services.",
+        "OpenAI's rules ban fake or duplicate profiles, fabricated reviews and unsupported guarantees. Enforcement is harder to judge during a beta. If a profile is claimed by the wrong party, the dispute runs through OpenAI's review rather than an outside adjudicator.",
+        "Users carry some of the burden. They need to notice the label, understand that an agent speaks for the business and ask for a source when an answer matters. ChatGPT can still answer from other sources even when a claimed profile exists.",
+        "The arrangement also gives OpenAI a gatekeeping role. It decides which categories qualify, which profiles carry a badge and which agents stay live. Businesses that depend on ChatGPT for discovery have little leverage over those calls."
+      ]
+    },
+    {
+      "heading": "What should businesses and users watch next?",
+      "paragraphs": [
+        "OpenAI says it will expand Businesses in ChatGPT to more markets and categories. It also plans tools for organisations with more complex needs. The obvious next questions are when agents reach local businesses, when Business Agents leave the United States and whether Shopify's catalogue becomes the default product layer.",
+        "Business Hub also borrows a familiar idea. Google has offered free business profiles for years, and Bing runs its own places listing. The difference is that ChatGPT presents the business inside a conversation, and OpenAI decides when a profile appears. That makes discovery less predictable for merchants used to a page of search results.",
+        "Three signals are worth tracking. First, whether claimed profiles change how often ChatGPT cites a business, which OpenAI says is not guaranteed. Second, whether sponsored agents crowd organic answers in practice. Third, whether OpenAI starts charging for profiles or insights.",
+        "For businesses, the practical steps are unglamorous. Claim the listing, complete Persona verification, keep the product feed accurate and test the agent with real customer questions. Treat clicks as a weak signal, not revenue. Ignore agencies that promise a ranking boost inside ChatGPT.",
+        "For users, the check is simpler. Look for the label, remember that the agent works for the business and compare its claims with the linked website. ChatGPT's own answer and a business agent's answer are not the same thing.",
+        "Businesses in ChatGPT is therefore less a storefront than a claim layer. It gives companies a way to correct the record and a narrow channel to talk to customers. It does not give them control over what ChatGPT recommends, and that distinction will define the beta."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "Platform Revolution",
+      "author": "Geoffrey G. Parker, Marshall W. Van Alstyne, Sangeet Paul Choudary",
+      "year": "2016",
+      "link": "https://openlibrary.org/works/OL21144253W",
+      "note": "Explains how multi-sided platforms create value by connecting businesses and users, the model OpenAI is extending into product discovery and local commerce."
+    },
+    {
+      "title": "The Filter Bubble",
+      "author": "Eli Pariser",
+      "year": "2011",
+      "link": "https://openlibrary.org/works/OL15747216W",
+      "note": "An early warning about algorithmic intermediaries shaping what people discover, which is now the central question as ChatGPT becomes a recommendation surface."
+    },
+    {
+      "title": "Invisible Engines",
+      "author": "David S. Evans, Andrei Hagiu, Richard Schmalensee",
+      "year": "2006",
+      "link": "https://openlibrary.org/works/OL20928785W",
+      "note": "Studies software platforms that sit between buyers and sellers and control the rules of exchange, the role Business Hub now plays for merchants."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenAI - Introducing Businesses in ChatGPT",
+      "url": "https://openai.com/index/introducing-businesses-chatgpt/"
+    },
+    {
+      "name": "OpenAI Help Center - Setting up your business on ChatGPT",
+      "url": "https://help.openai.com/en/articles/20001635-setting-up-your-business-on-chatgpt"
+    },
+    {
+      "name": "OpenAI - Businesses in ChatGPT policy",
+      "url": "https://openai.com/policies/businesses-in-chatgpt/"
+    },
+    {
+      "name": "The Verge - ChatGPT is getting verified AI 'Business Agents'",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1030552/openai-chatgpt-business-agents-hub"
+    },
+    {
+      "name": "Reuters - OpenAI lets businesses claim ChatGPT profiles, adds AI agents for US e-commerce firms",
+      "url": "https://www.reuters.com/technology/openai-lets-businesses-claim-chatgpt-profiles-adds-ai-agents-us-e-commerce-firms-2026-11-10/"
+    },
+    {
+      "name": "Digiday - OpenAI's new business agents give brands a free way into the conversation it's also selling as an ad",
+      "url": "https://digiday.com/marketing/openais-new-business-agents-give-brands-a-free-way-into-the-conversation-its-also-selling-as-an-ad/"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Businesses in ChatGPT free?",
+      "answer": "Yes during the beta. OpenAI does not require an ads account or an Enterprise agreement to claim an eligible business. An executive said Business Hub and agents are free for now, and OpenAI has not ruled out charging later."
+    },
+    {
+      "question": "Does claiming a profile make ChatGPT recommend my business more?",
+      "answer": "No. OpenAI says claiming lets you manage your information but does not guarantee visibility or control over ChatGPT's independent answers. Advertising does not influence those answers, according to OpenAI's help centre."
+    },
+    {
+      "question": "Who can launch a Business Agent?",
+      "answer": "Eligible ecommerce and online service businesses in the United States with a website can publish one, subject to OpenAI's category and policy checks. Local stores and restaurants cannot yet create agents and can only claim an existing US listing."
+    },
+    {
+      "question": "Can a Business Agent take payments, bookings or check an order?",
+      "answer": "No. The agent can explain products and policies and link to the business's website, where the customer completes the transaction. It cannot make purchases, bookings or order lookups."
+    },
+    {
+      "question": "Can businesses read conversations with their agent?",
+      "answer": "No. Businesses see aggregated mentions, clicks and discovery themes, not individual prompts or chats. OpenAI applies reporting thresholds and withholds low-volume data."
+    },
+    {
+      "question": "What does the blue check mean?",
+      "answer": "It means the business passed OpenAI's Persona identity verification, not that every profile detail is independently verified. OpenAI says profiles may include information from other sources and that it does not resolve every factual dispute."
+    }
+  ],
+  "tags": [
+    "OpenAI",
+    "ChatGPT",
+    "AI agents",
+    "small business",
+    "e-commerce",
+    "AI search"
+  ]
+}
