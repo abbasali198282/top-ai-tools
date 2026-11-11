@@ -1,0 +1,230 @@
+{
+  "slug": "anthropic-claude-meetings-sheets-office-suite",
+  "title": "Claude Meetings and Sheets: Anthropic's office-suite push explained",
+  "metaTitle": "Claude Meetings, Sheets and Data: Anthropic office suite",
+  "metaDescription": "Anthropic launched Claude Meetings, Sheets and Whiteboards on 10 November 2026. What each tool does, who can use it, and where the limits are for teams.",
+  "category": "New Technology",
+  "keyword": "Claude Meetings",
+  "summary": "Anthropic launched Claude Sheets and Whiteboards in beta and made Claude Data generally available on 10 November 2026. Claude Meetings is in beta for Team and Enterprise users on Google Meet.",
+  "publishedAt": "2026-11-11T03:24:32Z",
+  "heroImage": "https://claude.com/resources/articles/sheets-whiteboards-data/opengraph-image/og",
+  "heroImageCredit": "Anthropic",
+  "heroImageSourceUrl": "https://claude.com/resources/articles/sheets-whiteboards-data",
+  "videoUrl": null,
+  "videoTitle": null,
+  "videoCredit": null,
+  "wordCount": 2171,
+  "readingTime": "10 min read",
+  "keyFacts": [
+    {
+      "label": "Announcement date",
+      "value": "10 November 2026, at an event in San Francisco",
+      "source": "TechCrunch"
+    },
+    {
+      "label": "Claude Meetings availability",
+      "value": "Beta for Team and Enterprise plans, starting with Google Meet",
+      "source": "TechCrunch"
+    },
+    {
+      "label": "Claude Sheets and Whiteboards",
+      "value": "Beta on paid plans across web, desktop and mobile",
+      "source": "Anthropic"
+    },
+    {
+      "label": "Claude Data",
+      "value": "Generally available on paid plans, formerly Claude Dashboards",
+      "source": "Anthropic"
+    },
+    {
+      "label": "Anthropic revenue run rate",
+      "value": "$81 billion as of 31 October 2026, up $10 billion from September",
+      "source": "Investing.com, citing the IPO filing"
+    },
+    {
+      "label": "IPO valuation",
+      "value": "Up to $1.405 trillion fully diluted at $78 per share",
+      "source": "SEC Form S-1/A"
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What did Anthropic announce on 10 November 2026?",
+      "paragraphs": [
+        "Anthropic used an event in San Francisco on Tuesday, 10 November 2026, to push Claude beyond chat and into everyday office work. The company launched Claude Sheets and Claude Whiteboards in beta, made Claude Data generally available, and announced Claude Meetings. It also upgraded interactive connectors so partner apps can open as full applications beside a conversation.",
+        "The products follow one idea. Claude should work inside the files, calls and dashboards where teams already spend their day. Anthropic says the new tools sit alongside its existing apps for documents, slide decks, designs and short animations. Context is meant to carry from a whiteboard to a spreadsheet to a dashboard without the user repeating the details.",
+        "Claude Sheets and Claude Whiteboards are available in beta on paid plans, across web, desktop and mobile. Claude Data is generally available on paid plans and needs a data connector, such as a warehouse or CRM. Claude Meetings is narrower. TechCrunch, Reuters and Engadget place it in beta for Team and Enterprise customers, starting with Google Meet.",
+        "The launch is Anthropic's most direct move into productivity software, a market dominated by Microsoft 365 and Google Workspace. It also lands in the middle of the company's IPO process, which puts unusual attention on a product beta. Anthropic is asking investors to value a model maker as a platform company, not only as an API supplier.",
+        "Anthropic's own announcement describes Claude Meetings as \"coming soon\", while TechCrunch, Reuters and Engadget reported a beta for Team and Enterprise customers. The difference matters for buyers. The spreadsheet and whiteboard tools can be tested now, but the meeting agent may not appear in every eligible workspace immediately."
+      ]
+    },
+    {
+      "heading": "How does Claude Meetings work inside a video call?",
+      "paragraphs": [
+        "According to TechCrunch and Engadget, Claude joins a call as a visible participant and posts a notice in the meeting chat. During the call it can draft the plan under discussion and map a timeline onto a whiteboard. It can also answer questions in chat and pull figures from connected work apps. After the call, notes, action items and other materials appear in claude.ai.",
+        "Anthropic built guardrails around external guests. Claude will not join a call with outside guests unless an administrator authorises it. It leaves automatically if an external guest joins anyway. That design tries to answer the obvious objection. A meeting agent that listens to confidential calls needs visible consent and an exit path.",
+        "The meeting agent is also a distribution trick. The feature is sold to Team and Enterprise customers, but the other people on the call do not need Claude. Claude's notes and action items become a shared artefact, which gives colleagues a reason to open Claude even if they never subscribed. The same logic applies to Whiteboards, which can build while a meeting runs.",
+        "At launch, the integration list is short. It covers Google Meet only. Google already offers a Gemini meeting agent inside Meet, and standalone tools such as Otter.ai and Fireflies.ai offer meeting assistants. Anthropic's difference is not note-taking. It is the ability to act during the call, using the same connectors and files the team already shares with Claude.",
+        "Anthropic's product post says Claude Meetings will let users add Claude to a call. Claude can then take notes and update documents during the conversation. The company has not published a general-availability date or a separate price for the meeting feature. Nor has it listed supported platforms beyond Google Meet.",
+        "The company has also not explained how long meeting notes are stored or whether administrators can export them. Nor has it said how Claude's output interacts with existing retention rules. Those are routine procurement questions for regulated industries. A bank or hospital cannot adopt a meeting agent until it knows where the transcript lives and who can delete it."
+      ]
+    },
+    {
+      "heading": "What can Claude Sheets and Whiteboards actually do?",
+      "paragraphs": [
+        "Claude Sheets generates spreadsheets from a prompt, such as a campaign tracker or a hiring budget. Files can include multiple tabs, formulas, formatting and drop-down menus. Claude edits cells alongside the team and outlines each change, so users can see what it altered. Sheets can be shared, and a file can be exported to .xlsx or CSV when someone needs full Excel features.",
+        "The tool is deliberately modest. Nicholas Lin, an Anthropic product leader, told Bloomberg that Claude Sheets is \"relatively basic\". According to Investing.com, he said it is not designed for sophisticated financial modelling or advanced enterprise workloads. Anthropic expects teams to keep using Excel or Google Sheets for heavy models, and it offers Claude for Excel for that work. Work can also continue in Airtable, Asana, monday.com and Smartsheet.",
+        "Whiteboards targets the messy part of planning. A team talks through a plan and Claude turns it into a board with a timeline, owners and dates. In a retrospective, it can group notes by theme and draft action items for each person. Users can drag a box around part of the board and ask questions about that section. When the session ends, Claude can turn the board into a document or deck. It can also move the board into Lucid, Miro or Vani by Zoho.",
+        "Claude Data, formerly Claude Dashboards, is the most mature piece. It connects to warehouses and CRMs, and Anthropic lists Amplitude, Mixpanel, Omni, PostHog and Sigma as partners. Data teams can certify queries so charts carry a \"certified\" badge. Live sharing lets colleagues see current numbers without direct connector access. The service also adds design systems, per-dashboard caching, and tracked changes with rollback.",
+        "The connective tissue is Anthropic's Model Context Protocol. Anthropic says Claude Marketplace lists more than 9,000 connectors and plugins. Interactive connectors now open partner apps in full screen beside the chat. A user can work in Adobe, Atlassian, Box or Notion and ask Claude to make changes in the same view.",
+        "The export options are just as important as the editing features. Files leave as .xlsx or CSV, and boards move into Lucid, Miro or Vani. Trackers can continue in Airtable, Asana, monday.com or Smartsheet. Anthropic is not trying to trap the file. It is trying to trap the context around the file, because that context is what makes leaving Claude expensive."
+      ]
+    },
+    {
+      "heading": "Why is Anthropic selling office software now?",
+      "paragraphs": [
+        "The simple answer is money. Anthropic reported $17.0 billion of revenue in the third quarter of 2026, according to its amended S-1 filing. Investing.com, citing the IPO filing, put its revenue run rate at $81 billion on 31 October. That was up $10 billion from the end of September. A run rate annualises a recent period, so it is not audited revenue, but it shows how quickly enterprise spending is scaling.",
+        "Anthropic is seeking a valuation of up to $1.405 trillion on a fully diluted basis, with shares marketed at $70 to $78. To support that, it needs a story beyond coding assistants. Claude Code gave Anthropic a strong position with developers. Meetings, Sheets and Data extend that argument to sales, finance, HR and operations. Those departments have larger budgets and count seats differently.",
+        "The financial pressure behind the push is visible in the filing. Anthropic listed about $900.9 billion in committed compute and lease spend as of 30 September 2026. It also reported a nine-month net loss of $104.0 billion, including a $94.3 billion fair-value charge. Office seats matter because they recur monthly and attach to users who already hold a budget.",
+        "The competitive map is crowded. Microsoft sells Microsoft 365 Business Premium at $32 per user per month on annual terms, with Copilot built into the bundle. Google Workspace's Business Starter plan lists Gemini at $7 per user per month and already has a meeting agent in Meet. OpenAI has spent the past few weeks adding workplace features to ChatGPT. Meta has introduced Muse, an agent that builds small apps on demand. Each company wants to be the front end where employees start work.",
+        "Anthropic's position is unusual because it competes with companies that also fund it. Microsoft, Google, Nvidia and AMD are among the investors in a $26 billion private placement tied to the IPO. Investing.com reported those details from the filing. Microsoft also supports Claude inside Microsoft 365 through an add-in. Anthropic can sell its own spreadsheets while remaining a partner inside Office.",
+        "That tension is the strategy. Anthropic does not need to replace Excel to capture value. It needs employees to begin tasks in Claude, where its context and connectors live. They can then export to whatever format the organisation requires. The productivity suite is a retention mechanism as much as a new product line."
+      ]
+    },
+    {
+      "heading": "Did Anthropic's launch hurt Microsoft stock?",
+      "paragraphs": [
+        "Microsoft shares fell about 3% on Tuesday, according to CNBC, in a sudden move after Anthropic announced the workplace tools. CNBC reported that investors saw the products as potential competition for Office. The timing gave the story a clean narrative, even though the products are still in beta.",
+        "A single-day move is not proof that one product launch caused the decline. Large software stocks move on interest rates, cloud demand, AI capital spending and many other inputs. Investing.com separately put the drop at around 2%, which shows how much the exact figure depends on the moment being measured. The more useful signal is that investors now treat Anthropic's product announcements as material to Microsoft's franchise. They are no longer a niche developer story.",
+        "The market reaction also cuts both ways for Anthropic. A company about to price an IPO benefits from the perception that it can enter large markets. It also invites scrutiny of whether beta products can become durable revenue before the valuation is tested by public shareholders."
+      ]
+    },
+    {
+      "heading": "What are the limits for IT and finance teams?",
+      "paragraphs": [
+        "The first limit is availability. Sheets and Whiteboards are beta features on paid plans. Meetings is limited to Team and Enterprise and, at launch, to Google Meet. Free users do not get Sheets or Whiteboards, according to Anthropic's pricing page. Any rollout plan should start with a small group on supported plans.",
+        "The second limit is governance. On Team plans, Anthropic turns Whiteboards, Sheets and Data on by default. On Enterprise plans, Whiteboards and Sheets are off by default, and Claude Data becomes active by default on 19 November 2026. Administrators can change the settings under Organization settings, then Artifacts. A default-on data tool deserves a review before that date.",
+        "The third limit is data handling. Claude Data needs a connector to a warehouse or CRM. Live sharing then lets colleagues view numbers without direct access to that source. Anthropic says viewers see the results of approved queries and cannot run others with the owner's access. Finance teams should still confirm which queries are certified and who can publish them.",
+        "The fourth limit is capability. Sheets handles tabs, formulas, formatting and drop-downs, but Anthropic itself describes the product as basic. Complex models, external data links and audit workflows remain the domain of full spreadsheet applications. Whiteboards are a planning surface, not a project management system. Serious work still moves into Asana, monday.com or Smartsheet.",
+        "The fifth limit is meeting consent. Claude announces itself and leaves when unauthorised external guests join, but organisations still need a policy for recording, retention and access. A meeting agent that reads connected apps depends on the permissions configured for those connectors. Misconfigured access can expose more than a transcript.",
+        "A sensible pilot would start with a small team and a short list of questions. Which connectors will Claude read? Who certifies the metrics in Claude Data? Are meeting notes retained under the same policy as other recordings? Which external guests are blocked by default? The answers matter more than the demo, because permissions and retention decide whether the tool survives procurement."
+      ]
+    },
+    {
+      "heading": "What should teams watch next?",
+      "paragraphs": [
+        "The next checkpoint is availability. Anthropic has not said when Claude Meetings will leave beta. It also has not named platforms beyond Google Meet or confirmed whether existing Team and Enterprise seats include the feature. Those answers will decide whether Meetings is a real product or a launch demo.",
+        "Pricing is the second checkpoint. Claude Pro costs $20 per month, or $17 per month with annual billing, and Max costs $100 per month. Ultra costs $200 per month. Anthropic has not published a separate price for the new workplace tools, so they are currently bundled into paid plans. A change to that structure would affect budgets.",
+        "The IPO is the third. Anthropic is marketing shares at $70 to $78, with a fully diluted valuation of up to $1.405 trillion. Public investors will compare the productivity suite with Microsoft 365 and Google Workspace on revenue, retention and margin, not on demo quality.",
+        "The adoption signals to watch are unglamorous. Look for general availability and platform support beyond Google Meet. Also watch for admin controls for retention and evidence that teams keep using Sheets after the first week. A productivity suite succeeds when it becomes the default place to start a task, not when it trends on launch day.",
+        "The final question is whether employees want another workspace. Anthropic's bet is that context beats interface. If Claude already knows the project, the meeting and the numbers, people will start there. Microsoft and Google are betting that the interface they already own is stickier. The next two quarters of adoption data will show which assumption holds."
+      ]
+    }
+  ],
+  "books": [
+    {
+      "title": "The Innovator's Dilemma",
+      "author": "Clayton M. Christensen",
+      "year": "1997",
+      "link": "https://openlibrary.org/works/OL1999873W",
+      "note": "Explains why incumbents often cede simpler new markets to entrants, which is the core question for Microsoft and Google as AI-native apps add office features."
+    },
+    {
+      "title": "Prediction Machines",
+      "author": "Ajay Agrawal, Joshua Gans and Avi Goldfarb",
+      "year": "2018",
+      "link": "https://openlibrary.org/works/OL19747345W",
+      "note": "Frames AI as cheap prediction and shows why its value depends on the workflow around it, the logic behind putting Claude inside meetings and spreadsheets."
+    },
+    {
+      "title": "In the Age of the Smart Machine",
+      "author": "Shoshana Zuboff",
+      "year": "1988",
+      "link": "https://openlibrary.org/works/OL4988685W",
+      "note": "A study of how office automation changes skills, oversight and authority, still useful for assessing a meeting agent that records and acts on workplace conversations."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anthropic - Introducing Claude Whiteboards, Claude Sheets, and Claude Data",
+      "url": "https://claude.com/resources/articles/sheets-whiteboards-data"
+    },
+    {
+      "name": "Anthropic - Working with Claude Sheets, Whiteboards, and Interactive Connectors",
+      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors"
+    },
+    {
+      "name": "TechCrunch - Anthropic launches Claude Meetings to turn workplace discussions into plans and tasks",
+      "url": "https://techcrunch.com/2026/11/10/anthropic-launches-claude-meetings-to-turn-workplace-discussions-into-plans-and-tasks/"
+    },
+    {
+      "name": "Engadget - Anthropic takes on Google and Microsoft with Claude Sheets",
+      "url": "https://www.engadget.com/2312177/anthropic-takes-on-google-and-microsoft-with-claude-sheets/"
+    },
+    {
+      "name": "Reuters - Anthropic brings Claude to Google Meet to tackle tasks live",
+      "url": "https://www.reuters.com/technology/anthropic-brings-claude-google-meet-tackle-tasks-live-2026-11-10/"
+    },
+    {
+      "name": "The Deep View - Why Claude's workplace play threatens incumbents",
+      "url": "https://www.thedeepview.com/articles/why-claude-s-workplace-play-threatens-incumbents"
+    },
+    {
+      "name": "Investing.com via Yahoo Finance - Microsoft stock falls as Anthropic takes aim at Excel and workplace software",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-stock-falls-anthropic-takes-180433197.html"
+    },
+    {
+      "name": "CNBC - Stock market movers: live updates, 10 November 2026",
+      "url": "https://www.cnbc.com/2026/11/10/stock-market-movers-live-updates.html"
+    },
+    {
+      "name": "SEC EDGAR - Anthropic, PBC Form S-1/A, 10 November 2026",
+      "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072484/anthropicpbc-sx1ax2.htm"
+    },
+    {
+      "name": "Microsoft - Microsoft 365 plans and pricing for business",
+      "url": "https://www.microsoft.com/en/microsoft-365/business/microsoft-365-plans-and-pricing"
+    },
+    {
+      "name": "Google - Google Workspace pricing",
+      "url": "https://workspace.google.com/pricing"
+    },
+    {
+      "name": "Anthropic - Claude pricing",
+      "url": "https://claude.com/pricing"
+    }
+  ],
+  "faq": [
+    {
+      "question": "Is Claude Sheets free to use?",
+      "answer": "No. Claude Sheets is in beta on paid Claude plans, including Pro, Max and Ultra, across web, desktop and mobile. Anthropic's pricing page does not list Sheets for the Free plan."
+    },
+    {
+      "question": "Can Claude join my Google Meet calls?",
+      "answer": "Claude Meetings joins Google Meet as a visible participant that posts a notice in the chat. It is in beta for Team and Enterprise plans. Anthropic has not announced support for other meeting platforms."
+    },
+    {
+      "question": "Is Claude Meetings generally available?",
+      "answer": "Not yet. Anthropic's announcement describes Claude Meetings as coming soon, while TechCrunch, Reuters and Engadget reported a beta for Team and Enterprise customers. Anthropic has not given a general-availability date."
+    },
+    {
+      "question": "Can Claude Sheets open and edit Excel files?",
+      "answer": "Claude Sheets can export its work to .xlsx or CSV, and Anthropic offers a separate Claude for Excel product. Sheets itself has simple spreadsheet features, and Anthropic says it is not built for complex financial modelling."
+    },
+    {
+      "question": "What happened to Claude Dashboards?",
+      "answer": "Anthropic renamed Claude Dashboards to Claude Data and made it generally available on paid plans on 10 November 2026. Certified queries and live sharing remain in beta."
+    },
+    {
+      "question": "How much does Claude Pro cost?",
+      "answer": "Claude Pro costs $20 per month, or $17 per month with annual billing and $200 paid up front. Max costs $100 per month and Ultra costs $200 per month, according to Anthropic's pricing page."
+    }
+  ],
+  "tags": [
+    "Anthropic",
+    "Claude",
+    "AI productivity software",
+    "Microsoft 365",
+    "Google Workspace"
+  ]
+}
