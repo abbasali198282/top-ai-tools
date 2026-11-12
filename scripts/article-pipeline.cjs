@@ -377,7 +377,7 @@ async function callGemini(prompt, preferred) {
   const deadline = Date.now() + 25 * 60 * 1000;
   let lastError = '';
 
-  while (queue.length && tried.size < 3) {
+  while (queue.length && tried.size < 4) {
     if (Date.now() > deadline) break;
     const model = queue.shift();
     if (!model || tried.has(model)) continue;
@@ -433,7 +433,7 @@ async function callGemini(prompt, preferred) {
       throw new Error(lastError);
     }
 
-    if (tried.size < 3) {
+    if (tried.size < 4) {
       await sleep(60000);
       const available = await listGeminiModels(key);
       const next = pickModel(available.filter((name) => !tried.has(name)));
