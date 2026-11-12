@@ -298,9 +298,16 @@ async function listGeminiModels(key) {
 }
 
 function pickModel(available) {
-  const flash = available.filter((name) => /flash/i.test(name) && !/lite|8b|thinking/i.test(name));
-  const stable = flash.filter((name) => !/preview|experimental/i.test(name));
-  return (stable[0] || flash[0] || available[0] || '').replace(/-00\d$/, '');
+  const usable = available
+    .filter((name) => /^gemini-/.test(name))
+    .filter((name) => /flash/.test(name))
+    .filter((name) => !/(image|embedding|tts|audio|live|native|imagen|veo|aqa|robotics|computer|lite|thinking)/i.test(name));
+  const scored = usable.map((name) => {
+    const version = name.match(/^gemini-(\d+(?:\.\d+)?)-flash/);
+    return { name, version: version ? Number(version[1]) : 0 };
+  });
+  scored.sort((a, b) => b.version - a.version);
+  return scored[0]?.name || '';
 }
 
 const RETRYABLE = new Set([429, 500, 502, 503, 504]);
@@ -310,14 +317,17 @@ async function callGemini(prompt, preferred) {
   const key = process.env.GEMINI_API_KEY;
   const queue = [preferred];
   const tried = new Set();
+  const deadline = Date.now() + 25 * 60 * 1000;
   let lastError = '';
 
-  while (queue.length && tried.size < 4) {
+  while (queue.length && tried.size < 3) {
+    if (Date.now() > deadline) break;
     const model = queue.shift();
     if (!model || tried.has(model)) continue;
     tried.add(model);
 
-    for (let attempt = 1; attempt <= 2; attempt++) {
+    for (let attempt = 1; attempt <= 3; attempt++) {
+      if (Date.now() > deadline) break;
       const started = Date.now();
       let res;
       try {
@@ -337,8 +347,8 @@ async function callGemini(prompt, preferred) {
       } catch (error) {
         lastError = `Gemini (${model}) stalled after ${Math.round((Date.now() - started) / 1000)}s: ${error.message}`;
         console.log(`  ${lastError}`);
-        if (attempt < 2) continue;
-        break;
+        if (attempt < 3) await sleep(15000 * attempt);
+        continue;
       }
 
       if (res.ok) {
@@ -356,17 +366,14 @@ async function callGemini(prompt, preferred) {
       console.log(`  ${lastError}`);
 
       if (RETRYABLE.has(res.status)) {
-        if (attempt < 2) {
-          await sleep(10000);
-          continue;
-        }
-        break;
+        if (attempt < 3) await sleep(20000 * attempt);
+        continue;
       }
       if (res.status === 404) break;
       throw new Error(lastError);
     }
 
-    if (tried.size < 4) {
+    if (tried.size < 3) {
       const available = await listGeminiModels(key);
       const next = pickModel(available.filter((name) => !tried.has(name)));
       if (next) {
@@ -407,14 +414,7 @@ async function generate(prompt) {
   throw new Error('No model key. Set GEMINI_API_KEY (free tier at https://aistudio.google.com/apikey) or OPENAI_API_KEY.');
 }
 
-async function draft(selector) {
-  const candidates = await loadCandidates();
-  if (!Array.isArray(candidates) || candidates.length === 0) {
-    throw new Error('No candidates. Run research first.');
-  }
-  const candidate = selector === '--auto' ? candidates[0] : candidates[Number(selector) - 1];
-  if (!candidate) throw new Error(`No candidate ${selector}. Valid: 1-${candidates.length}.`);
-
+async function draftOne(candidate) {
   console.log(`Drafting: ${candidate.title}`);
   const fetched = [];
   for (const source of candidate.sources) {
@@ -485,6 +485,30 @@ async function draft(selector) {
   console.log(`Review it, then publish with: node scripts/article-pipeline.cjs approve ${article.slug}`);
 }
 
+async function draft(selector) {
+  const candidates = await loadCandidates();
+  if (!Array.isArray(candidates) || candidates.length === 0) {
+    throw new Error('No candidates. Run research first.');
+  }
+  const order =
+    selector === '--auto'
+      ? candidates.map((_, index) => index)
+      : [Number(selector) - 1];
+  const first = order[0];
+  if (!candidates[first]) throw new Error(`No candidate ${selector}. Valid: 1-${candidates.length}.`);
+
+  let lastError;
+  for (const index of order.slice(0, selector === '--auto' ? 2 : 1)) {
+    try {
+      return await draftOne(candidates[index]);
+    } catch (error) {
+      lastError = error;
+      console.log(`  ${error.message}`);
+    }
+  }
+  throw lastError;
+}
+
 function listDrafts() {
   if (!fs.existsSync(DRAFTS_DIR)) {
     console.log('No drafts waiting.');
@@ -524,6 +548,17 @@ async function main() {
   if (command === 'draft') return draft(argument || '--auto');
   if (command === 'list') return listDrafts();
   if (command === 'approve') return approve(argument);
+  if (command === 'models') {
+    if (!process.env.GEMINI_API_KEY) {
+      console.log('No GEMINI_API_KEY set.');
+      return;
+    }
+    const names = await listGeminiModels(process.env.GEMINI_API_KEY);
+    console.log(`models available to this key (${names.length}):`);
+    for (const name of names) console.log(`  ${name}`);
+    console.log(`would pick: ${pickModel(names) || 'none'}`);
+    return;
+  }
   if (command === 'validate') {
     const raw = JSON.parse(fs.readFileSync(argument, 'utf8'));
     const check = validateArticle(raw);
@@ -535,7 +570,8 @@ async function main() {
   draft <n|--auto>    write one draft into content/articles/drafts/
   list                show drafts and whether they pass the gate
   validate <file>     check one JSON file
-  approve <slug>      move an approved draft into content/articles/`);
+  approve <slug>      move an approved draft into content/articles/
+  models              list the Gemini models this key can call`);
 }
 
 main().catch((error) => {

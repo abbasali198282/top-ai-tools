@@ -59,6 +59,7 @@ jobs:
         if: always()
         run: |
           node scripts/article-pipeline.cjs list 2>&1 | tee /tmp/list.log
+          GEMINI_API_KEY="${{ secrets.GEMINI_API_KEY }}" node scripts/article-pipeline.cjs models > /tmp/models.log 2>&1 || true
           mkdir -p ci
           {
             echo "run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
@@ -69,6 +70,9 @@ jobs:
             echo
             echo "### draft"
             cat /tmp/draft.log 2>/dev/null || echo "(draft step did not run)"
+            echo
+            echo "### models"
+            tail -40 /tmp/models.log 2>/dev/null || true
             echo
             echo "### list"
             cat /tmp/list.log 2>/dev/null || true
