@@ -374,7 +374,7 @@ async function callGemini(prompt, preferred) {
   const key = process.env.GEMINI_API_KEY;
   const queue = [preferred];
   const tried = new Set();
-  const deadline = Date.now() + 25 * 60 * 1000;
+  const deadline = Date.now() + 14 * 60 * 1000;
   let lastError = '';
 
   while (queue.length && tried.size < 4) {
@@ -383,7 +383,7 @@ async function callGemini(prompt, preferred) {
     if (!model || tried.has(model)) continue;
     tried.add(model);
 
-    for (let attempt = 1; attempt <= 3; attempt++) {
+    for (let attempt = 1; attempt <= 2; attempt++) {
       if (Date.now() > deadline) break;
       const started = Date.now();
       let res;
@@ -404,7 +404,7 @@ async function callGemini(prompt, preferred) {
       } catch (error) {
         lastError = `Gemini (${model}) stalled after ${Math.round((Date.now() - started) / 1000)}s: ${error.message}`;
         console.log(`  ${lastError}`);
-        if (attempt < 3) await sleep(15000 * attempt);
+        if (attempt < 2) await sleep(15000 * attempt);
         continue;
       }
 
@@ -426,7 +426,7 @@ async function callGemini(prompt, preferred) {
         throw new QuotaError('Gemini free-tier quota exhausted; the next scheduled run will try again.');
       }
       if (RETRYABLE.has(res.status)) {
-        if (attempt < 3) await sleep(30000 * attempt);
+        if (attempt < 2) await sleep(30000 * attempt);
         continue;
       }
       if (res.status === 404) break;
