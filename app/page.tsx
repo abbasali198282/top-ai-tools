@@ -26,7 +26,7 @@ const supabase = createClient(
 );
 
 interface HomePageProps {
-  searchParams?: Promise<{ page?: string; q?: string; category?: string }> | { page?: string; q?: string; category?: string };
+  searchParams?: Promise<{ page?: string; q?: string; category?: string }>;
 }
 
 // Category chips map to the raw category values stored in Supabase,

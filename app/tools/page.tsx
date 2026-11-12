@@ -21,7 +21,7 @@ const supabase = createClient(
 );
 
 interface DirectoryPageProps {
-  searchParams?: Promise<{ page?: string; pricing?: string }> | { page?: string; pricing?: string };
+  searchParams?: Promise<{ page?: string; pricing?: string }>;
 }
 
 export default async function DirectoryPage(props: DirectoryPageProps) {
