@@ -1,0 +1,94 @@
+{
+  "slug": "makeugc",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "MakeUGC (makeugc.ai) is an AI video ad generator built for UGC-style commercials. It casts realistic AI actors, holds products in hand, and renders cinematic clips across several third-party video models. It is aimed at e-commerce brands and agencies that want ad creative without filming. Performance marketers use it to test many ad angles quickly.",
+    "Instead of hiring creators, you pick from more than 1,000 AI actors or clone yourself. The platform can also clone your own likeness for consistent brand appearances. You then describe the ad in a script or audio, and MakeUGC generates, lets you edit, and helps you launch the result."
+  ],
+  "highlights": [
+    {
+      "feature": "AI actor video ads",
+      "detail": "Choose from over 1,000 AI actors or clone yourself as the on-camera talent. Every actor delivers your scripted lines in a natural speaking style."
+    },
+    {
+      "feature": "Product-in-hand shots",
+      "detail": "MakeUGC generates product-in-hand shots where the actor holds and demonstrates your product. This is the creator-style format that converts in paid social feeds."
+    },
+    {
+      "feature": "Multiple video models",
+      "detail": "MakeUGC routes jobs across models such as Seedance 2.5, Veo 3.1, Kling 4.0, and Sora. You pick the model per job."
+    },
+    {
+      "feature": "API access",
+      "detail": "Every plan includes API and MCP access, plus batch mode. Developers can generate UGC ads programmatically and connect the service to existing workflows."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a UGC ad with MakeUGC?",
+      "paragraphs": [
+        "Start by picking your talent. Choose one of the 1,000-plus AI actors, clone yourself, select a video model, or skip casting entirely. You can begin from a plain prompt, a product URL, or a reference ad you want to imitate.",
+        "Next, describe the ad. Type a script or record audio of the lines you want. MakeUGC generates the video from your description. You then edit the result before launching it to your ad accounts."
+      ],
+      "bullets": [
+        "Pick an AI actor, a clone, a model, or a starting prompt.",
+        "Describe the ad with a typed script or recorded audio.",
+        "Generate, edit, and export the finished UGC video."
+      ]
+    },
+    {
+      "heading": "How do product-in-hand shots work?",
+      "paragraphs": [
+        "Product-in-hand is MakeUGC's signature shot type. The AI actor holds your product and demonstrates it on camera, which mimics organic creator content. This format typically outperforms polished studio spots in paid social feeds. That is why UGC ads dominate many e-commerce campaigns.",
+        "You supply product visuals through a URL or upload. Prompt controls let you direct camera angle, setting, and delivery style for each generation. Regenerating a variation costs only a few more credits."
+      ]
+    },
+    {
+      "heading": "Which models can you use?",
+      "paragraphs": [
+        "MakeUGC gives you access to multiple third-party video models. Named options include Seedance 2.5, Veo 3.1, Kling 4.0, and Sora, with higher plans unlocking the full list. Starter subscribers get 15-plus models, while Pro unlocks everything. Each model has a different look and credit cost.",
+        "Plans also support more than 50 languages and batch mode. Combined with the API, this lets agencies produce localized ad variations at scale. One master script can become a dozen market-specific spots."
+      ]
+    },
+    {
+      "heading": "What does MakeUGC cost?",
+      "paragraphs": [
+        "MakeUGC offers a $1 trial plan to test the platform. The Starter plan costs $29 per month billed yearly and includes 500 credits, 300-plus actors, 15-plus models, and 480p or 720p output. Growth is $39 per month yearly with 1,000 credits, 500-plus actors, 50-plus models, and HD through 4K.",
+        "Pro costs $79 per month billed yearly with 2,000 to 5,000 credits, over 1,000 actors, all models, and unlimited jobs. Growth and Pro include promo credits for extra generation capacity. All plans include API access, batch mode, and support for more than 50 languages."
+      ]
+    }
+  ],
+  "limitations": [
+    "Output quality depends on the third-party model you choose, and results still vary between generations and prompts.",
+    "Credit-based pricing means heavy testing burns through plans quickly.",
+    "AI actors may not match a real creator's authenticity for every brand or audience, so testing matters."
+  ],
+  "faq": [
+    {
+      "question": "How much does MakeUGC cost to start?",
+      "answer": "A trial plan starts at $1. Paid plans begin at $29 per month billed yearly for 500 credits and scale up from there."
+    },
+    {
+      "question": "Can MakeUGC hold my product on camera?",
+      "answer": "Yes. Product-in-hand shots are a core feature. The AI actor holds and demonstrates your product on camera."
+    },
+    {
+      "question": "Does MakeUGC include an API?",
+      "answer": "Yes. API and MCP access are included in every plan, along with batch mode for generating many ads at once."
+    },
+    {
+      "question": "Which video models does MakeUGC support?",
+      "answer": "Named models include Seedance 2.5, Veo 3.1, Kling 4.0, and Sora. Higher tiers unlock the full model list."
+    }
+  ],
+  "sources": [
+    {
+      "name": "MakeUGC official site",
+      "url": "https://makeugc.ai"
+    },
+    {
+      "name": "MakeUGC pricing",
+      "url": "https://www.makeugc.ai/pricing"
+    }
+  ]
+}

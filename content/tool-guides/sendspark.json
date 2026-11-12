@@ -1,0 +1,99 @@
+{
+  "slug": "sendspark",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Sendspark (sendspark.com) is a video platform for B2B sales teams. It combines recorded and AI presenter video with dynamic personalisation, so one clip can speak to thousands of prospects. The product sits in the script-to-video and sales outreach space, next to tools like Vidyard and Loom. The category is crowded, so Sendspark leans on AI personalization rather than simple recording.",
+    "The core idea is simple. You record one video or pick an AI presenter, add placeholders, and Sendspark generates a unique version for each contact. Each video gets its own landing page per video, and team seats scale the workflow across a sales org. That design suits outbound teams sending hundreds of touches every week."
+  ],
+  "highlights": [
+    {
+      "feature": "Recorded and AI Presenter Video",
+      "detail": "Reps can record themselves and their screen, or use an AI presenter instead. AI voice cloning lets one recording speak to every contact on the list."
+    },
+    {
+      "feature": "Dynamic Personalisation",
+      "detail": "Dynamic backgrounds and voice variables swap in each prospect's name, company, or website. One master video becomes thousands of tailored versions for your list."
+    },
+    {
+      "feature": "Landing Page Per Video",
+      "detail": "Every video renders on its own branded landing page. Viewers can book a meeting or reply right on the page, which keeps the call to action close."
+    },
+    {
+      "feature": "CRM-Friendly Workflows",
+      "detail": "Contacts arrive by CSV import or through CRM sync. CRM-friendly workflows then push each personalized link into the right outreach sequence. Tokens map to standard CRM fields, so setup takes minutes rather than days."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a personalized video campaign?",
+      "paragraphs": [
+        "Start by recording one video in the Sendspark app or browser. You can capture your camera, your screen, or both. Alternatively, choose an AI presenter and let the system clone your voice for the narration.",
+        "Next, insert dynamic personalisation tokens for fields like first name or company. Sendspark then generates a unique version for every contact, with the voice and background adjusted automatically.",
+        "Most teams build the master video once and let the platform handle every variant after that point. Review one sample, then generate the full batch for your list."
+      ],
+      "bullets": [
+        "Record once with placeholders for name and company.",
+        "Import contacts from a CSV file or your CRM.",
+        "Generate one unique video per contact, then share the links."
+      ]
+    },
+    {
+      "heading": "How do prospects watch and respond?",
+      "paragraphs": [
+        "Each generated video lives on its own landing page per video. The page carries your branding and a booking or reply button, so a viewer can act without extra steps.",
+        "You drop the link into email sequences or LinkedIn messages. Sendspark reports who watched and for how long, which helps reps prioritize follow-ups. Engagement data flows back so managers can coach weaker sequences with real numbers."
+      ]
+    },
+    {
+      "heading": "How does Sendspark fit a sales stack?",
+      "paragraphs": [
+        "Sendspark is built around team seats, so managers can assign spots and control branding. CRM-friendly workflows connect the tool to the sequences reps already run. Managers can also standardize intros and outros across the whole team.",
+        "The vendor positions integrations with outbound platforms like Instantly and Lemlist. That makes it a fit for tier-one prospecting, where a personal touch lifts reply rates. Sales leaders report faster responses when video tops a plain text email."
+      ]
+    },
+    {
+      "heading": "What does Sendspark cost?",
+      "paragraphs": [
+        "Sendspark publishes four paid plans and no permanent free tier. Solo costs $49 per month for one seat, 5,000 stored videos, and 100 Dynamic Video Minutes. Growth is $99 per month with three seats and 250 minutes.",
+        "Team costs $299 per month for ten seats and 1,000 minutes. Business is $699 per month with 25 seats, unlimited videos, and 3,000 minutes. A 7-day trial is available on all plans, and every tier includes AI voice cloning and dynamic backgrounds."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no permanent free plan; every tier is paid, and the trial lasts only 7 days.",
+    "Personalized rendering consumes Dynamic Video Minutes, so large campaigns can exhaust the monthly quota quickly.",
+    "The product is aimed at B2B sales outreach, not general creative editing or long-form video."
+  ],
+  "faq": [
+    {
+      "question": "Is Sendspark free to use?",
+      "answer": "No. Sendspark sells paid plans only, starting at $49 per month for Solo. Every plan includes a 7-day trial so you can test the workflow first."
+    },
+    {
+      "question": "Can Sendspark clone my voice?",
+      "answer": "Yes. All plans include AI voice cloning. You record one video, and Sendspark generates unique voice tracks for each contact on your list."
+    },
+    {
+      "question": "How many videos can I store?",
+      "answer": "Storage depends on the plan. Solo stores 5,000 videos, Growth stores 20,000, and Team stores 100,000. Business offers unlimited storage."
+    },
+    {
+      "question": "Does Sendspark work with outreach tools?",
+      "answer": "Yes. You can import contacts by CSV or CRM sync and insert video links into sequences. The vendor documents workflows with platforms like Outreach, Instantly, and Lemlist."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Sendspark Pricing",
+      "url": "https://www.sendspark.com/pricing"
+    },
+    {
+      "name": "Sendspark Official Site",
+      "url": "https://www.sendspark.com"
+    },
+    {
+      "name": "Sendspark Pricing: Plans, Video Minutes and Overage Costs",
+      "url": "https://leadhaste.com/blog/sendspark-pricing"
+    }
+  ]
+}

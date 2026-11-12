@@ -1,0 +1,106 @@
+{
+  "slug": "bhuman",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "BHuman creates personalized AI videos at scale. You record a template once, and the platform generates a unique version for every contact, in their name and context. Presenters can be AI-generated or a clone of a real person.",
+    "The product is aimed at sales and marketing outreach, not general video editing. It belongs to the AI video generation category, alongside tools like HeyGen and Vidyard. BHuman uses a shared credit system across its video and Speakeasy products."
+  ],
+  "highlights": [
+    {
+      "feature": "AI presenter videos",
+      "detail": "Choose an AI presenter or record yourself once as the host. The same template then scales to thousands of personalized copies."
+    },
+    {
+      "feature": "Human clone videos",
+      "detail": "BHuman clones a real person from a short recording, preserving face and voice. Recipients see a message that appears individually filmed."
+    },
+    {
+      "feature": "Personalization variables",
+      "detail": "Insert variables like first name, company, or website into the script and on screen. Each recipient gets a video built from their own data."
+    },
+    {
+      "feature": "Shared credit system",
+      "detail": "One personalized video costs one shared credit, and one Speakeasy minute costs 15. The same pool of credits funds both products."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you send personalized videos at scale?",
+      "paragraphs": [
+        "Record your template video once, or pick an AI presenter instead. Mark the points in the script where personalization should appear on screen.",
+        "Upload a CSV or connect the API with your contact data. BHuman renders one video per row and returns a shareable link for each person."
+      ],
+      "bullets": [
+        "Record or choose a presenter once.",
+        "Mark the personalization variables.",
+        "Upload a CSV or call the API."
+      ]
+    },
+    {
+      "heading": "What is Speakeasy?",
+      "paragraphs": [
+        "Speakeasy is BHuman's audio-first product for realistic spoken messages. It consumes the same credit pool as video, at 15 credits per minute.",
+        "Teams use it for outreach that does not need a visual. Because credits are shared, you can mix video and audio campaigns under one plan."
+      ]
+    },
+    {
+      "heading": "What does BHuman cost?",
+      "paragraphs": [
+        "The free plan includes 15 credits to start, with no card required. Growth is $39 per month for 100 credits, Scale is $99 for 300, and Ultimate is $150 for 500.",
+        "BHuman states that one personalized video equals one shared credit, so Growth covers roughly 100 videos monthly. LeadR, its lead-generation add-on, costs $19 separately."
+      ]
+    },
+    {
+      "heading": "Who gets results with BHuman?",
+      "paragraphs": [
+        "Sales teams use it to revive cold lists with messages that feel one-to-one. Agencies personalize client outreach at a scale manual filming cannot match.",
+        "It is not an editing suite. If you need polished brand films, pair it with a traditional editor and reserve BHuman for direct outreach."
+      ]
+    },
+    {
+      "heading": "How do teams run BHuman campaigns?",
+      "paragraphs": [
+        "Team workflows start with one approved template. Marketing builds the script and personalisation variables, then sales runs it against their own contact lists. Everyone renders from the same source, so messaging stays consistent.",
+        "Each campaign returns shareable links plus tracking data. Teams review open and reply rates, then adjust the variable set before the next batch. Keep contact data clean, because a bad first name shows up on screen.",
+        "For small tests, upload a CSV of a few hundred rows and send manually. For repeat campaigns, connect the API so new leads generate a video as soon as they land in the CRM."
+      ]
+    }
+  ],
+  "limitations": [
+    "Volume is capped by the credit pool; 100 videos on Growth can disappear fast in big campaigns.",
+    "Speakeasy consumes credits 15 times faster than a single video per minute.",
+    "Results depend on the quality of your template recording and the hygiene of your contact data."
+  ],
+  "faq": [
+    {
+      "question": "Is BHuman free?",
+      "answer": "There is a free plan with 15 shared credits and no credit card required. Paid plans start at $39 per month for 100 credits."
+    },
+    {
+      "question": "How many videos can I make per month?",
+      "answer": "One personalized video costs one credit. The Growth plan's 100 credits yield about 100 videos, while Ultimate's 500 credits yield about 500."
+    },
+    {
+      "question": "Can I use my own face and voice?",
+      "answer": "Yes. Record a short template and BHuman clones your face and voice, then personalizes the message for each contact."
+    },
+    {
+      "question": "Does BHuman integrate with my CRM?",
+      "answer": "BHuman supports CSV uploads and API-driven generation, and tutorials show it connecting with automation tools like Pabbly Connect for CRM workflows."
+    }
+  ],
+  "sources": [
+    {
+      "name": "BHuman pricing",
+      "url": "https://www.bhuman.ai/pricing"
+    },
+    {
+      "name": "BHuman official site",
+      "url": "https://www.bhuman.ai"
+    },
+    {
+      "name": "Outflo: BHuman review and pricing",
+      "url": "https://www.outflo.io/sales-tools/bhuman"
+    }
+  ]
+}

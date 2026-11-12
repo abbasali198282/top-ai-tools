@@ -1,0 +1,98 @@
+{
+  "slug": "flixier",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Flixier (flixier.com) is a browser video editor that renders in the cloud, so exports finish in minutes even on modest hardware. It pairs a fast timeline with AI features, including an assistant called Eva that can assemble a first cut from a prompt.",
+    "It sits in the video editing category and serves creators, marketers, and teachers who want quick turnarounds. Captions in 130+ languages, 4K export on paid plans, and a free plan without a card round out the offering. That mix keeps it competitive with both editors and generator tools."
+  ],
+  "highlights": [
+    {
+      "feature": "Cloud-rendered exports",
+      "detail": "Flixier processes video on its servers, not your machine. That keeps 4K exports fast even on a laptop or Chromebook."
+    },
+    {
+      "feature": "Captions in 130+ languages",
+      "detail": "Auto subtitles transcribe speech and translate captions across more than 130 languages, with styling controls built in. Subtitle files also export as SRT for reuse elsewhere."
+    },
+    {
+      "feature": "AI first-cut assistant",
+      "detail": "Eva, Flixier's AI assistant, drafts a video or a first cut from a prompt or your media. Drafts include b-roll suggestions pulled from the stock library, which you refine on the timeline."
+    },
+    {
+      "feature": "Free plan without a card",
+      "detail": "The free tier needs no credit card and includes 10 minutes of monthly exports. It is enough to test the editor end to end before any upgrade."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you edit a video in Flixier?",
+      "paragraphs": [
+        "Sign up, import media from your device or cloud drives, and drop clips on the multi-track timeline. Google Drive and Dropbox imports skip the local download step. The importer accepts common formats from any device. Trim, split, and caption with the sidebar tools, then add text, transitions, and music. Keyboard shortcuts speed up trimming for experienced editors.",
+        "Click export and Flixier renders on its cloud servers. Because rendering queues run server-side, you can keep editing meanwhile. A shareable link appears when processing finishes, and you can also publish straight to YouTube or social platforms."
+      ],
+      "bullets": [
+        "Import media from device or cloud drives.",
+        "Cut and caption on the timeline.",
+        "Export to a link or publish directly."
+      ]
+    },
+    {
+      "heading": "How does the Eva AI assistant work?",
+      "paragraphs": [
+        "Open the AI tools and describe the video you need, or ask Eva for a first cut of your footage. Prompts can request styles, lengths, or moods for the draft. The assistant assembles a draft with scenes, text, and subtitles, which you then adjust manually.",
+        "Eva also answers how-to questions inside the editor, so beginners can find features without leaving the project. The assistant also suggests tools based on the clips you import. AI actions consume the plan's monthly AI credits."
+      ]
+    },
+    {
+      "heading": "How do subtitles and translations work?",
+      "paragraphs": [
+        "Flixier auto-generates subtitles from speech in the source clip. You can restyle fonts, colors, and positions, then translate captions across its 130+ supported languages. Caption styles sync across a project's clips in one click.",
+        "Subtitle minutes are metered per month. The free plan includes 5 minutes, while paid tiers raise that allowance into the hundreds or beyond. Styles carry across clips so subtitles stay consistent."
+      ]
+    },
+    {
+      "heading": "What does Flixier cost?",
+      "paragraphs": [
+        "The Free plan costs $0 and includes 10 minutes of exports, 720p resolution, 2 GB storage, 5 subtitle minutes, and 500 AI credits, with a Flixier watermark. No credit card is required. Most casual users outgrow the free limits quickly.",
+        "Paid tiers on the pricing page include Starter at $10, Creator at $20, and Business at $36 per month. Creator and Business unlock unlimited exports, 4K resolution, larger storage, and 10,000 to 30,000 AI credits. Business adds seats so collaborators share one workspace."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan is tight: 10 export minutes, 720p, 2 GB storage, and a watermark.",
+    "Cloud editing depends on upload speeds, so large raw files slow the workflow; uploading trimmed proxies first keeps sessions snappy.",
+    "AI credits meter the assistant features, and heavy users must watch the monthly allowance."
+  ],
+  "faq": [
+    {
+      "question": "Is Flixier really free?",
+      "answer": "Yes. The free plan requires no credit card and includes 10 minutes of exports per month at 720p. Paid plans remove the watermark and raise limits."
+    },
+    {
+      "question": "How many languages do Flixier captions support?",
+      "answer": "Flixier supports captions in more than 130 languages, including automatic translation of subtitles."
+    },
+    {
+      "question": "Does Flixier export 4K?",
+      "answer": "Yes. The Creator and Business plans export 4K video, while the free and Starter plans cap out lower."
+    },
+    {
+      "question": "What is Eva in Flixier?",
+      "answer": "Eva is Flixier's AI assistant. It can generate a first cut or a full draft from a prompt, and it answers questions about using the editor."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Flixier official site",
+      "url": "https://flixier.com/"
+    },
+    {
+      "name": "Flixier pricing",
+      "url": "https://flixier.com/pricing"
+    },
+    {
+      "name": "Flixier review 2026 (Aiarty)",
+      "url": "https://www.aiarty.com/ai-video-enhancer/flixier-video-editor.htm"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "open-sora",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Open-Sora is an open-source project for efficient video production with diffusion models. It is maintained by HPC-AI Tech and publishes model code, training recipes, and weights to the public. The latest release, Open-Sora 2.0, is an 11B-parameter model. Teams use it to generate clips locally or fine-tune on their own footage.",
+    "Because everything is open, there are no per-clip fees or seat licenses. That freedom suits researchers and engineers who can supply their own GPUs. Casual creators may find the setup heavy, since hosted demos and community-built front ends fill that gap. Community projects have also wrapped the model in simpler web interfaces."
+  ],
+  "highlights": [
+    {
+      "feature": "Open Video Generation Models",
+      "detail": "Open-Sora 2.0 ships an 11B-parameter video model with public weights. The team reports VBench scores on par with HunyuanVideo and Step-Video."
+    },
+    {
+      "feature": "Training and Inference Code",
+      "detail": "The repository includes the full training and inference stack, accelerated by ColossalAI. Users can reproduce results or modify the pipeline."
+    },
+    {
+      "feature": "Fine-Tuning on Custom Footage",
+      "detail": "Training scripts accept custom datasets, so teams can fine-tune a checkpoint on their own footage, styles, and resolutions."
+    },
+    {
+      "feature": "Published Checkpoints",
+      "detail": "Ready-made checkpoints download from Hugging Face. A Gradio demo lets visitors generate clips in the browser without writing code."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What can Open-Sora generate?",
+      "paragraphs": [
+        "Open-Sora turns text prompts into short video clips. The 2.0 release covers 2 to 15 seconds of output, from 144p up to 720p and beyond, in any aspect ratio. An earlier company post announced 16-second generation at 720p as the stack improved. The model is fully open, so every stage of the pipeline can be inspected and modified.",
+        "The model handles text-to-video and image-to-video tasks. Internally it combines a 3D VAE, rectified flow, and score conditioning, which the team credits for efficient training. The full 11B model was trained for roughly $200,000 in compute."
+      ],
+      "bullets": [
+        "2 to 15 seconds per clip in Open-Sora 2.0.",
+        "144p to 720p+ output at any aspect ratio.",
+        "Text-to-video and image-to-video modes."
+      ]
+    },
+    {
+      "heading": "How do you run Open-Sora locally?",
+      "paragraphs": [
+        "Clone the GitHub repository, install the dependencies, and download a checkpoint from the Hugging Face page. Sample inference scripts generate video from a text file of prompts, and the repo documents each configuration flag. Output length, resolution, and aspect ratio are all set through these flags.",
+        "If local hardware is not available, try the hosted Gradio demo on Hugging Face or the Video Ocean demo linked by the team. These hosted options are the fastest way to test output quality before committing GPU time. They also suit viewers who only need a handful of clips."
+      ]
+    },
+    {
+      "heading": "How do you fine-tune a model?",
+      "paragraphs": [
+        "The training code is part of the release, built on ColossalAI for distributed acceleration. Edit the config to point at your dataset, resolution, and duration, then launch the training script on your GPU cluster.",
+        "Community-maintained releases extend the project with new checkpoints and integrations. Most users start from a published checkpoint and fine-tune briefly, rather than training from scratch."
+      ]
+    },
+    {
+      "heading": "What does Open-Sora cost?",
+      "paragraphs": [
+        "The code and weights are free to download. There is no subscription, seat fee, or per-generation charge from the project itself. Your only cost is the compute you rent or own.",
+        "That trade matters. The team trained the 11B model for about $200,000, which shows the ceiling. Individual creators, though, can run published checkpoints or the free Hugging Face demo at little to no cost. Fine-tuning an existing checkpoint sits in between, depending on dataset size and target resolution."
+      ]
+    }
+  ],
+  "limitations": [
+    "Running the models demands a capable GPU and comfort with Python environments; setup is not beginner friendly.",
+    "Clips top out around 15 seconds at roughly 720p+, which trails the latest commercial video models.",
+    "Support is community-driven, so fixes and new releases arrive without any service guarantee."
+  ],
+  "faq": [
+    {
+      "question": "Is Open-Sora really free?",
+      "answer": "Yes. The code and model weights are open source and free to download. You pay only for your own compute, and a free Hugging Face demo exists for quick tests."
+    },
+    {
+      "question": "Who develops Open-Sora?",
+      "answer": "Open-Sora is developed by HPC-AI Tech. The project publishes its models, training details, and technical reports publicly on GitHub."
+    },
+    {
+      "question": "What hardware do I need to run Open-Sora?",
+      "answer": "It depends on the checkpoint. The 11B Open-Sora 2.0 model is heavy, so many users run smaller configurations or try the hosted Gradio demo instead of local inference."
+    },
+    {
+      "question": "Can I use Open-Sora outputs commercially?",
+      "answer": "The project is fully open, but you should read the license in the repository before commercial use. Fine-tuned models trained on your own data carry fewer questions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Open-Sora GitHub repository",
+      "url": "https://github.com/hpcaitech/Open-Sora"
+    },
+    {
+      "name": "Open-Sora Unveils Major Upgrade (HPC-AI Tech blog)",
+      "url": "https://company.hpc-ai.com/blog/open-soras-comprehensive-upgrade-unveiled-embracing-16-second-video-generation-and-720p-resolution-in-open-source"
+    },
+    {
+      "name": "Open Sora Web: Experience AI Video Generation (HPC-AI Tech blog)",
+      "url": "https://company.hpc-ai.com/blog/open-sora-web-experience-the-charm-of-ai-video-generation-for-free-and-conveniently"
+    }
+  ]
+}

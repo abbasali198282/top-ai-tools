@@ -1,0 +1,99 @@
+{
+  "slug": "simli",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Simli (simli.com) is a real-time avatar API that turns a single photo into a talking 3D avatar. It is built for voice agents and AI assistants that need a face, not pre-rendered clips. Developers pair it with agent frameworks rather than replacing their existing voice stack. The product sits in the video generation category, next to avatar platforms like HeyGen and D-ID.",
+    "The pitch is price and latency. Simli streams avatars for less than a penny a minute, with 50 free minutes each month and no credit card required. Developers integrate it through SDKs and an API, and billing is per minute of streamed video. That pricing undercuts most pre-rendered avatar services by a wide margin."
+  ],
+  "highlights": [
+    {
+      "feature": "Avatar Creation From One Photo",
+      "detail": "Upload one photo and Simli builds a full 3D avatar from Gaussian splats on real geometry. No scan, rig, or studio session is ever required."
+    },
+    {
+      "feature": "Real-Time Lip Sync",
+      "detail": "An animation model turns speech audio into facial motion with sub-second latency. The avatar lip-syncs live as your agent talks to users."
+    },
+    {
+      "feature": "50 Free Minutes Each Month",
+      "detail": "Every account gets 50 free minutes per month with no credit card on file. It is enough to prototype a working voice agent from end to end."
+    },
+    {
+      "feature": "SDKs and API",
+      "detail": "Simli ships SDKs that drop into common agent stacks. It works alongside STT, LLM, and TTS providers you already use, including LiveKit and Pipecat. Quickstarts demonstrate embedding an avatar in a web page within minutes."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a Simli avatar?",
+      "paragraphs": [
+        "Start with one photo of a face. Simli reconstructs it as a 3D avatar using Gaussian splats, which capture realistic geometry and texture. No scanning expertise is needed at any point in the process.",
+        "You create the avatar through the API or the app dashboard. Once saved, the avatar is ready to stream whenever your agent speaks. Multiple avatars can coexist on one account for different agents or brands."
+      ],
+      "bullets": [
+        "Upload a single front-facing photo.",
+        "Simli builds a 3D avatar from Gaussian splats.",
+        "Reference the avatar ID in your API calls."
+      ]
+    },
+    {
+      "heading": "How does real-time streaming work?",
+      "paragraphs": [
+        "Simli is the visual layer of a voice stack, not the brain. Your existing STT, LLM, and TTS pipeline produces audio, and the Simli animation model converts that audio into motion.",
+        "The company targets sub-second latency, with published figures near 150 milliseconds. Independent coverage describes latency under 300 milliseconds, which keeps conversations feeling live."
+      ]
+    },
+    {
+      "heading": "How do developers integrate Simli?",
+      "paragraphs": [
+        "Developers connect through SDKs and an API. Official integrations cover agent frameworks like LiveKit and Pipecat, and tutorials show avatars embedded in Next.js sites and Go services.",
+        "Because Simli is audio in and video out, it slots into stacks you already run. You keep your voice provider and add a face in front of it. That separation keeps vendor lock-in low if your voice stack changes later."
+      ]
+    },
+    {
+      "heading": "What does Simli cost?",
+      "paragraphs": [
+        "Simli offers 50 free minutes each month on every account, with no credit card required. Self-serve paid usage starts at $0.009 per minute, with no seat fees to worry about. Billing follows streamed minutes only, which rewards efficient implementations.",
+        "Volume pricing falls as low as $0.005 per minute at scale. The vendor also lists paid tiers starting around $10 per month, which bundle larger minute pools."
+      ]
+    }
+  ],
+  "limitations": [
+    "Simli is a face layer only; you must supply your own speech-to-text, LLM, and text-to-speech stack.",
+    "Avatar quality depends on the source photo, since one image may not capture every angle or expression perfectly.",
+    "Per-minute billing rewards scale, so low-volume hobby use still leans on the 50 free monthly minutes each month.",
+    "Real-time streaming needs a stable connection on both ends, which can challenge users on weaker mobile networks."
+  ],
+  "faq": [
+    {
+      "question": "Is Simli free?",
+      "answer": "There is a generous free tier. Every account gets 50 free minutes per month without a credit card. Paid usage bills per minute from $0.009."
+    },
+    {
+      "question": "How many photos do I need for an avatar?",
+      "answer": "Just one. Simli builds a full 3D avatar from a single photo using Gaussian splats, so no multi-angle scan is needed."
+    },
+    {
+      "question": "Does Simli include voices or an LLM?",
+      "answer": "No. Simli handles the video face and lip sync. You connect your own STT, LLM, and TTS providers, with SDK support for stacks like LiveKit and Pipecat."
+    },
+    {
+      "question": "What is the streaming latency?",
+      "answer": "Simli publishes sub-second latency, around 150 milliseconds in its own materials. That is fast enough for natural back-and-forth conversation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Simli Official Site",
+      "url": "https://www.simli.com/"
+    },
+    {
+      "name": "Simli Pricing",
+      "url": "https://www.simli.com/pricing"
+    },
+    {
+      "name": "How Simli Achieved Cost-Efficient, Real-Time Inference",
+      "url": "https://verda.com/blog/how-simli-achieved-cost-efficient-real-time-inference-for-interactive-ai"
+    }
+  ]
+}

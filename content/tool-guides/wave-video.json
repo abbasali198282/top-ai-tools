@@ -1,0 +1,98 @@
+{
+  "slug": "wave-video",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Wave.video (wave.video) is an all-in-one online video platform for creators. It combines a browser video editor, screen and camera recording, live streaming, and video hosting in one account. Everything saves to the cloud, so projects resume on any device, and the product has grown steadily over years of updates.",
+    "The platform fits marketers, streamers, and small teams who want one tool for the whole workflow. You can record, edit, stream, and host without switching apps, so one subscription replaces several single-purpose tools. A free plan covers basic use with tight limits, and paid tiers lift caps on length, storage, and bandwidth."
+  ],
+  "highlights": [
+    {
+      "feature": "Online video editor",
+      "detail": "The browser editor trims, resizes, and styles videos with text, stickers, and transitions. A stock library supplies footage and music, resizing tools adapt one video for every network, and free projects export at up to 15 seconds."
+    },
+    {
+      "feature": "Screen and camera recording",
+      "detail": "Built-in recording captures your screen, webcam, or both at once. Recordings save automatically to your media library, ready for trimming and captions."
+    },
+    {
+      "feature": "Live streaming",
+      "detail": "Stream to multiple destinations with guest invites and branded layouts, all from one studio session. The free plan streams up to one hour per broadcast in 720p."
+    },
+    {
+      "feature": "Video hosting and embeds",
+      "detail": "Host videos on Wave.video and embed them on your site. Hosted videos stream from Wave.video's servers rather than yours. The first 200 hosted videos are free, then each extra costs 20 cents per month."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a video in Wave.video?",
+      "paragraphs": [
+        "Start from a blank canvas, a template, or stock footage. Drag clips to the timeline, then trim, resize for each platform, and add text or music. Brand presets reuse your colors and fonts across projects.",
+        "Export the finished video or send it straight to the hosting library. Templates cover ads, social posts, and product teasers. From there you grab an embed code for your website or a share link for social."
+      ]
+    },
+    {
+      "heading": "How do recording and live streaming work?",
+      "paragraphs": [
+        "Open the recorder to capture screen, camera, or both. Recording runs entirely in the browser, with nothing to install. The file saves to your library automatically, tagged and ready for editing.",
+        "The live streaming studio supports multi-streaming to several destinations and invited guests. Paid plans raise stream length, resolution, and the number of simultaneous guests and channels. Guest links let collaborators join a broadcast from a browser, with no install needed."
+      ]
+    },
+    {
+      "heading": "How do hosting limits work?",
+      "paragraphs": [
+        "Every plan includes hosting with monthly bandwidth. The free plan allows 5 embeds and 10 GB of bandwidth; Streamer and Creator include 150 GB of traffic; Business includes 500 GB. Bandwidth resets monthly, and the pricing page lists every limit side by side.",
+        "The first 200 hosted videos carry no charge. Each additional video costs 20 cents per month, so large libraries add a small recurring fee on top of the plan. Pick a tier whose bandwidth matches your monthly site traffic to avoid surprises."
+      ],
+      "bullets": [
+        "Free: 5 embeds, 10 GB bandwidth.",
+        "Streamer and Creator: 150 GB monthly traffic.",
+        "Business: 500 GB monthly traffic."
+      ]
+    },
+    {
+      "heading": "What does Wave.video cost?",
+      "paragraphs": [
+        "The Streamer plan costs $16 per month and allows 5-minute videos and 4-hour streams. Creator costs $24 per month, raising video length to 30 minutes and adding 30 GB of storage.",
+        "Business costs $48 per month, supporting videos up to 2 hours at 60fps, 12-hour streams, and 200 GB of storage. Streamer suits short social clips, while Creator targets regular long-form content. All plans can be tested on the free tier first, and annual billing is available."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps edited videos at 15 seconds and adds a watermark.",
+    "Free users cannot buy extra storage or bandwidth, so scaling means upgrading.",
+    "Long-form editing beyond 2 hours is not supported, even on Business."
+  ],
+  "faq": [
+    {
+      "question": "Is Wave.video free?",
+      "answer": "Yes, a free plan exists. It allows 15-second videos with a watermark, 10 GB storage, and one-hour live streams in 720p."
+    },
+    {
+      "question": "Can Wave.video replace OBS for streaming?",
+      "answer": "For multi-destination streams with guests, yes. The streaming studio supports channels, layouts, and invite links, all in the browser."
+    },
+    {
+      "question": "What happens if I host more than 200 videos?",
+      "answer": "The first 200 hosted videos are free. Each additional video costs 20 cents per month on top of your plan."
+    },
+    {
+      "question": "Which plan supports long videos?",
+      "answer": "Creator allows 30-minute videos, and Business allows up to 2 hours at 60fps with 200 GB of storage."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wave.video pricing",
+      "url": "https://wave.video/pricing"
+    },
+    {
+      "name": "Wave.video homepage",
+      "url": "https://wave.video/"
+    },
+    {
+      "name": "Wave.video blog: what's new in the free plan",
+      "url": "https://wave.video/blog/whats-new-in-wave-free-plan/"
+    }
+  ]
+}

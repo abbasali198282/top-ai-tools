@@ -1,0 +1,89 @@
+{
+  "slug": "yepic",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Yepic AI (yepic.ai) is an AI avatar video platform for personalized content at scale. It creates talking, multilingual avatar videos and real-time video agents for enterprise use. The company positions itself around emotionally intelligent interfaces that adapt to the viewer. Founded in the UK, it has shifted from self-serve software toward enterprise deals.",
+    "The company now sells through business agreements rather than self-service plans. Buyers are typically enterprises that need API access, private deployment, or custom video agents. That shift means no checkout page, no listed per-video prices, and startups are no longer the target audience. This makes Yepic a different proposition from self-serve avatar tools."
+  ],
+  "highlights": [
+    {
+      "feature": "AI avatar video generation",
+      "detail": "Yepic generates talking-head videos from text using photoreal avatars. Avatars can be created from a single photo, and lip movement follows the generated speech. Studio Pro adds scenes and branding."
+    },
+    {
+      "feature": "Personalised video at scale",
+      "detail": "The API renders unique videos per viewer, merging names and data into a single avatar clip. Each viewer sees a video that mentions them by name, and one template produces thousands of variations in a single batch."
+    },
+    {
+      "feature": "Multilingual avatars",
+      "detail": "Avatars speak multiple languages, so one script serves many markets. Lip movement follows the generated speech in each language, without booking actors or studios."
+    },
+    {
+      "feature": "API access",
+      "detail": "Developers call Yepic's API to generate avatar videos inside their own apps. On-premise and private cloud options exist for sensitive data."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create an avatar video with Yepic?",
+      "paragraphs": [
+        "In Yepic Studio, choose an avatar or create one from a single photo. Paste a script, select a voice and language, and the platform renders the talking video.",
+        "For personalization at scale, the same flow runs through the API. Each call swaps in viewer-specific data like a name, producing thousands of unique clips from one template. Batch jobs queue many renders, and results return as files or links."
+      ]
+    },
+    {
+      "heading": "How does the Yepic API work?",
+      "paragraphs": [
+        "Developers send a script and avatar selection to Yepic's API and receive a rendered video back. The documentation covers generation endpoints plus related media features. Standard API keys control access, so integration effort stays low.",
+        "Because it is API-first, Yepic fits products that embed video. Customer engagement platforms use it to generate clips on demand, with SLAs negotiated per agreement. Rendering happens on Yepic servers, so your own app stays lightweight, and webhooks can signal when a render finishes."
+      ]
+    },
+    {
+      "heading": "What are Yepic video agents?",
+      "paragraphs": [
+        "Yepic builds real-time AI video agents for interactive use. These agents combine an avatar face with conversational AI and adapt during the conversation. They respond to spoken or typed input as it happens.",
+        "Use cases include kiosks, onboarding assistants, and support bots with a human face. The same technology powers multilingual video chatbots in several languages. Private cloud deployment serves regulated industries."
+      ]
+    },
+    {
+      "heading": "What does Yepic cost?",
+      "paragraphs": [
+        "Yepic no longer sells standard self-service plans. Its pricing page focuses on private deployment, covering API, cloud demo, and on-premise setups. Buyers describe their use case, and Yepic scopes usage and data boundaries from there. This structure suits teams with compliance or privacy requirements.",
+        "Pricing is scoped per project around usage, concurrency, support, and data boundaries. There is no public per-video rate card, so budget conversations happen early with the sales team. Smaller buyers are effectively directed toward other tools by this sales-led model."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no self-serve checkout; every engagement starts with a sales conversation and a scoping call.",
+    "Published pricing is unavailable, so small teams cannot estimate costs upfront.",
+    "The focus on enterprise deployment makes it overkill for one-off personal videos or small campaigns."
+  ],
+  "faq": [
+    {
+      "question": "Can I sign up for Yepic and pay monthly?",
+      "answer": "No. Yepic has moved away from self-service plans. You book a call, and pricing is scoped around your usage and deployment needs."
+    },
+    {
+      "question": "Can I make my own avatar?",
+      "answer": "Yes. Yepic creates talking avatars from a single photo, and supports multilingual speech with matched lip movement."
+    },
+    {
+      "question": "Does Yepic offer an API?",
+      "answer": "Yes. The API generates avatar videos and related media, and can be deployed in the cloud or on-premise for enterprise customers."
+    },
+    {
+      "question": "Who uses Yepic?",
+      "answer": "Enterprises building personalized video outreach, real-time video agents, or avatar features inside their own products."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Yepic pricing",
+      "url": "https://www.yepic.ai/pricing"
+    },
+    {
+      "name": "Yepic homepage",
+      "url": "https://www.yepic.ai/"
+    }
+  ]
+}

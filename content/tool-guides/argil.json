@@ -1,0 +1,110 @@
+{
+  "slug": "argil",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Argil is an AI video studio for creators, teams, and agents. It connects multiple AI models behind one avatar workflow, so you generate presenter-style videos without recording every take. A brand record keeps generated videos consistent over time.",
+    "The product targets social creators and marketing teams producing avatar content at volume. It fits the AI video generation category, competing with avatar tools like HeyGen. Argil offers a free tier with limited credits to start."
+  ],
+  "highlights": [
+    {
+      "feature": "AI avatar video production",
+      "detail": "Argil generates videos of photorealistic avatars from a script. Creators make short clips for TikTok, Reels, and ads without setting up a camera."
+    },
+    {
+      "feature": "Multiple connected AI models",
+      "detail": "The studio routes work across several AI models for visuals, voice, and b-roll. Argil also exposes an API priced per minute of output."
+    },
+    {
+      "feature": "Brand consistency controls",
+      "detail": "Argil keeps a record of your brand so repeated generations match your style. This matters when agents or teammates produce videos in bulk."
+    },
+    {
+      "feature": "Free tier with daily credits",
+      "detail": "New accounts can test generation on a free plan with limited monthly video minutes. Paid plans raise the credit pool for regular publishing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create an avatar video in Argil?",
+      "paragraphs": [
+        "Sign up and create your avatar in the app. Argil's docs note that training does not follow the old recorded-training-video flow used by some rival tools.",
+        "Write or paste your script, choose the avatar and voice, and generate the video. Review the take, then export or publish it to your channels."
+      ],
+      "bullets": [
+        "Create your avatar during onboarding.",
+        "Paste a script and pick a voice.",
+        "Generate, edit the take, and export."
+      ]
+    },
+    {
+      "heading": "How does Argil pricing work?",
+      "paragraphs": [
+        "Argil lists Free, Pro, Business, Enterprise, and Pay-as-you-go plans. Plan credits refresh each month and do not stack, and yearly billing includes two months free.",
+        "A third-party directory reports Pro at $10 per month with 400 monthly credits. Argil's own API docs price video generation at 160 credits per minute."
+      ]
+    },
+    {
+      "heading": "What are team workspaces for?",
+      "paragraphs": [
+        "Business plans add a team workspace where members share avatars, voices, and credits. That keeps a whole channel's output consistent across contributors.",
+        "Brand controls within the workspace record style rules. Agents and teammates generate against that record, which reduces off-brand drift at scale."
+      ]
+    },
+    {
+      "heading": "How do agents use Argil?",
+      "paragraphs": [
+        "Argil exposes an API for automated pipelines, priced per unit of output. Video costs 160 credits per minute, voice 20 credits per minute, and AI b-roll 10 credits per image.",
+        "Teams connect the API to content systems that generate clips on a schedule. The same credit pool serves both the app and the API, so budgets stay unified."
+      ]
+    },
+    {
+      "heading": "What kind of videos does Argil produce?",
+      "paragraphs": [
+        "Most output is short-form: social clips, ad variants, and creator-style talking head videos. Scripts are pasted in, and the avatar delivers them with matching lip sync. B-roll and voice are generated from the same credit pool.",
+        "The workflow suits batch production. You write several scripts, generate each against one avatar, and keep the takes that land. Because the brand record locks style, videos from different sessions still look related.",
+        "Longer explainer videos are possible but cost more credits per minute. Run short tests first, confirm the avatar reads naturally, then scale the winning format."
+      ]
+    }
+  ],
+  "limitations": [
+    "Plan credits refresh monthly and never stack, so unused allowance is lost at each reset.",
+    "Third-party reviewers still question how generic the avatars can look in some outputs.",
+    "The free tier is capped at a few watermark video minutes per month, which suits tests only."
+  ],
+  "faq": [
+    {
+      "question": "Is Argil free to try?",
+      "answer": "Yes. The free plan includes about 3 video minutes per month with a watermark and one avatar training credit, according to published reviews. Paid plans start around $10 per month."
+    },
+    {
+      "question": "How much does Argil's API cost?",
+      "answer": "Argil's docs price the API in credits: 160 credits per minute of video, 20 per minute of voice, and 10 per AI-generated b-roll image."
+    },
+    {
+      "question": "Do Argil credits roll over?",
+      "answer": "No. Argil states that plan credits refresh each month and do not stack, so generating consistently beats batching."
+    },
+    {
+      "question": "Can I clone my own voice and face?",
+      "answer": "Yes. You can train an avatar of yourself and upload audio so the avatar speaks in your voice, per Argil's plan features."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Argil pricing",
+      "url": "https://www.argil.ai/pricing"
+    },
+    {
+      "name": "Argil docs: API pricing",
+      "url": "https://docs.argil.ai/resources/api-pricings"
+    },
+    {
+      "name": "Argil docs: create your avatar",
+      "url": "https://docs.argil.ai/resources/training-tips"
+    },
+    {
+      "name": "The Rundown: Argil AI overview",
+      "url": "https://www.therundown.ai/tools/argil"
+    }
+  ]
+}

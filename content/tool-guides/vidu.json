@@ -1,0 +1,110 @@
+{
+  "slug": "vidu",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Vidu AI (vidu.com) is a video generation platform from Shengshu Technology. It turns text prompts, still images, and character references into short AI clips inside a browser-based workspace.",
+    "It is aimed at social content creators, advertisers, and storytellers who need fast clips rather than long renders. Clips generate in seconds, which keeps iterative prompting affordable, even when a concept needs ten variations. New accounts receive free credits, and paid plans scale the monthly credit pool."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-video generation",
+      "detail": "Describe a scene in words and Vidu generates a matching clip in seconds. You choose a style, refine the prompt, and re-roll until it clicks."
+    },
+    {
+      "feature": "Image-to-video animation",
+      "detail": "Upload a still image and Vidu animates it into motion. The original image sets the look, and the prompt steers the movement."
+    },
+    {
+      "feature": "Reference-to-video for consistent subjects",
+      "detail": "Reference-to-video accepts up to seven reference images of characters, objects, or scenes. Your generated video keeps those subjects consistent across clips."
+    },
+    {
+      "feature": "Free credits for new accounts",
+      "detail": "The free tier includes about 80 credits, enough for roughly 20 short clips. Output is capped at 720p and carries a watermark."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you generate a video from text?",
+      "paragraphs": [
+        "Open the Vidu workspace and choose the text-to-video tool. Write a prompt that describes the scene, camera move, and mood, then pick a visual style from realistic to stylized.",
+        "Hit generate and Vidu samples the clip in seconds. From there you refine the prompt or re-roll with a new seed until the result fits your story."
+      ],
+      "bullets": [
+        "Open the text-to-video tool in the workspace.",
+        "Describe the scene, motion, and style.",
+        "Generate, refine, and re-roll the clip."
+      ]
+    },
+    {
+      "heading": "How does reference-to-video keep characters consistent?",
+      "paragraphs": [
+        "Upload one or more images of the character, object, or scene you want to keep. Vidu accepts up to seven reference images in a single job.",
+        "Add a prompt describing what should happen, and the model generates a clip where the referenced subject stays recognizable. Multiple images can describe different subjects in the same scene, such as a character and a product. This suits series content and branded characters."
+      ]
+    },
+    {
+      "heading": "What does Vidu cost?",
+      "paragraphs": [
+        "The Free plan costs $0 and includes about 80 credits, roughly 20 clips. Standard is $10 per month, or $8 per month billed annually, with 800 credits, 1080p output, and commercial rights.",
+        "Premium is $35 per month, or $28 annually, with 4,000 credits. Ultimate is $99 per month, or $79 annually, with 8,000 credits and a 200-clip daily cap. Credits are spent per generation, and longer or higher-quality clips cost more. Enterprise is custom and adds API access."
+      ]
+    },
+    {
+      "heading": "Who is Vidu for?",
+      "paragraphs": [
+        "Vidu fits creators making short social clips, product ads, and storyboards where speed matters more than minute-long scenes. The credit model makes experimentation cheap on low tiers.",
+        "Advertisers use it for product shots that would cost far more to film, and storytellers use it to preview scenes before committing to a production. Teams producing longer-form video will still need an editor, since Vidu outputs short generated clips rather than finished long-form projects."
+      ]
+    },
+    {
+      "heading": "How far do free credits go?",
+      "paragraphs": [
+        "The roughly 80 starter credits cover about 20 short clips on the free tier. Resolution stops at 720p and every clip carries a watermark. It is enough to test prompt styles before paying.",
+        "Spend the first credits on one idea, not twenty. Generate a base clip, then check whether re-rolls improve it. If the prompt needs three tries to look right, the paid tiers amortize quickly.",
+        "Upgrading unlocks 1080p output and commercial rights on Standard. If clips feed ads or client work, read the licence terms before publishing anything made on the free plan."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier caps output at 720p and adds a watermark to clips.",
+    "Generated clips are short by design, so long-form video requires stitching elsewhere.",
+    "Costs scale with quality and duration, so heavy Cinema-quality rendering burns credits faster."
+  ],
+  "faq": [
+    {
+      "question": "Is Vidu free to use?",
+      "answer": "Yes. New accounts get free credits, about 80 in total, which covers roughly 20 short clips at 720p with a watermark."
+    },
+    {
+      "question": "What is reference-to-video?",
+      "answer": "It is a Vidu feature that accepts up to seven reference images of characters, objects, or scenes, then generates videos that keep those subjects consistent."
+    },
+    {
+      "question": "Which Vidu plan includes commercial rights?",
+      "answer": "Commercial rights begin with the Standard plan, which costs $10 per month or $8 per month billed annually."
+    },
+    {
+      "question": "Who makes Vidu?",
+      "answer": "Vidu is built by Shengshu Technology and launched as one of the earlier dedicated text-to-video platforms."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vidu Pricing",
+      "url": "https://www.vidu.com/pricing"
+    },
+    {
+      "name": "Vidu: Reference to Video",
+      "url": "https://www.vidu.com/ai-reference-to-video"
+    },
+    {
+      "name": "Vidu Blog: How to Make AI Videos",
+      "url": "https://www.vidu.com/blog/how-to-make-ai-videos"
+    },
+    {
+      "name": "Pexo: Vidu AI Review 2026",
+      "url": "https://pexo.ai/blog/vidu-ai-review-6505"
+    }
+  ]
+}

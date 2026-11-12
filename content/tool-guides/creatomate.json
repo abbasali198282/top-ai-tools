@@ -1,0 +1,102 @@
+{
+  "slug": "creatomate",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Creatomate (creatomate.com) is a video generation API built for automation. Instead of editing clips by hand, you design a template once and render hundreds or thousands of videos programmatically. It suits marketers, agencies, and developers who need personalized or high-volume output.",
+    "The product sits in the video generation category, but its focus is template-based rendering rather than generative AI alone. You can call the API from code, or skip code entirely and connect Zapier, Make, or n8n. That makes it a practical bridge between design tools and automated pipelines. New accounts get free starting credits, and no credit card is required to try it."
+  ],
+  "highlights": [
+    {
+      "feature": "Video generation API",
+      "detail": "Creatomate renders video in the cloud from a simple POST request. SDKs and examples cover Node.js, PHP, Ruby, and Python."
+    },
+    {
+      "feature": "Template-based rendering",
+      "detail": "You build a template in the online editor with text, images, video, and audio placeholders. Each API call swaps in new data and renders a fresh video."
+    },
+    {
+      "feature": "Zapier, Make and n8n support",
+      "detail": "No-code users can trigger renders from spreadsheets, RSS feeds, or AI tools. Official tutorials cover captions, AI voiceovers, and multi-scene videos."
+    },
+    {
+      "feature": "Free starting credits",
+      "detail": "The free tier includes 50 credits so you can test rendering before paying. Signing up does not require a credit card."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create your first automated video?",
+      "paragraphs": [
+        "Start in the template editor, where you compose scenes from text, images, video clips, and audio tracks. Mark the elements that should change per video, such as a title or a product photo. Dynamic elements can be text, images, video clips, or entire scene layouts. This template becomes the reusable blueprint for every render.",
+        "Next, send data to the API. A JSON payload maps your values to the template's dynamic elements, and Creatomate queues the render in the cloud. Tutorials on the docs site walk through subtitles, AI voiceovers, and multi-scene videos step by step."
+      ],
+      "bullets": [
+        "Design the template once in the visual editor.",
+        "Post JSON data to the render endpoint.",
+        "Download the finished MP4 from the returned URL."
+      ]
+    },
+    {
+      "heading": "How does Creatomate work with no-code tools?",
+      "paragraphs": [
+        "Creatomate publishes integrations for Zapier, Make, and n8n, so a render can start from almost any trigger. A common pattern feeds new rows from a Google Sheet into a template, then uploads the result to YouTube or social media automatically. Each integration exposes the same render endpoint, so switching tools later is painless.",
+        "The company also posts workflow templates for Make and n8n on its blog. These cover short-form content, captioned videos, and AI-generated scenes without writing a line of code."
+      ]
+    },
+    {
+      "heading": "What can you build with video automation?",
+      "paragraphs": [
+        "Typical projects include personalized sales videos, localized product ads, automated social clips, and real estate listings. Because each render only costs credits, running one hundred variations costs about the same effort as one. Real estate and e-commerce teams apply the same pattern to listings and catalogs.",
+        "Teams pair Creatomate with AI tools for the heavy lifting. A script model writes the text, an image model makes visuals, and a voice model records the narration, all feeding the same template."
+      ]
+    },
+    {
+      "heading": "What does Creatomate cost?",
+      "paragraphs": [
+        "Creatomate uses credit-based plans. The free tier includes 50 credits with no credit card required. Essential costs $45 per month billed annually, or $54 billed monthly, and includes 2,000 credits plus 5 GB of storage.",
+        "Growth is $108 per month with 10,000 credits and 50 GB, while Beyond is $274 per month with 50,000 credits and 500 GB. Annual billing saves roughly seventeen percent against monthly rates. Longer or higher-resolution renders consume more credits per video."
+      ]
+    }
+  ],
+  "limitations": [
+    "Creatomate automates rendering; it does not write scripts or generate images on its own, so you wire in separate AI tools like ChatGPT or ElevenLabs.",
+    "Output quality depends on the template you design, so weak layouts produce weak videos at scale.",
+    "Credit costs rise with resolution, duration, and volume, so heavy users quickly outgrow the lower tiers."
+  ],
+  "faq": [
+    {
+      "question": "Do I need to code to use Creatomate?",
+      "answer": "No. Developers can call the REST API directly, but Zapier, Make, and n8n integrations cover the common no-code workflows."
+    },
+    {
+      "question": "Is there a free plan?",
+      "answer": "Yes. New accounts get 50 free credits, and no credit card is required to sign up or run your first renders."
+    },
+    {
+      "question": "What is a template in Creatomate?",
+      "answer": "A template is a reusable video design with dynamic elements like text and images. You edit it visually once, then the API fills in new data for every render."
+    },
+    {
+      "question": "How many videos can I render per month?",
+      "answer": "It depends on credits. Essential includes 2,000 credits monthly, Growth 10,000, and Beyond 50,000. Short 1080p clips use fewer credits than long or 4K renders."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Creatomate official site",
+      "url": "https://creatomate.com/"
+    },
+    {
+      "name": "Creatomate pricing",
+      "url": "https://creatomate.com/pricing"
+    },
+    {
+      "name": "Creatomate docs: tutorials",
+      "url": "https://creatomate.com/docs/tutorials"
+    },
+    {
+      "name": "Creatomate blog: how to automate video generation using an API",
+      "url": "https://creatomate.com/blog/how-to-automate-video-generation-using-an-api"
+    }
+  ]
+}

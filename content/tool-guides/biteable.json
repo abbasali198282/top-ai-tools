@@ -1,0 +1,91 @@
+{
+  "slug": "biteable",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Biteable (biteable.com) is an online video maker built around templates, stock media, and an AI assistant called AVA. It targets marketing teams and small businesses that need polished explainers, ads, and social videos without hiring a video editor.",
+    "The editor runs entirely in the browser. You can start from a template, record your screen, or hand AVA a topic, script, or link and let it draft scenes for you. There is no free plan, but a 7-day trial runs without a credit card before you pay. Exports run in HD on the entry plan and 4K on higher tiers."
+  ],
+  "highlights": [
+    {
+      "feature": "AVA (AI Video Assistant)",
+      "detail": "AVA accepts a topic, a script, or a link and generates a first-draft video with scenes, script, and stock media. You then refine the storyboard before publishing."
+    },
+    {
+      "feature": "Template library",
+      "detail": "Hundreds of ready-made templates cover ads, explainers, and social posts. Each one swaps text, footage, and music so you can ship a video in minutes."
+    },
+    {
+      "feature": "Stock footage and music",
+      "detail": "Millions of stock clips and a music library ship with every plan. Pro adds unlimited HD exports and 20 AI avatar clips per month."
+    },
+    {
+      "feature": "Brand kits",
+      "detail": "A brand profile stores your logo, colors, and fonts, and applying it keeps every video on-brand. Pro includes one brand profile; Premium includes more."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make a video in Biteable?",
+      "paragraphs": [
+        "Start from the dashboard and pick a route. You can open the template library and filter by use case, record with the built-in screen and video recorder, or click AVA to generate a draft from a prompt. Every route lands in the same scene-based editor, so you can mix methods in one project.",
+        "Inside the editor you reorder scenes, edit text, replace footage from the stock library, and drop in music. The storyboard view shows the whole video at a glance, which makes pacing edits fast. When it looks right, you export in HD or 4K depending on your plan. Brand kits apply your logo, colors, and fonts across every scene with one click."
+      ],
+      "bullets": [
+        "Choose a template, start from scratch, or generate with AVA.",
+        "Reorder scenes and swap stock footage in the storyboard view.",
+        "Export HD on Pro, or 4K, HD, and SD on Premium."
+      ]
+    },
+    {
+      "heading": "How does AVA build a first draft?",
+      "paragraphs": [
+        "AVA is Biteable's AI Video Assistant. You give it a topic, a script, or a link to an article, and it returns a complete first draft: a script, a set of scenes, and matching stock media. The draft opens in the editor as a normal project, so nothing is locked in.",
+        "The trade-off is control. Draft length and visuals follow your selected settings rather than freeform prompts, so you steer the result by editing scenes after generation. It works best as a starting point, not a finished cut. Many teams generate two or three drafts with different settings, then combine the strongest scenes into one final video."
+      ]
+    },
+    {
+      "heading": "What does Biteable cost?",
+      "paragraphs": [
+        "Biteable offers a 7-day free trial with no credit card required, then three paid tiers. Pro costs $29 per month billed monthly or $15 per month billed yearly ($180 per year). It includes one user, unlimited HD exports, 20 AI avatar clips a month, millions of stock clips, one brand profile, recording, analytics, and 24/7 support.",
+        "Premium costs $99 per month billed monthly or $49 per month billed yearly ($588 per year). It adds three users, unlimited 4K exports, 40 AI avatar clips, more than 40 AI text-to-speech voices, AI translation, auto-captions, videos up to 20 minutes, and custom fonts. Business is custom-priced and adds unlimited publishers, SSO, and invoice billing."
+      ]
+    }
+  ],
+  "limitations": [
+    "Biteable no longer offers a free plan; after the 7-day trial you must subscribe to keep publishing.",
+    "Pro is limited to one user and HD exports. 4K export, AI translation, and auto-captions require Premium.",
+    "AVA drafts follow fixed length and preset visuals, so precise creative control still means manual scene editing."
+  ],
+  "faq": [
+    {
+      "question": "Is Biteable free to use?",
+      "answer": "No. There is a 7-day free trial that does not require a credit card, but ongoing use requires a paid plan. Pro starts at $15 per month when billed annually."
+    },
+    {
+      "question": "What is AVA in Biteable?",
+      "answer": "AVA is Biteable's AI Video Assistant. It turns a topic, script, or link into a first-draft video with scenes, script, and stock media, which you can then edit in the storyboard."
+    },
+    {
+      "question": "What resolution can I export in Biteable?",
+      "answer": "The Pro plan includes unlimited HD exports. Premium adds unlimited 4K, HD, and SD exports, along with videos up to 20 minutes long."
+    },
+    {
+      "question": "Can I keep my videos on-brand?",
+      "answer": "Yes. Brand profiles store your logo, colors, and fonts and apply them across projects. Pro includes one brand profile, and Premium supports more brand profiles and custom fonts."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Biteable pricing",
+      "url": "https://biteable.com/pricing/"
+    },
+    {
+      "name": "Biteable Help: Create videos with AVA (AI Video Assistant)",
+      "url": "https://help.biteable.com/en/article/create-videos-with-ava-ai-video-assistant"
+    },
+    {
+      "name": "Biteable: Online AI video maker",
+      "url": "https://biteable.com/"
+    }
+  ]
+}

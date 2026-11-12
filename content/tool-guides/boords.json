@@ -1,0 +1,102 @@
+{
+  "slug": "boords",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Boords (boords.com) is pre-production software for video teams. It combines a script editor, AI storyboard frames, animatics, and client review links in one workspace, so an idea moves from notes to a client-ready pitch without leaving the tool.",
+    "It is built for video agencies, production teams, and creators who plan shoots before filming. Instead of juggling documents and drawings, you write or import a script, generate frames with AI, time an animatic, and share a review link for feedback."
+  ],
+  "highlights": [
+    {
+      "feature": "Script editor",
+      "detail": "Write scripts in structured rows that map to scenes. Upload a finished script and Boords auto-populates a storyboard from it."
+    },
+    {
+      "feature": "AI storyboard frames",
+      "detail": "Generate frames from text prompts and reference images, or let the Boords Agent draft a storyboard from rough notes or a brief."
+    },
+    {
+      "feature": "Animatic export",
+      "detail": "Add timing and audio to frames to build an animatic. Export it as a video to communicate pacing before production starts."
+    },
+    {
+      "feature": "Client review links",
+      "detail": "Share a link so clients comment on each frame and version. Reviewers need no account, which keeps feedback out of email chains."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you start a storyboard in Boords?",
+      "paragraphs": [
+        "Boords offers three starting points. You can upload a finished script and watch it auto-populate a storyboard, drop in rough notes and let the Boords Agent shape them into a script and first draft, or start from a blank storyboard and draw each frame yourself.",
+        "Once frames exist, you edit them in a grid that mirrors your script rows. Each frame holds an AI-generated or uploaded image, plus notes on action, dialogue, and camera. Reordering frames drags the whole row, so script and visuals stay in sync."
+      ],
+      "bullets": [
+        "Upload a script to auto-populate frames.",
+        "Use the Boords Agent to draft from notes or a brief.",
+        "Start blank for full manual control."
+      ]
+    },
+    {
+      "heading": "How do AI storyboard frames work?",
+      "paragraphs": [
+        "Select a frame and describe the shot in a prompt. Boords generates an image, and you can attach reference images to steer style and characters. Paid plans include monthly AI image credits, from 250 on Solo up to 3,000 on Agency, along with stock images and exports.",
+        "Consistency is the main challenge with any AI storyboard tool. Boords lets you iterate on a frame until it reads correctly, and reference images help characters survive from one frame to the next. Complex or unusual shots may still need several attempts."
+      ]
+    },
+    {
+      "heading": "How do animatics and client review work?",
+      "paragraphs": [
+        "An animatic turns your storyboard into a timed video. You set frame durations, add audio, and export the result so stakeholders feel the rhythm of the final cut. This catches pacing problems while changes still cost nothing.",
+        "Review links send clients straight to the frames. They comment per frame and per version, and their feedback stays attached to the project. Paid plans also include a public API, webhooks, and Slack notifications for connecting Boords to a wider pipeline."
+      ]
+    },
+    {
+      "heading": "What does Boords cost?",
+      "paragraphs": [
+        "A free plan covers 5 active storyboards, 3 scripts, and 8 sample AI credits, which is enough to test the workflow. Paid plans are Solo at $39 per month or $26 per month billed yearly, Pro at $75 per month or $50 per month billed yearly, Team at $125 per month or $85 per month billed yearly, and Agency at $250 per month or $165 per month billed yearly.",
+        "Every paid tier includes unlimited storyboards, scripts, frames, stock images, and exports. The tiers differ mainly in AI image credits, which scale from 250 to 3,000 per month, and in team features. All paid plans include the API and webhooks."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps you at 5 active storyboards, 3 scripts, and 8 sample AI credits, so real projects need a paid plan.",
+    "AI image generation runs on monthly credit limits, and heavy users on Solo or Pro can exhaust them mid-project.",
+    "Generated frames often need multiple attempts for consistent characters or complex camera moves."
+  ],
+  "faq": [
+    {
+      "question": "Is Boords free?",
+      "answer": "There is a free plan with 5 active storyboards, 3 scripts, and 8 sample AI credits. Paid plans start at $26 per month when billed yearly for Solo."
+    },
+    {
+      "question": "Can Boords turn a script into a storyboard?",
+      "answer": "Yes. Upload a finished script and Boords auto-populates a storyboard from it, or use the Boords Agent to draft scenes from rough notes and a brief."
+    },
+    {
+      "question": "Does Boords have an API?",
+      "answer": "Yes. All paid plans include a public API, plus webhooks and Slack notifications for building Boords into an automated pipeline."
+    },
+    {
+      "question": "Do clients need an account to review a storyboard?",
+      "answer": "No. Client review links open directly in the browser, and reviewers can comment on each frame and version without setting up an account."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Boords homepage",
+      "url": "https://boords.com/"
+    },
+    {
+      "name": "Boords pricing",
+      "url": "https://boords.com/pricing"
+    },
+    {
+      "name": "Boords Docs: Quick Start",
+      "url": "https://boords.com/docs/quick-start"
+    },
+    {
+      "name": "Boords: How to storyboard a video",
+      "url": "https://boords.com/how-to-storyboard/video"
+    }
+  ]
+}

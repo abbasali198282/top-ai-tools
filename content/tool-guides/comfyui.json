@@ -1,0 +1,102 @@
+{
+  "slug": "comfyui",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "ComfyUI (comfy.org) is an open-source, node-based interface for generative AI. Instead of menus and presets, you wire nodes together into a workflow graph that loads models, samples images or video, and saves the result.",
+    "It is built for power users who want full control over image and video generation models. The software runs on your own GPU for free, and a custom node ecosystem extends it with community tools. Workflows are shareable files, which has built a large library of community recipes. Comfy Cloud offers a hosted option for those without a strong GPU."
+  ],
+  "highlights": [
+    {
+      "feature": "Node-graph workflow editor",
+      "detail": "Every step of generation is a node on a canvas: load a model, encode a prompt, sample latents, decode to an image. Connecting nodes defines the pipeline, and the graph is easy to reuse and share."
+    },
+    {
+      "feature": "Local video diffusion workflows",
+      "detail": "ComfyUI runs video diffusion models such as image-to-video pipelines on your own hardware. Workflows chain frames, upscalers, and interpolators into one graph."
+    },
+    {
+      "feature": "Custom node ecosystem",
+      "detail": "Community nodes add support for new models, tools, and effects. The built-in manager installs them in a few clicks, which keeps ComfyUI current as models release."
+    },
+    {
+      "feature": "Runs on your own GPU",
+      "detail": "Generation happens locally, so there are no per-image fees and your data never leaves the machine. An NVIDIA GPU with enough VRAM is the main requirement."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How does the node graph work?",
+      "paragraphs": [
+        "A ComfyUI project is a set of nodes connected by wires. A minimal text-to-image graph has four parts: a checkpoint loader, a prompt encoder for positive and negative text, a sampler, and an image decoder. Data flows left to right, and the queue button runs the whole graph.",
+        "The payoff is transparency. Every setting is visible on the canvas, and you can branch the graph to compare samplers or batch sizes side by side. Workflows save as files you can share, so a community recipe loads in seconds."
+      ],
+      "bullets": [
+        "Nodes connect with wires that carry models, latents, and images.",
+        "The queue button executes the graph end to end.",
+        "Workflows save as shareable files."
+      ]
+    },
+    {
+      "heading": "How do you build a video workflow?",
+      "paragraphs": [
+        "Video builds on the same graph idea. You start with a text-to-image node to create the first frame, then feed that frame into an image-to-video model node. Sampler settings control motion strength and frame count.",
+        "Community custom nodes add the finishing steps: frame interpolation for smoothness, upscaling, and audio. Because every step is a node, you can re-run just one stage instead of the whole pipeline. Saved graphs rerun identically, which makes experiments reproducible."
+      ]
+    },
+    {
+      "heading": "What do you need to run ComfyUI locally?",
+      "paragraphs": [
+        "The main requirement is an NVIDIA GPU. Small image workflows run on 8 GB cards, while video generation wants 12 GB or more. Installation is a single download from comfy.org, with desktop apps for Windows and macOS.",
+        "Model weights download separately from sources like Hugging Face and sit in a local folder. Nothing phones home, and there are no usage limits beyond your hardware. Updating is simple: swap the model files and reload the graph."
+      ]
+    },
+    {
+      "heading": "What does Comfy Cloud cost?",
+      "paragraphs": [
+        "Comfy Cloud is the optional hosted service. New accounts get 5 free GPU runs to try it. Paid plans are Standard at $20 per month, Creator at $35 per month, Pro at $100 per month, and Team from $630 per month, each bundling a monthly credit allowance for GPU time.",
+        "Cloud suits users without a capable GPU or anyone who wants to run workflows from a browser. Local ComfyUI stays free regardless, so the cloud is convenience, not a requirement."
+      ]
+    }
+  ],
+  "limitations": [
+    "The learning curve is steep; new users face node graphs, model files, and occasional cryptic errors.",
+    "Video workflows demand a strong GPU with generous VRAM, which entry-level cards lack.",
+    "Custom nodes are community code, so quality varies and updates can break existing workflows."
+  ],
+  "faq": [
+    {
+      "question": "Is ComfyUI free?",
+      "answer": "Yes. ComfyUI is open source and runs free on your own GPU. Comfy Cloud is optional and starts with 5 free GPU runs before paid plans from $20 per month."
+    },
+    {
+      "question": "Do I need a GPU for ComfyUI?",
+      "answer": "For practical use, yes. An NVIDIA GPU is recommended, with 8 GB of VRAM for basic image workflows and 12 GB or more for video. Comfy Cloud is the alternative without hardware."
+    },
+    {
+      "question": "Can ComfyUI generate video?",
+      "answer": "Yes. Workflows chain text-to-image with image-to-video diffusion nodes, plus interpolation and upscaling, to produce video locally."
+    },
+    {
+      "question": "What are custom nodes?",
+      "answer": "Custom nodes are community-built extensions installed through the manager. They add support for new models and tools beyond the core installation."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Comfy.org homepage",
+      "url": "https://www.comfy.org"
+    },
+    {
+      "name": "Comfy Cloud pricing",
+      "url": "https://comfy.org/pricing/"
+    },
+    {
+      "name": "ComfyUI learning center",
+      "url": "https://comfy.org/learning/"
+    },
+    {
+      "name": "Comfy Cloud overview",
+      "url": "https://comfy.org/cloud/"
+    }
+  ]
+}

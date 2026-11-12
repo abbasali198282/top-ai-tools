@@ -1,0 +1,102 @@
+{
+  "slug": "cap",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Cap (cap.so) is an open-source screen recorder for Mac, Windows, and Linux, positioned as an alternative to Loom. You record your screen and camera, polish the take, and share it with a link, or keep everything local.",
+    "It suits developers, designers, and support teams who want control over their recordings. The app is free for personal use with no time limit, and paid tiers add commercial rights and cloud hosting. You can also self-host the whole stack. Recordings can always be exported, so your content never sits hostage on a platform."
+  ],
+  "highlights": [
+    {
+      "feature": "Open-source recording app",
+      "detail": "Cap's code is public on GitHub, so anyone can audit it or build from source. It runs natively on macOS, Windows, and Linux."
+    },
+    {
+      "feature": "Instant share links",
+      "detail": "In Instant Mode your Cap link is live the moment you hit record, and the video uploads while you talk. Viewers get a page with comments and reactions."
+    },
+    {
+      "feature": "Studio Mode editing",
+      "detail": "Studio Mode records locally and gives you a polished editor for trimming and arranging takes. Recordings export in up to 4K without watermarks."
+    },
+    {
+      "feature": "Self-hosting option",
+      "detail": "Because Cap is open source, you can self-host the web app and storage. Your recordings stay on your own infrastructure instead of a vendor cloud."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you record with Cap?",
+      "paragraphs": [
+        "Install the desktop app and choose a mode before you hit record. Instant Mode captures the screen and camera and streams straight to Cap's cloud, which is ideal when you want a shareable link immediately. Studio Mode records locally and is the better pick when you plan to edit.",
+        "A recording captures your screen, webcam, and microphone together, and exports run up to 4K. The free plan has no time limit on local recordings, so long sessions are not a problem. When you finish, you trim the take, adjust the layout, and share or export it."
+      ],
+      "bullets": [
+        "Pick Instant Mode for instant cloud links, Studio Mode for local editing.",
+        "Capture screen, webcam, and microphone in one take.",
+        "Trim and arrange recordings, then export up to 4K."
+      ]
+    },
+    {
+      "heading": "How do Cap share links work?",
+      "paragraphs": [
+        "In Instant Mode the upload starts as soon as recording begins, so the link is ready the moment you stop. Recipients open it in a browser with no account required, and they can leave comments and reactions tied to moments in the video.",
+        "Cap Pro adds team workspaces and unlimited cloud storage for keeping every recording in one place. Transcripts and view analytics help you see who watched and what they asked about. The Desktop License suits solo creators who only need local recording and export rights."
+      ]
+    },
+    {
+      "heading": "Can you self-host Cap?",
+      "paragraphs": [
+        "Yes. Cap is open source, and the repository includes the web app and server components. Technical teams can deploy it on their own infrastructure and keep full control of their data.",
+        "Self-hosting also removes dependence on Cap's cloud pricing, though you take on the hosting and maintenance work. The hosted option remains the easiest path for most users. The repository includes documentation for deploying your own instance, including the required services and storage."
+      ]
+    },
+    {
+      "heading": "What does Cap cost?",
+      "paragraphs": [
+        "The Free plan covers personal use with unlimited local recording and no time limit. The Desktop License costs $29 per year or $58 as a one-time lifetime purchase, and it adds commercial usage rights plus unlimited local recording and editing.",
+        "Cap Pro costs $12 per user per month, or $8.16 per user per month when billed annually. It unlocks the cloud with unlimited storage, unlimited recording length, custom domain support, and AI features. Enterprise starts from the Pro price and can add SAML SSO for $199 per month or a signed BAA for $99 per month."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan is licensed for personal use only; commercial work requires the Desktop License or Cap Pro.",
+    "Cloud hosting, unlimited recording length, and custom domains require a Cap Pro subscription.",
+    "Self-hosting is possible but demands your own server setup and ongoing maintenance."
+  ],
+  "faq": [
+    {
+      "question": "Is Cap really free?",
+      "answer": "Yes, for personal use. The free plan has no time limit on local recordings. Commercial use requires the Desktop License ($29 per year or $58 lifetime) or Cap Pro."
+    },
+    {
+      "question": "What platforms does Cap run on?",
+      "answer": "Cap has desktop apps for macOS, Windows, and Linux. Recordings are exportable, so you are never locked into the platform."
+    },
+    {
+      "question": "How much is Cap Pro?",
+      "answer": "Cap Pro costs $12 per user per month, or $8.16 per user per month billed annually. It includes unlimited cloud storage, unlimited recording length, custom domains, and AI features."
+    },
+    {
+      "question": "Can I self-host Cap instead of using its cloud?",
+      "answer": "Yes. Cap is open source, and the repository includes everything needed to run your own instance, keeping recordings on your own infrastructure."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Cap homepage",
+      "url": "https://cap.so/"
+    },
+    {
+      "name": "Cap pricing",
+      "url": "https://cap.so/pricing"
+    },
+    {
+      "name": "Cap FAQ",
+      "url": "https://cap.so/faq"
+    },
+    {
+      "name": "CapSoftware/Cap on GitHub",
+      "url": "https://github.com/capsoftware/cap"
+    }
+  ]
+}

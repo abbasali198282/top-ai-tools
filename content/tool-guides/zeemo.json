@@ -1,0 +1,98 @@
+{
+  "slug": "zeemo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Zeemo (zeemo.ai) is an AI captioning and video translation app for creators. It auto-generates captions, translates subtitles, and styles text for short-form video. It is widely used by TikTok and YouTube creators who post daily, and it handles long videos too.",
+    "The tool runs on web, mobile, and desktop, and recently added an AI studio for generating video, images, and music. A free starter tier gives yearly credits, so you can test caption accuracy on your own audio before subscribing. Subscribers can top up credits anytime without changing plans."
+  ],
+  "highlights": [
+    {
+      "feature": "Automatic caption generation",
+      "detail": "Zeemo transcribes speech into timed captions automatically. Recognition covers 95 languages, and word-level timing keeps karaoke-style highlights in sync."
+    },
+    {
+      "feature": "Video translation",
+      "detail": "Subtitles translate into more than 124 languages. You keep the original audio or pair captions with translated voiceover for fully localized clips."
+    },
+    {
+      "feature": "Caption styling",
+      "detail": "Templates mimic popular TikTok and YouTube caption styles. Fonts, colors, animations, and placement are all adjustable, and styles apply across the whole video with one tap."
+    },
+    {
+      "feature": "All-in-one AI studio",
+      "detail": "Beyond captions, Zeemo generates video, images, audio, and music on the same credit system. Canvas-style editing lets you fix one detail without regenerating an entire clip, and generated assets export in standard formats for other tools."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you add captions to a video?",
+      "paragraphs": [
+        "Upload a clip or pick one from your phone in the mobile app. Zeemo transcribes the audio and lays captions on the timeline automatically, in any of 95 supported languages. Batch upload lets you queue several clips in one session.",
+        "Tap any caption to fix the text, then apply a template or custom style. Caption position, size, and highlighted words are all editable per line, with keyword highlights following the audio automatically. Export the MP4 or download an SRT or ASS subtitle file for use in other editors."
+      ]
+    },
+    {
+      "heading": "How does Zeemo translation work?",
+      "paragraphs": [
+        "Choose a target language and Zeemo translates the whole subtitle track. Over 124 languages are supported on the translation side, and translation runs on the caption track, so it stays fast.",
+        "The original timing is preserved, so translated captions stay in sync with the speaker. Creators reuse one hit video across many regional channels this way, and teams localize product videos without hiring translators for every clip."
+      ]
+    },
+    {
+      "heading": "How do Zeemo credits work?",
+      "paragraphs": [
+        "Zeemo runs on credits that renew yearly on paid plans. Captioning a minute of video costs only about two credits, while AI generation features cost more. The pricing page lists what each feature costs in credits before you spend.",
+        "Subscribers can buy top-up packs for extra credits without changing plans, and top-ups apply instantly to keep workflows moving. The free tier includes 120 credits per year to start, and higher plans unlock premium video models like Seedance at 720p. Desktop apps bring the same tools to larger screens for longer editing sessions."
+      ],
+      "bullets": [
+        "Captioning uses about 2 credits per minute.",
+        "Free plan: 120 credits per year.",
+        "Top-up packs extend any plan."
+      ]
+    },
+    {
+      "heading": "What does Zeemo cost?",
+      "paragraphs": [
+        "Pro costs $8 per month and includes 3,600 credits per year, which covers most solo creators who caption weekly. Expert costs $13.39 per month with 7,200 credits, and Business costs $16.07 per month with the same credit pool plus team features.",
+        "Higher tiers unlock premium AI video models and 4K exports. All plans are listed on zeemo.ai/pricing with yearly billing discounts. Start on the free tier to measure your monthly credit usage first before upgrading."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits renew yearly rather than monthly, so heavy creators may need top-up packs mid-year.",
+    "AI video generation burns credits far faster than captioning.",
+    "Accent-heavy audio or crowded sound still needs manual caption review for the best accuracy."
+  ],
+  "faq": [
+    {
+      "question": "Is Zeemo free?",
+      "answer": "Yes. The free plan includes 120 credits per year, enough to caption over an hour of video. Paid plans start at $8 per month."
+    },
+    {
+      "question": "How many languages does Zeemo support?",
+      "answer": "Caption generation covers 95 languages, and subtitle translation supports more than 124 languages."
+    },
+    {
+      "question": "Can I export subtitle files?",
+      "answer": "Yes. Zeemo exports SRT and ASS subtitle files alongside MP4 video, in resolutions from 720p up to 4K on paid tiers."
+    },
+    {
+      "question": "Does Zeemo only do captions?",
+      "answer": "No. Its AI studio also generates video, images, audio, and music, all on the same credit balance."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Zeemo pricing",
+      "url": "https://zeemo.ai/pricing"
+    },
+    {
+      "name": "Zeemo homepage",
+      "url": "https://zeemo.ai/"
+    },
+    {
+      "name": "Zeemo blog: add subtitles to YouTube videos",
+      "url": "https://zeemo.ai/blog/how-to-add-subtitles-to-youtube-video/"
+    }
+  ]
+}

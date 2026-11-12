@@ -1,0 +1,98 @@
+{
+  "slug": "runware",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Runware (runware.ai) is a unified model API that gives developers one endpoint for hundreds of thousands of AI models. It covers video and image generation, plus audio, language, and 3D, and adds serverless GPUs for running your own models. It sits in video generation but is really infrastructure.",
+    "Runware is for product teams and solo developers who want model choice without juggling provider contracts. Pay-per-use pricing means no subscriptions, and new users who sign up with a business email receive $2 in free credits to explore the platform before spending anything. The company designs and runs its own data centers to keep costs low."
+  ],
+  "highlights": [
+    {
+      "feature": "Unified model API",
+      "detail": "One request schema reaches image, video, audio, language, and 3D models. Switching models means changing a parameter, not rewriting integration code. The docs list hundreds of curated models plus community uploads."
+    },
+    {
+      "feature": "Video and image generation",
+      "detail": "Runware hosts popular text-to-image and text-to-video models, billed per image or per second of video. Prices start at fractions of a cent for images. Rates are published per model."
+    },
+    {
+      "feature": "Serverless GPUs",
+      "detail": "Deploy your own models and containers on Runware GPU infrastructure. Published serverless pricing starts at $1.60 per hour for an L40s. You only pay while your code runs."
+    },
+    {
+      "feature": "Pay-per-use pricing",
+      "detail": "There is no monthly fee; you pay only for what you run. A rate sheet lists per-model costs, so estimates are straightforward before you integrate."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make your first Runware API call?",
+      "paragraphs": [
+        "Create an account and grab an API key from the dashboard. Sign up with a business email and $2 in free credits land in your account for testing.",
+        "Send a request to the single endpoint with your model, prompt, and parameters. The docs show working examples in cURL, Python, and JavaScript. Responses return media URLs or text in a consistent schema across every media category."
+      ],
+      "bullets": [
+        "Sign up with a business email to receive $2 in free credits.",
+        "Authenticate requests with an API key.",
+        "Use one endpoint for image, video, audio, language, and 3D models."
+      ]
+    },
+    {
+      "heading": "How does Runware pricing work?",
+      "paragraphs": [
+        "Billing is pure pay-per-use. Images cost fractions of a cent to a few cents each, and video is billed per second, around $0.02 on popular models. Serverless GPU time is billed by the hour.",
+        "Because pricing is published per model, you can compare costs before you integrate. Example requests in the docs make cost estimation a copy-paste exercise. Teams often benchmark a few models before standardizing on one provider."
+      ]
+    },
+    {
+      "heading": "When should you use Runware serverless GPUs?",
+      "paragraphs": [
+        "Use managed models when a hosted endpoint already does the job. Move to serverless GPUs when you need custom weights, private models, or your own containers. Custom containers run your own inference code without vendor lock-in.",
+        "Runware also offers reserved GPU capacity for steady production load. You can start serverless and reserve hardware once usage stabilizes. That keeps early experiments cheap and predictable for your team."
+      ]
+    },
+    {
+      "heading": "What does Runware cost overall?",
+      "paragraphs": [
+        "There is no subscription and no minimum spend on the model API. You prepay credits and burn them per request at the listed rates. Small projects can run for only a few dollars each month. GPU hours suit batch processing and custom inference jobs alike.",
+        "Serverless GPU compute is billed by the hour, starting at $1.60 per hour for an L40s. For most teams, total cost tracks real usage rather than seats."
+      ]
+    }
+  ],
+  "limitations": [
+    "Usage-based bills grow with traffic, so production apps need active cost monitoring.",
+    "Runware is a developer API with no consumer editing interface for end users.",
+    "Per-second video pricing varies by model, which makes monthly budgets harder to predict."
+  ],
+  "faq": [
+    {
+      "question": "Is Runware free to try?",
+      "answer": "New users who sign up with a business email receive $2 in free credits. After that, it is strictly pay-per-use with no subscription."
+    },
+    {
+      "question": "How many models does Runware support?",
+      "answer": "Runware advertises one API for more than 400,000 AI models across image, video, audio, language, and 3D, plus models you deploy yourself."
+    },
+    {
+      "question": "How is video generation billed?",
+      "answer": "Video is billed per second, with popular models around $0.02 per second. The published rate sheet lists exact per-model prices."
+    },
+    {
+      "question": "Can I run my own models on Runware?",
+      "answer": "Yes. Serverless GPUs let you deploy your own models and containers, with published pricing from $1.60 per hour, and reserved capacity is available."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Runware pricing",
+      "url": "https://runware.ai/pricing"
+    },
+    {
+      "name": "Runware official site",
+      "url": "https://runware.ai/"
+    },
+    {
+      "name": "Runware docs: models overview",
+      "url": "https://runware.ai/docs/models"
+    }
+  ]
+}

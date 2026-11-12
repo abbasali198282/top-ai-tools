@@ -1,0 +1,98 @@
+{
+  "slug": "vizard",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Vizard (vizard.ai) is an AI clipping tool that turns long-form videos into short, captioned clips for social platforms. It targets podcasters, webinar hosts, and creators who want daily shorts without manual editing. It handles recordings up to several hours long, including podcasts, town halls, and interviews. The result is a library of ready-to-post clips from content you already recorded.",
+    "The workflow is simple: upload a long recording, let the AI pick the highlights, then polish and post. A free plan gives every new user monthly credits, and paid tiers raise export quality, credits, and team seats. An API is available for developers who want clipping inside their own products."
+  ],
+  "highlights": [
+    {
+      "feature": "AI clip selection",
+      "detail": "Vizard scans the full recording and scores the most engaging moments. It returns a ranked list of vertical clips so you can post the best ones first. Suggested titles come with each clip to speed up publishing."
+    },
+    {
+      "feature": "Auto captions",
+      "detail": "Every clip gets word-level auto captions automatically. You can restyle the font, colors, and animation to match your brand before exporting, and caption edits are free once a video is processed."
+    },
+    {
+      "feature": "Speaker tracking",
+      "detail": "Speaker tracking follows the active talker when a wide video is cropped to vertical. This keeps podcasts and multi-guest interviews framed correctly without manual keyframing."
+    },
+    {
+      "feature": "Multi-platform export",
+      "detail": "Clips export in aspect ratios for TikTok, YouTube Shorts, Instagram, and LinkedIn. The free plan connects one social account for direct publishing, and paid plans add more."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you turn a long video into clips?",
+      "paragraphs": [
+        "Upload your recording to Vizard, or paste a link to existing long-form content. The AI then transcribes the video, detects speakers, and selects the moments most likely to perform as short clips.",
+        "Review the generated clips in the browser editor. Trim the start and end, swap the caption style, and resize for each platform. When a clip looks right, export or schedule it straight to your connected account. Batch exports let you queue a week of posts in one session."
+      ]
+    },
+    {
+      "heading": "How do Vizard credits work?",
+      "paragraphs": [
+        "Processing a new video spends credits, roughly one credit per minute of source video. The free plan includes 60 credits each month, which covers about an hour of raw footage for most creators. Longer recordings simply use more of your monthly allowance.",
+        "Re-editing an already processed video does not cost credits. You can change captions, templates, and cut points freely, which encourages experimentation. Your remaining balance sits under Account, then Plan and Billing."
+      ],
+      "bullets": [
+        "Free plan: 60 credits per month.",
+        "One credit is about one minute of source video.",
+        "Editing and re-exporting processed videos is free."
+      ]
+    },
+    {
+      "heading": "How do captions and speaker tracking work?",
+      "paragraphs": [
+        "Vizard transcribes speech and burns captions into each clip. Caption words are timed to the audio, and the style editor changes fonts, colors, and emphasis without re-processing the video.",
+        "Speaker tracking watches who is talking and reframes the crop around them. It matters for interviews where guests sit far apart. Manual framing is still available when the auto crop misses, such as for slides or screen shares."
+      ]
+    },
+    {
+      "heading": "What does Vizard cost?",
+      "paragraphs": [
+        "The free plan costs $0 and includes 60 credits per month, the full clip editor, and 720p exports. It manages one social media account and keeps your workspace private, so clips are never listed publicly.",
+        "Paid tiers are Creator, aimed at solo creators, and Business, which adds team seats and shared workspaces. Creator-level plans raise exports to 4K. Check vizard.ai/pricing for current rates, as listed prices change with promotions."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free exports are capped at 720p, and the free plan only manages one social account, which makes it better as a test than a publishing setup.",
+    "Processing is credit-based, so long recordings each month require a paid tier.",
+    "AI clip ranking is a starting point, and you still review and trim each clip by hand."
+  ],
+  "faq": [
+    {
+      "question": "Is Vizard free to use?",
+      "answer": "Yes. The free plan gives 60 credits per month, the full editor, and 720p exports. You can sign up without a credit card."
+    },
+    {
+      "question": "What video can I upload to Vizard?",
+      "answer": "Podcasts, webinars, interviews, and any talking-head recording work best. Upload a file directly or paste a link to existing long-form content."
+    },
+    {
+      "question": "Do edits use more credits?",
+      "answer": "No. Editing, re-captioning, and re-exporting a video you already processed is free. Only new video processing spends credits."
+    },
+    {
+      "question": "Does Vizard publish videos for me?",
+      "answer": "It can. Connect one social account on the free plan and export in the right aspect ratio for each platform, or download the clip and post it yourself."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vizard pricing",
+      "url": "https://vizard.ai/pricing"
+    },
+    {
+      "name": "Vizard docs: Pricing and minutes",
+      "url": "https://docs.vizard.ai/docs/pricing"
+    },
+    {
+      "name": "Vizard homepage",
+      "url": "https://vizard.ai/"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "remotion",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Remotion (remotion.dev) is a framework that renders real video files from React components. Developers write scenes in TypeScript, preview them in the browser, and export MP4s through a CLI or a cloud API. It sits in the video generation category, but it is a coding tool rather than a prompt box. Every visual is plain CSS, SVG, or HTML mapped to a frame number.",
+    "Remotion is for teams that already build web apps with React and want video output generated from data. Think product walkthroughs at scale, personalized outreach clips, and automated social posts. Because videos are code, they version in Git and review in pull requests like any other feature. It is free for individuals and small companies, while bigger companies pay a license fee."
+  ],
+  "highlights": [
+    {
+      "feature": "React-based video rendering",
+      "detail": "Every video is a React component. You map each frame number to layout and animation, so the same skills used for a web app now produce motion graphics. CSS, SVG, images, and video clips all render into frames."
+    },
+    {
+      "feature": "TypeScript support",
+      "detail": "Compositions are typed end to end. Props drive the content, and TypeScript flags template errors before a long render starts. Autocomplete documents which inputs each template accepts."
+    },
+    {
+      "feature": "Programmatic compositions",
+      "detail": "A composition is a reusable video template with declared inputs. Pass new data, such as a name or a price, and Remotion renders a fresh video. One template can produce unlimited variations."
+    },
+    {
+      "feature": "Render API and CLI",
+      "detail": "The CLI renders locally for free. The Render API sends jobs to Lambda or Cloud Run when you need hundreds of outputs at once. Both paths share the same project code."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a first Remotion video?",
+      "paragraphs": [
+        "Start a project from the terminal, then define a composition that sets the width, height, and duration in frames. Use helpers like interpolate() and spring() to animate values over time. The dev server opens a player where you can scrub the timeline instantly. The docs guide you through the file layout, from the root component to individual scene files.",
+        "When the preview looks right, run the render command to export an MP4. Codec and bitrate are flags on the same command, so the pipeline stays predictable. One command handles the whole process, moving the same code from prototype to production."
+      ],
+      "bullets": [
+        "Scaffold a project with the official init command from the docs.",
+        "Register each composition with its ID, size, and frame count.",
+        "Render with the CLI, or call the Render API for cloud output."
+      ]
+    },
+    {
+      "heading": "How does data-driven rendering work?",
+      "paragraphs": [
+        "A composition is a function of its props. You fetch or pass data at render time, and the component fills text, images, and charts from that input. This is what makes bulk video practical. Charts, tables, and product shots all become props you can swap per render.",
+        "Pass a JSON file to the CLI, or send props through the Render API. Each run produces one finished video, so a list of a thousand customers becomes a thousand personalized clips. Marketing teams use this pattern for personalized video at scale."
+      ]
+    },
+    {
+      "heading": "When should you use the Render API?",
+      "paragraphs": [
+        "The local CLI suits one-off exports and template development. The Render API fits production systems that render on demand, such as apps that generate a video after a user submits a form. Each render runs in its own function invocation, so jobs parallelize naturally.",
+        "The API scales across serverless functions on AWS Lambda or Google Cloud Run. Remotion handles the concurrency, so your own server does not sit busy during long renders. The API returns a URL when the render finishes, so pipelines can fetch the file directly."
+      ]
+    },
+    {
+      "heading": "What does Remotion cost?",
+      "paragraphs": [
+        "Remotion is free for individuals, teams of up to three people, and non-profits, with no feature limits and no watermark. Companies outside that group need a Company License to use it commercially.",
+        "The Company License costs $25 per month for each person who writes Remotion code, including through agentic coding tools. There is also Remotion for Automators at $0.01 per render with a $100 monthly minimum, plus custom enterprise terms for larger organizations."
+      ]
+    }
+  ],
+  "limitations": [
+    "Remotion requires React and TypeScript knowledge, so non-developers cannot use it directly.",
+    "Long renders on a local machine tie up CPU and memory, pushing heavy workloads to the cloud.",
+    "The per-creator Company License fee grows quickly once many engineers touch the codebase."
+  ],
+  "faq": [
+    {
+      "question": "Is Remotion free to use?",
+      "answer": "Yes, for individuals, teams of up to three people, and non-profits. Larger companies pay $25 per month per person who writes Remotion code."
+    },
+    {
+      "question": "Do I need to know React?",
+      "answer": "Yes. Remotion renders React components to video, so a working knowledge of React and TypeScript is required to build anything with it."
+    },
+    {
+      "question": "Can Remotion render videos in the cloud?",
+      "answer": "Yes. The Render API runs jobs on AWS Lambda or Google Cloud Run, which suits bulk rendering and on-demand video in production apps."
+    },
+    {
+      "question": "What is Remotion for Automators?",
+      "answer": "It is a Company License option priced at $0.01 per render with a $100 monthly minimum, aimed at organizations that render without developers writing code by hand."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Remotion License & Pricing",
+      "url": "https://www.remotion.dev/docs/license/pricing"
+    },
+    {
+      "name": "Remotion License FAQ",
+      "url": "https://www.remotion.dev/docs/license/faq"
+    },
+    {
+      "name": "Remotion LICENSE.md on GitHub",
+      "url": "https://github.com/remotion-dev/remotion/blob/main/LICENSE.md"
+    },
+    {
+      "name": "Remotion official site",
+      "url": "https://www.remotion.dev/"
+    }
+  ]
+}

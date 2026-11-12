@@ -1,0 +1,98 @@
+{
+  "slug": "framepack",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "FramePack (github.com/lllyasviel/FramePack) is an open research project that makes video diffusion practical on consumer GPUs. It was created by lllyasviel, the developer behind Fooocus and ControlNet, and ships the official implementation of the FramePack paper as desktop software.",
+    "The tool targets one clear problem: long clips usually demand datacenter-class hardware. FramePack packs frame history so a 13B video model runs with low VRAM requirements, while the local Gradio interface keeps the workflow beginner friendly. It fits hobbyists and researchers who want open weights and code instead of a hosted subscription, and it costs nothing beyond the GPU you already own."
+  ],
+  "highlights": [
+    {
+      "feature": "Constant-Length Frame Packing",
+      "detail": "FramePack compresses the input frame history to a fixed length, so the generation workload stays flat as the video grows. That design is why long-form video diffusion fits inside 6GB of VRAM."
+    },
+    {
+      "feature": "Progressive Rendering",
+      "detail": "Clips generate section by section in the Gradio window. You watch frames appear in real time and can stop early if the output drifts from your prompt."
+    },
+    {
+      "feature": "Anti-Drift Sampling",
+      "detail": "Planned Anti-Drifting and History Discretization keep motion and identity stable across long clips. The model plans ahead instead of guessing from the last frames alone."
+    },
+    {
+      "feature": "One-Click Install",
+      "detail": "A packaged Windows build bundles CUDA and PyTorch. Run update.bat once, then run.bat, and the local Gradio interface opens in your browser with no terminal work."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you install FramePack?",
+      "paragraphs": [
+        "On Windows, download the one-click package from the GitHub repository. It bundles CUDA 12.6 and PyTorch 2.6, so no manual setup is required. Extract the archive, run update.bat to pull the latest code, then run.bat to start the server.",
+        "On Linux, install PyTorch from the cu126 index inside a Python environment. Then install the requirements file and launch demo_gradio.py. The browser tab that opens is the whole interface."
+      ],
+      "bullets": [
+        "Windows: extract the package, run update.bat, then run.bat.",
+        "Linux: pip install torch, then requirements.txt, then demo_gradio.py.",
+        "You need an Nvidia RTX 30, 40, or 50 series GPU with fp16 and bf16 support."
+      ]
+    },
+    {
+      "heading": "How does FramePack keep VRAM usage low?",
+      "paragraphs": [
+        "Standard video diffusion feeds the full frame history back into the model, so memory grows with clip length. FramePack compresses that context to a constant length instead. The result is a workload that stays flat whether you render 60 frames or several thousand.",
+        "The authors call this constant-cost context packing. Combined with history discretization, it lets 13B models run on laptop GPUs while keeping temporal coherence between sections. This is the core claim of the FramePack paper, and the repository demonstrates it on consumer cards rather than server hardware."
+      ]
+    },
+    {
+      "heading": "How do you generate a video from an image?",
+      "paragraphs": [
+        "Open the Gradio interface and upload a starting image. Type a prompt that describes the motion you want, then press generate. FramePack uses image-to-video prompting: the first frame anchors the scene, and the prompt guides everything after it.",
+        "The video grows longer in stages, and each new section appears on screen as it finishes. If you like a section, let it continue; if not, stop and adjust the prompt or settings before retrying."
+      ]
+    },
+    {
+      "heading": "What quality trade-offs should you expect?",
+      "paragraphs": [
+        "FramePack includes TeaCache, a caching trick that speeds up sampling. It is not lossless, and the authors note results vary by hardware. They recommend trying ideas with TeaCache, then running the full diffusion process for final quality, which restores the detail the cache skips.",
+        "Output also varies slightly across devices because the sampler is noise-sensitive. Expect similar overall results rather than frame-perfect reproducibility between machines."
+      ]
+    }
+  ],
+  "limitations": [
+    "FramePack needs an Nvidia GPU from the RTX 30, 40, or 50 series with fp16 and bf16 support; AMD and Apple silicon are not supported targets.",
+    "The TeaCache speed optimization is lossy, and the authors recommend a full diffusion pass for final quality, which takes longer.",
+    "Output varies slightly between devices because sampling is noise-sensitive, so results are not perfectly reproducible."
+  ],
+  "faq": [
+    {
+      "question": "Is FramePack free to use?",
+      "answer": "Yes. It is open source, and the weights and code are published on GitHub. You run it on your own hardware, so there are no per-clip fees."
+    },
+    {
+      "question": "How much VRAM does FramePack need?",
+      "answer": "The minimum is 6GB of GPU memory. The README recommends an Nvidia RTX 30, 40, or 50 series card that supports fp16 and bf16."
+    },
+    {
+      "question": "What is the longest video FramePack can make?",
+      "answer": "The project page says FramePack can diffuse thousands of frames at 30fps on a 6GB laptop GPU, which covers clips of a minute or more."
+    },
+    {
+      "question": "Why did my output differ from the demo?",
+      "answer": "Sampling is noise-sensitive, so results differ slightly between devices. TeaCache also trades quality for speed, and the authors recommend a full diffusion pass for final renders."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FramePack GitHub repository",
+      "url": "https://github.com/lllyasviel/FramePack"
+    },
+    {
+      "name": "FramePack project page",
+      "url": "https://lllyasviel.github.io/frame_pack_gitpage/"
+    },
+    {
+      "name": "Hugging Face blog: FramePack O(1) Video Diffusion",
+      "url": "https://huggingface.co/blog/Dzkaka/framepack"
+    }
+  ]
+}

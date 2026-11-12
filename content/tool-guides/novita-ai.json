@@ -1,0 +1,102 @@
+{
+  "slug": "novita-ai",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Novita AI (novita.ai) is an AI and agent cloud built for developers. One API key reaches more than 200 open models for text, image, video, audio, and embeddings. The same platform rents on-demand GPU instances and runs agent sandboxes. It targets startups that want AI infrastructure without managing servers.",
+    "The product sits in the video generation category because it hosts video and image generation models alongside LLMs. Pricing is usage-based throughout. New users can start free, then pay per million tokens, per GPU hour, or per second of serverless compute."
+  ],
+  "highlights": [
+    {
+      "feature": "200+ Model API",
+      "detail": "A single API covers more than 200 open models across LLMs, image, video, speech, and embeddings. The models page lists per-token prices and context lengths for each one."
+    },
+    {
+      "feature": "On-Demand GPU Instances",
+      "detail": "Rent GPU instances by the hour across global regions. Spot capacity is offered at 50% off for training and batch jobs."
+    },
+    {
+      "feature": "Serverless GPUs",
+      "detail": "The serverless tier bills per second and scales down when idle. You pay only for active inference time, with no instance to manage."
+    },
+    {
+      "feature": "Agent Sandboxes",
+      "detail": "Sandboxes give AI agents a secure runtime with internet access. Novita says instances and sandboxes launch in minutes."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you call a model through the Novita API?",
+      "paragraphs": [
+        "Start by creating a Novita account and generating an API key from the console. Pick a model on the models page, then send a request to its endpoint with Bearer key authentication. The official docs list base URLs and indexes for LLM, image, video, audio, batch, and embedding endpoints.",
+        "Billing follows the model you call. Language models bill per million tokens; for example, DeepSeek V4.1 Flash is listed at $0.30 per million input tokens and $1.20 per million output tokens. Video and image models bill per generation or per second, depending on the endpoint."
+      ],
+      "bullets": [
+        "One API key covers every hosted model.",
+        "Bearer key authentication on all endpoints.",
+        "Per-token billing with prices shown per 1M tokens."
+      ]
+    },
+    {
+      "heading": "How do GPU instances and serverless GPUs work?",
+      "paragraphs": [
+        "Open the GPU cloud page, choose a GPU type and region, and launch an instance from the console or API. On-demand instances bill by the hour. Spot instances cost 50% less and suit fault-tolerant work that can survive interruptions.",
+        "The serverless GPU path removes the instance entirely. You specify a container image, and Novita runs it on shared capacity. Billing is per second, so short inference bursts cost far less than keeping a dedicated GPU warm."
+      ]
+    },
+    {
+      "heading": "How do agent sandboxes work?",
+      "paragraphs": [
+        "Sandboxes are secure runtimes for AI agents, with network access and isolated storage. Developers launch them alongside model APIs, so an agent can call a model, browse the web, and store results in one environment. This removes the need to build and harden a custom runtime before an agent can act.",
+        "Novita also publishes novita-cli, an open-source command-line tool on GitHub. It generates text, images, video, and audio, and can launch GPU or serverless runtimes from any terminal or agent framework."
+      ]
+    },
+    {
+      "heading": "What does Novita AI cost?",
+      "paragraphs": [
+        "There are no subscription tiers. Novita uses pure usage-based pricing, and it is free to start. You pay per million tokens for hosted models, per hour for on-demand GPU instances, and per second for serverless capacity.",
+        "This keeps entry costs near zero for prototypes. It also means spend scales with traffic, so teams should set budget alerts in the console before shipping a popular feature. The pricing page publishes rates for every model and GPU type, so cost estimates can be calculated before a single request is sent."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no flat-rate plan, so monthly spend scales with usage and needs active monitoring.",
+    "Everything is API-first. Casual creators get no browser editor, templates, or one-click video tools.",
+    "Video generation is limited to the models Novita hosts; there is no option to upload custom weights."
+  ],
+  "faq": [
+    {
+      "question": "Is Novita AI free to start?",
+      "answer": "Yes. Novita is free to start and charges only for what you use. Model calls bill per million tokens, GPUs bill per hour, and serverless capacity bills per second."
+    },
+    {
+      "question": "How many models does Novita AI host?",
+      "answer": "More than 200 open models are available through one API. The catalog spans LLMs, image, video, speech, voice cloning, and embeddings, with per-model pricing listed on the models page."
+    },
+    {
+      "question": "Does Novita AI offer GPU rentals?",
+      "answer": "Yes. You can launch on-demand GPU instances by the hour across global regions, or take spot capacity at 50% off. A serverless GPU option bills per second instead."
+    },
+    {
+      "question": "Is there a command-line tool for Novita AI?",
+      "answer": "Yes. Novita maintains novita-cli on GitHub. It can generate text, images, video, and audio, and launch GPU or serverless sandbox runtimes from a terminal."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Novita AI - AI & Agent Cloud for Developers",
+      "url": "https://novita.ai/"
+    },
+    {
+      "name": "Novita AI Pricing",
+      "url": "https://novita.ai/pricing"
+    },
+    {
+      "name": "Novita AI Model APIs",
+      "url": "https://novita.ai/models"
+    },
+    {
+      "name": "Novita AI GPU Cloud",
+      "url": "https://novita.ai/gpus"
+    }
+  ]
+}

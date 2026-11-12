@@ -1,0 +1,102 @@
+{
+  "slug": "plainly",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Plainly (plainlyvideos.com) is video automation software for teams that produce many personalized videos. It renders Adobe After Effects projects with data-driven variations, so one template becomes thousands of finished clips. Marketers, agencies, and real estate teams use it for bulk output.",
+    "The pitch is simple: keep your After Effects templates, connect a data source, and let the render queue do the work. A 14-day free trial is available, and paid plans start at $48 per month. The product fits anywhere the same video must be produced hundreds of times with small changes."
+  ],
+  "highlights": [
+    {
+      "feature": "After Effects Automation",
+      "detail": "Plainly renders your existing After Effects projects in the cloud. Teams keep their familiar templates instead of rebuilding them in a new editor."
+    },
+    {
+      "feature": "Data-Driven Video Variants",
+      "detail": "Connect a CSV, Google Sheets, or Airtable base, and every row becomes a personalized video. Names, prices, and images swap automatically."
+    },
+    {
+      "feature": "Template Variables",
+      "detail": "Mark text, image, and audio layers as dynamic once. Plainly replaces the marked layers with your data on every render."
+    },
+    {
+      "feature": "API and Integrations",
+      "detail": "A REST API plus more than 20 integrations, including Zapier, triggers renders from any workflow. Rendered videos can distribute to storage or social channels automatically."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How does the Plainly workflow run?",
+      "paragraphs": [
+        "Plainly documents a four-stage workflow. First, design an After Effects template. Second, mark its dynamic elements with the Plainly plugin. Third, connect a data source. Fourth, render and distribute the video variations. Each stage is documented in the official tutorial series.",
+        "Once the pipeline exists, new videos require no manual editing. Drop a new row into the spreadsheet or call the API, and Plainly queues a fresh render with the data swapped in. Teams report replacing hours of repetitive export work with a single setup session."
+      ],
+      "bullets": [
+        "Create the template in After Effects.",
+        "Mark dynamic layers with the Plainly plugin.",
+        "Connect data, then render and distribute."
+      ]
+    },
+    {
+      "heading": "How do you prepare an After Effects template?",
+      "paragraphs": [
+        "Build the project in After Effects as usual, then decide which layers change per video. Export and upload the project with the Plainly Videos plugin, which registers the template with your account. The plugin is the only bridge between your design file and the render farm.",
+        "Inside Plainly, tag those layers as template variables. Text layers accept strings, image layers accept URLs, and audio layers accept file paths. One setup pass serves every future render. Changes to the master template propagate to all videos rendered afterward."
+      ]
+    },
+    {
+      "heading": "How do you trigger renders at scale?",
+      "paragraphs": [
+        "Every render lands in a central render queue where you can track progress. For automation, push data through the API, or use integrations with Google Sheets, Airtable, and Zapier to start jobs without code. Failed jobs surface in the same queue, so a bad data row never silently drops a video.",
+        "This is where Plainly earns its keep. A campaign of 500 personalized videos becomes one spreadsheet and one click, not 500 editing sessions. Usage-based minutes mean you only pay for what actually renders."
+      ]
+    },
+    {
+      "heading": "What does Plainly cost?",
+      "paragraphs": [
+        "Five plans bill by render minutes per month. Starter is $48 per month billed yearly with 50 minutes. Explorer is $94 with 100 minutes, Team is $182 with 200 minutes, and Pro is $455 with 600 minutes. Unlimited is $1,350 per month.",
+        "Every plan includes API access, more than 20 integrations, and 4K resolution. There is no free plan, but a 14-day free trial covers evaluation. Note that building templates still requires your own After Effects license."
+      ]
+    }
+  ],
+  "limitations": [
+    "You need an After Effects license and the skills to build templates before Plainly can help.",
+    "There is no free plan, only a 14-day trial, and plans are metered in render minutes.",
+    "Teams without an After Effects template library must invest in design work before automating."
+  ],
+  "faq": [
+    {
+      "question": "Does Plainly require After Effects?",
+      "answer": "Yes for template creation. Plainly renders After Effects projects, so someone on your team needs the software and skills to design and export the master template."
+    },
+    {
+      "question": "Is there a free trial?",
+      "answer": "Yes. Plainly offers a 14-day free trial. There is no permanent free plan; paid tiers start at $48 per month billed yearly."
+    },
+    {
+      "question": "What data sources work with Plainly?",
+      "answer": "Plainly connects CSV files, Google Sheets, and Airtable bases, and offers a REST API plus more than 20 integrations, including Zapier, for triggering renders."
+    },
+    {
+      "question": "What resolution does Plainly render?",
+      "answer": "All plans render up to 4K resolution. Higher tiers increase the number of render minutes per month, not the output quality."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Plainly - Automate video creation",
+      "url": "https://www.plainlyvideos.com/"
+    },
+    {
+      "name": "Plainly Pricing",
+      "url": "https://www.plainlyvideos.com/pricing"
+    },
+    {
+      "name": "Plainly Video Automation Guide (Anygen)",
+      "url": "https://www.anygen.io/showcase/plainly/index.html"
+    },
+    {
+      "name": "Plainly Alternative for Bulk Video Creation (Orshot)",
+      "url": "https://orshot.com/blog/plainly-videos-alternative"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "shotstack",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Shotstack (shotstack.io) is a cloud video editing API for developers. Instead of dragging clips on a timeline, you describe the edit as JSON, and the platform renders the result in the cloud. It belongs to the video generation category, alongside template-based render services.",
+    "The Edit API is the heart of the product. It assembles video clips, images, text, and audio from a JSON edit specification, which makes it a fit for apps that need video at scale. That model suits SaaS products adding video exports to their own applications. New accounts get 10 free starter credits, and paid plans start at $39 per month. A browser Studio also complements the API for building edits visually."
+  ],
+  "highlights": [
+    {
+      "feature": "JSON-Based Video Editing",
+      "detail": "Every edit is a JSON document with a timeline, tracks, and clips. You define placement, timing, effects, and transitions in code, not in a timeline UI."
+    },
+    {
+      "feature": "Cloud Rendering",
+      "detail": "Shotstack renders videos on its own cloud infrastructure. Your server posts the edit and polls for the finished file, so no local editing software is needed. Finished files return as hosted URLs, ready for download or direct serving."
+    },
+    {
+      "feature": "10 Free Starter Credits",
+      "detail": "New accounts receive 10 free starter credits, valid for 30 days without a credit card. It is enough to test a full integration end to end."
+    },
+    {
+      "feature": "SDKs and Integrations",
+      "detail": "Official SDKs cover Node.js, Python, PHP, and Ruby. Templates with merge fields let non-developers swap text and images while the API renders each variant."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How does the Edit API work?",
+      "paragraphs": [
+        "You build an edit as a JSON object. The top level holds a timeline, and the timeline holds tracks. Each track contains clips, and each clip points to a video, image, or audio source. Tracks stack layers, so captions and logos sit above the base footage.",
+        "Clips carry properties like length, position, and transitions. Once you post the edit, Shotstack queues the job and returns a render URL when the video is ready. The same specification can also render image and audio outputs."
+      ],
+      "bullets": [
+        "Define a timeline with tracks and clips in JSON.",
+        "POST the edit to the render endpoint with your API key.",
+        "Poll the status and download the rendered video URL."
+      ]
+    },
+    {
+      "heading": "How do templates and merge fields help?",
+      "paragraphs": [
+        "Shotstack supports pre-built templates that accept merge fields. A marketer can change a headline or logo while the API renders hundreds of personalized versions of the same base edit. Designers build the template once, and developers only supply the changing data.",
+        "This pattern powers common automations. Think real-estate listings, personalized ads, or product videos generated from a spreadsheet of records."
+      ]
+    },
+    {
+      "heading": "What can you build with the SDKs?",
+      "paragraphs": [
+        "The SDKs for Node, Python, PHP, and Ruby wrap the raw REST calls. They handle authentication, polling, and response parsing, which shortens integration time for developers.",
+        "Community tutorials show Shotstack chained with automation platforms like Make and n8n. Those flows turn articles or sheet rows into finished videos without custom front ends. One agency can serve many clients from a single template this way."
+      ]
+    },
+    {
+      "heading": "What does Shotstack cost?",
+      "paragraphs": [
+        "Shotstack gives every new account 10 free credits for 30 days, no credit card required. Paid plans start at $39 per month, which includes a monthly rendering allowance.",
+        "Pay-as-you-go minutes are also available. Independent reviews cite 50 credits for $10, with each credit covering one rendered minute, and volume pricing on annual plans. Buyers with steady volume typically move to monthly plans for the better rate."
+      ]
+    }
+  ],
+  "limitations": [
+    "Shotstack is an API rather than a consumer editor, so non-developers need templates or a separate UI on top.",
+    "Renders are metered, so heavy usage requires paid credits beyond the 10 free starter credits for new accounts.",
+    "Complex creative control stays in JSON, which is less visual than a traditional editing timeline for designers."
+  ],
+  "faq": [
+    {
+      "question": "Is Shotstack free to start?",
+      "answer": "Yes. New accounts get 10 free credits valid for 30 days, with no credit card required. After that, plans start at $39 per month or pay-as-you-go credits."
+    },
+    {
+      "question": "Do I need to know video editing to use Shotstack?",
+      "answer": "No timeline skills are needed, but you do need to write JSON edits or use the SDKs. Templates lower the barrier for teams that only swap text and images."
+    },
+    {
+      "question": "Which programming languages are supported?",
+      "answer": "Official SDKs exist for Node.js, Python, PHP, and Ruby. The underlying API is REST with JSON, so any language can call it directly."
+    },
+    {
+      "question": "Can Shotstack render personalized videos at scale?",
+      "answer": "Yes. Merge fields let one template render many unique videos. Users combine it with Make or n8n to generate videos from data sources automatically."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Shotstack Video Editing API",
+      "url": "https://shotstack.io/product/video-editing-api/"
+    },
+    {
+      "name": "Shotstack Official Site",
+      "url": "https://shotstack.io/"
+    },
+    {
+      "name": "Shotstack Review 2026: Features, Pros and Cons",
+      "url": "https://www.plainlyvideos.com/blog/shotstack-review"
+    }
+  ]
+}

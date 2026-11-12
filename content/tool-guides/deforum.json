@@ -1,0 +1,98 @@
+{
+  "slug": "deforum",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Deforum (deforum.art) is an open-source toolkit for turning Stable Diffusion models into animation. It generates video frame by frame, steering each frame with motion and zoom parameters and keyframed prompts. The project is community-run and free to use.",
+    "It belongs to the video generation category but targets a technical, experimental audience. Users run it through the Deforum Web UI, a Google Colab notebook, or an extension for AUTOMATIC1111's Stable Diffusion web UI. No account or subscription is needed to render your first clip. Community presets and shared settings lower the barrier for newcomers."
+  ],
+  "highlights": [
+    {
+      "feature": "Frame-by-frame AI animation",
+      "detail": "Deforum renders one image per frame and chains them into video. Each frame builds on the last, which creates smooth morphing motion."
+    },
+    {
+      "feature": "Motion and zoom parameters",
+      "detail": "Keyframed translation, rotation, and zoom values define the camera path. You write them as schedules that change over the frame count. Copying a preset teaches the schedule format quickly."
+    },
+    {
+      "feature": "Stable Diffusion integration",
+      "detail": "The toolkit works with popular Stable Diffusion front ends, including the AUTOMATIC1111 web UI extension maintained on GitHub."
+    },
+    {
+      "feature": "Community presets",
+      "detail": "Free and open tools include shared prompt and motion presets. Beginners can load a preset, then tweak the settings for their own clips."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make your first Deforum animation?",
+      "paragraphs": [
+        "Pick a way to run it: the Deforum Web UI in the browser, a Colab notebook, or the extension inside AUTOMATIC1111's web UI. Each route gives you the same core controls without buying powerful hardware, since Colab supplies the GPU.",
+        "Set a base prompt, then add motion and zoom keyframes for the camera path. Press generate, and Deforum steps through the frames, saving every image before stitching them into a video. The Web UI saves settings as shareable files, which spreads techniques quickly between users."
+      ],
+      "bullets": [
+        "Choose Web UI, Colab, or the AUTOMATIC1111 extension.",
+        "Write prompts and motion keyframes for the shot.",
+        "Render frames, then assemble the final video."
+      ]
+    },
+    {
+      "heading": "How do prompts and motion keyframes work?",
+      "paragraphs": [
+        "Prompts follow a schedule, so the scene can change at set frames. A typical clip opens on one subject, then crossfades toward another prompt two hundred frames later. This scheduling is what separates Deforum from a plain image generator. Negative prompts prune styles you want to avoid in every frame.",
+        "Motion parameters accept per-frame values for zoom, angle, and translation in 2D or 3D mode. Small numbers produce slow drift, while larger values whip the camera through the scene. Easing between keyframes smooths motion so the camera does not jerk."
+      ]
+    },
+    {
+      "heading": "What can you build with Deforum?",
+      "paragraphs": [
+        "Common projects include music videos, looping dreamlike clips, and transitions for longer edits. Artists also combine Deforum with ControlNet and video masks for guided motion that tracks real footage. Frame interpolation can then double the perceived frame rate for smoother playback.",
+        "The ecosystem stays experimental. New forks and presets appear regularly, and the community documents techniques for hybrid animation and depth-based 3D movement. Documentation lives in the GitHub readme and community spaces."
+      ]
+    },
+    {
+      "heading": "What does Deforum cost?",
+      "paragraphs": [
+        "Deforum is free and open source. The code lives in public repositories, and the community hub hosts the Web UI and presets at no charge. You only pay if you rent cloud GPUs instead of running Colab or local hardware. Donations and sponsorships fund hosting for the public hub.",
+        "That said, free Colab sessions impose limits on session length and GPU access. Long renders often get split across multiple sessions or moved to a paid provider."
+      ]
+    }
+  ],
+  "limitations": [
+    "Deforum requires comfort with prompts, keyframes, and front ends like AUTOMATIC1111, so beginners face a real learning curve.",
+    "Frame-by-frame rendering is slow; even a ten-second clip can need hundreds of frames and hours of GPU time.",
+    "Free Colab sessions disconnect, and local setups need a strong NVIDIA GPU with enough VRAM."
+  ],
+  "faq": [
+    {
+      "question": "Is Deforum free?",
+      "answer": "Yes. Deforum is open-source software, and its Web UI, Colab notebooks, and the AUTOMATIC1111 extension are free to use."
+    },
+    {
+      "question": "Do I need a powerful PC for Deforum?",
+      "answer": "Not necessarily. Google Colab provides the GPU for free sessions, though long renders may exceed session limits. Local runs need a capable NVIDIA card."
+    },
+    {
+      "question": "How is Deforum different from a text-to-video model?",
+      "answer": "Deforum generates images frame by frame with Stable Diffusion and stitches them together. You control every frame's motion and prompts, which gives precise but manual control."
+    },
+    {
+      "question": "Where do I find settings and presets?",
+      "answer": "The deforum.art hub links to the Web UI and community resources. GitHub hosts the AUTOMATIC1111 extension, where the readme covers installation and 2D and 3D modes."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Deforum official site",
+      "url": "https://deforum.art/"
+    },
+    {
+      "name": "Deforum extension for AUTOMATIC1111 (GitHub)",
+      "url": "https://github.com/deforum/sd-webui-deforum"
+    },
+    {
+      "name": "How to make a video with Stable Diffusion (Deforum guide)",
+      "url": "https://stable-diffusion-art.com/deforum/"
+    }
+  ]
+}

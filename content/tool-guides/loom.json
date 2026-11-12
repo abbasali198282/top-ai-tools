@@ -1,0 +1,98 @@
+{
+  "slug": "loom",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Loom (loom.com) is a video messaging platform for work, now part of Atlassian. It records your screen, camera, or both, and shares the result with an instant link. It fits teams that want to replace meetings and long emails with quick async video updates.",
+    "Recording is only half the product. Loom adds AI titles, summaries, and chapters, plus viewer engagement insights so you know who watched. Transcripts make every recording searchable and quotable. A free plan with video limits lets individuals start without a credit card."
+  ],
+  "highlights": [
+    {
+      "feature": "Screen and camera recording",
+      "detail": "Record your screen, camera, or both at once from the desktop app, Chrome extension, or mobile. You can capture a tab, the full desktop, or just the camera. Setup takes minutes and needs no editing skills."
+    },
+    {
+      "feature": "Instant share links",
+      "detail": "Every recording gets a link as soon as you stop. Share it in Slack, email, or a doc, and viewers watch without downloading anything."
+    },
+    {
+      "feature": "AI titles and summaries",
+      "detail": "Loom AI writes titles, summaries, and chapters, and can draft messages from your video. Chapters let viewers jump straight to the section they need. It saves the busywork after each recording."
+    },
+    {
+      "feature": "Viewer engagement insights",
+      "detail": "See who watched, for how long, and how they reacted. Reactions give viewers a one-tap way to respond. Insights help you confirm that your message actually landed."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you record and share a Loom video?",
+      "paragraphs": [
+        "Install the Loom desktop app or Chrome extension, then choose screen only, camera only, or both. Press record, walk through your topic, and hit stop. You can trim the start and end after stopping. The video uploads automatically and opens in your library.",
+        "Sharing happens through an instant link. Paste the link anywhere your team works, or set privacy so only specific people can view. Folders and shared workspaces keep team libraries organized as volume grows. Commenters can leave time-stamped feedback on the video itself."
+      ],
+      "bullets": [
+        "Record screen, camera, or both from desktop, Chrome, or mobile.",
+        "Videos upload automatically and appear in your library.",
+        "Share an instant link with controlled privacy settings."
+      ]
+    },
+    {
+      "heading": "What do the AI features do?",
+      "paragraphs": [
+        "Loom AI generates titles, summaries, and chapters for each recording. It removes filler words and can draft a written message based on the video content. Auto-recaps distill long recordings into a few readable lines. These features ship on the Business + AI plan.",
+        "The practical effect is less post-recording work. A five-minute walkthrough becomes a searchable, chaptered asset your team can skim. Teams keep these recordings useful long after the original call ends. Transcripts also make videos accessible and easier to quote."
+      ]
+    },
+    {
+      "heading": "How do viewer insights work?",
+      "paragraphs": [
+        "Every video tracks views, watch time, and reactions such as emojis. You see which teammates watched and where they dropped off. Each insight ties to a specific video, so patterns across clips are easy to spot. This turns a one-way message into measurable communication.",
+        "Engagement data matters for async teams. If half the viewers stop at the same point, you know exactly where the explanation lost them. It is a lightweight signal that beats asking if anyone watched."
+      ]
+    },
+    {
+      "heading": "What does Loom cost?",
+      "paragraphs": [
+        "The Starter plan is free and includes 25 videos per user with a five-minute length limit. Business costs $18 per user per month and removes both limits. Business + AI costs $24 per user per month and adds the AI features. Enterprise pricing is custom.",
+        "The free plan suits occasional use, but active creators will hit the 25-video cap. Paid plans unlock unlimited videos and length, plus team workspaces and admin controls. Annual billing is available on paid tiers for a discount."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps you at 25 videos per user and five minutes per video.",
+    "AI titles, summaries, and chapters require the more expensive Business + AI plan.",
+    "Loom is designed for async messages, not polished marketing videos or heavy editing."
+  ],
+  "faq": [
+    {
+      "question": "Is Loom still free?",
+      "answer": "Yes. The Starter plan costs $0 and includes 25 videos per user, each up to five minutes long. Paid plans remove those limits."
+    },
+    {
+      "question": "How much does Loom Business cost?",
+      "answer": "Business is $18 per user per month with unlimited videos and length. Business + AI is $24 per user per month and adds AI titles, summaries, and chapters."
+    },
+    {
+      "question": "Can viewers watch without installing anything?",
+      "answer": "Yes. Recordings play in the browser through an instant share link, with no download or account required for viewers."
+    },
+    {
+      "question": "Who owns Loom now?",
+      "answer": "Loom operates as part of Atlassian, which acquired the company. Its help resources now live on Atlassian's support site."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Loom official site",
+      "url": "https://www.loom.com"
+    },
+    {
+      "name": "Loom pricing",
+      "url": "https://www.loom.com/pricing"
+    },
+    {
+      "name": "Atlassian Support: Getting started with Loom",
+      "url": "https://support.atlassian.com/loom/docs/getting-started-loom-video-tutorials/"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "reccloud",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "RecCloud (reccloud.com) is an online platform for AI video generation, translation, and editing, plus a set of audio tools. It targets creators and educators who want multilingual video without desktop software. A free starting tier includes cloud storage, and credit packs cover heavier use. The tool set keeps growing as new AI features ship.",
+    "The standout feature is AI video translation with subtitles and dubbing across more than 70 languages. RecCloud also sells a developer API, so teams can automate translation pipelines inside their own products. Everything runs in the browser, with no installs or plugins required."
+  ],
+  "highlights": [
+    {
+      "feature": "AI Text-to-Video Generation",
+      "detail": "Generate short videos from text prompts directly in the browser. Results save to cloud storage for later editing or export."
+    },
+    {
+      "feature": "Video Translation and Subtitles",
+      "detail": "AI Translate handles over 70 languages with subtitles and dubbing. Speaker identification keeps multiple voices distinct in the translated audio. Accents and dialects are supported within major languages."
+    },
+    {
+      "feature": "Audio Editing Tools",
+      "detail": "Audio resynthesis and voice tools sit beside the video features. Creators can clean up or rework narration without a separate editor."
+    },
+    {
+      "feature": "API for Automation",
+      "detail": "A credit-based API exposes translation, resynthesis, and export endpoints. Developers pay per minute of output rather than per seat."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you translate a video?",
+      "paragraphs": [
+        "Open the AI Translate page, then paste a YouTube link or upload a file. Choose the target language and whether to include dubbing. RecCloud generates translated subtitles and audio, then lets you preview the result. The whole process runs in the cloud, so your own machine only handles the upload and download.",
+        "Export when satisfied. Standard translation costs 12 credits per minute, while speaker-identification translation costs 14 credits per minute. Video export adds 2 credits per file."
+      ],
+      "bullets": [
+        "Works with YouTube links or uploads.",
+        "Over 70 languages with accents and dialects.",
+        "Subtitles and AI dubbing in one pass."
+      ]
+    },
+    {
+      "heading": "How does text-to-video generation work?",
+      "paragraphs": [
+        "Enter a prompt in the video generator, choose the style, and run the job. The platform renders the clip in the cloud and stores it in your account. Rendering happens on RecCloud's servers, so slow local hardware is never the bottleneck.",
+        "From there, the editor trims clips, adds subtitles, or routes the video into translation. The free plan with cloud storage covers light experiments before you buy credits. Projects stay accessible from any device through your account."
+      ]
+    },
+    {
+      "heading": "How do the API and automation work?",
+      "paragraphs": [
+        "The RecCloud API mirrors the web product. Endpoints cover standard translation at 12 credits per minute, speaker-identification translation at 14 credits per minute, audio resynthesis at 8 credits per task, and video export at 2 credits per task.",
+        "That pricing model suits product teams. A course platform can translate new lectures automatically and pay only for the minutes it processes. The same model works for marketing teams localizing a library of product videos."
+      ]
+    },
+    {
+      "heading": "What does RecCloud cost?",
+      "paragraphs": [
+        "RecCloud runs on credits. New users get a free trial, and free accounts can store up to five files. Membership plans include a yearly credit allotment; the pricing page lists 6,000 credits per year with 10GB storage, two concurrent tasks, and access to all AI features. Larger tiers raise the credit pool and concurrency.",
+        "Pay-as-you-go packs top up credits when the allotment runs out. A student plan raises the yearly pool to 8,800 credits. Check the pricing page for current dollar amounts, as they change with promotions. Credits work across every AI feature on the platform."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free accounts store only up to five files, and non-members face data retention limits.",
+    "Translation bills per minute of output, so long videos consume credits quickly.",
+    "The free trial covers a fraction of the paid feature set, which makes full evaluation hard."
+  ],
+  "faq": [
+    {
+      "question": "Is RecCloud free?",
+      "answer": "There is a free starting tier with cloud storage, capped at five stored files, plus a free trial of the AI features. Heavier use requires a credit membership or pay-as-you-go packs."
+    },
+    {
+      "question": "How many languages does RecCloud support?",
+      "answer": "RecCloud's AI Translate covers more than 70 major world languages, including various accents and dialects, for both subtitles and dubbing."
+    },
+    {
+      "question": "Does RecCloud have an API?",
+      "answer": "Yes. The API is credit-based, with standard translation at 12 credits per minute, speaker-identification translation at 14, audio resynthesis at 8 per task, and export at 2."
+    },
+    {
+      "question": "Can RecCloud dub videos with multiple speakers?",
+      "answer": "Yes. Speaker-identification translation, at 14 credits per minute, detects different speakers and keeps their voices distinct in the dubbed audio."
+    }
+  ],
+  "sources": [
+    {
+      "name": "RecCloud Pricing",
+      "url": "https://reccloud.com/pricing"
+    },
+    {
+      "name": "RecCloud AI Video Translator",
+      "url": "https://reccloud.com/ai-translate"
+    },
+    {
+      "name": "RecCloud API Pricing Plans",
+      "url": "https://reccloud.com/api-pricing"
+    },
+    {
+      "name": "RecCloud Student Discount",
+      "url": "https://reccloud.com/student-discount"
+    }
+  ]
+}

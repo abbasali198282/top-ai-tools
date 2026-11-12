@@ -1,0 +1,102 @@
+{
+  "slug": "clideo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Clideo (clideo.com) is a browser-based toolkit for everyday video jobs. It bundles a video editor with single-purpose tools for trimming, cropping, merging, compressing, resizing, and subtitling, all without installing software.",
+    "It is built for quick tasks rather than deep editing. Anyone who needs to shorten a clip, shrink a file for email, or burn in subtitles can open a tool, upload a video, and download the result. Most tools are free with limits, and a paid plan removes them. Each tool follows the same pattern: upload, adjust one or two settings, and download."
+  ],
+  "highlights": [
+    {
+      "feature": "Trim, crop and merge video",
+      "detail": "Dedicated tools cut clips to length, crop the frame, and join multiple files into one. Each tool handles one job and returns a download in minutes."
+    },
+    {
+      "feature": "Video compression",
+      "detail": "The compressor shrinks large files for email and messaging while keeping quality acceptable. It runs server-side, so it works on any device."
+    },
+    {
+      "feature": "Subtitle tools",
+      "detail": "Add subtitle files or auto-generate captions with AI, then burn them into the video or export the text. Translation between languages is also available."
+    },
+    {
+      "feature": "Browser-based, no install",
+      "detail": "Everything runs in any modern browser on Mac, Windows, Linux, Android, and iPhone. There is nothing to download or update."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you trim or cut a video with Clideo?",
+      "paragraphs": [
+        "Open the Cut tool and drop in a file from your device or cloud storage. The timeline shows the full clip, and you drag the handles to set the start and end points. A preview plays the selection before you commit. The tool accepts common formats from phones, cameras, and screen recorders.",
+        "When the range looks right, you export and download the trimmed file. Free exports carry a watermark and cap at 720p, and uploads are limited to 500 MB. It is a fast path for one-off cuts, not a replacement for a full editor."
+      ],
+      "bullets": [
+        "Upload from your device or cloud storage.",
+        "Drag handles to set the cut range and preview it.",
+        "Download; free exports are watermarked and 720p."
+      ]
+    },
+    {
+      "heading": "How do compression and merging work?",
+      "paragraphs": [
+        "The Compress tool takes a large video and reduces its file size automatically. You pick the file, and Clideo's servers re-encode it smaller. This is the tool people reach for when a file is too big to email or upload.",
+        "The Merge tool chains clips in the order you choose. Add files, arrange them, and export a single combined video. As with the other tools, free use means watermarked output and the 500 MB upload cap. Pro users skip the watermark and upload far larger files."
+      ]
+    },
+    {
+      "heading": "How do subtitles and AI tools work?",
+      "paragraphs": [
+        "Clideo's subtitle tool accepts an SRT file or auto-generates captions from speech. Captions can be burned into the video or downloaded as text. AI credits power the auto-subtitle, translation, and AI generation features.",
+        "Registered free users get a small monthly credit bundle, which is enough for short experiments. Registered free accounts receive 10 AI credits per month, and heavier use requires a paid plan. Burned-in captions are ready for social platforms that autoplay without sound."
+      ]
+    },
+    {
+      "heading": "What does Clideo cost?",
+      "paragraphs": [
+        "The free tier covers all core tools with a 500 MB upload limit, 720p exports, a watermark, 14 days of file storage, and 10 monthly AI credits for registered users. Files are stored for 14 days and then deleted.",
+        "Clideo's pricing page lists Pro plans from $9 per month billed annually. Paid plans remove the watermark and raise the limits; reviews of the entry Pro tier list 4K export, 100 GB of storage, and 500 monthly AI credits at $12 per month or $108 per year."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free exports carry a Clideo watermark and are capped at 720p resolution.",
+    "Uploads are limited to 500 MB on the free tier, which excludes long or high-resolution footage.",
+    "Clideo handles single tasks well but lacks multi-track editing and advanced effects found in full editors."
+  ],
+  "faq": [
+    {
+      "question": "Is Clideo free?",
+      "answer": "Yes, most tools work for free with limits: 500 MB uploads, watermarked 720p exports, and 14 days of file storage. A Pro plan removes the watermark and raises the limits."
+    },
+    {
+      "question": "Do I need to install anything to use Clideo?",
+      "answer": "No. Clideo runs entirely in the browser on Mac, Windows, Linux, Android, and iPhone. You upload a file, process it, and download the result."
+    },
+    {
+      "question": "Can Clideo add subtitles automatically?",
+      "answer": "Yes. The subtitle tool can auto-generate captions from speech, or you can upload an SRT file. Captions can be burned into the video or exported as text."
+    },
+    {
+      "question": "What do Pro plans cost?",
+      "answer": "Clideo's pricing page lists Pro plans from $9 per month billed annually. The entry Pro tier is listed by reviewers at $12 per month or $108 per year, adding no watermark, 4K export, 100 GB storage, and 500 monthly AI credits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Clideo homepage",
+      "url": "https://clideo.com/"
+    },
+    {
+      "name": "Clideo pricing",
+      "url": "https://clideo.com/pricing"
+    },
+    {
+      "name": "Clideo: AI video editing guide",
+      "url": "https://clideo.com/resources/ai-video-editing"
+    },
+    {
+      "name": "Clideo Review (MagicLight)",
+      "url": "https://magiclight.ai/academy/clideo-review/"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "flexclip",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "FlexClip (flexclip.com) is an online video maker that combines a template library with AI tools and a timeline editor. It runs entirely in the browser, so there is nothing to install, and it targets marketers and small teams making promos and social clips.",
+    "It sits in the script-to-video category. AI text-to-video turns a prompt into a draft, while templates and the timeline editor handle refinement. A free plan with limits lets newcomers test the workflow before paying. Free users can finish real projects before deciding to upgrade."
+  ],
+  "highlights": [
+    {
+      "feature": "Template library",
+      "detail": "Thousands of editable templates cover ads, explainers, and social formats. Swap the text and media and the design stays intact."
+    },
+    {
+      "feature": "AI text-to-video tools",
+      "detail": "Type a prompt and FlexClip drafts a video with scenes, script, and voiceover. AI auto subtitles and text-to-speech extend the same pipeline."
+    },
+    {
+      "feature": "Timeline editor",
+      "detail": "A multi-track timeline gives precise control over clips, audio, text, and overlays after the AI draft lands."
+    },
+    {
+      "feature": "Screen and webcam recording",
+      "detail": "Built-in recording captures your screen, webcam, or both, which feeds straight into a project for tutorials and demos. No download is required to record or edit."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make a video in FlexClip?",
+      "paragraphs": [
+        "Start from a template or a blank canvas, then add your clips, images, and logo. Drag elements onto the multi-track timeline and trim each piece to length. The built-in library stocks footage, music, and photos for filler shots. Titles, transitions, and music sit one click away in the sidebar. Undo history protects beginners from breaking edits.",
+        "When the edit looks right, export at your plan's resolution. The whole process stays in the browser, and projects save to your FlexClip account for later edits. Share links let clients review drafts without an account."
+      ],
+      "bullets": [
+        "Pick a template or start blank.",
+        "Arrange and trim clips on the timeline.",
+        "Add text and music, then export."
+      ]
+    },
+    {
+      "heading": "How does AI text-to-video work?",
+      "paragraphs": [
+        "Open the AI video generator and describe the video you want, or paste a script. Scene breaks in a pasted script map to separate shots automatically. FlexClip drafts scenes with matching stock media, text, and an AI voiceover. Stock matching suggests footage for each scene on its own. You then refine that draft on the timeline.",
+        "Related tools include AI auto subtitle for captions, text-to-speech for narration, and long-to-shorts for clipping highlights. Each AI action draws from the plan's AI credits. The tools open in panels beside the preview, so the workflow stays in one window."
+      ]
+    },
+    {
+      "heading": "Who uses FlexClip?",
+      "paragraphs": [
+        "Small businesses build ads and product explainers from templates. Teachers and trainers record screens with webcam overlays for lessons, while social creators lean on the text-to-video generator for fast drafts. Nonprofits and community groups use templates for announcements and fundraisers.",
+        "Because it is cloud-based, teams share projects through links instead of passing files around. That makes light collaboration practical without a full editing suite. Version history restores earlier cuts after big changes."
+      ]
+    },
+    {
+      "heading": "What does FlexClip cost?",
+      "paragraphs": [
+        "The free plan includes 720p exports with limits on projects and stock media. The Plus plan costs $11.99 per month billed annually, or $19.99 billed monthly, and raises resolution and storage. Higher tiers also raise cloud storage for media and projects.",
+        "Business costs $19.99 per month billed annually, or $29.99 monthly, and adds unlimited stock access and a larger AI credit pool. Coupons and seasonal sales frequently cut the listed prices. Annual billing cuts the effective price roughly in half."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps resolution at 720p, limits projects, and may add branding to exports.",
+    "AI features consume credits, so heavy generator use drains the monthly allowance fast, even on paid plans.",
+    "The timeline editor is simpler than pro tools like DaVinci Resolve, which limits advanced grading and effects."
+  ],
+  "faq": [
+    {
+      "question": "Is FlexClip free?",
+      "answer": "Yes, there is a free plan with 720p exports and limits on projects and stock media. Paid Plus and Business plans raise those caps."
+    },
+    {
+      "question": "Does FlexClip have AI tools?",
+      "answer": "Yes. AI text-to-video, auto subtitles, text-to-speech, and long-to-shorts clipping are built in, each using monthly AI credits."
+    },
+    {
+      "question": "Can I record my screen with FlexClip?",
+      "answer": "Yes. FlexClip includes screen and webcam recording that drops the capture straight into your project."
+    },
+    {
+      "question": "What resolution can I export?",
+      "answer": "The free plan exports 720p. Plus and Business plans unlock 1080p and higher, along with more storage and stock media."
+    }
+  ],
+  "sources": [
+    {
+      "name": "FlexClip official site",
+      "url": "https://www.flexclip.com/"
+    },
+    {
+      "name": "FlexClip pricing guide",
+      "url": "https://www.flexclip.com/learn/flexclip-pricing.html"
+    },
+    {
+      "name": "FlexClip review 2026 (BlogRecode)",
+      "url": "https://blogrecode.com/flexclip-review-after-making-50-videos-in-30-days/"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "slug": "faceless-video",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Faceless.video (faceless.video) is an automation service that runs faceless short-form channels. You give it a topic, and it generates videos with voiceover and captions, then posts them on a schedule to connected accounts. The scripts draw from the niche you define during setup. The selling point is a hands-off channel workflow.",
+    "It sits in the script-to-video category alongside manual editors, but it is closer to a content autopilot. That pitch attracts side-hustlers who want channels without daily work. Connected platforms include TikTok, Instagram Reels, and YouTube Shorts, and each plan caps how many videos run per month."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-video automation",
+      "detail": "The service turns a topic or prompt into a finished short. Scripts, visuals, voiceover, and captions are assembled without manual editing. No editing timeline appears anywhere in the product."
+    },
+    {
+      "feature": "Scheduled posting",
+      "detail": "Videos publish on a daily or custom schedule. You set the cadence once, and the system keeps the channel active."
+    },
+    {
+      "feature": "TikTok, Reels and Shorts support",
+      "detail": "Connect TikTok, Instagram, and YouTube accounts and Faceless.video posts natively to each platform. Each platform gets the correct aspect ratio automatically."
+    },
+    {
+      "feature": "Voiceover and captions",
+      "detail": "AI narration and on-screen captions come standard, matching the format viewers expect from short-form feeds. Voice and caption styles vary by niche."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you launch a channel on Faceless.video?",
+      "paragraphs": [
+        "Sign up and describe your channel topic or niche. Faceless.video generates a video draft from that input, complete with script, visuals, voiceover, and captions. Topics can be broad niches or narrow prompts. Drafts queue in a dashboard, where you approve or reject each one. Review mode stays optional for fully hands-off operation.",
+        "Connect your social accounts and set a posting schedule. Onboarding walks you through linking the first account. From that point the service creates and posts on its own, which is the core of its hands-off channel workflow."
+      ],
+      "bullets": [
+        "Define a topic or niche for the channel.",
+        "Review drafts or enable auto-publish.",
+        "Connect TikTok, Instagram, and YouTube accounts."
+      ]
+    },
+    {
+      "heading": "How does scheduled posting work?",
+      "paragraphs": [
+        "You pick how often videos go out, typically one per day. Posting times can match each platform's peak hours. The system queues generated clips and pushes them to each connected platform at the set times. A calendar shows upcoming posts across every channel.",
+        "Higher tiers remove the account limits, so agencies can run several channels at once. A review mode lets you approve clips before they go live if you prefer control. Approval queues keep brand safety in your hands. Email alerts flag drafts waiting for approval."
+      ]
+    },
+    {
+      "heading": "What does the service actually generate?",
+      "paragraphs": [
+        "Each run produces a short-form video built around your topic. AI writes the script, voices it, adds captions, and pairs everything with stock or generated visuals. Visuals match the script's keywords, so a travel topic pulls travel footage.",
+        "Because the format targets TikTok, Reels, and Shorts, outputs follow vertical specs and pacing conventions. Each clip targets vertical 9:16 output for feed placement. You can usually regenerate a clip you dislike before it ships."
+      ]
+    },
+    {
+      "heading": "What does Faceless.video cost?",
+      "paragraphs": [
+        "Pricing is subscription-based, listed on the site's pricing page. The Starter plan costs $20 per month and includes 15 videos and one connected account. That tier suits a single experimental channel, and upgrades raise both counts.",
+        "Daily is $35 per month with 30 videos, Double is $59 with 60 videos, and Studio is $149 per month with 175 videos and dedicated support. Larger tiers support unlimited connected accounts, and Studio suits agencies running many channels."
+      ]
+    }
+  ],
+  "limitations": [
+    "Output is formulaic, and many channels end up posting similar AI content that platforms may downrank or refuse to monetize.",
+    "Video caps are strict, so high-volume operators must buy the expensive tiers early.",
+    "Automation does not guarantee monetization, and disconnected accounts pause the whole pipeline until fixed."
+  ],
+  "faq": [
+    {
+      "question": "Is Faceless.video fully automatic?",
+      "answer": "Yes. It generates videos from your topic and posts them on schedule to connected accounts. You can also enable a review step before publishing."
+    },
+    {
+      "question": "Which platforms does it post to?",
+      "answer": "It supports TikTok, Instagram Reels, and YouTube Shorts. You connect each account once and set the posting cadence."
+    },
+    {
+      "question": "How many videos can I publish per month?",
+      "answer": "It depends on the plan: 15 on Starter, 30 on Daily, 60 on Double, and 175 on Studio, according to the pricing page."
+    },
+    {
+      "question": "Do I need editing skills?",
+      "answer": "No. The service assembles scripts, voiceover, captions, and visuals automatically, so there is no timeline to edit."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Faceless.video official site",
+      "url": "https://faceless.video/"
+    },
+    {
+      "name": "Faceless.video pricing",
+      "url": "https://faceless.video/pricing"
+    }
+  ]
+}

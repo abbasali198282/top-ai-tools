@@ -1,0 +1,98 @@
+{
+  "slug": "dreamina",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Dreamina (dreamina.capcut.com) is ByteDance's AI creation tool for video and images. It generates clips from text or stills using the company's Seedance video models and Seedream image models. Everything runs in a browser-based editor with a free tier of daily credits.",
+    "It sits in the video generation category and targets advertisers, social creators, and storytellers. Text-to-video and image-to-video workflows support short-drama and ad production, making it a quick way to prototype visuals without a production budget. A free tier with daily credits makes experimentation cheap."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-video and image-to-video",
+      "detail": "Type a prompt or upload an image, and Dreamina returns a short AI clip. Both modes share the same credit-based flow in the browser editor."
+    },
+    {
+      "feature": "Seedream image and Seedance video models",
+      "detail": "Dreamina runs ByteDance's official models. Seedream handles stills, while Seedance versions power text-to-video and image-to-video generation."
+    },
+    {
+      "feature": "Short-drama and ad workflows",
+      "detail": "Built-in tools assemble multi-shot stories and product ads. Scenes link into multi-clip stories without leaving the browser workspace."
+    },
+    {
+      "feature": "Free tier with daily credits",
+      "detail": "Dreamina grants free credits on a daily cycle, so casual users can generate without paying. Paid plans add larger credit bundles."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you generate your first Dreamina video?",
+      "paragraphs": [
+        "Open the AI video generator and choose text-to-video or image-to-video. Write a scene description, or upload a starting image, then pick a Seedance model and resolution. Prompts support camera language like pans, zooms, and tracking shots. Dreamina shows the credit cost before you generate.",
+        "Click generate and the cloud renders the clip in minutes. You can rerun with a tweaked prompt, extend the shot, or refine it with the built-in editor until it fits your project. Results download in standard formats ready for editing or posting. The editor trims heads and tails so clips start clean."
+      ],
+      "bullets": [
+        "Choose text-to-video or image-to-video.",
+        "Select a Seedance model and resolution.",
+        "Generate, refine, and export the clip."
+      ]
+    },
+    {
+      "heading": "How do Seedream and Seedance work together?",
+      "paragraphs": [
+        "Seedream produces the still images, useful for characters, products, and key art. Seedance turns those stills, or plain text, into motion. Switching between them keeps a consistent visual style across a project. Stills can seed video clips, which keeps characters on-model between shots.",
+        "Pricing trackers list model-level costs: a 720p Seedance 1.5 Pro clip costs 145 credits, while a 2K Seedream 4.5 image costs 9 credits. Heavier models and resolutions drain credits faster. Check the credit counter before batch jobs to avoid surprises."
+      ]
+    },
+    {
+      "heading": "What are Dreamina's short-drama and ad tools?",
+      "paragraphs": [
+        "Dreamina includes guided workflows for short drama and advertising. You outline a story or paste product details, and the tool drafts shots, visuals, and copy that you can regenerate scene by scene. Draft copy sits beside each shot for quick edits.",
+        "This structure suits marketers testing many variants. Each iteration costs only credits, so teams can compare hooks and visuals cheaply before a campaign launch. Marketers review variants side by side before picking a winner. Shared links speed up feedback between teammates."
+      ]
+    },
+    {
+      "heading": "What does Dreamina cost?",
+      "paragraphs": [
+        "Dreamina is free to start with daily credits, and paid plans buy larger monthly credit bundles. The site promotes steep first-month discounts, with special pricing around a few dollars for an initial pack. Credit bundles scale from casual use up to studio volume.",
+        "Ongoing costs are credit-based rather than flat. Monitoring credit spend per model keeps budgets predictable. Because per-model credit prices differ, heavy Seedance video use costs much more than Seedream image work."
+      ]
+    }
+  ],
+  "limitations": [
+    "Clips are short, so longer stories must be stitched from multiple generations, which adds render time to big projects.",
+    "Credit costs vary by model and resolution, making total spend hard to predict.",
+    "As a ByteDance product, availability and features differ by region, and terms deserve a close read."
+  ],
+  "faq": [
+    {
+      "question": "Is Dreamina free?",
+      "answer": "Yes, there is a free tier with daily credits. Paid plans add larger credit bundles for heavier generation."
+    },
+    {
+      "question": "What models does Dreamina use?",
+      "answer": "Dreamina runs ByteDance's Seedance video models for text-to-video and image-to-video, and Seedream models for image generation."
+    },
+    {
+      "question": "Can Dreamina make ads and short drama?",
+      "answer": "Yes. Guided workflows draft multi-shot ads and short drama scenes from a brief or product details, which you refine shot by shot."
+    },
+    {
+      "question": "How long are Dreamina videos?",
+      "answer": "Outputs are short clips measured in seconds. Longer content is built by generating several shots and joining them in the editor."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Dreamina official site",
+      "url": "https://dreamina.capcut.com/"
+    },
+    {
+      "name": "Dreamina AI video generator tool page",
+      "url": "https://dreamina.capcut.com/tools/ai-video-generator"
+    },
+    {
+      "name": "Dreamina pricing 2026 (Scopeful)",
+      "url": "https://www.scopeful.org/tools/dreamina"
+    }
+  ]
+}

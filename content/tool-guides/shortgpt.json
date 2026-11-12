@@ -1,0 +1,99 @@
+{
+  "slug": "shortgpt",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "ShortGPT is an open-source framework for automating short-video channels. Built by RayVentura and hosted on GitHub, it targets YouTube Shorts and TikTok workflows. It is a script-to-video tool, but one you run yourself rather than a hosted app. There is no cloud editor, since the code itself is the product you install.",
+    "ShortGPT handles script and voice generation, automated asset sourcing, and a video assembly pipeline. It runs locally or on your own server, under the MIT license. That appeals to builders who want full automation without any subscription lock-in. Developers and faceless-channel operators are its main audience."
+  ],
+  "highlights": [
+    {
+      "feature": "Script and Voice Generation",
+      "detail": "ShortGPT writes the script with a large language model and then synthesizes the voiceover. It supports more than 30 languages for multilingual channel output."
+    },
+    {
+      "feature": "Automated Asset Sourcing",
+      "detail": "The framework pulls background footage and music from stock sources automatically. It matches assets to the script so the edit stays on topic throughout the video."
+    },
+    {
+      "feature": "Video Assembly Pipeline",
+      "detail": "An LLM-oriented video editing language tells the pipeline how to cut clips, place captions, and time the audio. The result renders without any manual editor involved."
+    },
+    {
+      "feature": "Channel Automation Workflows",
+      "detail": "Channel automation workflows chain the steps from prompt to finished Short. You can batch-produce videos and schedule uploads across channels."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you install ShortGPT?",
+      "paragraphs": [
+        "ShortGPT runs locally, so you start by cloning the GitHub repository. The README and docs site walk through installing dependencies with Python and Docker. Community guides cover Windows, macOS, and Linux installs. A Python virtual environment keeps the framework isolated from your other projects.",
+        "Because ShortGPT runs locally, you supply your own model keys. That means an LLM key for scripts plus keys for voice and asset services, so budget for these APIs first."
+      ],
+      "bullets": [
+        "Clone the repository and install Python dependencies.",
+        "Launch the local interface with Docker or a virtual environment.",
+        "Add your LLM, voice, and asset API keys in the config."
+      ]
+    },
+    {
+      "heading": "How does a video get made?",
+      "paragraphs": [
+        "You enter a topic or prompt in the local UI. ShortGPT generates a script, then synthesizes a voiceover in your chosen language. This is the script and voice generation stage. Language choice and voice style are set before generation begins, which keeps batches consistent.",
+        "Next, automated asset sourcing fetches matching footage and background music. The video assembly pipeline then cuts everything together with captions, and you review the final render before uploading. The pipeline also burns in captions, which matter for muted viewing on mobile feeds."
+      ]
+    },
+    {
+      "heading": "What is the editing language?",
+      "paragraphs": [
+        "ShortGPT's key idea is an LLM-oriented video editing language. The model outputs editing instructions, and the framework executes them as cuts, overlays, and captions. Editing instructions live in plain prompt form, so they are easy to audit and tweak. That design is what makes channel automation workflows possible.",
+        "The language keeps creative control in prompts rather than timelines. Power users can extend it, since the whole project is open source under the MIT license.",
+        "Community forks already add new voices, music sources, and asset providers on top of the base framework that RayVentura maintains."
+      ]
+    },
+    {
+      "heading": "Who should use ShortGPT?",
+      "paragraphs": [
+        "ShortGPT suits developers and operators who want full control and already run faceless channels. It is free to download, and you pay only for the model APIs you consume. You will also invest time in setup, debugging, and keeping dependencies current.",
+        "It is less suited to marketers who want a polished web app. The project describes itself as experimental, and you maintain your own setup, keys, and hosting."
+      ]
+    }
+  ],
+  "limitations": [
+    "ShortGPT is experimental software with no official support or SLA; you maintain your own installation.",
+    "You must supply and pay for your own LLM, voice, and asset API keys, which adds cost and setup work.",
+    "There is no hosted free tier or managed rendering, so non-technical users face a steep learning curve."
+  ],
+  "faq": [
+    {
+      "question": "Is ShortGPT free?",
+      "answer": "Yes. ShortGPT is open source under the MIT license and free to download. You only pay for the third-party APIs it uses, such as LLM and voice services."
+    },
+    {
+      "question": "Does ShortGPT run in the cloud?",
+      "answer": "No. It runs locally on your machine or on a server you control. You install it with Python and Docker and supply your own API keys."
+    },
+    {
+      "question": "Which platforms does ShortGPT target?",
+      "answer": "It is built for YouTube Shorts and TikTok channel automation. The output is vertical short-form video with captions and voiceover."
+    },
+    {
+      "question": "Does ShortGPT support multiple languages?",
+      "answer": "Yes. The framework supports more than 30 languages for scripts and voiceovers, which makes multilingual channels practical."
+    }
+  ],
+  "sources": [
+    {
+      "name": "ShortGPT GitHub Repository",
+      "url": "https://github.com/rayventura/shortgpt"
+    },
+    {
+      "name": "ShortGPT Documentation",
+      "url": "https://docs.shortgpt.ai/"
+    },
+    {
+      "name": "ShortGPT: How to Install and Set Up Guide 2026",
+      "url": "https://globalaiforce.com/shortgpt-how-to-install-and-set-up-guide-2026/"
+    }
+  ]
+}

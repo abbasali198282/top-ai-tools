@@ -1,0 +1,94 @@
+{
+  "slug": "animatediff",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "AnimateDiff is an open-source framework that adds motion to Stable Diffusion image models. It trains plug-and-play motion modules, so a model that makes still pictures can generate animation without retraining. The project grew out of academic research on personalized image models. The code and weights are free to use. You download everything and run it on hardware you control.",
+    "It is built for researchers and local AI tinkerers rather than marketers. Most people run it inside ComfyUI or Automatic1111 workflows, where it powers text-to-video animation. Expect a learning curve if you have never used those front-ends before. Because it is open code, it carries no subscription and no per-video cost. That makes it a favorite for experimentation and research."
+  ],
+  "highlights": [
+    {
+      "feature": "Motion modules for image models",
+      "detail": "Motion modules learn general movement patterns from video data. Clipping one into a text-to-image model turns it into an animation generator with no extra training. The same module drives many different art styles."
+    },
+    {
+      "feature": "Works with custom checkpoints",
+      "detail": "The modules transfer to custom-tuned checkpoints without fine-tuning the base model. Your favorite styles animate immediately. Most community checkpoints from model hubs work with it."
+    },
+    {
+      "feature": "ComfyUI and A1111 support",
+      "detail": "Community extensions bring AnimateDiff to both front-ends. ComfyUI uses AnimateDiff-Evolved nodes, and A1111 uses the sd-webui-animatediff extension. Both paths run the same underlying motion modules."
+    },
+    {
+      "feature": "Text-to-video animation",
+      "detail": "Write a prompt, set the frame count, and generate a short clip as GIF or video. Prompt travel extends the motion across the sequence with changing text."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you run AnimateDiff in ComfyUI?",
+      "paragraphs": [
+        "Install ComfyUI, then add the AnimateDiff-Evolved custom nodes from the manager. Community workflow files can be imported to skip manual node setup. Download a motion module and place it in the models folder. Modules are small files that sit apart from the base checkpoint.",
+        "Build a workflow with a Load Checkpoint node, the AnimateDiff loader, and a prompt. Queue the job and save the output as a GIF or MP4 file. A standard workflow produces a few seconds of animation per run."
+      ],
+      "bullets": [
+        "Install ComfyUI and the AnimateDiff-Evolved nodes.",
+        "Download a motion module into the models folder.",
+        "Prompt and queue the animation."
+      ]
+    },
+    {
+      "heading": "How do motion modules work?",
+      "paragraphs": [
+        "AnimateDiff learns transferable motion priors through a domain adapter and motion module training. That training happens upstream, before any user project runs. MotionLoRA adds optional patterns like zoom or pan without retraining anything else.",
+        "Because the module is separate, your base checkpoint stays untouched. Swap checkpoints or motion modules to change style or movement independently of each other. This mix-and-match design is the framework's main appeal for hobbyists."
+      ]
+    },
+    {
+      "heading": "What hardware does AnimateDiff need?",
+      "paragraphs": [
+        "Generation runs on your own GPU, so hardware sets your speed. Batch size and resolution trade off directly against VRAM use. The repository notes SDXL beta inference needs about 13GB of VRAM.",
+        "Smaller models run on common consumer cards, but long sequences still take real time. Cooling and power draw become real factors on long renders. Many users render 16 to 24 frames per clip and then chain clips together. Upscaling and frame interpolation happen in separate tools after generation."
+      ]
+    },
+    {
+      "heading": "Is AnimateDiff free to use?",
+      "paragraphs": [
+        "Yes. The code and motion module weights are open and hosted on GitHub. There is no account, no credit system, and no watermark. You can inspect and modify every stage of the pipeline.",
+        "Your only costs are hardware and electricity. Cloud GPU rentals are an option if your local card is too slow for the sequences you want. Hourly rentals often cost less than a month of hosted tools."
+      ]
+    }
+  ],
+  "limitations": [
+    "Output shows noticeable flickering between frames, a known issue in the project's own documentation.",
+    "SDXL beta inference needs around 13GB of VRAM, which rules out many laptops.",
+    "There is no support channel or SLA; you rely on community guides and issue threads."
+  ],
+  "faq": [
+    {
+      "question": "Is AnimateDiff free?",
+      "answer": "Yes. It is an open framework with public code and weights on GitHub. Anyone can run it locally at no license cost."
+    },
+    {
+      "question": "Does AnimateDiff work with my custom Stable Diffusion model?",
+      "answer": "Yes. The motion modules are plug-and-play, so they transfer to most custom checkpoints without retraining the base model."
+    },
+    {
+      "question": "What front-ends support AnimateDiff?",
+      "answer": "The two popular options are ComfyUI, via the AnimateDiff-Evolved nodes, and Automatic1111, via the sd-webui-animatediff extension. Both are community-maintained."
+    },
+    {
+      "question": "What GPU do I need for AnimateDiff?",
+      "answer": "Standard models run on typical consumer GPUs, but the SDXL beta path needs about 13GB of VRAM according to the repository. Shorter frame counts reduce memory use."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AnimateDiff GitHub repository",
+      "url": "https://github.com/guoyww/AnimateDiff"
+    },
+    {
+      "name": "Reddit: ComfyUI AnimateDiff guide and workflows",
+      "url": "https://www.reddit.com/r/StableDiffusion/comments/16w4zcc/guide_comfyui_animatediff_guideworkflows/"
+    }
+  ]
+}

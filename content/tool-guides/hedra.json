@@ -1,0 +1,97 @@
+{
+  "slug": "hedra",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Hedra (hedra.com) is a research and infrastructure company for multimodal AI. Its flagship product is Character-3, an omnimodal model that combines image, text, audio, motion, and emotion to produce character video with expressive face performance for talking and singing.",
+    "The company sells two things. Hedra Studio is a creation app for talking characters, while the developer platform exposes more than 110 generation models through one API key and a prepaid wallet. That split serves both marketers prototyping content and engineering teams shipping video inside their own products."
+  ],
+  "highlights": [
+    {
+      "feature": "Character Video Generation",
+      "detail": "Upload a portrait, add a script, and Hedra generates a talking-head video with synced lips, natural gestures, and head motion. The voice library includes more than 4,000 options, or you can supply your own recording."
+    },
+    {
+      "feature": "Expressive Face Performance",
+      "detail": "Character-3 reads image, text, and audio together in a single generation flow. The character, spoken words, and facial expression stay in sync as a result, even at challenging angles."
+    },
+    {
+      "feature": "Chat-Compatible API Endpoints",
+      "detail": "Developers call media models through familiar chat-style endpoints. A key with chat:write access is enough to start, and a model-jobs flow handles longer renders."
+    },
+    {
+      "feature": "Prepaid API Wallet",
+      "detail": "API calls draw from a prepaid USD wallet that is separate from Studio subscriptions. Fund it once and spend it per model at published rates."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a character video in Studio?",
+      "paragraphs": [
+        "Start with a portrait image and a script. Hedra animates the face to speak your lines, matching lip movement, blinks, and head motion to the audio in a single generation pass.",
+        "Choose a voice from the built-in library or supply your own audio. Preview the performance, adjust the delivery, and export when the result looks right. Character-3 handles profile angles and singing, not just straight-on speech."
+      ]
+    },
+    {
+      "heading": "How do you call the Hedra API?",
+      "paragraphs": [
+        "Create an API key in the developer console with chat:write access, then fund the API wallet. The developer documentation quickstart walks through the first request, with vision and reasoning models reachable through the same chat-style surface.",
+        "For media generation, the model-jobs flow is the entry point. You submit a job, poll for completion, and download the rendered asset from the response. This asynchronous pattern suits renders that take longer than a simple text reply."
+      ]
+    },
+    {
+      "heading": "How does the prepaid wallet work?",
+      "paragraphs": [
+        "The API wallet holds prepaid USD balance and is billed separately from any Studio plan. Each model carries a published per-use rate, and every call draws down the balance in real time as generations complete.",
+        "GPU compute is billed per second, and the pricing page links model-specific rates. This keeps API costs predictable compared with seat-based subscriptions, since you pay only for what you actually run."
+      ]
+    },
+    {
+      "heading": "What does Hedra cost?",
+      "paragraphs": [
+        "Hedra does not publish simple seat pricing on its pricing page. Studio plans and Model API calls are billed separately, and model prices vary by capability and usage.",
+        "The practical route is funding the API wallet with a small amount and testing the models you need. Heavy users can request GPU compute quotes for dedicated capacity, billed per second of hardware time."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no simple published price list for individual models; you must check rates on the pricing page or in the console.",
+    "The API wallet is separate from Studio credits, so paying for one does not fund the other.",
+    "Media generation is asynchronous, so you wait for each job to finish before the asset is available."
+  ],
+  "faq": [
+    {
+      "question": "What is Character-3?",
+      "answer": "Hedra's omnimodal character model. It processes image, text, and audio together to generate performance video with synced speech and expression."
+    },
+    {
+      "question": "How do I get API access?",
+      "answer": "Create an API key with chat:write access in the console and fund the prepaid wallet. The quickstart in the developer documentation walks through your first request."
+    },
+    {
+      "question": "Is the API separate from Studio?",
+      "answer": "Yes. Model API calls use a prepaid USD wallet that is billed separately from Studio subscriptions, so the two products have their own balances."
+    },
+    {
+      "question": "How many voices are available?",
+      "answer": "Hedra advertises more than 4,000 voices for talking-character videos, or you can supply your own audio."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Hedra pricing",
+      "url": "https://www.hedra.com/pricing"
+    },
+    {
+      "name": "Hedra Developer API blog post",
+      "url": "https://www.hedra.com/blog/hedra-developer-api"
+    },
+    {
+      "name": "Hedra docs: developer quickstart",
+      "url": "https://www.hedra.com/docs/pages/developer/v3/quickstart"
+    },
+    {
+      "name": "Hedra Character-3 model page",
+      "url": "https://www.hedra.com/models/video/hedra/character-3"
+    }
+  ]
+}

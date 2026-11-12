@@ -1,0 +1,101 @@
+{
+  "slug": "kapwing",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Kapwing (kapwing.com) is an online video editor with a growing set of AI tools. Its AI video generator turns a prompt, script, or document into a draft video, while the browser editor handles cuts, captions, and resizing for every platform a team publishes to.",
+        "The platform suits creators and marketing teams who want one workspace for generation and editing. Free tools before upgrade let you test the whole workflow, and paid plans add AI credits, longer exports, and no watermark once the trial phase ends."
+  ],
+  "highlights": [
+    {
+      "feature": "Prompt-to-Video Generation",
+      "detail": "Paste a topic or script, and Kapwing assembles a draft with stock visuals, music, and captions. You can also start from an image, an article, or a PDF document."
+    },
+    {
+      "feature": "Browser Timeline Editor",
+      "detail": "A multi-track timeline runs in the browser with no download required. Trim, split, layer text, and arrange clips from any device with an internet connection and a modern browser."
+    },
+    {
+      "feature": "Auto Captions and Subtitles",
+      "detail": "Automatic captions transcribe speech and sync subtitles to the timeline in seconds. Paid plans include large monthly subtitling allowances for channels that publish daily."
+    },
+    {
+      "feature": "Resize for Each Platform",
+      "detail": "One click reframes projects for TikTok, Reels, or widescreen. Smart cropping keeps the subject centered in every aspect ratio, saving manual repositioning on each platform."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you generate a video from a prompt?",
+      "paragraphs": [
+        "Open the AI video generator and paste a script, a topic, or an article. Kapwing drafts a video with scenes, stock footage, subtitles, and background music, then drops you straight into the editor for review.",
+        "Review the draft in the editor. Swap clips, edit the script, and regenerate individual scenes until the video matches your intent, all without leaving the browser tab. The draft is a starting point, not a final cut."
+      ]
+    },
+    {
+      "heading": "How do you edit and caption a project?",
+      "paragraphs": [
+        "Upload your own footage or start from the generated draft. The timeline supports multiple tracks for video, audio, text, and images, with standard trim and split controls that editors already know.",
+        "Click auto captions to transcribe dialogue, then restyle fonts, colors, and positioning. The Pro plan includes 1,000 minutes of subtitling per month, and Business raises that allowance to 4,000 minutes."
+      ]
+    },
+    {
+      "heading": "How do you repurpose content for each platform?",
+      "paragraphs": [
+        "Use the resize tool to duplicate the project into new aspect ratios. Kapwing reframes subjects automatically, so faces stay centered in vertical formats for Reels, TikTok, and Shorts.",
+        "Export once per platform, or batch variations for a week of posts from one master project. Teams can share brand presets to keep colors and fonts consistent across every channel."
+      ]
+    },
+    {
+      "heading": "What does Kapwing cost?",
+      "paragraphs": [
+        "Free costs $0 with 10 AI credits, 720p exports up to four minutes, and a watermark. Pro is $16 per month billed annually and adds 1,000 credits, no watermark, and longer exports of up to 120 minutes.",
+        "Business is $50 per month with 4,000 credits and 4,000 minutes of subtitling. Enterprise is custom for larger teams that need admin controls, shared workspaces, and priority support."
+      ]
+    },
+    {
+      "heading": "How does a typical Kapwing workflow look?",
+      "paragraphs": [
+        "Most teams start with the prompt-to-video generator for a rough cut. Paste the script, review the draft, then replace weak stock scenes with your own footage. The browser timeline editor stays open the whole time.",
+        "Next, run auto captions and restyle them to match the brand. Then use the resize tool to produce vertical and square versions before exporting each platform separately. One master project feeds a week of posts.",
+        "Keep an eye on credits. AI generation and subtitling both draw them down, and the free tier runs dry fast. Subscribe once the draft workflow saves more than an hour per video."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free exports carry a Kapwing watermark and cap at four minutes.",
+    "AI features consume credits, and the 10 free credits exhaust quickly under regular use.",
+    "Business-tier perks like larger credit bundles require the $50 per month plan."
+  ],
+  "faq": [
+    {
+      "question": "Is Kapwing really free?",
+      "answer": "Yes. The free plan includes unlimited watermarked exports up to four minutes at 720p, plus 10 monthly AI credits."
+    },
+    {
+      "question": "Does Kapwing require downloads?",
+      "answer": "No. The editor runs entirely in the browser on desktop and mobile devices."
+    },
+    {
+      "question": "How much subtitling do paid plans include?",
+      "answer": "The Pro plan includes 1,000 minutes of auto-subtitling per month, and Business includes 4,000 minutes."
+    },
+    {
+      "question": "Can I generate videos from a document?",
+      "answer": "Yes. The AI generator accepts prompts, scripts, articles, images, and PDFs as starting points for a draft video."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Kapwing pricing",
+      "url": "https://www.kapwing.com/pricing"
+    },
+    {
+      "name": "Kapwing AI video generator",
+      "url": "https://www.kapwing.com/ai-video-generator"
+    },
+    {
+      "name": "Kapwing help: Pro subscription FAQ",
+      "url": "https://www.kapwing.com/help/subscription-faq/"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "slug": "openart",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "OpenArt (openart.ai) is an AI creator studio that runs image, video, and audio models in one browser workspace. It targets artists, designers, and marketers who want many premium models without juggling separate subscriptions. A free trial with daily credits lets anyone test the workflow first. The company positions the product as an all-in-one studio rather than a single-model generator.",
+    "The platform earns its place in the video generation category through multi-model image and video generation from a single credit pool. Paid plans for higher limits raise the monthly credit pool and unlock model discounts. Everything happens in the browser, with no installs."
+  ],
+  "highlights": [
+    {
+      "feature": "Multi-Model Image and Video Generation",
+      "detail": "OpenArt runs over 100 premium models, including GPT Image, Seedream, Kling, and Recraft. All of them draw from one shared credit pool."
+    },
+    {
+      "feature": "Prompt and Style Presets",
+      "detail": "Preset styles and prompt libraries keep a consistent look across a project. Creators can save their own presets and reuse them."
+    },
+    {
+      "feature": "Browser-Based Editor",
+      "detail": "A built-in editor covers touch-ups, inpainting, and upscaling. Users refine generations without leaving the tab or installing software."
+    },
+    {
+      "feature": "Character and World Consistency",
+      "detail": "The OpenArt Suite keeps characters, worlds, and assets consistent across scenes. That matters for comics, storyboards, and video series."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you generate your first image or video?",
+      "paragraphs": [
+        "Sign up, open the create page, and choose a model from the picker. Type a prompt or start from a style preset, set the aspect ratio, and hit generate. Each run spends credits, and finished pieces land in your library. From the library you can upscale, edit, or send a piece into a video workflow.",
+        "For video, pick a video model such as Kling, write a motion prompt, and choose a duration. The same flow works for image-to-video and character-driven scenes, which the Suite tools keep consistent."
+      ],
+      "bullets": [
+        "Over 100 models across image, video, and audio.",
+        "Free trial includes daily credits.",
+        "Results save automatically to your library."
+      ]
+    },
+    {
+      "heading": "How do credits and model access work?",
+      "paragraphs": [
+        "OpenArt uses one credit pool for every model, so image, video, and audio runs all draw from the same balance. Each model lists its credit cost before you generate, which keeps spending predictable across a whole project.",
+        "Higher tiers unlock better economics. Pro and Wonder plans get up to 50% off flagship models such as GPT Image 2.6, Seedream 5.5, Kling 4.0, and Recraft V4.1, according to the pricing page. That discount matters most for video models, which consume the largest credit amounts per run."
+      ]
+    },
+    {
+      "heading": "How do you keep characters and styles consistent?",
+      "paragraphs": [
+        "The OpenArt Suite stores characters, worlds, and brand assets in one place. Once defined, they apply across new generations, so a character looks the same from panel to panel or scene to scene. This solves the consistency problem that plagues most multi-image projects.",
+        "Style presets serve the same purpose for visuals. Save a look once, then apply it to future prompts instead of rewriting long descriptions each time. Shared presets also help teams keep output aligned."
+      ]
+    },
+    {
+      "heading": "What does OpenArt cost?",
+      "paragraphs": [
+        "Four paid tiers exist, billed per seat per month. Starter is $13 with 4,000 credits, Plus is $27 with 12,000, Pro is $44 with 24,000, and Wonder is $175 with 106,000. All tiers unlock the full model catalog.",
+        "The free trial with daily credits covers light testing. OpenArt's own blog notes that paid plans start at $14 per month at list price, with the entry tier discounted on the pricing page. Annual commitments and team seats shift the per-seat math further."
+      ]
+    }
+  ],
+  "limitations": [
+    "Everything runs on credits, so heavy video generation drains the pool quickly and can force plan upgrades.",
+    "The best discounts on flagship models require the Pro or Wonder plans.",
+    "OpenArt is browser-only, with no desktop app, and model access is limited to what OpenArt hosts."
+  ],
+  "faq": [
+    {
+      "question": "Does OpenArt have a free trial?",
+      "answer": "Yes. New users get a free trial with daily credits, enough to test image and video models before paying for a plan."
+    },
+    {
+      "question": "How many models does OpenArt include?",
+      "answer": "More than 100 premium models are available on every paid plan. The lineup spans image, video, and audio, including GPT Image, Seedream, Kling, and Recraft."
+    },
+    {
+      "question": "Can OpenArt generate video and audio?",
+      "answer": "Yes. OpenArt is a combined studio for images, video, and music, and all three draw from the same credit pool on paid plans."
+    },
+    {
+      "question": "What is the cheapest OpenArt plan?",
+      "answer": "Starter is the entry tier at $13 per seat per month with 4,000 credits. OpenArt's blog lists standard pricing from $14 per month, so the pricing page often shows a small discount."
+    }
+  ],
+  "sources": [
+    {
+      "name": "OpenArt Pricing",
+      "url": "https://openart.ai/pricing"
+    },
+    {
+      "name": "OpenArt Suite - AI Creator Studio",
+      "url": "https://openart.ai/home"
+    },
+    {
+      "name": "OpenArt blog: Best Free AI Product Photography Generators",
+      "url": "https://openart.ai/blog/best-ai-product-photography-generators/"
+    },
+    {
+      "name": "OpenArt Tutorials",
+      "url": "https://openart.ai/suite/tutorials"
+    }
+  ]
+}

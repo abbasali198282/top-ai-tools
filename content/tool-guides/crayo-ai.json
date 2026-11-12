@@ -1,0 +1,103 @@
+{
+  "slug": "crayo-ai",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Crayo (crayo.ai) is an AI clipping editor built for short-form creators. It finds the strongest moments in long videos with AI, edits them into vertical clips with creator-style templates, and adds captions and effects automatically. Exports are vertical by default, ready for TikTok, Reels, and Shorts.",
+    "It targets clippers, faceless channel owners, and podcast promoters who publish daily to TikTok, Reels, and Shorts. The pitch is speed: AI moment detection drafts the clip, and a full web editor lets you finish it manually when you want control."
+  ],
+  "highlights": [
+    {
+      "feature": "AI moment detection",
+      "detail": "Crayo's AutoClip scans a long video and pulls out the moments most likely to perform. You review the picks instead of watching hours of footage."
+    },
+    {
+      "feature": "Creator-style clip templates",
+      "detail": "Templates apply the caption styles, zooms, and effects popular creators use. One click restyles a clip to match a proven format."
+    },
+    {
+      "feature": "Timeline editor",
+      "detail": "A full web-based editor sits behind the AI features. Trim, split, and rearrange clips on a timeline when the automatic cut needs a human pass."
+    },
+    {
+      "feature": "Automatic captions",
+      "detail": "Captions generate for every clip and follow the template's styling. Restyle them globally without retyping a word."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you clip a long video in Crayo?",
+      "paragraphs": [
+        "Upload a video or drop in a YouTube link, then run AutoClip. The AI returns a set of candidate moments, each pre-cut and captioned. You skim the list and open the ones worth keeping.",
+        "From there you can publish the draft or open it in the editor. Trimming, splitting, and reordering happen on a normal timeline, so fixing the AI's cut takes minutes. Templates apply a consistent caption style across every clip you export. Export in vertical 9:16 for TikTok, Reels, and Shorts."
+      ],
+      "bullets": [
+        "Upload a file or paste a YouTube link.",
+        "Review AutoClip's picked moments.",
+        "Refine on the timeline and export vertical video."
+      ]
+    },
+    {
+      "heading": "How do templates and faceless formats work?",
+      "paragraphs": [
+        "Crayo is known for faceless formats. Reddit story videos, fake text message videos, and quiz-style clips each have a workflow: paste a script or link, pick a template, and Crayo assembles footage, voiceover, and captions. AI voices carry the narration, so no microphone or recording setup is needed.",
+        "Each generation costs workflow credits, with one credit per AI-generated video. This is where the plans differ most, so estimate your weekly output before choosing a tier."
+      ]
+    },
+    {
+      "heading": "How does the full web editor work?",
+      "paragraphs": [
+        "Every AI draft opens in the same browser editor. Clips sit on a timeline where you trim, split, and rearrange segments, and caption tracks can be edited word by word.",
+        "The editor matters because AI picks are rarely perfect. A human pass fixes awkward cuts, swaps a weak hook, and aligns captions with the beat before anything ships. That final pass is what separates usable clips from raw, unreviewed AI output."
+      ],
+      "bullets": [
+        "AI drafts open directly in the timeline editor.",
+        "Trim, split, and reorder segments freely.",
+        "Fix awkward cuts and weak hooks before publishing."
+      ]
+    },
+    {
+      "heading": "What does Crayo cost?",
+      "paragraphs": [
+        "Crayo lists three plans on its pricing page. Hobby costs $29 per month, or $16.58 per month billed annually, and includes 250 workflow credits and 2 hours of export. Clipper costs $59 per month, or $33.25 per month billed annually, with 1,000 credits and 10 hours of export.",
+        "Pro costs $129 per month, or $66.58 per month billed annually, with 3,000 credits and 30 hours of export. Every plan includes the same toolset: AutoClip, Reddit videos, fake texts, AI voiceovers, and captions. There is no free tier, so plan on paying to test it seriously. Cancellation is available anytime, though the vendor does not offer refunds."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free plan, so you must subscribe before producing anything meaningful.",
+    "Output is bounded by monthly workflow credits and export hours, which heavy clippers can exhaust.",
+    "AI-detected moments miss context, so every clip still needs a manual review pass."
+  ],
+  "faq": [
+    {
+      "question": "Is Crayo free?",
+      "answer": "No. Crayo does not offer a free tier. The Hobby plan starts at $29 per month, or $16.58 per month billed annually, with 250 workflow credits."
+    },
+    {
+      "question": "What is AutoClip in Crayo?",
+      "answer": "AutoClip is Crayo's AI moment detection. It scans a long video and pre-cuts the moments most likely to engage, complete with captions, for you to review and refine."
+    },
+    {
+      "question": "Can Crayo make faceless videos?",
+      "answer": "Yes. Dedicated workflows generate Reddit story videos, fake text videos, and similar faceless formats from a script or link, with AI voiceover and captions included."
+    },
+    {
+      "question": "What do Crayo's plans include?",
+      "answer": "All plans include every tool: AutoClip, Reddit videos, fake texts, AI voiceovers, and captions. Plans differ in workflow credits (250 to 3,000 per month) and export hours (2 to 30)."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Crayo homepage",
+      "url": "https://crayo.ai/"
+    },
+    {
+      "name": "Crayo pricing",
+      "url": "https://crayo.ai/pricing"
+    },
+    {
+      "name": "Crayo AI Review (Quso)",
+      "url": "https://quso.ai/blog/crayo-ai-review-features-pros-cons"
+    }
+  ]
+}

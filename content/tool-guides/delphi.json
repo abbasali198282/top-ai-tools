@@ -1,0 +1,98 @@
+{
+  "slug": "delphi",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Delphi (delphi.co) is a platform where experts publish a digital mind built from their knowledge. A digital mind reads an author's content and answers questions in that person's voice, through text, voice, and video-style interaction. Visitors reach it through a shareable public link.",
+    "It fits the video generation and creator-economy space, but its core job is scaling expertise rather than rendering clips. Coaches, authors, and executives train a mind on their material, then charge fans for access. The result behaves like a living profile that fans query at any hour. Audience management and creator-set access pricing make it a marketplace, not a free generator."
+  ],
+  "highlights": [
+    {
+      "feature": "Digital minds from a person's knowledge",
+      "detail": "Delphi ingests an expert's links, documents, and recordings to build a mind. The finished mind answers questions grounded in that source material."
+    },
+    {
+      "feature": "Text, voice and video interaction",
+      "detail": "People can chat with a mind or hear it speak. Higher tiers add pro voice calls, and responses aim to mirror the expert's tone."
+    },
+    {
+      "feature": "Creator-set access pricing",
+      "detail": "Creators decide what fans pay to reach their mind. That makes Delphi a paid marketplace where experts monetize access."
+    },
+    {
+      "feature": "Audience management",
+      "detail": "A dashboard tracks who talks to a mind and how. Creators see which questions fans ask most, which guides their next piece of content."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you build a digital mind?",
+      "paragraphs": [
+        "Sign up and connect the sources that hold your knowledge, such as articles, podcasts, books, and social posts. Delphi indexes that material and trains a mind that answers in your style. Bulk importers pull in archives, so large back catalogs train faster. The company positions the result as a profile of what you know, not just what you did.",
+        "You then review answers, refine weak spots, and publish. A shareable public link lets anyone start a conversation, and embedding options place the mind on your own site."
+      ],
+      "bullets": [
+        "Connect content sources like articles and podcasts.",
+        "Train and review the mind's answers.",
+        "Publish with a public link or embed."
+      ]
+    },
+    {
+      "heading": "How do fans interact with a mind?",
+      "paragraphs": [
+        "Visitors ask questions through text chat or voice, and paid tiers support pro voice calls. Answers cite the expert's thinking, so fans get a response that sounds like the person they follow. Follow-up questions keep context within a conversation, like texting a mentor.",
+        "Creators use audience management tools to see conversations and manage who gets access. Slack and platform integrations push chats into existing workflows."
+      ]
+    },
+    {
+      "heading": "How do creators make money with Delphi?",
+      "paragraphs": [
+        "Creators set their own access pricing, so fans pay for time with a mind the way they would for a course or call. Delphi's tiers scale with training words and integrations for bigger deployments. That structure rewards compact, high-quality source material over raw volume.",
+        "Enterprises use the same tech for internal experts. Founder Dara Ladjevardian has discussed on Sequoia's Training Data podcast how digital minds scale one person's availability across thousands of conversations."
+      ]
+    },
+    {
+      "heading": "What does Delphi cost?",
+      "paragraphs": [
+        "Delphi's pricing page focuses on annual business tiers. Scaler costs $5,000 per year and includes 12M training words, ten integrations, pro voice calls, Slack, and product recommendations.",
+        "Scaler + API is $10,000 per year and adds API access, single sign-on, 20M training words, and priority support. Immortal is tailored pricing with unlimited training words and white-glove onboarding. Each published tier includes hosting for the minds you run. Smaller self-serve tiers are not listed on the site."
+      ]
+    }
+  ],
+  "limitations": [
+    "Published pricing starts at $5,000 per year, which puts Delphi out of reach for casual creators.",
+    "Answer quality depends entirely on the sources provided, so thin content produces a shallow mind.",
+    "A digital mind can misstate an expert's views, so creators must review answers before publishing and keep refining sources."
+  ],
+  "faq": [
+    {
+      "question": "What is a digital mind?",
+      "answer": "Delphi's term for an AI trained on one person's knowledge. It answers questions in that person's voice using their articles, podcasts, books, and posts as source material."
+    },
+    {
+      "question": "Is Delphi free to use?",
+      "answer": "Fans may encounter free minds, but creators pay to build and run them. The listed business tiers start at $5,000 per year, and lower self-serve prices are not published."
+    },
+    {
+      "question": "Can fans talk to a mind by voice?",
+      "answer": "Yes. Delphi supports text chat and voice interaction, and the Scaler tier includes pro voice calls with integrations like Slack."
+    },
+    {
+      "question": "How do I share my mind?",
+      "answer": "Delphi gives each mind a shareable public link. You can send the link directly or embed the mind on your website."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Delphi official site",
+      "url": "https://www.delphi.co/"
+    },
+    {
+      "name": "Delphi pricing",
+      "url": "https://www.delphi.co/pricing"
+    },
+    {
+      "name": "Sequoia Training Data: Delphi's founder on digital minds",
+      "url": "https://sequoiacap.com/podcast/training-data-dara-ladjevardian"
+    }
+  ]
+}

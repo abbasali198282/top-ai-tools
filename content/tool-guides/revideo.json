@@ -1,0 +1,98 @@
+{
+  "slug": "revideo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Revideo (re.video) is an open-source TypeScript framework for creating and editing videos programmatically. It is a fork of Motion Canvas that adds headless rendering, so code-driven video scenes can run on a server without a browser. It competes in the video generation category as a developer framework, not a consumer app. Teams describe it as an open-source alternative to Remotion.",
+    "Revideo is for engineers building video into a product, such as auto-generated promos, changelogs, or user-facing editors. The open-source core is free, no credit card needed, and Midrender offers a hosted rendering option for teams that would rather not run their own render fleet. Projects move between local and hosted rendering unchanged."
+  ],
+  "highlights": [
+    {
+      "feature": "Code-driven video scenes",
+      "detail": "You describe a scene in TypeScript: shapes, text, media, and animation. Generator functions define how elements change over time. The Canvas API draws each frame from your code."
+    },
+    {
+      "feature": "Timeline and transitions",
+      "detail": "Scenes are arranged on a timeline with tweens and transitions between them. The same project structure powers previews and final renders. Timing stays in one place."
+    },
+    {
+      "feature": "Open-source core",
+      "detail": "The framework is open source and lives on GitHub under the Midrender organization. You can self-host it at no cost and inspect every line of the engine."
+    },
+    {
+      "feature": "Hosted rendering option",
+      "detail": "Midrender runs Revideo projects on its own infrastructure. It suits teams that want rendering without maintaining servers. Your code stays identical either way."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you scaffold a Revideo project?",
+      "paragraphs": [
+        "Run the project initializer from your terminal and it generates a standard structure with scenes and a root file. The dev server opens a player with a real-time preview. The docs cover quickstart, project structure, and scene flow in detail.",
+        "Each scene is a generator function that yields animation states frame by frame. You import images, video, and audio, then position them with code. Parameterized videos accept inputs that change each render. The project structure separates scenes, assets, and configuration so teams can split work cleanly."
+      ],
+      "bullets": [
+        "Install with the init command shown in the Revideo docs.",
+        "Edit scenes as TypeScript generator functions.",
+        "Preview changes instantly in the browser player."
+      ]
+    },
+    {
+      "heading": "How do timelines and transitions work?",
+      "paragraphs": [
+        "Scenes stack on a timeline, and the framework tweens values between keyframes. Transitions move the playhead from one scene into the next. Layouts compose like any other component tree. Scene flow follows a predictable pattern that the quickstart introduces step by step.",
+        "Because everything is code, you can parameterize timing, layouts, and assets. One template renders endless variations from different inputs. That is the core of programmatic video. Version control and code review apply to scenes like any source file."
+      ]
+    },
+    {
+      "heading": "How does rendering work in Revideo?",
+      "paragraphs": [
+        "The CLI renders headlessly, which means no browser window and easy automation. Parallel workers split a video into chunks rendered at the same time. Long exports finish far faster than single-process rendering. Chunked rendering also isolates failures, so one bad frame does not kill the job.",
+        "For production pipelines, Midrender hosts the same projects on managed infrastructure. Your code stays identical either way. The framework powers Midrender's hosted product under the hood. Scaling up means pointing the same project at more render capacity."
+      ]
+    },
+    {
+      "heading": "What does Revideo cost?",
+      "paragraphs": [
+        "The open-source core costs nothing and requires no credit card. Self-hosting only means paying for your own compute during renders. Local rendering on a laptop costs nothing but time and electricity.",
+        "For hosted rendering, Midrender bills for the usage you consume. Check the Midrender site for current hosted pricing, since the repo itself does not publish a rate card."
+      ]
+    }
+  ],
+  "limitations": [
+    "Revideo is code-only, so designers and marketers cannot use it without a developer on the team.",
+    "As a fork of Motion Canvas, its community and template ecosystem are smaller than Remotion's.",
+    "Self-hosted rendering means you manage compute, queues, and failure handling yourself."
+  ],
+  "faq": [
+    {
+      "question": "Is Revideo free?",
+      "answer": "Yes, the core framework is open source and free to use, with no credit card required. You only pay for compute if you render at scale or use Midrender's hosted option."
+    },
+    {
+      "question": "Is Revideo related to Motion Canvas?",
+      "answer": "Yes. Revideo is a fork of Motion Canvas that adds headless rendering and workflow features aimed at automated, server-side video pipelines."
+    },
+    {
+      "question": "How do I install Revideo?",
+      "answer": "The GitHub README documents an npm initializer that scaffolds a project. From there you edit TypeScript scenes and preview them in the browser."
+    },
+    {
+      "question": "Can Revideo render without a browser?",
+      "answer": "Yes. Headless CLI rendering is one of its main additions over Motion Canvas, and parallel workers speed up long renders."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Revideo on GitHub",
+      "url": "https://github.com/midrender/revideo"
+    },
+    {
+      "name": "Revideo on Midrender",
+      "url": "https://midrender.com/revideo"
+    },
+    {
+      "name": "Revideo docs: designing animations",
+      "url": "https://midrender.com/revideo/docs/guide/designing-animations/designing-animations"
+    }
+  ]
+}

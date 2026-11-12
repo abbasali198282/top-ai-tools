@@ -1,0 +1,100 @@
+{
+  "slug": "katalist",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Katalist (katalist.ai) is an AI storyboard platform for filmmakers, agencies, and performance marketing teams. It converts a script into a shot-by-shot visual storyboard with consistent characters, replacing hand-drawn boards for early planning.",
+    "The tool belongs to the script-to-video category, but it stops at preproduction. Directors use it to plan shots, test styles, and pitch concepts before filming or committing to full production budgets. Ad teams use the same boards to align stakeholders on creative direction early."
+  ],
+  "highlights": [
+    {
+      "feature": "Script-to-Storyboard",
+      "detail": "Write a script in Katalist or import your own document. The platform breaks the text into scenes and generates a matching storyboard automatically within minutes, before you spend anything on production."
+    },
+    {
+      "feature": "AI Shot Generation",
+      "detail": "Each scene becomes a framed shot with its own composition and camera angle. You can regenerate individual shots without touching the rest of the board, which saves credits during revisions."
+    },
+    {
+      "feature": "Character Consistency",
+      "detail": "Characters keep the same appearance across every scene and style. Switch the visual style once, and the entire board regenerates to match while identities stay stable."
+    },
+    {
+      "feature": "Shot List and Timing",
+      "detail": "The storyboard doubles as a production shot list with scene order and framing. Directors can review pacing, coverage, and screen direction before a single frame is filmed or animated."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you turn a script into a storyboard?",
+      "paragraphs": [
+        "Start a new project and paste your script, or write it directly in the editor. Katalist parses the text into scenes and generates a matching frame for each one, using the visual style you selected for the project.",
+        "The first board appears within one to two minutes, according to the help center. Review each panel, then rewrite weak shots by editing the prompt for that scene alone without regenerating everything."
+      ]
+    },
+    {
+      "heading": "How do you keep characters consistent?",
+      "paragraphs": [
+        "Define each character once with a reference description or image. Katalist carries that identity into every scene where the character appears, which is the feature clients notice first in a pitch deck.",
+        "When a client wants a different look, switch the project style and regenerate. The character stays recognizable while the rendering style changes across the whole board."
+      ]
+    },
+    {
+      "heading": "How do you refine shots?",
+      "paragraphs": [
+        "Click any panel to edit its prompt, adjust the framing, or regenerate the image. Camera angle, lighting, and mood are all prompt-driven, so small wording changes shift the feel of a shot.",
+        "Boards can be rearranged to test pacing and story flow. This mirrors how directors shuffle index cards when planning coverage on a real shoot, but with regeneratable art."
+      ]
+    },
+    {
+      "heading": "What does Katalist cost?",
+      "paragraphs": [
+        "Three plans cover most users. Essential is $19 per month, Pro is $39 per month, and Unlimited is $99 per month. The plans differ mainly in monthly image credits and overall generation volume for busy teams.",
+        "Sign-up includes free credits with no credit card required, enough to generate your first storyboard. The Essential plan includes 200 image credits per month, with Pro and Unlimited adding several hundred more for active productions."
+      ]
+    },
+    {
+      "heading": "How does a Katalist board fit a real production?",
+      "paragraphs": [
+        "Treat the board as a shot list first and a pitch asset second. Scene order, framing, and coverage carry straight into a shoot or an animation brief. The generated art is concept work, not final footage.",
+        "Export the board for clients and crew before filming. Stakeholders approve direction on images instead of paragraphs, which shortens revisions. Changes cost credits, so lock the script before generating a large board."
+      ]
+    }
+  ],
+  "limitations": [
+    "Plans are credit-based, and the 200 monthly images on Essential run out during heavy preproduction.",
+    "Generated frames are concept art, not final footage; you still need production or editing afterward.",
+    "There is no permanent free tier, only signup trial credits."
+  ],
+  "faq": [
+    {
+      "question": "Does Katalist need a credit card to try?",
+      "answer": "No. Signing up grants free credits, and the vendor states that no credit card is needed."
+    },
+    {
+      "question": "Who is Katalist for?",
+      "answer": "Filmmakers, agencies, and ad teams who want fast storyboards and previsualization before committing to production."
+    },
+    {
+      "question": "How fast is storyboard generation?",
+      "answer": "According to the Katalist help center, a full storyboard generates within one to two minutes."
+    },
+    {
+      "question": "Can I change the art style after generating?",
+      "answer": "Yes. Styles apply project-wide, and characters remain consistent when you switch between them."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Katalist homepage",
+      "url": "https://www.katalist.ai/"
+    },
+    {
+      "name": "Katalist pricing",
+      "url": "https://www.katalist.ai/pricing"
+    },
+    {
+      "name": "Katalist help: full tutorial article",
+      "url": "https://help.katalist.ai/en/articles/10643422-how-to-make-complete-ai-videos-with-katalist-full-tutorial"
+    }
+  ]
+}

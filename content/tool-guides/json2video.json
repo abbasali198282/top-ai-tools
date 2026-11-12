@@ -1,0 +1,105 @@
+{
+  "slug": "json2video",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "JSON2Video (json2video.com) is a video editing API for automation. Instead of dragging clips on a timeline, you describe a movie as JSON with scenes, text, images, voiceovers, and subtitles, and the API renders it in the cloud. New accounts get 600 credits to start, no card required.",
+    "The service targets developers and no-code builders producing ads, social stories, and product videos at scale. Template variables let one JSON template generate thousands of personalized videos from spreadsheet or CRM data, which turns video into a repeatable pipeline instead of a manual edit."
+  ],
+  "highlights": [
+    {
+      "feature": "JSON-Defined Video Scenes",
+      "detail": "A movie is a JSON object with a scenes array, and each scene holds timed elements like text, images, video clips, and audio. Durations and transitions live in the same file, so the whole edit is reviewable in version control."
+    },
+    {
+      "feature": "Template Variables",
+      "detail": "Swap placeholders for real data at request time. The same template renders a unique video for every customer, product, or row in a data source."
+    },
+    {
+      "feature": "600 Free Credits",
+      "detail": "New accounts receive 600 credits without a card, enough to prototype a full automation before paying anything or committing to a subscription."
+    },
+    {
+      "feature": "Cloud Rendering",
+      "detail": "Rendering happens on JSON2Video servers, not yours. Submit the JSON, receive a finished MP4, and skip building any video infrastructure of your own."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you build your first video?",
+      "paragraphs": [
+        "Sign up and open the API tutorial in the docs. Copy the sample movie JSON, which shows scenes with text, images, voice, and subtitles, then post it to the API endpoint with your key. The docs explain every field, from scene durations to element positions.",
+        "The renderer assembles the scenes in order and returns a video URL. Iterate by editing the JSON and re-submitting; there is no timeline to learn and no rendering software to maintain."
+      ]
+    },
+    {
+      "heading": "How do templates and variables work?",
+      "paragraphs": [
+        "Build a template once with placeholder values like a name or product image field. At generation time, pass the real values in the request, and the API substitutes them into the video for that specific viewer.",
+        "This pairs naturally with no-code integrations like Make.com. A scenario watches a sheet or CRM, sends one request per row, and collects the rendered videos, which suits personalized outreach and product videos at scale."
+      ]
+    },
+    {
+      "heading": "How do credits work?",
+      "paragraphs": [
+        "One credit buys one second of rendered video at any resolution, so costs stay predictable as quality rises. Voiceovers and subtitles currently cost zero extra credits, which helps dialogue-heavy videos.",
+        "New accounts start with 600 one-time credits, which buys about ten minutes of output in total. Longer videos simply spend more seconds, so estimate runtime before launching a big batch."
+      ]
+    },
+    {
+      "heading": "What does JSON2Video cost?",
+      "paragraphs": [
+        "The Free plan costs $0 and includes 600 one-time credits with a watermark. Hobby is $199.50 per year for 3,000 monthly credits, and Professional is $49.95 per month with 12,000 monthly credits for about 200 minutes of video.",
+        "Startup is $99.95 per month with 30,000 credits, and Enterprise is custom for high-volume needs. Prepaid credit packs start at $49.95 and never expire, which suits sporadic workloads that do not justify a monthly plan."
+      ]
+    },
+    {
+      "heading": "How does a typical JSON2Video build run?",
+      "paragraphs": [
+        "Build a scene list as JSON: each scene names its media, text, and timing. Render a short test first to confirm fonts and transitions. Cloud rendering returns a video URL you can store or forward.",
+        "Because every render is asynchronous, poll the job until it finishes, then hand the file to your app. Batch jobs work well when each video is short and the JSON template is reused.",
+        "Keep a sample payload in your repo as documentation. It gives new developers a known-good starting point and makes template changes easy to review."
+      ]
+    }
+  ],
+  "limitations": [
+    "Billing is per second of output, so long videos burn credits fast at any resolution.",
+    "The free allowance is one-time only; there is no recurring free tier.",
+    "Cloud rendering is asynchronous, so you wait for each render before delivery."
+  ],
+  "faq": [
+    {
+      "question": "Do I need to code to use JSON2Video?",
+      "answer": "No. You can call the API from no-code platforms like Make.com, and the tutorial includes copyable JSON examples."
+    },
+    {
+      "question": "How many free credits do new accounts get?",
+      "answer": "600 credits without entering a card, which works out to roughly ten minutes of rendered video."
+    },
+    {
+      "question": "What does one credit buy?",
+      "answer": "One second of rendered video at any resolution. Voiceovers and subtitles cost no extra credits."
+    },
+    {
+      "question": "Do prepaid credits expire?",
+      "answer": "No. Prepaid credit packs never expire, while subscription credits refresh on a monthly cycle."
+    }
+  ],
+  "sources": [
+    {
+      "name": "JSON2Video homepage",
+      "url": "https://json2video.com/"
+    },
+    {
+      "name": "JSON2Video pricing",
+      "url": "https://json2video.com/pricing/"
+    },
+    {
+      "name": "JSON2Video docs: tutorial",
+      "url": "https://json2video.com/docs/tutorial/"
+    },
+    {
+      "name": "JSON2Video pricing breakdown (Wireflow)",
+      "url": "https://www.wireflow.ai/blog/json2video-pricing"
+    }
+  ]
+}

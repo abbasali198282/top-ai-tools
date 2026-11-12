@@ -1,0 +1,98 @@
+{
+  "slug": "domo-ai",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Domo AI (domoai.app) is an AI video generator best known for video-to-anime style transfer. It restyles live-action footage into anime, 3D, and other looks, and also runs image-to-video generation and text-to-video creation. Credits power everything, with a free plan to start. The tool runs in the browser, so projects travel between devices.",
+    "It sits in the video generation category and serves creators who want stylized clips for social media without manual rotoscoping. Domo AI sells credits through subscriptions and credit packs, and paid plans unlock higher limits and watermark-free exports."
+  ],
+  "highlights": [
+    {
+      "feature": "Video-to-anime style transfer",
+      "detail": "Upload a clip and Domo AI repaints it in anime or other art styles. The process runs in the cloud and returns a stylized video. Upload limits depend on your plan, so check before long renders."
+    },
+    {
+      "feature": "Image-to-video generation",
+      "detail": "A still image becomes a short animated clip. Users write a prompt or pick keyframes to guide the motion."
+    },
+    {
+      "feature": "Character and motion controls",
+      "detail": "Keyframe controls keep characters consistent across a shot, and motion settings steer how elements move."
+    },
+    {
+      "feature": "Credit packs",
+      "detail": "Generation costs credits, and heavier projects can buy extra packs. A free plan grants starter credits for testing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you turn a video into anime with Domo AI?",
+      "paragraphs": [
+        "Open the video-to-video tool and upload the clip you want to restyle. Choose a model and style, such as anime or 3D cartoon, then set how long the output should run. Domo AI deducts credits based on the clip length and settings. Longer clips cost more, so trimming source footage saves credits.",
+        "Start the render and wait for the cloud job to finish. You can then download the result or refine the prompt and run it again until the look lands. A preview shows frames before you commit to the full render."
+      ],
+      "bullets": [
+        "Upload a video to the video-to-video tool.",
+        "Pick a style, model, and output length.",
+        "Spend credits, render, and download."
+      ]
+    },
+    {
+      "heading": "How does image-to-video work?",
+      "paragraphs": [
+        "Switch to image-to-video and upload a starting frame. Describe the motion you want in a prompt, or connect keyframes so the animation follows a path. The model generates the in-between frames. You can chain several clips to build a longer animated sequence.",
+        "This workflow suits character loops and product shots. Tutorial videos on YouTube walk through prompt writing and reading the credit cost before generating. Prompts accept style keywords, camera moves, and mood descriptors."
+      ]
+    },
+    {
+      "heading": "What other tools does Domo AI include?",
+      "paragraphs": [
+        "Domo AI also offers text-to-video, lip-sync and talking avatars, and upscaling inside one workspace. That lets a creator generate, stylize, and polish a clip without juggling separate apps. Text-to-video starts from a written description when no source footage exists.",
+        "The platform runs popular video models alongside its own styles. Regular updates add new looks, so the style library keeps growing. That flexibility matters when a project needs realistic motion rather than a cartoon look."
+      ]
+    },
+    {
+      "heading": "What does Domo AI cost?",
+      "paragraphs": [
+        "Domo AI offers a free plan with credits, and paid subscriptions. Third-party reviews in 2026 report paid plans starting at $9.99 per month for creators, with Standard and Pro tiers adding unlimited Relax Mode generation. Relax Mode queues jobs on slower infrastructure in exchange for lower credit use.",
+        "The vendor's site confirms subscriptions and credit packs but does not publish a full price table publicly. For exact current rates, check the pricing page inside your account before committing. Starter credits let new users test both video and image tools first."
+      ]
+    }
+  ],
+  "limitations": [
+    "Generation is credit-based, so long or high-volume projects get expensive quickly.",
+    "The vendor does not publish a detailed public price table, so buyers must check rates in the app.",
+    "Style transfer can flicker or drift on complex motion, and results vary by source footage."
+  ],
+  "faq": [
+    {
+      "question": "Is Domo AI free?",
+      "answer": "There is a free plan with starter credits, so you can test video-to-anime and image-to-video before paying. Ongoing use requires a subscription or credit packs."
+    },
+    {
+      "question": "How long can Domo AI clips be?",
+      "answer": "Output length depends on the model and your credits. Shorter clips cost fewer credits, so long restyles are usually split into segments."
+    },
+    {
+      "question": "Does Domo AI add a watermark?",
+      "answer": "The free tier may watermark exports. Paid plans unlock watermark-free exports, according to the vendor's site."
+    },
+    {
+      "question": "Can I keep a character consistent across shots?",
+      "answer": "Yes. Domo AI provides character and keyframe controls designed to hold a character's look steady between generations."
+    }
+  ],
+  "sources": [
+    {
+      "name": "DomoAI official site",
+      "url": "https://www.domoai.app/"
+    },
+    {
+      "name": "DomoAI Review 2026 (MagicLight Academy)",
+      "url": "https://magiclight.ai/academy/domoai-review/"
+    },
+    {
+      "name": "DomoAI review (Media.io)",
+      "url": "https://www.media.io/comparison/domo-ai-review.html"
+    }
+  ]
+}

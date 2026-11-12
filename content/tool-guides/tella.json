@@ -1,0 +1,103 @@
+{
+  "slug": "tella",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Tella (tella.com, formerly tella.tv) is a screen recorder with an AI editing agent built in. It captures your screen, camera, and audio in the browser, then edits the result from plain-English instructions instead of a timeline. Clips stack into scenes, and the agent handles the cleanup that usually follows a recording.",
+    "It fits product marketers, founders, and course creators who record demos and walkthroughs weekly. Every account starts with a 7-day free trial of Pro, and paid plans start at $13 per user per month billed annually."
+  ],
+  "highlights": [
+    {
+      "feature": "Browser screen recording",
+      "detail": "Tella records your screen, camera, microphone, and system audio in the browser. Desktop apps for Mac and Windows and a Chrome extension cover every workflow."
+    },
+    {
+      "feature": "AI editing agent",
+      "detail": "Type an instruction like \"remove the silences and add captions\" and the agent edits while you watch. You can also ask for a specific result, such as \"make a Short.\""
+    },
+    {
+      "feature": "Automatic zooms and cuts",
+      "detail": "Zooms can follow your clicks automatically. You can also request them in words, for example \"zoom in when I click Settings,\" and the agent adds them."
+    },
+    {
+      "feature": "Shareable video links",
+      "detail": "Every video gets a hosted page you can share with a link. You can also export the finished file in up to 4K for YouTube or an LMS."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you record your first Tella video?",
+      "paragraphs": [
+        "Open the web app, the desktop app, or the Chrome extension and choose what to capture. You can record the screen, the camera, or both at once, and you can split a long take into separate clips.",
+        "Each clip lands on its own track, with the camera kept separate from the screen. That makes it easy to trim a mistake in one clip without touching the rest of the video. If you fumble a take, you re-record just that clip instead of starting over."
+      ],
+      "bullets": [
+        "Record screen, camera, or both at the same time.",
+        "Long recordings split into manageable clips.",
+        "The camera stays on its own track for easy edits."
+      ]
+    },
+    {
+      "heading": "How does the Tella agent edit a video?",
+      "paragraphs": [
+        "After recording, you type what you want in plain English. Typical instructions include cutting filler words, removing silences, blurring customer data, cropping the screen, and adding captions.",
+        "The agent applies changes in real time so you can watch the result. Nothing ships until you approve it, and every suggestion stays editable. Tella also ships an MCP integration, which lets tools like Claude edit recordings directly from your content workflow."
+      ]
+    },
+    {
+      "heading": "What does Tella cost?",
+      "paragraphs": [
+        "There is no free plan. Every account starts with a 7-day free trial of Pro, which includes 4,500 credits and needs no credit card.",
+        "Pro costs $13 per user per month billed annually, or $156 per year. Premium is $19 per user per month billed annually, or $228 per year. Both plans allow recordings up to six hours long, and the seven-day trial unlocks full Pro features."
+      ]
+    },
+    {
+      "heading": "How do you share or export a finished video?",
+      "paragraphs": [
+        "Tella hosts every video on a shareable link you can send to prospects or teammates. Viewers watch in the browser without an account or a download.",
+        "Layouts place the camera beside, above, or over the screen, and captions can be generated and styled before you publish. Exports keep the 4K quality for channels that demand it. A scene-based structure keeps screen, camera, and captions as independent layers throughout."
+      ]
+    }
+  ],
+  "limitations": [
+    "Tella has no free plan; after the 7-day trial you must subscribe to keep publishing.",
+    "Seven days is a short window for testing a full content pipeline across a team.",
+    "Both paid plans cap a single recording at six hours, which may matter for long live-session captures.",
+    "The agent handles cuts, zooms, captions, and cleanup well, but it is not a full multi-track editor for complex compositing."
+  ],
+  "faq": [
+    {
+      "question": "Is Tella free?",
+      "answer": "No. Tella offers a 7-day free trial of Pro with 4,500 credits instead of a permanent free plan. After the trial, Pro starts at $13 per user per month billed annually."
+    },
+    {
+      "question": "Can the AI add zooms automatically?",
+      "answer": "Yes. Zooms can follow your clicks automatically, and you can also request them with plain English, such as \"zoom in when I click Settings.\""
+    },
+    {
+      "question": "What export quality does Tella support?",
+      "answer": "Tella exports videos in up to 4K resolution, and every video also gets a hosted shareable link."
+    },
+    {
+      "question": "Does Tella work outside the browser?",
+      "answer": "Yes. Besides the web app, Tella offers desktop apps for Mac and Windows and a Chrome extension for quick captures."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tella Pricing",
+      "url": "https://www.tella.com/pricing"
+    },
+    {
+      "name": "Tella: The AI Video Editing Agent",
+      "url": "https://www.tella.com/agent"
+    },
+    {
+      "name": "Tella: Edit a product demo with AI",
+      "url": "https://www.tella.com/edit-with-ai/edit-a-product-demo"
+    },
+    {
+      "name": "Tella Review (2026): Pricing, Features and Verdict",
+      "url": "https://freealternatives.to/tella/review"
+    }
+  ]
+}

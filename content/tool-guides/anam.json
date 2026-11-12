@@ -1,0 +1,102 @@
+{
+  "slug": "anam",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Anam is a real-time interactive AI avatar API for developers. It renders a lifelike talking avatar that responds live in video conversations, with low latency for customer service, training, and sales. You embed it in your own product rather than in a video editor. Latency is the selling point, because answers must arrive while the user is still engaged.",
+    "The product fits engineering teams adding a face to chatbots and voice agents. It sits in the video generation category but competes with conversational platforms rather than render-and-export avatar tools. Anam offers free starter usage with no credit card required. A session model means you pay for conversation time, not rendered files."
+  ],
+  "highlights": [
+    {
+      "feature": "Real-time avatar rendering",
+      "detail": "Anam generates avatar video live during a conversation, not as a pre-rendered file. The company targets low-latency responses for natural dialogue. Sessions start instantly, with nothing pre-rendered in advance."
+    },
+    {
+      "feature": "Developer API and SDKs",
+      "detail": "Developers integrate Anam through its API and client SDKs. LiveKit publishes an open-source plugin that connects Anam to LiveKit Agents."
+    },
+    {
+      "feature": "Custom avatar personas",
+      "detail": "Teams create personas, including a One Shot model that builds an avatar from a single image. One photo is enough for a usable persona in early tests. Branded apparel and backgrounds can be applied."
+    },
+    {
+      "feature": "Free starter usage",
+      "detail": "The free plan includes 30 minutes per month and one concurrent session. Signing up does not require a credit card. Upgrading unlocks more minutes and parallel sessions."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you embed an Anam avatar in your product?",
+      "paragraphs": [
+        "Create an account and get an API key from the Anam dashboard. Install the client SDK or the LiveKit plugin, then create a session tied to a persona. The dashboard also tracks minute usage against your plan.",
+        "Connect your speech and language stack, such as a real-time model, to drive the avatar's speech. Sessions can be branded to match your product's look and voice. The avatar renders in the browser and responds as the user talks."
+      ],
+      "bullets": [
+        "Create an account and copy your API key.",
+        "Install the SDK or LiveKit plugin.",
+        "Attach a persona and connect your conversational model."
+      ]
+    },
+    {
+      "heading": "How does the One Shot model work?",
+      "paragraphs": [
+        "Anam's One Shot model generates a working avatar from a single input image. That lowers the effort needed to create a persona for a prototype or demo. This contrasts with avatar tools that demand long training footage.",
+        "Teams can then personalize the avatar with branded apparel and backgrounds. The avatar keeps speaking while application tools run in the background."
+      ]
+    },
+    {
+      "heading": "What does Anam cost?",
+      "paragraphs": [
+        "The Free plan includes 30 minutes per month and one concurrent session. Starter costs $12 per month with 50 included minutes and extra minutes at $0.16 each.",
+        "Explorer is $49 per month for 250 minutes, and Growth is $299 for 2,000 minutes. Higher tiers raise the concurrent session limit, and Enterprise volume pricing starts at $0.04 per minute. Overage rates fall as you move up, from $0.16 to $0.11 per minute."
+      ]
+    },
+    {
+      "heading": "When should you choose Anam over Synthesia?",
+      "paragraphs": [
+        "Choose Anam when the user must talk to the avatar and get live, unscripted answers. Its docs and comparisons position it for interactive sessions rather than recorded presenter videos. Typical deployments include onboarding assistants, support kiosks, and sales practice tools.",
+        "If you only need scripted marketing clips, a render-and-export tool is simpler and cheaper. Those tools charge per finished video rather than per live conversation. Anam's value appears when real conversation is the product."
+      ]
+    }
+  ],
+  "limitations": [
+    "Anam is priced per minute with included caps, and overage fees apply beyond your plan's minutes.",
+    "Concurrent sessions are limited per plan, from one on Free up to ten on Professional.",
+    "It requires development work; non-technical marketers cannot launch an interactive avatar from a template."
+  ],
+  "faq": [
+    {
+      "question": "Is Anam free to start?",
+      "answer": "Yes. The free plan includes 30 minutes per month and one concurrent session, and Anam says no credit card is required to sign up."
+    },
+    {
+      "question": "How much does Anam cost per month?",
+      "answer": "Paid plans start at $12 per month for 50 minutes. Explorer is $49 for 250 minutes, Growth is $299 for 2,000 minutes, and Professional is $999 for 8,000 minutes."
+    },
+    {
+      "question": "Can I use Anam with LiveKit?",
+      "answer": "Yes. LiveKit publishes an open-source Anam integration for LiveKit Agents, and Anam's docs describe the session API for connecting a conversational model."
+    },
+    {
+      "question": "Do I need to record training footage for an avatar?",
+      "answer": "No. Anam's One Shot model builds an avatar from a single image, and custom personas support branded clothing and backgrounds without a studio shoot."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Anam pricing",
+      "url": "https://anam.ai/pricing"
+    },
+    {
+      "name": "Anam official site",
+      "url": "https://anam.ai/"
+    },
+    {
+      "name": "LiveKit docs: Anam avatar integration",
+      "url": "https://docs.livekit.io/agents/models/avatar/plugins/anam/"
+    },
+    {
+      "name": "Anam blog: Anam vs Synthesia",
+      "url": "https://anam.ai/blog/anam-vs-synthesia"
+    }
+  ]
+}

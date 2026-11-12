@@ -1,0 +1,109 @@
+{
+  "slug": "segmind",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Segmind (segmind.com) is a developer platform with serverless APIs for image and video generation workflows. It offers ready model endpoints, a node-based workflow builder called PixelFlow, and fine-tuning options behind one account. It belongs to the video generation category as infrastructure rather than a consumer app.",
+    "Segmind is for builders shipping generative media into products without hosting models themselves. Usage-based pricing keeps entry costs low, and the flexible tier charges nothing until you run a request. Getting started takes an API key and a few lines of code in your language of choice."
+  ],
+  "highlights": [
+    {
+      "feature": "Serverless model endpoints",
+      "detail": "Call production endpoints for popular image and video models with a single API key. No servers or GPUs to manage on your side. Billing happens per call."
+    },
+    {
+      "feature": "Video generation APIs",
+      "detail": "Text-to-video and image-to-video endpoints return clips from leading models. Billing follows each model's published rate. Current releases like Kling ship quickly after launch."
+    },
+    {
+      "feature": "Workflow builder",
+      "detail": "PixelFlow chains models into node-based pipelines. Publish a workflow and call it like any other API endpoint. Templates cover common patterns."
+    },
+    {
+      "feature": "Usage-based pricing",
+      "detail": "Pay per call with no mandatory monthly fee. Paid plans bundle monthly credits at a discount for steady workloads. A free tier is available for testing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make your first Segmind API call?",
+      "paragraphs": [
+        "Create an account and copy your API key from the dashboard. The getting-started docs walk you through a first request in cURL, Python, or JavaScript. Most developers complete the quickstart in a few minutes.",
+        "Pick a model endpoint, pass your prompt and parameters, and receive a generated image or video URL. Most endpoints return results in seconds. Errors come back with actionable status codes. The API follows REST conventions most backend developers already know well."
+      ],
+      "bullets": [
+        "Sign up and grab an API key from the dashboard.",
+        "Call endpoints from cURL, Python, or JavaScript.",
+        "Results return as URLs you can store or serve."
+      ]
+    },
+    {
+      "heading": "How does PixelFlow build workflows?",
+      "paragraphs": [
+        "PixelFlow is a node-based canvas where each node runs a model or a transform. Connect nodes to chain generation, upscaling, and composition steps. The visual layout makes pipelines easy to audit and share with teammates.",
+        "Published workflows are served from an async API. The lifecycle is submit, poll, then fetch the finished assets. This suits longer multi-step generations."
+      ]
+    },
+    {
+      "heading": "Which models run on Segmind?",
+      "paragraphs": [
+        "The catalog spans image, video, audio, and utility models, including current text-to-video releases. Each model page lists its inputs and per-run cost. You can compare pricing before committing to an integration. New models appear as providers release them publicly.",
+        "Segmind Storage lets you upload files once and reuse the URLs across calls. That avoids re-uploading the same image to every request. It also keeps inputs consistent across runs. Shared URLs simplify passing outputs between chained model calls."
+      ]
+    },
+    {
+      "heading": "What does Segmind cost?",
+      "paragraphs": [
+        "The Flexible tier is pay-as-you-go with no monthly credits required. Pro costs $39 per month and includes $50 in credits, while Business costs $99 and includes $99 in credits. The tiers differ in workflow capacity and templates.",
+        "Dedicated endpoints, fine-tuning, and enterprise terms are quoted separately on the pricing page. Most prototypes start on Flexible and upgrade only when volume justifies it. Segmind also positions itself as a failover option for multi-provider stacks."
+      ]
+    },
+    {
+      "heading": "Where should a new API user start?",
+      "paragraphs": [
+        "Create a key, then pick one model from the catalog and run a single request. The model page lists inputs and the cost of each run. Confirm output quality before wiring the endpoint into production code.",
+        "Use Segmind Storage for any file used more than once. Uploading an image once and reusing its URL keeps chained calls fast and consistent. Track per-model costs weekly, because they vary widely across the catalog."
+      ]
+    }
+  ],
+  "limitations": [
+    "Segmind is an API platform, so non-developers will not get far without engineering help.",
+    "Per-model pricing varies widely across the catalog and needs active monitoring at scale.",
+    "Async workflow calls require polling, which adds integration complexity for your team."
+  ],
+  "faq": [
+    {
+      "question": "Is Segmind free to start?",
+      "answer": "Signup is free and the Flexible tier charges only for what you use. There is no mandatory monthly subscription to call serverless endpoints."
+    },
+    {
+      "question": "What is PixelFlow?",
+      "answer": "PixelFlow is Segmind's node-based workflow builder. You chain models and transforms into pipelines, publish them, and call them through an async API."
+    },
+    {
+      "question": "Does Segmind offer video generation?",
+      "answer": "Yes. It hosts text-to-video and image-to-video endpoints from leading models, with billing per model and per second or per run."
+    },
+    {
+      "question": "What do the paid plans include?",
+      "answer": "Pro at $39 per month includes $50 in credits, and Business at $99 includes $99 in credits, along with more workflow capacity."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Segmind pricing",
+      "url": "https://www.segmind.com/pricing"
+    },
+    {
+      "name": "Segmind docs: getting started",
+      "url": "https://docs.segmind.com/docs/get-started"
+    },
+    {
+      "name": "Segmind PixelFlow API reference",
+      "url": "https://docs.segmind.com/docs/pixelflow/api-reference"
+    },
+    {
+      "name": "Segmind official site",
+      "url": "https://www.segmind.com/"
+    }
+  ]
+}

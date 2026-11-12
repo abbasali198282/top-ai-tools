@@ -1,0 +1,102 @@
+{
+  "slug": "akool",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "AKOOL is a generative AI video suite aimed at marketing and advertising teams. Its core tools are talking avatar video, face swap, talking photos, and video translation with lip-sync. Everything runs in a browser workspace built for ad creative production. No editing timeline or filming setup is involved.",
+    "The platform suits e-commerce brands, agencies, and creators who localize or personalize campaigns. It sits in the AI video generation category, next to tools like HeyGen and Synthesia. AKOOL sells workspace plans on a pay-as-you-go credit basis. The vendor also publishes API access for automated pipelines. Plans are sold per workspace rather than per individual user."
+  ],
+  "highlights": [
+    {
+      "feature": "Talking avatar video",
+      "detail": "Type a script and pick an avatar to produce a presenter-style video. Gestures and lip-sync are generated automatically from the text you provide. Avatars support multiple languages for global campaigns."
+    },
+    {
+      "feature": "Face swap",
+      "detail": "AKOOL swaps faces in images, videos, and live streams while keeping expressions and lighting intact. Reviewers note output up to 8K on higher plans."
+    },
+    {
+      "feature": "Ad creative generation",
+      "detail": "Teams batch-produce ad variants with different presenters, scripts, and languages. The workspace is organized around iterating creative quickly, with variants kept in one project."
+    },
+    {
+      "feature": "Workspace seats for teams",
+      "detail": "AKOOL organizes work into shared workspaces with seats for collaborators. Credits are pooled across the workspace and consumed as tools run. Admins control how the shared balance is spent."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make a talking avatar video in AKOOL?",
+      "paragraphs": [
+        "Open the avatar video tool and choose a stock avatar or one you created yourself. You can also start from a talking photo instead of a full-body avatar. Paste your script into the text box and pick a voice from the library. Preview the lip-sync before spending credits on a full render.",
+        "Generate the video, then adjust gestures, pauses, or the background. Export the finished clip, or move it into the face swap or translation tools for more variants. Videos can be regenerated after small script tweaks without starting over."
+      ],
+      "bullets": [
+        "Choose a stock avatar or a custom one.",
+        "Paste the script and select a voice.",
+        "Generate, refine gestures, and export."
+      ]
+    },
+    {
+      "heading": "How does face swap work?",
+      "paragraphs": [
+        "Upload a source video or image plus the face you want inserted. AKOOL maps the new face onto the footage while preserving head movement and expression. Results render in minutes depending on queue and resolution.",
+        "A live face swap mode streams the result in real time for interactive use. The live mode targets streaming and interactive campaigns. AKOOL's help center publishes walkthrough videos for both batch and live modes."
+      ]
+    },
+    {
+      "heading": "How does AKOOL pricing work?",
+      "paragraphs": [
+        "AKOOL sells subscription plans plus credit packages, and it lists separate pricing for its developer API. A free Basic plan exists, according to third-party reviews. An account is required to see current package prices.",
+        "Credits burn at different rates per tool. Teams should estimate credit burn per finished minute before choosing a tier. Third-party reviews report talking photos at 4K cost about 120 credits per minute, and face swap roughly twice the avatar rate."
+      ]
+    },
+    {
+      "heading": "What is video translation used for?",
+      "paragraphs": [
+        "Upload a finished video and choose a target language. AKOOL translates the speech and re-syncs the speaker's lips to match the new audio track.",
+        "This is aimed at brands localizing one ad into many markets from a single shoot. The same credit system applies, so longer videos cost more to translate. One master video can feed dozens of localized variants."
+      ]
+    }
+  ],
+  "limitations": [
+    "AKOOL's pricing page renders plan details dynamically, so exact credit allowances are hard to verify before signing up.",
+    "Credits burn quickly at high resolutions; third-party reviews report 4K talking photos at 120 credits per minute.",
+    "Output quality varies by avatar and language, so finished ads still need human review before publication."
+  ],
+  "faq": [
+    {
+      "question": "Is there a free version of AKOOL?",
+      "answer": "Third-party reviews describe a free Basic plan with limited usage. AKOOL's own pricing page lists plan comparisons and credit packages for its paid tiers."
+    },
+    {
+      "question": "What is AKOOL best known for?",
+      "answer": "AKOOL is best known for face swap and talking avatar tools. Reviews consistently highlight face swapping for ads and avatar video with lip-sync as its core strengths."
+    },
+    {
+      "question": "Does AKOOL offer an API?",
+      "answer": "Yes. AKOOL publishes a separate API pricing page covering face swap, avatar video, image generation, and video translation endpoints for developers."
+    },
+    {
+      "question": "Can AKOOL translate my existing videos?",
+      "answer": "Yes. Its video translation tool dubs speech into another language and re-syncs lip movements. The feature is marketed at localizing marketing campaigns."
+    }
+  ],
+  "sources": [
+    {
+      "name": "AKOOL pricing",
+      "url": "https://akool.com/pricing"
+    },
+    {
+      "name": "AKOOL API pricing",
+      "url": "https://akool.com/api-pricing"
+    },
+    {
+      "name": "AKOOL Help Center: video tutorials",
+      "url": "https://help.akool.com/video-tutorials/live-face-swap?hsLang=en"
+    },
+    {
+      "name": "Zeely: Akool AI review",
+      "url": "https://zeely.ai/blog/akoolai-review/"
+    }
+  ]
+}

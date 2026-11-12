@@ -1,0 +1,106 @@
+{
+  "slug": "videocrafter",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "VideoCrafter is an open-source video generation toolbox from the AILab-CVC research lab. Its best-known release, VideoCrafter2, was published at CVPR 2024 and ships text-to-video and image-to-video diffusion models with public weights. The project page hosts demo clips for every released model, so you can judge output quality before downloading any weights.",
+    "It is a tool for researchers, engineers, and hobbyists with a GPU. There is no hosted app: you clone the repository, download checkpoints, and run the inference scripts yourself under a research-only license."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-video models",
+      "detail": "The Text2Video model generates short clips from a written prompt. VideoCrafter2 produces 320x512 videos, while the original VideoCrafter1 reached 1024x576."
+    },
+    {
+      "feature": "Image-to-video models",
+      "detail": "The Image2Video model animates a still image while preserving its content. The project page describes it as the first open-source image-to-video foundation model of its kind."
+    },
+    {
+      "feature": "Published checkpoints",
+      "detail": "Pretrained weights are hosted on Hugging Face and free to download. You get the same checkpoints used to produce the demo clips in the paper."
+    },
+    {
+      "feature": "Research inference scripts",
+      "detail": "Shell scripts like run_text2video.sh run the full pipeline once weights are in place. You pass a prompt and a seed, and the script writes an MP4."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you run VideoCrafter locally?",
+      "paragraphs": [
+        "Clone the GitHub repository and set up the Python environment from the requirements file. Then download the pretrained Text2Video or Image2Video checkpoints from Hugging Face into the checkpoints directory.",
+        "Open a script such as run_text2video.sh, set your prompt, sampler steps, and seed, and run it. The model samples frames and saves a video file to the output folder. Sampling time depends on your GPU, with newer cards finishing clips in minutes and older hardware taking noticeably longer."
+      ],
+      "bullets": [
+        "Clone the repo and install the Python dependencies.",
+        "Download checkpoints from Hugging Face.",
+        "Run the inference script with your prompt and seed."
+      ]
+    },
+    {
+      "heading": "What is new in VideoCrafter2?",
+      "paragraphs": [
+        "VideoCrafter2 targets the data bottleneck in video diffusion. The CVPR 2024 paper shows how to train high-quality models even when paired video-text data is scarce.",
+        "In practice, version two improves motion and detail over the original release at the same 320x512 output size, using the same script-based workflow. The authors published both versions to make video generation research reproducible."
+      ]
+    },
+    {
+      "heading": "What hardware do you need for VideoCrafter?",
+      "paragraphs": [
+        "VideoCrafter expects an NVIDIA GPU with CUDA, plus enough VRAM to hold the diffusion model and sampled frames. Smaller checkpoints still demand a serious consumer or datacenter card.",
+        "Users without local hardware run the repo on rented GPU instances, since everything is self-contained once the weights are downloaded. Cloud machines also simplify matching the exact CUDA and dependency setup the scripts expect."
+      ]
+    },
+    {
+      "heading": "What can you legally use VideoCrafter for?",
+      "paragraphs": [
+        "The codebase is open and the checkpoints are published, but the license restricts use to research purposes. Personal experiments and academic work are fine; commercial products are not covered.",
+        "That makes VideoCrafter a strong choice for studying video generation, benchmarking, and prototyping before licensing a commercial model."
+      ]
+    },
+    {
+      "heading": "How does VideoCrafter compare with hosted generators?",
+      "paragraphs": [
+        "Hosted tools trade flexibility for convenience. VideoCrafter hands you the model, the checkpoints, and the scripts, so you control sampling, resolution, and seeds. That control is useful for research and impossible to match in a closed web app.",
+        "The cost is setup time. Renting a GPU by the hour changes the maths: a few hours of experimentation can cost less than a monthly subscription. Teams that only need occasional clips are usually better served by a hosted service."
+      ]
+    }
+  ],
+  "limitations": [
+    "The license limits use to research purposes, so commercial deployments are off the table.",
+    "There is no hosted app, which means you manage Python, dependencies, and GPU drivers yourself.",
+    "Output is short, low-resolution clips by modern standards, topping out at 1024x576 on the older model.",
+    "There is no vendor support channel; help comes from GitHub issues and community discussions."
+  ],
+  "faq": [
+    {
+      "question": "Is VideoCrafter free?",
+      "answer": "The code and checkpoints are openly published and free to download. However, the license permits research use only, not commercial applications."
+    },
+    {
+      "question": "What models does VideoCrafter include?",
+      "answer": "The toolbox ships Text2Video and Image2Video models. VideoCrafter2 is the CVPR 2024 version with improved quality at 320x512 resolution."
+    },
+    {
+      "question": "Where are the model weights hosted?",
+      "answer": "Pretrained checkpoints are hosted on Hugging Face. The README links each model card and explains the folder layout for inference."
+    },
+    {
+      "question": "Do I need a GPU to use VideoCrafter?",
+      "answer": "Yes. The inference scripts are built for CUDA GPUs, and practical use requires a modern NVIDIA card or a rented GPU instance."
+    }
+  ],
+  "sources": [
+    {
+      "name": "VideoCrafter GitHub Repository",
+      "url": "https://github.com/AILab-CVC/VideoCrafter"
+    },
+    {
+      "name": "VideoCrafter2 Paper (arXiv)",
+      "url": "https://arxiv.org/abs/2401.09047"
+    },
+    {
+      "name": "VideoCrafter1 Project Page",
+      "url": "https://ailab-cvc.github.io/videocrafter1/"
+    }
+  ]
+}

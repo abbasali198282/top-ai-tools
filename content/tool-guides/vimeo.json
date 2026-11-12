@@ -1,0 +1,102 @@
+{
+  "slug": "vimeo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Vimeo (vimeo.com) is a video hosting and editing platform built for creators, marketers, and businesses. It pairs ad-free hosting with a browser editor and a set of AI tools for scripts, captions, and metadata. The company has operated since 2004 and now focuses on professional hosting rather than open platforms.",
+    "The platform suits course creators, agencies, and teams that need private sharing, embeds, and review links. Its AI features draft scripts and repurpose footage. A free plan covers basic hosting, while paid plans add storage and team tools."
+  ],
+  "highlights": [
+    {
+      "feature": "AI script generator",
+      "detail": "The AI script generator writes a video script from a short prompt in seconds. You answer a few questions about the topic, then edit the draft before you record. Scripts can be saved as templates for recurring formats."
+    },
+    {
+      "feature": "AI captions and metadata",
+      "detail": "Vimeo AI turns each transcript into titles, descriptions, tags, and chapter markers. This removes manual busywork from every upload and makes videos easier to find in search."
+    },
+    {
+      "feature": "Video translation",
+      "detail": "Vimeo can translate a video's audio and captions into 29 languages. Voice cloning keeps the original speaker's voice in the new language, which feels natural for training content."
+    },
+    {
+      "feature": "Privacy and embed controls",
+      "detail": "Privacy settings restrict who can watch each video, with unlisted links and password protection. Domain settings limit embedding to specific sites, and the ad-free player keeps the focus on your content."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you upload and share a video on Vimeo?",
+      "paragraphs": [
+        "Upload a file from your computer, then add a title and description while it processes. The privacy setting decides who can watch: public, unlisted, or password protected. Public videos appear on vimeo.com and in search results.",
+        "Share the video with a direct link, an email invite, or an embedded player on your own site. You can also replace a file after publishing without breaking its link, which keeps existing embeds intact. Review links let teammates and clients leave time-coded comments before anything goes live."
+      ]
+    },
+    {
+      "heading": "What do Vimeo's AI tools do?",
+      "paragraphs": [
+        "The AI script generator drafts a script from a prompt, and the online editor trims, crops, and adds text and soundtracks. Both run in the browser, with nothing to install, and a built-in teleprompter reads your script while you record.",
+        "After upload, AI captions transcribe the audio automatically, and you can correct any word inline. The metadata tool then turns each transcript into titles, tags, and chaptered sections that help search engines index the video."
+      ]
+    },
+    {
+      "heading": "How does Vimeo video translation work?",
+      "paragraphs": [
+        "The translation feature converts both the audio track and the captions into other languages. It supports 29 languages and uses voice cloning so the speaker still sounds like themselves.",
+        "Translated versions sit on the same video page as the original, and viewers switch language from the player menu. Training teams and course creators use this to reach new markets without re-recording a single frame."
+      ],
+      "bullets": [
+        "Audio and captions are translated together.",
+        "29 languages are supported.",
+        "Voice cloning preserves the original speaker's voice."
+      ]
+    },
+    {
+      "heading": "What does Vimeo cost?",
+      "paragraphs": [
+        "Vimeo lists three self-serve paid tiers. Starter costs $12 per month, Standard costs $25, and Advanced costs $75 when billed annually. Advanced is $125 when billed monthly, and Enterprise pricing is custom. Annual plans include 2TB, 4TB, and 7TB of storage, and raise yearly upload counts from 60 to 240 videos.",
+        "A free plan allows a small number of uploads each month. Vimeo is also phasing in new plan names during 2026: Creator, Core, Professional, and Studio will replace Starter, Standard, and Advanced as accounts renew. Legacy subscribers keep their old plans until they switch or renew."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps uploads at two videos per month and 25 videos total, which fills up fast.",
+    "Large storage, team tools, and advanced controls sit on higher tiers, so real costs rise quickly.",
+    "The editor runs in the browser, so heavy projects depend on a stable connection and plan limits."
+  ],
+  "faq": [
+    {
+      "question": "Is Vimeo free to use?",
+      "answer": "Yes. A free plan covers basic hosting with limited monthly uploads. Paid plans start at Starter, which costs $12 per month billed annually."
+    },
+    {
+      "question": "What AI features does Vimeo include?",
+      "answer": "Vimeo offers an AI script generator, automatic captions, and AI metadata that turns transcripts into titles, tags, and chapters. It also translates audio and captions into 29 languages with voice cloning."
+    },
+    {
+      "question": "How is Vimeo different from YouTube?",
+      "answer": "Vimeo focuses on businesses rather than mass audiences. It offers an ad-free player, stronger privacy controls, and review tools for client feedback."
+    },
+    {
+      "question": "Can Vimeo replace video editing software?",
+      "answer": "For simple work, yes. The browser editor handles trimming, cropping, text, and soundtracks. Complex multi-track projects still need a dedicated editing app."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vimeo pricing plans",
+      "url": "https://vimeo.com/upgrade-plan"
+    },
+    {
+      "name": "Vimeo Help Center: About changes to Vimeo plans in 2026",
+      "url": "https://help.vimeo.com/hc/en-us/articles/52596250640785-About-changes-to-Vimeo-plans-in-2026"
+    },
+    {
+      "name": "Vimeo AI video productivity tools",
+      "url": "https://vimeo.com/features/vimeo-ai"
+    },
+    {
+      "name": "Vimeo AI script generator",
+      "url": "https://vimeo.com/features/ai-script-generator"
+    }
+  ]
+}

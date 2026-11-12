@@ -1,0 +1,98 @@
+{
+  "slug": "hunyuan-video",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "HunyuanVideo is Tencent's open text-to-video model, released as a Tencent Hunyuan research release. With more than 13 billion parameters, it is one of the largest video foundation models you can download and run yourself, and its quality rivals leading closed models according to the project page.",
+    "The model targets cinematic clip generation with natural motion synthesis. Tencent also runs a hosted version at aivideo.hunyuan.tencent.com, while the open weights enable local GPU inference for teams that want full control over data, prompts, and final output."
+  ],
+  "highlights": [
+    {
+      "feature": "Open Text-to-Video Model",
+      "detail": "HunyuanVideo ships as open weights with public inference code. Anyone can download the model and build on it without a subscription or usage caps from the vendor."
+    },
+    {
+      "feature": "Cinematic Clip Generation",
+      "detail": "The model renders up to 720p video at 24fps, with a maximum of 129 frames per clip. That covers short cinematic shots, concept previews, and advertising previsualization."
+    },
+    {
+      "feature": "Natural Motion Synthesis",
+      "detail": "Tencent designed the architecture for realistic movement and strong prompt adherence. The project claims quality comparable to leading closed models."
+    },
+    {
+      "feature": "Local GPU Inference",
+      "detail": "Run the model through Diffusers or ComfyUI on your own hardware. Cloud GPU rentals also work for users without local capacity, and the ComfyUI docs include importable example workflows for both text-to-video and image-to-video."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you run HunyuanVideo in ComfyUI?",
+      "paragraphs": [
+        "Download ComfyUI, then pull the HunyuanVideo checkpoints and supporting models into the models folders. The official ComfyUI docs publish ready-made text-to-video and image-to-video workflows you can import directly, which is the fastest verified path to a first render.",
+        "Open a workflow, enter your prompt, and queue the job. The tutorial workflow images carry embedded metadata, so importing one restores the correct node setup automatically. From there, tweaks happen through plain-language prompts rather than code."
+      ],
+      "bullets": [
+        "Install ComfyUI and launch the desktop or local server.",
+        "Download the HunyuanVideo models into the correct folders.",
+        "Import the example workflow image and queue your first job."
+      ]
+    },
+    {
+      "heading": "How do you write a good prompt?",
+      "paragraphs": [
+        "Describe the subject, action, setting, and camera behavior in one detailed sentence. HunyuanVideo responds well to concrete motion cues like panning, tracking, or a slow push-in. Vague prompts produce vague movement, so always name the motion you expect.",
+        "Image-to-video starts from a still frame, which locks the composition while the model animates the scene. Text-to-video gives the model full control over framing instead, which suits concept exploration."
+      ]
+    },
+    {
+      "heading": "What hardware do you need?",
+      "paragraphs": [
+        "Full inference is demanding; plan for 60GB to 80GB of VRAM for the large model. That points to datacenter GPUs or high-end workstations rather than laptops. Factor render time into budgets too, since large diffusion models generate clips slowly.",
+        "Quantized builds and memory offloading cut requirements on smaller cards, at some cost to quality. Cloud ComfyUI hosts let you rent the needed GPU by the hour when a project only needs a handful of shots rather than a dedicated rig."
+      ]
+    },
+    {
+      "heading": "Is HunyuanVideo free?",
+      "paragraphs": [
+        "The weights and code are open, so the model itself costs nothing. Your real costs are hardware, electricity, or cloud GPU rentals, which makes budgeting a capacity question rather than a license question.",
+        "Tencent's hosted site offers a web interface for generation without any local setup. It is the fastest way to test the model's look before investing in deployment, and it avoids the model-file management entirely."
+      ]
+    }
+  ],
+  "limitations": [
+    "VRAM requirements are steep; the full model wants 60GB to 80GB of memory.",
+    "Clips top out at 129 frames at 24fps, so it produces shots rather than finished films.",
+    "Setup involves multiple model files and node-based tooling, which can intimidate beginners."
+  ],
+  "faq": [
+    {
+      "question": "Is HunyuanVideo open source?",
+      "answer": "Yes. Tencent released it as an open video foundation model with downloadable weights and public inference code."
+    },
+    {
+      "question": "What resolution does it support?",
+      "answer": "Up to 720p at 24fps, with a maximum of 129 frames per clip, according to the project documentation."
+    },
+    {
+      "question": "Can I run it on a consumer GPU?",
+      "answer": "Not comfortably at full quality; 60GB to 80GB of VRAM is typical. Quantized versions lower the bar but still demand a strong Nvidia card."
+    },
+    {
+      "question": "Where can I try it without installing anything?",
+      "answer": "Tencent hosts a web version at aivideo.hunyuan.tencent.com, and the ComfyUI docs include importable example workflows."
+    }
+  ],
+  "sources": [
+    {
+      "name": "HunyuanVideo GitHub repository",
+      "url": "https://github.com/Tencent-Hunyuan/HunyuanVideo"
+    },
+    {
+      "name": "Tencent Hunyuan video hosted site",
+      "url": "https://aivideo.hunyuan.tencent.com/"
+    },
+    {
+      "name": "ComfyUI docs: Hunyuan Video examples",
+      "url": "https://docs.comfy.org/tutorials/video/hunyuan/hunyuan-video"
+    }
+  ]
+}

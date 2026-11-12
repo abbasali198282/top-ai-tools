@@ -1,0 +1,112 @@
+{
+  "slug": "veed",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "VEED (veed.io) is an AI video creation platform that runs entirely in the browser. It combines editing, AI talking-head generation, dubbing, and subtitles in one workflow aimed at marketers and solopreneurs. Teams use it for ads, social clips, and training videos alike. The same account covers quick social clips and longer marketing videos.",
+    "Plans are sold per seat and include a monthly allowance of AI credits that refresh when your subscription renews. A free plan exists for testing, and paid tiers unlock higher export quality and heavier AI usage."
+  ],
+  "highlights": [
+    {
+      "feature": "AI talking-head generation",
+      "detail": "VEED generates presenter-style talking heads you can script and edit like any other clip. Its Fabric 1.0 API can even turn a still image plus audio into a talking video."
+    },
+    {
+      "feature": "Automatic subtitles",
+      "detail": "The Auto Subtitle tool transcribes uploaded videos instantly and claims 99.9% accuracy. You can edit the text and add sound descriptions like [applause] before styling."
+    },
+    {
+      "feature": "Video dubbing",
+      "detail": "AI dubbing translates and re-voices your video so one master file can reach multiple markets. It pairs with the subtitle tools for localized output."
+    },
+    {
+      "feature": "Browser editing",
+      "detail": "Everything happens in the browser: trimming, captions, brand kits, and background removal. No download is required to start editing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you add subtitles in VEED?",
+      "paragraphs": [
+        "Upload your video to the editor and click Subtitles, then Auto Subtitle. VEED transcribes the audio and drops timed captions onto the timeline.",
+        "From there you correct any words, add sound descriptions, and pick a caption style. You can also burn the subtitles into the video or export them as a separate subtitle file for other platforms.",
+        "The same subtitle file can be translated for other markets, which pairs neatly with VEED's dubbing tools for localized campaigns."
+      ],
+      "bullets": [
+        "Upload a video and open the Subtitles tool.",
+        "Click Auto Subtitle to generate timed captions.",
+        "Edit text, translate, and restyle before export."
+      ]
+    },
+    {
+      "heading": "How does the idea-to-video workflow work?",
+      "paragraphs": [
+        "Start from a prompt and VEED generates a script, voiceover, and visuals, then opens the result in the editor. You can swap in a talking-head avatar or B-roll from the built-in stock library.",
+        "Brand kits keep colors, fonts, and logos consistent across every video your team makes. AI cleanup tools also remove filler words, polish the audio track, and keep eyes on camera."
+      ]
+    },
+    {
+      "heading": "What does VEED cost?",
+      "paragraphs": [
+        "The Free plan watermarks exports. Creator is $12 per user per month billed annually, or $25 billed monthly. Pro is $22 per month annually, or $45 monthly, and Studio is $39 per month annually, or $79 monthly.",
+        "Each plan includes an AI credit allowance that refreshes at renewal. Higher tiers raise export resolution and length, with 4K and advanced tools like eye contact correction on upper plans. Enterprise pricing is custom and targets teams of three or more seats."
+      ]
+    },
+    {
+      "heading": "What can developers do with the VEED API?",
+      "paragraphs": [
+        "VEED exposes its AI video stack through an API, including the Fabric 1.0 image-to-video model and Lip Sync 2.0. Pricing is usage-based, aimed at building video features into other products.",
+        "This suits platforms that want to offer auto-subtitles, avatars, or dubbing without building models in-house or maintaining GPU infrastructure."
+      ]
+    },
+    {
+      "heading": "How does VEED fit a weekly publishing schedule?",
+      "paragraphs": [
+        "Teams usually batch work. Upload several recordings, run Auto Subtitle across all of them, then style captions once with a saved preset. Dubbing and translation happen after the master cut is approved.",
+        "Browser editing means no installs and no file shuffling between machines. A producer can open the project, adjust a caption, and export while the editor is offline.",
+        "Watch the credit allowance. Heavy avatar or dubbing runs consume credits faster than plain editing, so plan the month before generating variants for every market."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan watermarks every export, so published work requires a paid plan.",
+    "AI features spend from a credit allowance, so heavy generation pushes you to higher tiers.",
+    "Per-seat billing adds up quickly for larger teams compared with flat-rate tools.",
+    "Advanced AI tools, such as eye contact correction and auto-clips, sit on the higher tiers."
+  ],
+  "faq": [
+    {
+      "question": "Is VEED free?",
+      "answer": "There is a free plan, but it watermarks exports. Paid plans start with Creator at $12 per user per month billed annually, or $25 billed monthly."
+    },
+    {
+      "question": "How accurate are VEED auto subtitles?",
+      "answer": "VEED claims 99.9% accuracy for its automatic subtitle tool. You can still edit the generated text and timing before exporting."
+    },
+    {
+      "question": "Can VEED dub a video into other languages?",
+      "answer": "Yes. VEED's AI dubbing translates and re-voices videos, and it works alongside the subtitle tools for full localization."
+    },
+    {
+      "question": "Does VEED offer an API?",
+      "answer": "Yes. Developers can use VEED's API for generation, lip sync, and editing, with usage-based pricing and models like Fabric 1.0."
+    }
+  ],
+  "sources": [
+    {
+      "name": "VEED Pricing",
+      "url": "https://www.veed.io/pricing"
+    },
+    {
+      "name": "VEED: Add Subtitles to Video",
+      "url": "https://www.veed.io/tools/add-subtitles"
+    },
+    {
+      "name": "VEED API",
+      "url": "https://www.veed.io/api"
+    },
+    {
+      "name": "Activepieces: VEED Pricing 2026",
+      "url": "https://www.activepieces.com/blog/veed-pricing-2026-plans-limits-and-free-tier"
+    }
+  ]
+}

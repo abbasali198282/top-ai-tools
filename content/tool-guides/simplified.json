@@ -1,0 +1,105 @@
+{
+  "slug": "simplified",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Simplified (simplified.com) is an agentic marketing workspace that bundles AI writing, design, and video editing in one place. It belongs to the script-to-video category, but it aims to replace a whole tool stack. An AI marketing agent plans and runs campaigns while you review the output. It competes with Canva and Jasper by bundling their core jobs together in one subscription.",
+    "The platform is built for small teams and creators. Brand templates keep work on-brand, a free entry tier lowers the barrier, and API and CLI access let developers automate tasks outside the dashboard. Freelancers and agencies also use it to consolidate client work in one shared space."
+  ],
+  "highlights": [
+    {
+      "feature": "AI Marketing Agent",
+      "detail": "The agent plans full campaigns across copy, design, video, and scheduling. You review the finished work and approve what ships to each channel."
+    },
+    {
+      "feature": "Video and Design Editor",
+      "detail": "A browser editor handles text-to-video, image-to-video, graphic design, and social posts. Prompt-based generation produces ready-to-publish drafts with stock media included."
+    },
+    {
+      "feature": "Brand Templates",
+      "detail": "Brand kits store colors, fonts, and logos so every generated asset matches your identity. Templates speed up repeat content formats across the whole team."
+    },
+    {
+      "feature": "API and CLI Access",
+      "detail": "Developers can call Simplified through an API and CLI. That enables automation of writing, design, and video tasks inside existing pipelines."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How does the AI marketing agent work?",
+      "paragraphs": [
+        "You give the agent a goal, such as a campaign for a product launch. It drafts copy, designs, video, and a posting schedule inside your brand kit. Brand rules apply automatically, so every draft arrives on-brand from the start.",
+        "Nothing publishes automatically. You review each deliverable, request changes, and approve the pieces that ship to your audience. This human-in-the-loop design keeps final quality control with your own team."
+      ],
+      "bullets": [
+        "Set a campaign goal and audience.",
+        "The agent drafts copy, visuals, and video.",
+        "Review, edit, and approve the final assets."
+      ]
+    },
+    {
+      "heading": "How do you create a video in Simplified?",
+      "paragraphs": [
+        "Open the video editor and type a prompt or paste a script. The AI video suite generates scenes, captions, and drafts you can trim and refine.",
+        "The same workspace handles thumbnails and social graphics. That keeps the whole asset set consistent without exporting files between separate tools. Scheduling tools then queue approved posts to connected social accounts."
+      ]
+    },
+    {
+      "heading": "Can developers automate Simplified?",
+      "paragraphs": [
+        "Yes. The platform exposes API and CLI access, so scripts can trigger generation jobs from your own systems. Bulk generation becomes scriptable, which suits agencies serving many clients at once.",
+        "Combined with brand templates, automation stays on-brand. Non-designers can self-serve daily content while developers wire the plumbing underneath."
+      ]
+    },
+    {
+      "heading": "What does Simplified cost?",
+      "paragraphs": [
+        "Simplified publishes plans built around monthly AI campaigns, with entry options at $0 to test the platform. Third-party reviews list Pro near $29 per month and Business near $79, with a Growth tier around $199. Campaign limits define how much the agent can produce in a given month.",
+        "Because the vendor restructures tiers often, check the live pricing page before you commit. The plans differ mainly in campaign volume, seats, and brand kits. Buyers should confirm current numbers directly before signing an annual contract."
+      ]
+    },
+    {
+      "heading": "Where does Simplified fit in a marketing stack?",
+      "paragraphs": [
+        "It replaces several subscriptions at once: writing, design, video, and scheduling run from one dashboard. For a small team, that consolidation is the main selling point. Fewer logins and one brand kit mean faster output.",
+        "The trade-off is depth. Dedicated editors still win on complex cuts, and specialist design tools win on intricate layouts. Simplified works best when speed and consistency matter more than edge-case control."
+      ]
+    }
+  ],
+  "limitations": [
+    "The all-in-one scope means individual tools are less deep than dedicated video editing or design applications.",
+    "Plans meter AI usage through campaign and credit limits, so heavy production teams upgrade to higher tiers quickly.",
+    "Pricing and tier names change often, which makes third-party comparisons go stale within a few months."
+  ],
+  "faq": [
+    {
+      "question": "Is Simplified free?",
+      "answer": "There is a free entry tier for trying the platform. Paid plans scale up campaign volume and seats; reviews cite Pro around $29 per month."
+    },
+    {
+      "question": "What can the AI marketing agent do?",
+      "answer": "It plans and drafts complete campaigns, including copy, design, video, and scheduling. You review the output and approve what publishes."
+    },
+    {
+      "question": "Does Simplified have an API?",
+      "answer": "Yes. The platform offers API and CLI access for developers who want to automate writing, design, and video generation tasks."
+    },
+    {
+      "question": "Is Simplified good for video editing?",
+      "answer": "Its video editor handles prompt-to-video and script-based drafts well. For advanced editing, dedicated editors like Premiere remain more powerful."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Simplified Pricing",
+      "url": "https://simplified.com/pricing"
+    },
+    {
+      "name": "Simplified AI Video Editor",
+      "url": "https://simplified.com/ai-video"
+    },
+    {
+      "name": "Simplified AI Review: Features, Pricing and More",
+      "url": "https://gptzero.me/news/simplified-ai-review"
+    }
+  ]
+}

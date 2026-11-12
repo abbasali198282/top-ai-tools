@@ -1,0 +1,102 @@
+{
+  "slug": "pixverse",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "PixVerse (pixverse.ai) is an AI video generation and creative production platform. Its team builds its own video models, and the latest is PixVerse V6. Users turn text prompts and still images into short clips, then dress them with effects built for social media.",
+    "A free tier of daily credits makes it easy to test before paying. The platform runs on the web and as mobile apps for iOS and Android, which suits creators who shoot, generate, and post from a phone. Web and mobile apps share the same account and credit balance."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-Video Generation",
+      "detail": "Describe the scene, camera, motion, lighting, and sound, and PixVerse renders a clip. Its in-house V6 and R2 models power the newest results."
+    },
+    {
+      "feature": "Image-to-Video Animation",
+      "detail": "Upload a single still image and animate it into a moving shot. Motion prompts control how the subject moves within the frame."
+    },
+    {
+      "feature": "Effect and Transition Templates",
+      "detail": "Ready-made viral effects, transitions, and templates apply a finished motion style in one click. No keyframing is required."
+    },
+    {
+      "feature": "Free Daily Credits",
+      "detail": "The Basic plan grants free credits each day. Paid subscriptions add larger monthly credit allotments and faster generation."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make a text-to-video clip?",
+      "paragraphs": [
+        "Open the PixVerse editor and switch to the Text tab. Write a prompt that covers the subject, camera angle, motion, lighting, and sound. Then choose a model: PixVerse's own V6 or R2, or external models such as Seedance, MiniMax, and Flux. The model picker shows the credit cost before you commit.",
+        "Set the duration and resolution, then generate. PixVerse deducts credits per second of output. Its documentation lists V6 at 9 credits per second for 720p without audio, and 12 credits per second with audio. Longer clips and higher resolutions multiply the cost, so short tests are the cheapest way to iterate on a prompt."
+      ],
+      "bullets": [
+        "Prompt for scene, camera, motion, lighting, and sound.",
+        "V6 costs 9 credits per second at 720p without audio.",
+        "External models like Seedance and MiniMax are available."
+      ]
+    },
+    {
+      "heading": "How does image-to-video animation work?",
+      "paragraphs": [
+        "Upload a still image, then write a short prompt describing the motion you want. PixVerse animates the image while keeping the composition intact, which turns product photos or art into short cinematic shots. The mode is popular for giving existing artwork or brand imagery a second life as video.",
+        "This mode pairs well with the effect templates. Run the animation first, then apply a viral template to add transitions or a trending motion style before exporting."
+      ]
+    },
+    {
+      "heading": "What do effects and templates add?",
+      "paragraphs": [
+        "PixVerse packs a library of effect and transition templates tuned for short-form platforms. Each template restyles a clip with a preset motion, and users can chain templates for more complex edits. Popular effects replicate the viral transitions circulating on TikTok and Reels.",
+        "Templates update often because they track social trends. For creators, this replaces manual editing: generate a clip, tap a template, and export a version sized for TikTok, Reels, or Shorts. The effect library grows as new trends emerge."
+      ]
+    },
+    {
+      "heading": "What does PixVerse cost?",
+      "paragraphs": [
+        "PixVerse uses a credit system. The free Basic plan includes limited daily credits, while paid subscriptions add bigger monthly allotments. Third-party trackers list the Standard plan at $10 per month, or $8 per month billed annually, with 1,200 monthly credits. Higher tiers exist for agencies and heavier workloads.",
+        "On the API side, PixVerse states that 225 credits equal $1. Credits do not roll over month to month, so heavy users should size their plan around real monthly output. Subscription plans renew credits every billing cycle while the account stays active."
+      ]
+    }
+  ],
+  "limitations": [
+    "Credits expire at the end of each billing cycle instead of rolling over.",
+    "Per-second credit pricing makes long or high-resolution clips expensive to generate.",
+    "The newest, best-looking models always cost the most credits per second."
+  ],
+  "faq": [
+    {
+      "question": "Is PixVerse free to use?",
+      "answer": "Yes. The Basic plan is free and includes daily credits for text-to-video and image-to-video generation. Paid plans add more credits each month."
+    },
+    {
+      "question": "Does PixVerse have a mobile app?",
+      "answer": "Yes. PixVerse offers apps for iOS and Android alongside the web editor, so you can generate and export clips from a phone."
+    },
+    {
+      "question": "Does PixVerse have an API?",
+      "answer": "Yes. PixVerse runs a developer API for text-to-video and image-to-video. Its official reference states that 225 credits equal $1 of API usage."
+    },
+    {
+      "question": "Do PixVerse credits roll over?",
+      "answer": "No. Unused credits do not carry over to the next month. Plan purchases around your expected output, since leftover credits are lost."
+    }
+  ],
+  "sources": [
+    {
+      "name": "PixVerse: Information For AI Assistants",
+      "url": "https://pixverse.ai/en/ai-info-page"
+    },
+    {
+      "name": "PixVerse Text-to-Video product page",
+      "url": "https://pixverse.ai/en/product/text-to-video"
+    },
+    {
+      "name": "PixVerse blog: Pika Pricing vs PixVerse",
+      "url": "https://pixverse.ai/en/blog/pika-pricing-vs-pixverse"
+    },
+    {
+      "name": "PixVerse pricing guide (MagicHour)",
+      "url": "https://magichour.ai/blog/pixverse-pricing"
+    }
+  ]
+}

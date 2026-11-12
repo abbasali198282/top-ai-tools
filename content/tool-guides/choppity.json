@@ -1,0 +1,103 @@
+{
+  "slug": "choppity",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Choppity (choppity.com) is an AI video editor that turns long videos into short clips. It finds engaging moments in podcasts, interviews, and tutorials, then helps you refine each clip before you post it to TikTok, Reels, or YouTube Shorts.",
+    "Podcasters and creators use it to get 30 or more clips from a single recording. Upload a file or paste a YouTube link, let the AI pick moments, edit in the browser, and export vertical video with captions. The whole flow runs in the browser, with nothing to install. A free entry plan needs no credit card."
+  ],
+  "highlights": [
+    {
+      "feature": "AI clip selection",
+      "detail": "Choppity scans the transcript and surfaces the moments most likely to engage viewers. You can also search the transcript to find exact words and cut around them."
+    },
+    {
+      "feature": "Auto captions",
+      "detail": "Captions generate automatically for every clip. You can restyle them and cut filler words straight from the transcript."
+    },
+    {
+      "feature": "B-roll suggestions",
+      "detail": "The editor suggests b-roll to cover jump cuts, so trimmed clips still feel smooth instead of choppy."
+    },
+    {
+      "feature": "Vertical export",
+      "detail": "Clips export in vertical 9:16 for TikTok, Reels, and Shorts. Auto-reframe keeps the speaker centered when cropping landscape footage."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you turn a long video into clips?",
+      "paragraphs": [
+        "Start by uploading a video or pasting a YouTube link. Choppity transcribes the whole recording, and the AI highlights moments that work as standalone shorts. You review the suggestions and keep the ones worth posting.",
+        "Each clip opens in the editor, where you trim the start and end, remove filler words, and restyle captions. When a clip is ready, you export it in vertical format. Most users batch this workflow: one podcast session becomes a week of social posts. Captions render automatically, so each export is ready to post without extra tools."
+      ],
+      "bullets": [
+        "Upload a file or paste a YouTube link.",
+        "Review AI-picked moments from the transcript.",
+        "Trim, caption, and export vertical clips."
+      ]
+    },
+    {
+      "heading": "How does editing by transcript work?",
+      "paragraphs": [
+        "Choppity treats the transcript as the editing timeline. Search for a phrase, and the playhead jumps to it. Deleting a word or sentence from the text removes that audio from the clip, which makes cutting filler words and tangents fast.",
+        "Because edits are text-driven, you do not need traditional timeline skills. The trade-off is that heavy visual edits, like complex multi-track work, are outside what the tool is built for. You can restyle caption fonts and colors so every clip matches your brand."
+      ]
+    },
+    {
+      "heading": "How do b-roll suggestions improve a clip?",
+      "paragraphs": [
+        "Removing filler words leaves small jumps in the footage. Choppity suggests b-roll to cover those gaps, so the viewer's eye stays on the screen instead of the cut. It saves hunting for cover footage by hand.",
+        "You accept, swap, or reject each suggestion, and the clip re-renders with your choices. It is a small touch that makes AI-edited shorts feel noticeably smoother on TikTok and Reels."
+      ],
+      "bullets": [
+        "B-roll covers jump cuts left by trimmed words.",
+        "Accept or swap each suggestion before exporting.",
+        "Keeps vertical clips smooth for short-form platforms."
+      ]
+    },
+    {
+      "heading": "What does Choppity cost?",
+      "paragraphs": [
+        "Choppity sells processing hours rather than unlimited exports. The Free plan includes 1 hour of video, which is enough to test the workflow, and it requires no credit card. Starter costs $24 per month and includes 3 hours, Creator costs $32 per month with 5 hours, and Team costs $48 per month with 5 hours plus collaboration features.",
+        "Pick a plan based on how much raw footage you publish each month. A weekly hour-long podcast fits comfortably in the Creator tier, while occasional users can stay on Free or Starter. Start small and upgrade once your publishing volume grows."
+      ]
+    }
+  ],
+  "limitations": [
+    "Plans are limited by monthly processing hours, so heavy publishers will outgrow the lower tiers quickly.",
+    "Editing is transcript-first; complex multi-track or visual effects work is not its focus.",
+    "AI-picked moments still need human review, since engagement scoring can miss context or nuance."
+  ],
+  "faq": [
+    {
+      "question": "Is Choppity free?",
+      "answer": "There is a free plan with 1 hour of video processing and no credit card required. Paid plans start at $24 per month for 3 hours of processing."
+    },
+    {
+      "question": "Can I use a YouTube link instead of uploading?",
+      "answer": "Yes. Paste a YouTube link and Choppity imports the video, transcribes it, and finds clip-worthy moments automatically."
+    },
+    {
+      "question": "Does Choppity add captions?",
+      "answer": "Yes. Captions generate automatically for every clip, and you can restyle them or remove words from the transcript to cut them from the audio."
+    },
+    {
+      "question": "What format do exported clips use?",
+      "answer": "Clips export in vertical 9:16, ready for TikTok, Instagram Reels, and YouTube Shorts. The auto-reframe keeps speakers centered during the crop."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Choppity homepage",
+      "url": "https://www.choppity.com/"
+    },
+    {
+      "name": "Choppity pricing",
+      "url": "https://www.choppity.com/pricing"
+    },
+    {
+      "name": "Choppity YouTube channel",
+      "url": "https://www.youtube.com/channel/UCxJYjepXWJ9hn4mkHupiU4Q"
+    }
+  ]
+}

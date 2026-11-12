@@ -1,0 +1,98 @@
+{
+  "slug": "vozo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Vozo AI (vozo.ai) is a video localization platform. It translates, dubs, and lip-syncs existing videos so creators and brands can reach viewers in new markets without re-filming. It handles marketing videos, online courses, and creator content that needs to work across borders.",
+    "The tool covers more than 160 target languages and works on every layer of a video: voice, subtitles, on-screen text, and mouth movement. Sign-up is free, and new accounts get trial AI points with no credit card required. The free plan limits you to three projects, which encourages a quick but real evaluation. The point system prices lip sync and visual translation as premium steps."
+  ],
+  "highlights": [
+    {
+      "feature": "AI video translation",
+      "detail": "Vozo translates the spoken audio and subtitles of a video at once. It supports 113 source languages and 165 target languages, covering most major markets."
+    },
+    {
+      "feature": "AI dubbing with lip sync",
+      "detail": "AI dubbing replaces the original voice with a cloned voice in the new language. Lip sync then adjusts the speaker's mouth movement to match the new audio track."
+    },
+    {
+      "feature": "Subtitle generation",
+      "detail": "Vozo transcribes the source video and generates editable subtitles. You can correct the text inline, adjust timing, and change styles before the final export."
+    },
+    {
+      "feature": "Visual text translation",
+      "detail": "On-screen text such as titles and labels is detected and translated in place. This keeps graphics readable in the target language without manual editing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you translate a video with Vozo?",
+      "paragraphs": [
+        "Upload your video and choose the source and target languages. Vozo first transcribes the speech and builds editable subtitles, usually within minutes for typical content. Projects save automatically, so you can return and refine them later.",
+        "Next, pick AI dubbing with voice cloning, and enable lip sync if you want the mouth movement to match. The platform renders a preview you can check before spending more points on the final export."
+      ]
+    },
+    {
+      "heading": "What happens to subtitles and on-screen text?",
+      "paragraphs": [
+        "Subtitles are generated automatically and can be edited line by line. Subtitle styles, positions, and fonts can be adjusted before the final render to match your brand.",
+        "Vozo also translates visual text that appears inside the video frame, such as lower thirds or product labels. This layered approach means the finished video feels native rather than subtitled. Reviewers can check each layer separately, so fixing one subtitle never breaks the dubbing."
+      ]
+    },
+    {
+      "heading": "How do Vozo AI points work?",
+      "paragraphs": [
+        "Vozo sells work as AI points. One month of points converts roughly into dubbing minutes, lip sync minutes, and visual translation minutes, with lip sync costing more than plain dubbing. The pricing page shows the conversion so teams can budget per finished minute.",
+        "The free plan includes 20 points, about 6 dubbing minutes, plus a small amount of lip sync and visual translation. That makes the free tier a practical test before any purchase. Paid plans renew points monthly, and heavier work moves to Studio or Enterprise."
+      ],
+      "bullets": [
+        "Free plan: 20 points per month, about 6 dubbing minutes.",
+        "Dubbing is cheaper per minute than lip sync.",
+        "Points renew monthly on paid plans."
+      ]
+    },
+    {
+      "heading": "What does Vozo cost?",
+      "paragraphs": [
+        "The Creator plan costs $29 per month and includes 150 points, roughly 50 dubbing minutes. The Studio plan costs $99 per month with 600 points, roughly 200 dubbing minutes. Both plans include the same 113 source and 165 target languages.",
+        "Enterprise pricing is custom and aimed at high-volume teams. Enterprise agreements add custom terms covering privacy and throughput. Vozo publishes the point-to-minute conversion on its pricing page, so you can estimate a project before you commit to a tier."
+      ]
+    }
+  ],
+  "limitations": [
+    "Lip sync and visual translation consume points quickly, even on paid plans.",
+    "The free trial covers only about 6 dubbing minutes, enough for a short test.",
+    "Heavy accents and poor audio reduce transcription accuracy, so review subtitles before export."
+  ],
+  "faq": [
+    {
+      "question": "How many languages does Vozo support?",
+      "answer": "Vozo supports 113 source languages and 165 target languages, covering voice, subtitles, and on-screen text."
+    },
+    {
+      "question": "Is Vozo free to try?",
+      "answer": "Yes. Signing up is free and no credit card is required. The free plan includes 20 AI points, which is about 6 dubbing minutes."
+    },
+    {
+      "question": "Does Vozo clone the original voice?",
+      "answer": "Yes. AI dubbing uses voice cloning so the translated speech keeps the original speaker's tone. Lip sync adjusts the mouth movement to fit the new audio."
+    },
+    {
+      "question": "Who is Vozo for?",
+      "answer": "Creators localizing YouTube channels, brands entering new markets, and training teams translating course videos. Anyone who needs one video in many languages benefits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vozo plans and pricing",
+      "url": "https://www.vozo.ai/pricing"
+    },
+    {
+      "name": "Vozo AI video translator",
+      "url": "https://www.vozo.ai/video-translate"
+    },
+    {
+      "name": "Vozo homepage",
+      "url": "https://www.vozo.ai/"
+    }
+  ]
+}

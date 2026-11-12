@@ -1,0 +1,94 @@
+{
+  "slug": "moneyprinterturbo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "MoneyPrinterTurbo is an open-source tool that generates short videos from a single topic or keyword. Give it a subject, and it writes the script, finds stock materials, adds voiceover and subtitles, and renders an HD video. The whole pipeline runs without manual editing. It runs on your own machine and costs nothing to use.",
+    "The project lives on GitHub under harry0703 and has a web interface for people who prefer buttons over terminals. It suits developers, automation fans, and faceless-channel operators who want full control without a subscription. YouTube tutorials cover cloud setups for anyone without a GPU."
+  ],
+  "highlights": [
+    {
+      "feature": "Topic-to-video workflow",
+      "detail": "Enter a topic or keyword, and MoneyPrinterTurbo plans the whole video around it. One input produces a complete short, ready to review and publish."
+    },
+    {
+      "feature": "AI script generation",
+      "detail": "The tool writes the video script using a large language model. You configure the provider and can steer tone, length, and language in settings."
+    },
+    {
+      "feature": "Stock material selection",
+      "detail": "It matches each script segment with stock footage automatically. The chosen materials are assembled into a single, continuous timeline for you."
+    },
+    {
+      "feature": "Voiceover and subtitles",
+      "detail": "Edge TTS turns the script into narration, and subtitles are generated and burned in. Background music and mixing complete the package automatically."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you install MoneyPrinterTurbo?",
+      "paragraphs": [
+        "You need Python 3.11 or newer on your machine. The simplest install is the pip package: run pip install mpt and then start the web interface. A GPU is recommended for speed, though a CPU works fine. Cloud notebooks like Google Colab are a popular alternative to local installs.",
+        "Configuration lives in a config file where you set API keys for the LLM and stock providers. The README documents each option and offers presets for common setups. Community guides cover running it with free or local model providers."
+      ],
+      "bullets": [
+        "Install Python 3.11 or newer first.",
+        "Run pip install mpt to get the package.",
+        "Add API keys in the config file, then launch the web interface."
+      ]
+    },
+    {
+      "heading": "How do you generate a video from a topic?",
+      "paragraphs": [
+        "Open the web interface and enter a video topic or keyword. Choose options like video ratio and voice, then start the job. You can pick vertical or square output for different platforms. The tool runs its pipeline end to end and shows progress at every stage.",
+        "The pipeline has clear stages. AI script generation comes first, then stock material selection, then voiceover, subtitles, and final rendering. The log output makes it easy to spot which stage needs attention."
+      ]
+    },
+    {
+      "heading": "What does the finished video include?",
+      "paragraphs": [
+        "Output is an HD short with narration, matching stock clips, and burned-in subtitles. Aspect ratio options fit standard short-form platforms like TikTok and Shorts. Background music is added automatically, and everything is synced to the script. A typical job finishes in minutes on modern hardware.",
+        "Because the project is open source, you can change any stage. Swap the TTS voice, replace the stock source, or restyle the subtitles by editing the code. The documentation also describes automation for recurring publishing workflows."
+      ]
+    },
+    {
+      "heading": "What does MoneyPrinterTurbo cost?",
+      "paragraphs": [
+        "The software itself is free and open source under the GitHub project. You pay only for the API calls it makes, such as LLM usage and any stock or TTS services you connect.",
+        "That makes it the cheapest path for high-volume video generation. Your budget depends on the LLM provider you connect and how many videos you render each week. Costs scale with API usage instead of a monthly subscription or credit system. There are no watermarks or usage caps imposed by the tool itself."
+      ]
+    }
+  ],
+  "limitations": [
+    "You must install and configure it yourself, which demands comfort with Python, config files, and API keys.",
+    "Output quality depends on your chosen LLM and stock footage sources, so results range from rough to polished.",
+    "There is no official support channel; help comes from GitHub issues and the community."
+  ],
+  "faq": [
+    {
+      "question": "Is MoneyPrinterTurbo really free?",
+      "answer": "Yes, it is open source and free to run. You only pay for external API calls, such as the LLM that writes scripts."
+    },
+    {
+      "question": "Do I need a GPU?",
+      "answer": "A GPU is recommended for faster rendering, but the tool can run on CPU. Python 3.11 or newer is required."
+    },
+    {
+      "question": "Does it have a web interface?",
+      "answer": "Yes. After installing the pip package, you can launch a web interface and generate videos without touching the command line."
+    },
+    {
+      "question": "Which voiceover does it use?",
+      "answer": "MoneyPrinterTurbo uses Edge TTS for narration and generates subtitles automatically. Both are configurable in the project settings."
+    }
+  ],
+  "sources": [
+    {
+      "name": "MoneyPrinterTurbo GitHub repository",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo"
+    },
+    {
+      "name": "MoneyPrinterTurbo English README",
+      "url": "https://github.com/harry0703/MoneyPrinterTurbo/blob/main/README-en.md"
+    }
+  ]
+}

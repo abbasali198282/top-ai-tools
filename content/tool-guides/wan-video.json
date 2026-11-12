@@ -1,0 +1,98 @@
+{
+  "slug": "wan-video",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Wan (wan.video) is Alibaba's AI creative platform and open video model family. It offers text-to-image, image-to-image, text-to-video, and image-to-video generation through a hosted portal. Newer releases, including Wan2.2 and Wan2.6, extend quality beyond the original Wan2.1 suite.",
+    "What sets Wan apart is openness. The model weights are released publicly, so developers can run the models on their own hardware or through the Wan portal. This makes it a favorite for researchers and creators who want full control over generation. Researchers cite the technical reports, while creators simply enjoy free access to top-tier models."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-video and image-to-video",
+      "detail": "Wan generates video from a text prompt or animates a still image. Wan2.1 runs both tasks at 480p or 720p quality, with longer clips possible on newer versions."
+    },
+    {
+      "feature": "Openly released model weights",
+      "detail": "Alibaba publishes the Wan models on GitHub and Hugging Face, with technical reports. Anyone can download the weights and inspect or extend the code."
+    },
+    {
+      "feature": "Self-hosting support",
+      "detail": "The official repo ships inference scripts, so you can run generation locally. Smaller variants suit consumer GPUs, and community tools add front-ends like ComfyUI."
+    },
+    {
+      "feature": "Hosted generation portal",
+      "detail": "The wan.video site offers the same capabilities without setup. Casual users can generate from a browser instead of managing GPUs and drivers."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you generate a video on the Wan portal?",
+      "paragraphs": [
+        "Open wan.video and pick a creation mode: text-to-image, image-to-image, text-to-video, or image-to-video. Enter a prompt, or upload an image for image-based modes. A free account is enough to start generating. The portal hosts the same model family as the open releases.",
+        "Set quality and duration options, then submit the job. The portal renders the clip on Alibaba's infrastructure, and you can re-run with tweaked prompts until the result fits. Your account history keeps past generations, so comparing versions of a prompt is easy."
+      ]
+    },
+    {
+      "heading": "How do you run Wan models locally?",
+      "paragraphs": [
+        "Clone the Wan2.1 repository from GitHub and download the weights from Hugging Face. The repo includes a generate.py script that accepts text or image input plus resolution settings. Weights download directly from the Hugging Face model pages.",
+        "Newer releases add lighter variants, including a 1.3-billion-parameter model, for machines with less memory. The models also integrate with the Diffusers library for custom pipelines. Expect long render times on modest hardware, since video diffusion is compute heavy. Lighter models finish faster if you accept lower resolution."
+      ],
+      "bullets": [
+        "Clone the repo and install the listed dependencies.",
+        "Download 1.3B or 14B weights from Hugging Face.",
+        "Run generate.py with a prompt, or use Diffusers."
+      ]
+    },
+    {
+      "heading": "What can Wan models edit and extend?",
+      "paragraphs": [
+        "Wan2.1 VACE is an all-in-one model for video creation and editing, released with code and weights in 14B and 1.3B variants. VACE was released with inference code and weights in both sizes. It handles tasks like extending footage and applying reference-guided edits.",
+        "Later versions add higher resolutions and multi-shot generation. Because the weights are open, fine-tuning for specific styles is possible, and community tools build on each release quickly. Each release also ships with a technical report detailing the architecture."
+      ]
+    },
+    {
+      "heading": "What does Wan cost?",
+      "paragraphs": [
+        "The open-source models themselves are free to download and run locally. Your only cost is the hardware and time to render clips, with no per-video fee at any volume. For studios rendering hundreds of clips, self-hosting removes cloud generation costs entirely.",
+        "The hosted portal at wan.video operates on its own account system. Check the site for current portal credits, as hosted pricing is separate from the open weights. That dual model is rare among leading video generators."
+      ]
+    }
+  ],
+  "limitations": [
+    "Local generation needs a powerful GPU; the 14B model is heavy for consumer hardware.",
+    "Official Wan2.1 tops out at 720p, with higher resolutions arriving in later releases.",
+    "Running open weights means troubleshooting installs, drivers, and VRAM limits yourself."
+  ],
+  "faq": [
+    {
+      "question": "Is Wan really open source?",
+      "answer": "Yes. Alibaba releases Wan model weights and code publicly on GitHub and Hugging Face. You can download, run, and adapt the models under the published license."
+    },
+    {
+      "question": "Can I use Wan without coding?",
+      "answer": "Yes. The wan.video portal provides text-to-video, image-to-video, and image generation in the browser, with no installation required."
+    },
+    {
+      "question": "What hardware do I need to run Wan locally?",
+      "answer": "A modern NVIDIA GPU with enough VRAM for the chosen model. The 1.3B variant is designed for lighter hardware, while the 14B model needs much more memory."
+    },
+    {
+      "question": "What resolution does Wan output?",
+      "answer": "Wan2.1 generates at 480p or 720p. Newer releases in the Wan family push higher resolutions, including 1080p in recent versions."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Wan AI portal",
+      "url": "https://wan.video/"
+    },
+    {
+      "name": "Wan2.1 GitHub repository",
+      "url": "https://github.com/Wan-Video/Wan2.1"
+    },
+    {
+      "name": "Wan research and open source page",
+      "url": "https://wan.video/research-and-open-source"
+    }
+  ]
+}

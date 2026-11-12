@@ -1,0 +1,105 @@
+{
+  "slug": "sendshort",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "SendShort (sendshort.ai) clips long videos into short vertical segments built for TikTok, YouTube Shorts, and Reels. It finds the highlights, writes captions, and reframes the speaker automatically, so one recording becomes a batch of posts. It competes in the script-to-video space as a repurposing tool.",
+    "SendShort is for podcasters, creators, and marketers who publish short-form daily but lack time to edit. A free trial lets you test the full workflow, and paid plans scale the number of shorts you can export each month. It also generates faceless videos from scratch for channels without any footage. Independent reviews report caption accuracy above 98 percent."
+  ],
+  "highlights": [
+    {
+      "feature": "AI clip selection",
+      "detail": "Upload a long video and the AI scores every moment for hook potential. It returns a ranked list of clips worth posting. You approve the final picks."
+    },
+    {
+      "feature": "Automatic captions",
+      "detail": "Speech is transcribed into styled captions with high reported accuracy. You can restyle fonts, colors, and animations. Keyword highlighting comes built in."
+    },
+    {
+      "feature": "Speaker reframing",
+      "detail": "The frame tracks the active speaker and crops to a vertical ratio. Two speakers split the screen automatically. Manual overrides fix any mistakes."
+    },
+    {
+      "feature": "Multi-platform export",
+      "detail": "Export sized clips for TikTok, YouTube Shorts, and Instagram Reels. Scheduling can post for you on a calendar. One upload feeds every channel."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you turn a long video into clips?",
+      "paragraphs": [
+        "Import a video from your computer or a platform link. The AI analyzes the content and proposes clips with scores and titles. Processing a long episode typically takes under a minute from upload to results.",
+        "Review the picks, adjust the start and end points, and approve the ones you like. The rest of the pipeline runs automatically. Bulk approval keeps the workflow fast. Rejected clips stay available, so you can revisit them for future posts."
+      ],
+      "bullets": [
+        "Import a file or paste a link to start.",
+        "AI scores and ranks the best moments.",
+        "Approve, trim, and export in batches."
+      ]
+    },
+    {
+      "heading": "How do captions and reframing work?",
+      "paragraphs": [
+        "Captions generate from the transcript with keyword highlighting. Choose a caption style once and it applies to every clip in the batch. Reviewers report high accuracy and hundreds of styling options to choose from.",
+        "Speaker reframing follows the person talking and keeps them centered in the vertical frame. You can override the crop manually. This keeps podcasts with two hosts looking clean."
+      ]
+    },
+    {
+      "heading": "Where can you publish SendShort clips?",
+      "paragraphs": [
+        "Exports are sized for TikTok, YouTube Shorts, and Instagram Reels out of the box. Higher tiers raise resolution up to 4K at higher frame rates. Aspect ratios stay correct on every platform without manual resizing work.",
+        "A built-in scheduler posts clips across platforms on your calendar. That turns one recording into weeks of scheduled content. You can queue a month of posts in one session."
+      ]
+    },
+    {
+      "heading": "What does SendShort cost?",
+      "paragraphs": [
+        "A free trial covers your first tests. Paid plans are billed yearly: Starter at $12 per month for 20 shorts, Professional at $18 for 50 shorts, and Business at $35 for unlimited shorts. Plan limits cover shorts per month, clip length, resolution, and caption themes.",
+        "Long-video clipping, AI agents, and 4K export unlock from the Professional plan up. Check the pricing page for current limits, since plans change often in this category."
+      ]
+    },
+    {
+      "heading": "How does the clipping workflow run end to end?",
+      "paragraphs": [
+        "Paste a long YouTube link and SendShort scans it for strong moments. Each clip arrives with auto captions and a vertical frame, ready for review. Reject weak clips before scheduling saves monthly allowance.",
+        "Approve the keepers, then stack them into a posting calendar. Multi-platform export publishes the same clip to TikTok, Shorts, and Reels without resizing. Check the first batch manually before letting the scheduler run unattended."
+      ]
+    }
+  ],
+  "limitations": [
+    "Listed prices are billed yearly, so monthly billing flexibility is limited for users.",
+    "The entry plan caps output at 20 shorts per month, which heavy posters will exceed.",
+    "Long-video clipping only unlocks from the Professional tier upward in the lineup."
+  ],
+  "faq": [
+    {
+      "question": "Does SendShort have a free plan?",
+      "answer": "It offers a free trial rather than a permanent free plan. Paid plans start at $12 per month billed yearly."
+    },
+    {
+      "question": "How long can the source video be?",
+      "answer": "SendShort handles long-form input like podcasts and webinars. Exported clip length limits vary by plan, up to 10 minutes on Business."
+    },
+    {
+      "question": "Does SendShort write captions automatically?",
+      "answer": "Yes. It transcribes speech into styled captions automatically, with options to restyle and edit the text."
+    },
+    {
+      "question": "Which platforms does it export to?",
+      "answer": "Clips are sized for TikTok, YouTube Shorts, and Instagram Reels, and scheduling can post them for you automatically."
+    }
+  ],
+  "sources": [
+    {
+      "name": "SendShort pricing",
+      "url": "https://sendshort.ai/pricing"
+    },
+    {
+      "name": "SendShort official site",
+      "url": "https://sendshort.ai/"
+    },
+    {
+      "name": "SendShort review and pricing breakdown",
+      "url": "https://flowshorts.app/blog/sendshort-review"
+    }
+  ]
+}

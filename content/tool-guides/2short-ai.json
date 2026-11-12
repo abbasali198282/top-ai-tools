@@ -1,0 +1,98 @@
+{
+  "slug": "2short-ai",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "2short.ai is an AI clipping tool built for YouTube creators. It scans long videos, finds the strongest moments, and cuts them into Shorts. The output is vertical, captioned, and ready for TikTok, Reels, or YouTube Shorts.",
+    "The tool fits podcasters, educators, and creators who already publish long-form content. It sits in the video repurposing category, where speed matters more than frame-level editing. Most users connect it to a channel they already run rather than starting fresh. A free Starter plan lets you test the full workflow before paying a cent."
+  ],
+  "highlights": [
+    {
+      "feature": "AI moment detection",
+      "detail": "The AI watches your full video and scores the segments most likely to perform as short clips. It ranks the highlights so you can approve the best ones first."
+    },
+    {
+      "feature": "Automatic captions",
+      "detail": "2short.ai generates subtitles for every clip and burns them into the video. You can restyle the caption text, color, and placement before you export the final file."
+    },
+    {
+      "feature": "Vertical reformatting",
+      "detail": "The tool reframes horizontal footage into a 9:16 layout. Auto framing tracks faces, so the vertical crop follows the active speaker as they move around the frame."
+    },
+    {
+      "feature": "Direct YouTube import",
+      "detail": "Paste a YouTube link and the app pulls the video straight into analysis. No manual upload step is needed for content already sitting on your channel."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you turn a long video into Shorts?",
+      "paragraphs": [
+        "Start by copying the link to your YouTube video. Paste it into the 2short.ai dashboard and start the analysis. The AI scans the full runtime and returns a list of candidate moments, usually within minutes of submission.",
+        "Review each suggested clip and trim the start and end points. Add your caption style, then export in vertical 1080p. Batch exporting several clips at once saves repeated trips back to the dashboard."
+      ],
+      "bullets": [
+        "Paste a YouTube link to begin the analysis.",
+        "Review and trim the suggested highlights.",
+        "Export vertical clips with burned-in captions."
+      ]
+    },
+    {
+      "heading": "How does the AI pick the best moments?",
+      "paragraphs": [
+        "2short.ai scores segments by hook strength, speech density, and whether the idea stands alone. Clips that make sense without the full episode context rank higher in the results list. You can rerun the scan if the first pass misses a moment you want to keep.",
+        "Auto framing tracks faces, so the vertical crop follows the speaker as they move. Automatic captions are generated for each clip and can be restyled to match your channel's visual identity."
+      ]
+    },
+    {
+      "heading": "What does 2short.ai cost?",
+      "paragraphs": [
+        "The Starter plan is free and includes 30 minutes of AI video analysis per month. Lite costs $9.90 per month and raises that limit to 5 hours of analysis time for regular repurposing.",
+        "Pro is $19.90 per month, and Premium is $49.90 per month with 50 hours of analysis. Published reviews note that higher tiers add fast server-side exports and priority support. There is no annual lock-in, so you can scale the plan up or down by month."
+      ]
+    },
+    {
+      "heading": "Who gets the most value from 2short.ai?",
+      "paragraphs": [
+        "Podcasters and interview creators benefit most, because their long episodes hide many standalone moments. The tool turns one recording into a week of Shorts with very little extra work. Creators posting three or more long videos a week see the fastest payback.",
+        "Repurposing a single webinar can fill a content calendar for weeks at minimal cost. It is less useful when you need heavy motion graphics, so treat it as a fast first-pass cutter. Captions, titles, and hashtags still deserve a human pass before each post goes live."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan is capped at 30 minutes of analysis per month, so active channels outgrow it quickly.",
+    "The core workflow expects a YouTube link and clean source speech, so noisy audio may analyze poorly.",
+    "Plans are metered by analysis hours and export speed, which pushes heavy repurposing toward the $49.90 tier."
+  ],
+  "faq": [
+    {
+      "question": "Is 2short.ai free to use?",
+      "answer": "Yes. The Starter plan costs $0 and includes 30 minutes of AI video analysis per month. Paid plans start at $9.90 per month for the Lite tier."
+    },
+    {
+      "question": "Do I need to upload my video file?",
+      "answer": "No. The standard workflow is pasting a YouTube link, and the app pulls the video for you. Some third-party reviews also describe support for local uploads."
+    },
+    {
+      "question": "Can I edit a clip before exporting it?",
+      "answer": "Yes. You can trim the start and end of each suggested clip and restyle the automatic captions before export. Exports are delivered in vertical 1080p."
+    },
+    {
+      "question": "Which platforms are the clips made for?",
+      "answer": "The 9:16 vertical output is built for YouTube Shorts, TikTok, and Instagram Reels. You can post the same clip to all three without reformatting."
+    }
+  ],
+  "sources": [
+    {
+      "name": "2short.ai official site",
+      "url": "https://2short.ai/"
+    },
+    {
+      "name": "Pexo: 2Short AI Review and Alternatives",
+      "url": "https://pexo.ai/blog/2short-ai-review-and-alternatives-4314"
+    },
+    {
+      "name": "Wondershare Filmora: 2short AI Review",
+      "url": "https://filmora.wondershare.com/video-editor-review/2short-ai-review.html"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "vidnoz",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Vidnoz (vidnoz.com) is an AI video platform built around avatars. You pick a template or an AI avatar, paste a script, choose a voice, and it generates a finished talking-head video online.",
+    "It targets marketers, trainers, and small teams who need video without cameras or studios. The whole flow, from script to render, happens in the browser with no camera, microphone, or lighting setup.",
+    "Free online video creation is central to its pitch, with paid tiers for more output and higher quality."
+  ],
+  "highlights": [
+    {
+      "feature": "AI avatar video generation",
+      "detail": "Vidnoz offers 1,900-plus AI avatars on paid plans. You choose one, add your script, and it presents your text like a real spokesperson."
+    },
+    {
+      "feature": "AI voiceover generation",
+      "detail": "Text-to-speech voices read your script in multiple languages. The Business plan adds voice cloning so the avatar can sound like you."
+    },
+    {
+      "feature": "Template library",
+      "detail": "Hundreds of pre-built templates cover explainers, promos, and social ads. Starting from a template is the fastest route to a finished video."
+    },
+    {
+      "feature": "Free online video creation",
+      "detail": "The free plan lets anyone generate videos at 720p with a watermark. It is a genuine way to test the whole workflow before paying."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make an avatar video in Vidnoz?",
+      "paragraphs": [
+        "Sign in and pick your starting point: a template or a blank avatar video. Templates pre-arrange scenes, so you only replace the content.",
+        "Paste your script into the text box, choose an AI voice, and tap Generate. Vidnoz renders the video and stores it in your creations library. Editing the script updates the spoken words, so last-minute revisions and stakeholder changes stay cheap."
+      ],
+      "bullets": [
+        "Pick a template or an avatar to start.",
+        "Paste your script and choose an AI voice.",
+        "Tap Generate and find the video in My Creations."
+      ]
+    },
+    {
+      "heading": "How do photo avatars and voice cloning work?",
+      "paragraphs": [
+        "The AI picture-to-avatar feature turns uploaded photos into a custom talking avatar. You select Avatars from the main menu and follow the upload prompts.",
+        "Voice cloning arrives on the Business plan, alongside AI video translation that re-voices your clip in another language. These features suit teams localizing training content for different regions from a single master video."
+      ]
+    },
+    {
+      "heading": "What does Vidnoz cost?",
+      "paragraphs": [
+        "The Free plan costs $0 and renders 720p videos with a watermark, capped at 3 minutes per video. Starter begins at $14.99 per month with 15 monthly credits, 1080p exports, and no watermark.",
+        "Business starts at $29.99 per month with 30 credits, voice cloning, and unlimited photo avatars. Enterprise is custom priced and adds SAML SSO, a dedicated data center, and an account manager."
+      ]
+    },
+    {
+      "heading": "How does Vidnoz billing work?",
+      "paragraphs": [
+        "Vidnoz sells monthly and yearly subscriptions, with discounts advertised on the first month and on annual billing. Credits convert to generated video minutes and refresh each billing cycle.",
+        "The plans page shows monthly and annual options side by side, so you can compare the effective rate before committing to a year."
+      ]
+    },
+    {
+      "heading": "Can Vidnoz replace a video crew?",
+      "paragraphs": [
+        "For talking-head explainers, yes. Avatar video generation covers training clips, product updates, and localized notices without a camera or studio. The script is the only input you cannot skip.",
+        "It will not replace filmed brand footage or complex edits. Think of Vidnoz as a presenter layer: pair it with screen recordings or stock b-roll for richer scenes. Templates that mix avatar and footage work best for ads.",
+        "Start on the free plan, test one avatar against your usual content, then move to Starter once the format proves itself. Keep scripts short and sentences plain, since spoken output follows the text closely."
+      ]
+    }
+  ],
+  "limitations": [
+    "Free videos are capped at 3 minutes, rendered at 720p, and carry a Vidnoz watermark.",
+    "Voice cloning and video translation sit behind the Business plan, not the cheaper tiers.",
+    "Free generation is capped daily, so batch projects quickly outgrow the free plan.",
+    "Output quality depends on the avatar and voice pairing, so brand-critical videos need a review pass."
+  ],
+  "faq": [
+    {
+      "question": "Is Vidnoz really free?",
+      "answer": "Yes. The free plan lets you generate AI videos online at 720p with a watermark. Paid tiers remove the watermark and raise limits."
+    },
+    {
+      "question": "How many avatars does Vidnoz have?",
+      "answer": "Paid plans advertise more than 1,900 AI avatars. You can also create custom avatars from your own photos."
+    },
+    {
+      "question": "Can I clone my voice in Vidnoz?",
+      "answer": "Yes, voice cloning is available on the Business plan, which starts at $29.99 per month."
+    },
+    {
+      "question": "What resolution does Vidnoz export?",
+      "answer": "Free videos export at 720p. Paid plans export at 1080p without a watermark."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vidnoz AI Pricing",
+      "url": "https://www.vidnoz.com/pricing.html"
+    },
+    {
+      "name": "Vidnoz AI Homepage",
+      "url": "https://www.vidnoz.com/"
+    },
+    {
+      "name": "Vidnoz: How to Create a Talking Head Video",
+      "url": "https://www.vidnoz.com/how-to/how-to-create-a-talking-head-video.html"
+    },
+    {
+      "name": "Vidnoz: How AI Studio Billing Works",
+      "url": "https://www.vidnoz.com/get-started/how-does-vidnoz-ai-studio-billing-work.html"
+    }
+  ]
+}

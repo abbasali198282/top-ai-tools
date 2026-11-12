@@ -1,0 +1,105 @@
+{
+  "slug": "jitter",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Jitter (jitter.video) is a browser motion design editor for animating interfaces, social posts, and short videos. It aims to deliver After Effects-style animation with the ease of a modern design tool, entirely in the browser with no download or install step.",
+    "The tool serves designers, marketers, and product teams who need animated interfaces, social posts, and short videos quickly. A free plan with no time limit lets beginners learn the editor indefinitely, while per-editor paid plans add resolution, brand kits, and team collaboration for larger orgs."
+  ],
+  "highlights": [
+    {
+      "feature": "Browser Motion Design Editor",
+      "detail": "Jitter runs entirely in the browser with nothing to install. Layers, timelines, and keyframes feel familiar to anyone who has used Figma or another modern design tool."
+    },
+    {
+      "feature": "Animation Presets and Easing",
+      "detail": "Built-in presets and smart easing curves animate elements in a few clicks. Components let you reuse animated elements across projects, which keeps brand motion consistent from one video to the next."
+    },
+    {
+      "feature": "Export to Video Files",
+      "detail": "Export video, GIF, Lottie, ProRes, WebM, or transparent files. One project covers social posts, web embeds, and product demos without re-authoring."
+    },
+    {
+      "feature": "Figma Import",
+      "detail": "The official Figma plugin imports designs in one click, so you animate existing screens instead of rebuilding them from scratch. Re-imports keep the Jitter project in sync with design changes."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you animate a design in Jitter?",
+      "paragraphs": [
+        "Start from a blank canvas or import a Figma file with the plugin. Add shapes, text, or images as layers, then switch to the animate tab to start motion work on any element.",
+        "Apply a preset or add keyframes manually, then adjust the easing curve until the motion feels right. Jitter previews every change live as you drag values, so iteration stays fast and cheap."
+      ]
+    },
+    {
+      "heading": "How do presets and components work?",
+      "paragraphs": [
+        "Presets are one-click animations like fade, slide, or bounce. Select a layer, pick a preset, and Jitter creates the keyframes automatically, ready for manual fine-tuning of timing and curves.",
+        "Components group layers so edits propagate everywhere the component is used. This keeps large projects consistent when branding changes mid-way through a campaign. Change the master component once, and every instance updates."
+      ]
+    },
+    {
+      "heading": "How do you export an animation?",
+      "paragraphs": [
+        "Click export and pick the format your channel needs. Video works for social and ads, Lottie for web and apps, and GIF for quick embeds in docs or email. ProRes and transparent exports serve pro finishing workflows.",
+        "The free plan exports at 720p with a watermark. Paid plans unlock 1080p and 4K, higher frame rates, and clean exports without branding, which matters for client-facing deliverables."
+      ]
+    },
+    {
+      "heading": "What does Jitter cost?",
+      "paragraphs": [
+        "Jitter offers Free, Pro, Max, Ultra, and Enterprise tiers billed per editor. The free plan never expires, which makes it a genuine learning tool rather than a time-boxed trial. Max is the most popular tier and adds team collaboration and brand kits.",
+        "Recent third-party comparisons put Pro near $8 to $15 per editor monthly on annual billing, with Max and Ultra higher. Confirm current rates on the pricing page, since they change over time."
+      ]
+    },
+    {
+      "heading": "Who should use Jitter over After Effects?",
+      "paragraphs": [
+        "Jitter suits teams that animate interfaces, ads, and social posts and want to skip the install step. Animation presets and smart easing cover most everyday motion without keyframe tuning.",
+        "After Effects still wins for complex compositing, 3D, and precise effects work. Jitter complements it by handling quick motion graphics that would otherwise queue behind a specialist.",
+        "Start on the free plan and export at 720p to test the workflow. Move to Pro when clients need clean 1080p or 4K files without a watermark."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps exports at 720p and adds a Jitter watermark.",
+    "4K output, high frame rates, and brand kits sit on the Max tier or above.",
+    "Per-editor billing means costs multiply as design teams grow."
+  ],
+  "faq": [
+    {
+      "question": "Is Jitter free?",
+      "answer": "Yes. The free plan has no time limit and exports video, GIF, and Lottie at 720p with a watermark."
+    },
+    {
+      "question": "Can I import from Figma?",
+      "answer": "Yes. The official Figma plugin imports designs in one click, so you can animate existing screens directly."
+    },
+    {
+      "question": "Does Jitter export Lottie files?",
+      "answer": "Yes. Lottie export is available alongside video, GIF, ProRes, WebM, and transparent exports."
+    },
+    {
+      "question": "Is Jitter a replacement for After Effects?",
+      "answer": "For UI animation, social motion, and short explainers, it covers most needs in a simpler interface. Heavy compositing and 3D work still belong to dedicated tools."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Jitter homepage",
+      "url": "https://jitter.video/"
+    },
+    {
+      "name": "Jitter pricing",
+      "url": "https://jitter.video/pricing"
+    },
+    {
+      "name": "Jitter help: What is Jitter?",
+      "url": "https://help.jitter.video/en/articles/12089209-what-is-jitter"
+    },
+    {
+      "name": "Jitter Figma plugin",
+      "url": "https://www.figma.com/community/plugin/961270034818256057/jitter-animation-for-figma"
+    }
+  ]
+}

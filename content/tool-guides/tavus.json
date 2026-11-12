@@ -1,0 +1,103 @@
+{
+  "slug": "tavus",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Tavus (tavus.io) is a conversational video platform. It builds photoreal AI humans, called PALs, that can see, hear, and speak during a live call. Developers plug these real-time video avatars into their own apps through the Conversational Video API. Tavus also publishes step-by-step guides for popular stacks, so the first working demo arrives fast.",
+    "Tavus sells to product teams, sales teams, and enterprises that want face-to-face interaction without staffing every conversation. Its pricing combines a monthly access fee with pay-as-you-go minutes, and a $0 monthly entry tier exists for both developers and end users."
+  ],
+  "highlights": [
+    {
+      "feature": "Real-time video avatars",
+      "detail": "Tavus streams Conversational Video Interface sessions over WebRTC. The avatar responds live, so it can run support chats, sales calls, or interview prep in a browser."
+    },
+    {
+      "feature": "Conversational video API",
+      "detail": "A single API call creates a conversation. The docs center on POST /v2 endpoints for replicas, personas, and conversations, so a working demo fits in one afternoon."
+    },
+    {
+      "feature": "Voice and visual cloning",
+      "detail": "A Custom Replica trains from two minutes of video or a single image in about four to five hours. Stock Replicas deploy immediately when you need a face fast."
+    },
+    {
+      "feature": "Pay-as-you-go minutes",
+      "detail": "Plans bundle call minutes, and extra usage bills per minute. The $0 monthly entry tier on the Developer side includes 25 minutes of video for testing."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you build a conversational avatar with Tavus?",
+      "paragraphs": [
+        "Start by choosing a face. You can pick a Stock Replica that deploys instantly, or train a Custom Replica through the replicas endpoint. Next you create a persona, which sets the avatar's personality, instructions, and knowledge base.",
+        "Starting a conversation takes one POST /v2/conversations call with the replica and persona IDs. The client then joins the session over WebRTC, and the avatar sees, hears, and replies in real time. The Growth plan supports up to 10 concurrent sessions for production traffic."
+      ],
+      "bullets": [
+        "Stock Replicas deploy immediately; Custom Replicas train in hours.",
+        "A persona controls the avatar's system prompt and behavior.",
+        "Sessions stream over WebRTC for low-latency replies."
+      ]
+    },
+    {
+      "heading": "How does cloning work in Tavus?",
+      "paragraphs": [
+        "Visual cloning builds a replica from two minutes of talking-head video or just one image. Tavus says training takes about four to five hours, and the result lip-syncs to any script or live speech.",
+        "Stock Faces fill the gap while you wait. The Growth plan includes access to more than 100 Stock Faces, and voices can be stock or cloned to match the speaker."
+      ]
+    },
+    {
+      "heading": "What does Tavus cost?",
+      "paragraphs": [
+        "Developer plans are Free at $0 per month with 25 minutes of video, Starter at $59 per month plus usage with 100 minutes, and Growth at $397 per month plus usage with 1,250 minutes. Enterprise pricing is custom.",
+        "PAL plans serve no-code use: Free includes 15 minutes of calls, Plus is $20 per month with 150 minutes, and Max is $50 per month with 500 minutes. Extra minutes bill on top of the subscription."
+      ]
+    },
+    {
+      "heading": "What can you build with the Conversational Video API?",
+      "paragraphs": [
+        "Common builds include AI sales reps that pitch over video, customer support agents with a human face, and coaching tools that run mock interviews. The API also powers personalized outreach videos at scale.",
+        "Tavus publishes guides for stacking its API with no-code tools like Bolt, so product teams can prototype before committing engineering time. The same infrastructure scales from one demo call to thousands of daily conversations."
+      ]
+    }
+  ],
+  "limitations": [
+    "Custom Replica training takes about four to five hours, so you cannot spin up a new face on demand.",
+    "The free Developer tier includes only 25 minutes of video, which is enough for testing but not for production traffic.",
+    "Real-time sessions depend on WebRTC, so users on weak networks may see degraded call quality.",
+    "Stock voices and faces are shared across customers, so a distinct brand presence requires a trained replica."
+  ],
+  "faq": [
+    {
+      "question": "Is Tavus free to start?",
+      "answer": "Yes. A $0 monthly entry tier exists on both sides: Developer Free includes 25 minutes of video, and the PAL Free plan includes 15 minutes of calls per month."
+    },
+    {
+      "question": "How long does it take to create a custom replica?",
+      "answer": "Tavus says a Custom Replica trains from two minutes of video or a single image in about four to five hours. Stock Replicas deploy immediately."
+    },
+    {
+      "question": "Can a Tavus avatar join Zoom or Google Meet?",
+      "answer": "Yes. The Growth plan includes Google Meet and Zoom configurations, so an avatar can join meetings as a participant."
+    },
+    {
+      "question": "Do I need to write code to use Tavus?",
+      "answer": "The Developer plans are API-first, so coding helps. Tavus also publishes guides for no-code builds with tools like Bolt, and the PAL plans cover simpler use cases."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Tavus Plans and Pricing",
+      "url": "https://www.tavus.io/pricing"
+    },
+    {
+      "name": "Tavus API Reference: Overview",
+      "url": "https://docs.tavus.io/api-reference/overview"
+    },
+    {
+      "name": "Tavus Blog: Real-time video chat with Tavus AI",
+      "url": "https://www.tavus.io/blog/real-time-video-chat-tavus-ai"
+    },
+    {
+      "name": "Tavus Blog: Realistic AI Avatars",
+      "url": "https://www.tavus.io/blog/realistic-ai-avatars"
+    }
+  ]
+}

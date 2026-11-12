@@ -1,0 +1,111 @@
+{
+  "slug": "viggle",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Viggle (viggle.ai) is an AI animation platform built on its JST-1 and JST-2 models. It swaps characters into clips, transfers motion from reference videos, and animates still photos with simple prompts. Motion is described in plain words, so no rigging, motion capture, or animation skills are needed to get a moving character.",
+    "It became popular for dance memes and stylized motion edits, and it also exposes a developer API. Free trial credits are available daily, with paid plans removing limits and watermarks."
+  ],
+  "highlights": [
+    {
+      "feature": "Character swapping",
+      "detail": "Put any character into an existing clip and Viggle makes it move like the original actor. The tool is a favorite for meme edits and mashups."
+    },
+    {
+      "feature": "Motion transfer from reference clips",
+      "detail": "Upload a reference video and Viggle retargets its motion onto your character. Dances, gestures, and stunts all carry over."
+    },
+    {
+      "feature": "Photo-to-animation",
+      "detail": "A static character photo becomes an animated performance from a text prompt, such as making the character dance or wave."
+    },
+    {
+      "feature": "Developer API",
+      "detail": "One API key covers characters, motion, scenes, video, and images across the JST models. New developers get 100 free credits to start."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you animate a photo with Viggle?",
+      "paragraphs": [
+        "Upload a character image into the app, then describe the motion you want in plain words. You can also pick from existing motion templates.",
+        "Viggle generates the animated clip, blending the photo's character with the requested movement. Results arrive quickly, so you can iterate on several ideas in one sitting."
+      ],
+      "bullets": [
+        "Upload a character photo.",
+        "Type a motion prompt or pick a template.",
+        "Generate and download the animated clip."
+      ]
+    },
+    {
+      "heading": "How does character swap work?",
+      "paragraphs": [
+        "Provide a motion clip plus the character you want inside it. Viggle's JST model isolates the movement and re-renders it with your character.",
+        "The same flow powers face swaps and full-body replacements, which is why Viggle clips dominate meme pages. Free trial credits refresh daily, so casual users and meme makers rarely need to pay."
+      ]
+    },
+    {
+      "heading": "What does Viggle cost?",
+      "paragraphs": [
+        "The Free plan costs $0 with daily refreshed credits, a watermark, and one render at a time. Pro is $9.99 per month, or $7.99 per month billed annually, with 80 credits and no watermark.",
+        "Live is $15.99 per month with 200 credits, and Max is $63.99 per month with 800 credits. The separate PINOC plans for 3D characters start at $10.39 per month, and API use is pay-as-you-go."
+      ]
+    },
+    {
+      "heading": "How does the Viggle API work?",
+      "paragraphs": [
+        "Developers sign up for an API key and call the same JST models behind the app. One key handles 3D characters, motion, scenes, video generation, and images.",
+        "The API is pay-as-you-go, and the 100 free starter credits let you prototype an integration before spending anything. Model pages on the developer site document what JST-1 and JST-2 each support."
+      ]
+    },
+    {
+      "heading": "How do you get consistent results from Viggle?",
+      "paragraphs": [
+        "Reference clips matter more than prompts. Pick footage with a clear, single subject and steady framing. Busy scenes confuse the motion transfer, and the character drifts.",
+        "Keep character photos front-facing and well lit. Cropped or angled photos produce warped faces once the character starts moving. Retry with a cleaner image before blaming the model.",
+        "Generate several takes per idea. The same prompt can produce different quality, so treat credits as film stock. Save the strongest clips, then stitch them in an editor rather than re-rolling endlessly."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free tier adds a watermark, runs one render at a time, and relies on daily credit refreshes.",
+    "Results shine for stylized and meme content; photoreal cinematic scenes are not its strength.",
+    "3D character features live in separate PINOC plans, which bill on top of video plans.",
+    "Motion quality depends on how clean and clear the reference clip is, since the model retargets what it sees."
+  ],
+  "faq": [
+    {
+      "question": "Is Viggle free?",
+      "answer": "Yes, to start. Free accounts get trial credits that refresh daily, though clips carry a watermark and only one render runs at a time."
+    },
+    {
+      "question": "Which models power Viggle?",
+      "answer": "Viggle runs on its own JST-1 and JST-2 models, which handle character animation, motion transfer, and video generation."
+    },
+    {
+      "question": "Can I build Viggle effects into my own app?",
+      "answer": "Yes. The Viggle API offers one key for characters, motion, scenes, video, and images, with 100 free credits to start and pay-as-you-go pricing after that."
+    },
+    {
+      "question": "Which plan removes the watermark?",
+      "answer": "Pro and above remove the watermark. Pro costs $9.99 per month, or $7.99 per month billed annually, and includes 80 credits."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Viggle Pricing",
+      "url": "https://viggle.ai/pricing"
+    },
+    {
+      "name": "Viggle Developers: Models and API",
+      "url": "https://viggle.ai/developers"
+    },
+    {
+      "name": "Viggle Free AI Video Tools",
+      "url": "https://viggle.ai/tools"
+    },
+    {
+      "name": "Hokai: Is Viggle AI Free?",
+      "url": "https://hokai.io/hub/tools/viggle"
+    }
+  ]
+}

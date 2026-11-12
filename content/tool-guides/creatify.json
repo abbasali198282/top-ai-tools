@@ -1,0 +1,102 @@
+{
+  "slug": "creatify",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Creatify (creatify.ai) is an AI ad generator for video and image creatives. Paste a product URL and it builds a video ad from the page content, using AI actors, avatars, voiceovers, and templates.",
+    "It targets e-commerce marketers, agencies, and small teams who need many ad variations fast. Instead of briefing a studio, you generate a first cut in minutes, then iterate with batch tools and an Ad Agent. A free plan offers monthly credits to test the output. The free tier includes about 2 video ads or 20 image ads each month."
+  ],
+  "highlights": [
+    {
+      "feature": "Video ads from product URLs",
+      "detail": "The URL-to-Video feature reads a product page and drafts an ad: script, footage, voiceover, and captions. You review and export without writing anything from scratch."
+    },
+    {
+      "feature": "AI actors and avatars",
+      "detail": "Over 300 AI actors deliver your script on camera. Avatars include diverse presenters, so UGC-style ads do not need a real creator."
+    },
+    {
+      "feature": "Image ad generation",
+      "detail": "Creatify also generates static ad images from a product photo or URL. Batch mode turns one product into dozens of creative variations."
+    },
+    {
+      "feature": "Free plan with monthly credits",
+      "detail": "The free tier includes 10 credits each month, enough for about 2 video ads or 20 image ads. It is a real trial, not just a demo."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you make a video ad from a product URL?",
+      "paragraphs": [
+        "Start on the URL-to-Video screen and paste a product link. Creatify pulls the page details, writes a script, and proposes a storyboard with scenes and voiceover. You pick a format and an AI actor, then generate the draft.",
+        "The draft lands in the editor, where you swap scenes, restyle captions, and change the voice. Product footage and page copy carry over automatically into the draft. When it looks right, you export. The whole path from link to first cut takes minutes, which is the core promise of the tool."
+      ],
+      "bullets": [
+        "Paste a product URL and let Creatify draft the script.",
+        "Choose an AI actor, voice, and template.",
+        "Polish in the editor and export the ad."
+      ]
+    },
+    {
+      "heading": "What are the Ad Agent and Ad Clone?",
+      "paragraphs": [
+        "The Ad Agent plans a set of ads from your product inputs instead of one video at a time. It handles the research and creation steps, then presents variations for review.",
+        "Ad Clone recreates a proven ad with your product details. Marketers use it to model winning formats without copying assets they do not own."
+      ]
+    },
+    {
+      "heading": "How do AI actors and batch mode scale ad production?",
+      "paragraphs": [
+        "UGC-style ads normally require booking creators. Creatify replaces that with 300-plus AI actors who read your script on camera, plus avatars for product-focused spots. Swapping the actor or voice creates a fresh variation of the same ad. Changing the hook takes seconds once the base ad exists.",
+        "Batch mode multiplies this: one product input produces dozens of video or image variants with different hooks and actors. Teams use it to test many angles and let performance data pick the winner. That testing loop is the main reason marketers pick Creatify over booking creators for every variation."
+      ]
+    },
+    {
+      "heading": "What does Creatify cost?",
+      "paragraphs": [
+        "The Free plan gives 10 monthly credits, about 2 video ads or 20 image ads, with watermarked exports. Watermark removal starts on the cheapest paid tier. Standard costs $15 per month or $10 per month billed annually and includes 55 credits. Pro costs $55 per month or $38 per month billed annually with 280 credits.",
+        "Higher tiers are Ultra at $95 per month, or $66 per month billed annually, with 730 credits, and Business at $195 per month, or $136 per month billed annually, with 1,500 credits. All paid plans remove the watermark."
+      ]
+    }
+  ],
+  "limitations": [
+    "Exports are limited by monthly credits, and high-volume advertisers will need the pricier tiers.",
+    "Free plan exports carry a watermark, so client-ready work requires a paid plan.",
+    "AI-generated actors and scripts still need human review to sound authentic and on-brand."
+  ],
+  "faq": [
+    {
+      "question": "Is Creatify free?",
+      "answer": "There is a free plan with 10 monthly credits, enough for about 2 video ads or 20 image ads. Exports are watermarked until you subscribe."
+    },
+    {
+      "question": "Can Creatify turn a product link into a video ad?",
+      "answer": "Yes. URL-to-Video reads a product page, writes a script, and drafts a complete ad with scenes, voiceover, and captions for you to refine."
+    },
+    {
+      "question": "How much does Creatify cost?",
+      "answer": "Paid plans start at Standard for $15 per month, or $10 per month billed annually. Pro is $55 per month, Ultra is $95, and Business is $195 per month, with annual discounts on each."
+    },
+    {
+      "question": "Does Creatify make image ads too?",
+      "answer": "Yes. It generates static image ads from a product photo or URL, and batch mode produces dozens of variations from a single input."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Creatify homepage",
+      "url": "https://creatify.ai/"
+    },
+    {
+      "name": "Creatify pricing",
+      "url": "https://creatify.ai/pricing"
+    },
+    {
+      "name": "Creatify URL-to-Video feature",
+      "url": "https://creatify.ai/features/url-to-video"
+    },
+    {
+      "name": "Creatify learning center",
+      "url": "https://creatify.ai/learning-center"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "slug": "screencastify",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Screencastify (screencastify.com) is a browser screen recorder built as a Chrome extension, with editing and sharing built in. It captures your screen, a tab, or the webcam, then trims the result, adds automatic captions, and inserts interactive questions. It ranks among the most installed recorders for Chrome, used by more than 15 million people.",
+    "Screencastify is aimed at teachers, trainers, and support teams making lessons, how-tos, and assignments. The free plan covers basic recording, and paid per-user plans remove the limits for daily creators. The product now sits within Castify, the broader interactive video platform it joined."
+  ],
+  "highlights": [
+    {
+      "feature": "Browser screen recording",
+      "detail": "Record a full screen, a single tab, or the webcam from the extension icon. There is no desktop app to install or project file to manage. Recording starts in two clicks."
+    },
+    {
+      "feature": "Video editing and trimming",
+      "detail": "The built-in editor trims clips, merges segments, and crops the frame. Edits happen right in the browser after you stop recording. Basic cleanup takes seconds."
+    },
+    {
+      "feature": "Automatic captions",
+      "detail": "Screencastify transcribes speech into captions automatically. You can review and correct the text before sharing. Captions improve accessibility for every viewer."
+    },
+    {
+      "feature": "Interactive questions",
+      "detail": "Drop questions into a video to check viewer understanding. Answers collect in your account for quick review. Teachers use this for formative checks."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you record with Screencastify?",
+      "paragraphs": [
+        "Install the Chrome extension and click its icon to choose what to capture. Pick the desktop, a browser tab, or the webcam, then press record. A short countdown gives you a moment to prepare your screen.",
+        "When you stop, the video opens on a Video Page where you can watch, rename, and edit it. Everything saves to your Screencastify library automatically. From there you can share or download the file. Recordings stay organized by date, and search helps find older clips fast."
+      ],
+      "bullets": [
+        "Choose desktop, tab, or webcam as the capture source.",
+        "Recordings save automatically to your video library.",
+        "The free plan allows up to 10 videos at 30 minutes each."
+      ]
+    },
+    {
+      "heading": "How do you edit a recording?",
+      "paragraphs": [
+        "Open the editor from the Video Page to trim the start and end or cut sections from the middle. You can also merge several clips into a single video. The tools are intentionally simple and fast. Basic cuts cover most classroom fixes without opening another editor.",
+        "Automatic captions generate from the audio, and you can fix any misheard words. Interactive questions drop in at any timestamp. Viewers answer without leaving the video page."
+      ]
+    },
+    {
+      "heading": "How do you share a Screencastify video?",
+      "paragraphs": [
+        "Every video gets a shareable link you can send or embed. You can also push a video straight to YouTube from the Video Page. Sharing takes one click from the same screen. Embedded players work in LMS pages and docs without extra setup.",
+        "Viewer analytics show who watched and how they answered questions. That feedback loop is the main reason educators pick it over plain recording tools. It turns passive viewing into measurable engagement data."
+      ]
+    },
+    {
+      "heading": "What does Screencastify cost?",
+      "paragraphs": [
+        "The free plan includes up to 10 videos with 30-minute recordings. Starter costs $7 per user per month and adds unlimited videos with a 60-minute limit. Annual billing discounts are offered on paid plans.",
+        "Pro is $10 per user per month and raises the limit to 180 minutes per recording. Enterprise pricing is custom for schools and organizations that need admin controls."
+      ]
+    }
+  ],
+  "limitations": [
+    "The free plan caps you at 10 videos, each up to 30 minutes long.",
+    "It is Chrome-first, so teams on other browsers get a weaker recording experience.",
+    "There is no multi-track timeline or advanced effects for polished productions."
+  ],
+  "faq": [
+    {
+      "question": "Is Screencastify free?",
+      "answer": "Yes. The free plan includes up to 10 videos and 30-minute recordings. Paid plans start at $7 per user per month for unlimited videos."
+    },
+    {
+      "question": "Does Screencastify need a desktop app?",
+      "answer": "No. It records from a Chrome extension in the browser, so there is nothing to install beyond the extension itself."
+    },
+    {
+      "question": "Can I add quizzes to my videos?",
+      "answer": "Yes. Interactive questions can be placed at any point in a video, and responses are collected for you to review."
+    },
+    {
+      "question": "What happens when I finish recording?",
+      "answer": "The video opens on a Video Page where you can edit, caption, save, and share it, including direct upload to YouTube."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Screencastify pricing",
+      "url": "https://www.screencastify.com/pricing"
+    },
+    {
+      "name": "Screencastify official site",
+      "url": "https://www.screencastify.com/"
+    },
+    {
+      "name": "Screencastify on the Chrome Web Store",
+      "url": "https://chromewebstore.google.com/publisher/screencastify-llc/uce6f44d50e2c146d4e103d0e245ac03d"
+    }
+  ]
+}

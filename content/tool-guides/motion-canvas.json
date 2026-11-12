@@ -1,0 +1,94 @@
+{
+  "slug": "motion-canvas",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Motion Canvas (motioncanvas.io) is an open-source TypeScript library for programmatic animation. Instead of dragging keyframes, developers write animations as code and preview them live. It was created by the animator aarthificial and is free to use under an open-source licence. The source code is public and contributions are welcome.",
+    "The tool sits in a niche between video editors and graphics engines. Technical YouTubers and educators use it for explainers where precise, reproducible motion matters more than drag-and-drop speed. Creators produce channel intros, explainers, and motion graphics with it. If you can write code, you can version, test, and reuse entire animations."
+  ],
+  "highlights": [
+    {
+      "feature": "TypeScript animation API",
+      "detail": "Animations are generator functions written in TypeScript. Every element, tween, and timing value is explicit code you can version in Git and reuse."
+    },
+    {
+      "feature": "Live preview editor",
+      "detail": "A dedicated editor renders changes in real time as you save. It pairs with the timeline for frame-accurate review. This fast feedback loop replaces slow export-and-check cycles entirely."
+    },
+    {
+      "feature": "Timeline control",
+      "detail": "Scenes are structured around a timeline you scrub and inspect in the editor. Jump to any frame and debug motion frame by frame."
+    },
+    {
+      "feature": "Video export",
+      "detail": "Finished projects render to video files straight from the editor. Code-driven animation ships as normal, shareable video for any platform."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you start a Motion Canvas project?",
+      "paragraphs": [
+        "You need Node.js version 16 or newer installed. The quickstart in the documentation walks you through scaffolding a project and opening it in the editor. No paid account or licence key is required at any step.",
+        "A new project contains scene files written in TypeScript. You define shapes, text, and layouts as code, and the editor picks up every save instantly. The default scene already animates, so you see motion within the first minute. The documentation includes examples for common animation patterns."
+      ],
+      "bullets": [
+        "Install Node.js 16 or newer first.",
+        "Scaffold a project following the quickstart guide.",
+        "Open the project in the live editor and start coding scenes."
+      ]
+    },
+    {
+      "heading": "How do you write an animation?",
+      "paragraphs": [
+        "Animations use JavaScript generator functions. You yield tweens to move properties over time, and the runtime interpolates between values. Loops, conditions, and variables all work, because it is plain TypeScript code. The documentation covers everything from basic tweens to camera moves.",
+        "This model rewards programmers. Complex motion that is painful with keyframes becomes a loop or a function call. Reusable components let you share animated elements between scenes. Entire scenes can be refactored like ordinary application code."
+      ]
+    },
+    {
+      "heading": "How does the editor and timeline work?",
+      "paragraphs": [
+        "The live editor shows a real-time preview backed by Vite. Edit a number, save, and the animation updates on screen without a manual rebuild. The timeline panel lets you scrub and inspect any frame.",
+        "Timeline control makes debugging precise. You pause on any frame, check element positions, and adjust the code until the motion feels right. Playback controls let you loop sections while tuning easing curves."
+      ]
+    },
+    {
+      "heading": "How do you export and license the result?",
+      "paragraphs": [
+        "Rendering happens inside the editor, locally on your machine. Once a scene looks right, you export it as a video file for YouTube, courses, or presentations. Long renders do not wait in cloud queues. The whole loop from code to final video stays under your control.",
+        "Motion Canvas is open source, so there are no subscription fees or watermarks. You can inspect the source, contribute changes, and ship commercial work under the open-source licence. Many users support the creator through his Patreon page."
+      ]
+    }
+  ],
+  "limitations": [
+    "It requires TypeScript knowledge, so non-developers and designers will struggle to start.",
+    "There is no drag-and-drop interface for designing scenes visually, which raises the learning curve.",
+    "Support comes from documentation and the community rather than a vendor or service agreement."
+  ],
+  "faq": [
+    {
+      "question": "Is Motion Canvas free?",
+      "answer": "Yes. It is open source under an open-source licence, with no subscription fees or watermarks."
+    },
+    {
+      "question": "Do I need to know TypeScript?",
+      "answer": "Yes. Animations are written as TypeScript generator functions, so programming knowledge is essential."
+    },
+    {
+      "question": "What do I need to install?",
+      "answer": "Node.js version 16 or newer. The quickstart guide covers scaffolding your first project and opening the editor."
+    },
+    {
+      "question": "Can I export real video files?",
+      "answer": "Yes. The editor renders your coded scenes into standard video files ready for YouTube or presentations."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Motion Canvas official site",
+      "url": "https://motioncanvas.io"
+    },
+    {
+      "name": "Motion Canvas quickstart documentation",
+      "url": "https://motioncanvas.io/docs/quickstart"
+    }
+  ]
+}

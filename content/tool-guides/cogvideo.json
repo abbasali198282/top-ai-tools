@@ -1,0 +1,102 @@
+{
+  "slug": "cogvideo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "CogVideoX is Zhipu AI's open model family for video generation, developed by the THUDM lab and published on GitHub and Hugging Face. It generates short clips from text or from a starting image, and the weights are free to download.",
+    "It is aimed at developers and researchers who want local video generation without API fees. The repository ships inference code, CLI demos, and diffusers integration, so you can run the models on your own GPU or inside a larger pipeline."
+  ],
+  "highlights": [
+    {
+      "feature": "Text-to-video generation",
+      "detail": "CogVideoX generates up to 10 seconds of continuous video from a text prompt. A 2B and a 5B version offer a trade-off between quality and VRAM use."
+    },
+    {
+      "feature": "Image-to-video generation",
+      "detail": "The I2V models take an image as a starting frame and animate it with a prompt. This gives more control over the opening shot than text alone."
+    },
+    {
+      "feature": "Published model weights",
+      "detail": "The model weights are published openly on Hugging Face under the zai-org organization. Anyone can download and audit them."
+    },
+    {
+      "feature": "Diffusers integration",
+      "detail": "CogVideoX ships as a standard diffusers pipeline, so it plugs into existing Hugging Face code with a few lines of Python."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What models does CogVideoX include?",
+      "paragraphs": [
+        "The family centers on two sizes. CogVideoX-2B is the lightweight option, built for consumer GPUs. CogVideoX-5B produces better quality and needs more memory. An upgraded line, CogVideoX1.5-5B, extends clips to 10 seconds at higher resolution.",
+        "Both text-to-video and image-to-video variants exist for the main releases. The models use a diffusion transformer architecture, described in the project paper as an expert transformer for video."
+      ],
+      "bullets": [
+        "CogVideoX-2B for consumer GPUs.",
+        "CogVideoX-5B for higher quality.",
+        "CogVideoX1.5-5B for 10-second, higher-resolution clips."
+      ]
+    },
+    {
+      "heading": "How do you run CogVideoX locally?",
+      "paragraphs": [
+        "Start by cloning the repository and installing the listed dependencies. You download the weights from Hugging Face, then run one of the provided CLI demos or the SAT-based inference script. The repo also documents a web demo for those who prefer a UI.",
+        "The simpler path is diffusers integration. Load the CogVideoX pipeline, pass a prompt, and sample frames. A minimal script takes only a few lines, which is why most community tooling builds on diffusers. ComfyUI wrappers exist for users who prefer a node-based interface."
+      ]
+    },
+    {
+      "heading": "How does image-to-video work?",
+      "paragraphs": [
+        "For image-to-video, you supply a starting image alongside the prompt. The model treats the image as the first frame and generates motion that follows your description. This is useful for animating product shots or concept art. Prompts work best when they name both the subject and the motion.",
+        "The trade-off is consistency. Motion that drifts from the source image still happens, so expect to generate several takes and keep the best one."
+      ]
+    },
+    {
+      "heading": "What hardware and cost should you expect?",
+      "paragraphs": [
+        "Community reports put the 2B model on cards with around 8 GB of VRAM, and the 5B model under 10 GB with memory offloading. Comfortable generation on larger models is faster on recent NVIDIA GPUs, and very slow or impossible without one. Older cards still work, but expect long waits per clip.",
+        "The software itself is free and open source. Your real cost is the GPU, whether you own one or rent a cloud instance. There is no per-video fee, which makes CogVideoX cheap at scale compared to hosted generators. Cloud GPU rentals make one-off experiments affordable without buying a card."
+      ]
+    }
+  ],
+  "limitations": [
+    "You need a compatible NVIDIA GPU with enough VRAM; there is no simple hosted option in the repository itself.",
+    "Generation is slow compared to cloud APIs, and quality varies enough that multiple takes per prompt are normal.",
+    "Clip length tops out around 10 seconds, and fine control over camera motion requires prompt trial and error."
+  ],
+  "faq": [
+    {
+      "question": "Is CogVideoX free?",
+      "answer": "Yes. The model weights and inference code are published openly on Hugging Face and GitHub. You pay only for the GPU time, local or rented."
+    },
+    {
+      "question": "How much VRAM does CogVideoX need?",
+      "answer": "Community testing places CogVideoX-2B at roughly 8 GB of VRAM and CogVideoX-5B under 10 GB with offloading. More VRAM speeds generation up."
+    },
+    {
+      "question": "Can I use CogVideoX in my own code?",
+      "answer": "Yes. The models integrate with the Hugging Face diffusers library, and the repository includes SAT-based inference scripts and CLI demos."
+    },
+    {
+      "question": "Does CogVideoX do image-to-video?",
+      "answer": "Yes. The I2V variants accept an image as the first frame and animate it according to a text prompt, with CogVideoX1.5-5B supporting 10-second outputs."
+    }
+  ],
+  "sources": [
+    {
+      "name": "CogVideo GitHub repository",
+      "url": "https://github.com/THUDM/CogVideo"
+    },
+    {
+      "name": "CogVideoX-5b model card (Hugging Face)",
+      "url": "https://huggingface.co/zai-org/CogVideoX-5b"
+    },
+    {
+      "name": "CogVideoX paper (arXiv)",
+      "url": "https://arxiv.org/abs/2408.06072"
+    },
+    {
+      "name": "Diffusers CogVideoX documentation",
+      "url": "https://huggingface.co/docs/diffusers/training/cogvideox"
+    }
+  ]
+}

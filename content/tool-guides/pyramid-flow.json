@@ -1,0 +1,102 @@
+{
+  "slug": "pyramid-flow",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Pyramid Flow is an open research project for efficient video generative modeling, published at ICLR 2025. It generates video with pyramidal flow matching, a technique that builds a clip through a pyramid of resolution stages. The model, code, and demo are all free and open.",
+    "It suits developers and researchers who want text-to-video generation without API fees or content filters from a hosted vendor. Creators with a decent consumer GPU can run it locally, and everyone else can try the Hugging Face demo in a browser. The project page hosts sample clips that show the model's motion quality."
+  ],
+  "highlights": [
+    {
+      "feature": "Pyramidal Flow Matching",
+      "detail": "The method generates a clip across resolution stages, from coarse to fine. This design cuts training and inference cost compared with single-pass diffusion. Efficiency is the project's headline claim, backed by its ICLR 2025 acceptance."
+    },
+    {
+      "feature": "Text-to-Video Generation",
+      "detail": "Text prompts produce up to 10-second clips at 768p and 24fps with the miniFLUX checkpoint. Image-to-video input is also supported."
+    },
+    {
+      "feature": "Efficient Inference Path",
+      "detail": "With CPU offloading enabled, inference fits on a consumer GPU with under 8GB of VRAM. More VRAM simply makes generation faster. A 10-second clip can still take minutes on modest hardware."
+    },
+    {
+      "feature": "Open Weights",
+      "detail": "Checkpoints for the SD3 and miniFLUX variants are published on Hugging Face. Researchers can fine-tune the released training code."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "What is pyramidal flow matching?",
+      "paragraphs": [
+        "Pyramid Flow is a training-efficient, autoregressive video generation method based on flow matching. Instead of denoising one giant frame sequence, it generates video through a pyramid of stages. Early stages produce low-resolution structure, and later stages add detail. The design echoes image pyramids from classic computer vision.",
+        "The payoff is efficiency. The authors report strong quality while training on limited data and compute, which is why the project earned an ICLR 2025 publication."
+      ],
+      "bullets": [
+        "Autoregressive generation with flow matching.",
+        "Coarse-to-fine pyramid of resolution stages.",
+        "Published at ICLR 2025."
+      ]
+    },
+    {
+      "heading": "How do you run Pyramid Flow locally?",
+      "paragraphs": [
+        "Clone the GitHub repository and set up the conda environment. The Hugging Face model card recommends Python 3.8.10 and PyTorch 2.1.2. Download a checkpoint, then launch the included app with python app.py.",
+        "The web interface opens in your browser, where you enter a prompt, pick a variant, and generate. ComfyUI users can also run Pyramid Flow through custom nodes. Checkpoint files are large, so plan for several gigabytes of disk space."
+      ]
+    },
+    {
+      "heading": "What output quality can you expect?",
+      "paragraphs": [
+        "Two checkpoints ship with the project. The miniFLUX variant generates 10-second clips at 768p and 24fps. The SD3 variant generates 5-second clips at 384p. Both are available from the project's Hugging Face page.",
+        "Quality is competitive for an open model of its size, especially on motion. It will not match the newest hosted commercial models, but it costs nothing per clip and runs offline. That makes it a practical choice for prototypes, research, and privacy-sensitive projects."
+      ]
+    },
+    {
+      "heading": "What does Pyramid Flow cost?",
+      "paragraphs": [
+        "Nothing. The code and weights are free to download, and there is no vendor account, subscription, or per-generation fee. Your only cost is the electricity or cloud rental for your GPU. For most hobbyists, that makes it the cheapest way to experiment with video generation.",
+        "Training from scratch is another story: the project used a multi-GPU A100 cluster. Fine-tuning the released checkpoints is far cheaper, and the free Hugging Face demo costs nothing at all. Either path avoids the per-second fees charged by hosted video APIs."
+      ]
+    }
+  ],
+  "limitations": [
+    "Clips top out at 10 seconds, so the model cannot produce long-form video.",
+    "Setup is command-line only, with pinned Python and PyTorch versions that can conflict with other tools.",
+    "Generation on consumer GPUs is slow, and output quality trails the latest hosted commercial models."
+  ],
+  "faq": [
+    {
+      "question": "Is Pyramid Flow free?",
+      "answer": "Yes. The code and model weights are open and free to download. You pay only for your own compute, and a free Hugging Face demo is available."
+    },
+    {
+      "question": "What GPU do I need for Pyramid Flow?",
+      "answer": "With CPU offloading, inference fits on a GPU with under 8GB of VRAM. More VRAM speeds generation up considerably."
+    },
+    {
+      "question": "How long are Pyramid Flow videos?",
+      "answer": "The miniFLUX checkpoint generates 10-second clips at 768p and 24fps. The SD3 checkpoint generates 5-second clips at 384p."
+    },
+    {
+      "question": "Where can I try Pyramid Flow without installing it?",
+      "answer": "The official Hugging Face space hosts a browser demo. You can also run it locally through ComfyUI nodes or the included app.py script."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Pyramid Flow GitHub repository",
+      "url": "https://github.com/jy0205/Pyramid-Flow"
+    },
+    {
+      "name": "Pyramid Flow project page",
+      "url": "https://pyramid-flow.github.io/"
+    },
+    {
+      "name": "Pyramid Flow SD3 model card (Hugging Face)",
+      "url": "https://huggingface.co/rain1011/pyramid-flow-sd3"
+    },
+    {
+      "name": "Pyramid Flow launches fully open source (VentureBeat)",
+      "url": "https://venturebeat.com/ai/new-high-quality-ai-video-generator-pyramid-flow-launches-and-its-fully-open-source"
+    }
+  ]
+}

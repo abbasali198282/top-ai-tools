@@ -1,0 +1,102 @@
+{
+  "slug": "davinci-resolve",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "DaVinci Resolve is Blackmagic Design's all-in-one application for editing, colour grading, VFX, and audio post production. A free edition covers the full editor, while the paid Studio edition unlocks the DaVinci AI Neural Engine and advanced tools.",
+    "It sits in the video generation and editing category and serves everyone from YouTubers to Hollywood colourists. The free edition is unusually capable, and Studio is a one-time purchase rather than a subscription. Blackmagic also sells grading panels and keyboards, but none are required to start. AI features include smart reframing and object detection through Magic Mask."
+  ],
+  "highlights": [
+    {
+      "feature": "Free edition of the full editor",
+      "detail": "The free download includes the Cut and Edit pages, most colour grading tools, Fusion VFX, and Fairlight audio. It handles most projects up to 4K without costing anything. Projects open in both editions, so starting free costs nothing."
+    },
+    {
+      "feature": "AI smart reframing and object detection",
+      "detail": "Studio adds the DaVinci AI Neural Engine, including Magic Mask for one-click object selection and Smart Reframe to reformat clips for vertical platforms."
+    },
+    {
+      "feature": "Colour grading and VFX tools",
+      "detail": "The Colour page offers node-based grading, and Fusion provides node-based compositing and motion graphics used on feature films. PowerGrades and LUTs extend the grading page for consistent looks."
+    },
+    {
+      "feature": "High-performance rendering",
+      "detail": "Resolve renders through the Delivery page with GPU acceleration, and Studio supports resolutions above 4K plus faster codecs."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you start editing in DaVinci Resolve?",
+      "paragraphs": [
+        "Download Resolve from Blackmagic's site and create a project with your timeline resolution and frame rate. Import media, then drag clips to the Cut or Edit page and trim them on the timeline. Titles, transitions, and effects drop straight onto clips. Bins keep your media organized, and proxies keep slower machines responsive. Keyboard shortcuts mirror popular editors, which shortens the learning curve.",
+        "Finish in the Delivery page by picking a preset such as YouTube 1080p and adding the job to the render queue. Resolve writes standard formats, so files drop into any hosting platform. Free training videos and the official beginner course cover the whole workflow."
+      ],
+      "bullets": [
+        "Create a project and set timeline resolution.",
+        "Edit and trim clips on the Cut or Edit page.",
+        "Grade, mix audio, then render in the Delivery page."
+      ]
+    },
+    {
+      "heading": "What does the DaVinci AI Neural Engine add?",
+      "paragraphs": [
+        "The Neural Engine ships only in the Studio edition. Its tools include Magic Mask, which tracks a person or object for selective grading, and Smart Reframe, which follows the subject when converting widescreen footage to vertical. Editors lean on these tools daily for reframing interviews and masking logos.",
+        "Studio also adds text based editing, AI voice isolation, temporal and AI spatial noise reduction, and dozens of extra Resolve FX. Recent releases extended several AI tools to the new Photo page. These features run on supported GPUs and Apple Silicon."
+      ]
+    },
+    {
+      "heading": "How do the colour, Fusion, and Fairlight pages work together?",
+      "paragraphs": [
+        "Resolve splits post production into dedicated pages. Each page opens from the bottom toolbar with one click. The Colour page handles grading with nodes and scopes, Fusion builds VFX and motion graphics, and Fairlight mixes audio with full channel routing.",
+        "Because every page reads the same timeline, changes flow between them instantly. This shared timeline is why many teams replace three separate apps. A colourist can relight a shot while an audio engineer fixes dialogue without exporting anything."
+      ]
+    },
+    {
+      "heading": "What does DaVinci Resolve cost?",
+      "paragraphs": [
+        "The standard edition is free and remains free forever. DaVinci Resolve Studio has a list price of US$295 as a one-time license, with periodic Blackmagic promotions cutting it to around US$236.",
+        "Studio adds the AI Neural Engine, resolutions above 4K, temporal and AI spatial noise reduction, text based editing, and additional Resolve FX. Both editions run on macOS, Windows, and Linux."
+      ]
+    }
+  ],
+  "limitations": [
+    "The AI Neural Engine, noise reduction, and resolutions above 4K require the paid Studio edition.",
+    "Resolve demands a capable GPU and ample RAM; laptops without dedicated GPUs struggle with 4K timelines, and complex Fusion compositions can overwhelm older hardware.",
+    "The node-based Colour and Fusion pages carry a steep learning curve for newcomers."
+  ],
+  "faq": [
+    {
+      "question": "Is DaVinci Resolve really free?",
+      "answer": "Yes. The standard edition is a full editor with no time limit or watermark. Studio is a one-time US$295 purchase that adds AI tools and pro codecs."
+    },
+    {
+      "question": "What is Magic Mask?",
+      "answer": "Magic Mask is a Studio feature that selects people or objects with a few strokes and tracks them through the shot. You can then grade or blur just that selection."
+    },
+    {
+      "question": "Does Resolve run on my laptop?",
+      "answer": "It runs on macOS, Windows, and Linux. Blackmagic lists minimum specs, but 16 GB of RAM and a modern GPU make the experience far smoother."
+    },
+    {
+      "question": "Can I move a project between the free and Studio editions?",
+      "answer": "Yes. Projects open in both editions, but Studio-only effects render with watermarks or are disabled in the free edition."
+    }
+  ],
+  "sources": [
+    {
+      "name": "DaVinci Resolve product page",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve"
+    },
+    {
+      "name": "DaVinci Resolve: what's new",
+      "url": "https://www.blackmagicdesign.com/products/davinciresolve/whatsnew"
+    },
+    {
+      "name": "DaVinci Resolve pricing 2026 (Marxx)",
+      "url": "https://marxx.ai/prices/davinci-resolve-pricing"
+    },
+    {
+      "name": "Is DaVinci Resolve Studio worth it? (Techpresso Academy)",
+      "url": "https://academy.techpresso.co/reviews/is-davinci-resolve-studio-worth-it"
+    }
+  ]
+}

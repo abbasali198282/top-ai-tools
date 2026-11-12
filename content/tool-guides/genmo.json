@@ -1,0 +1,93 @@
+{
+  "slug": "genmo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Genmo (genmo.ai) is a research lab building open models for video generation. Its best-known release is Mochi, an open video generation model that turns text prompts into short clips. The company publishes model weights alongside a hosted web app.",
+    "Genmo sits in the video generation category, but it splits its product in two. Developers can download the published model weights and run Mochi locally, while casual users can open the Mochi Playground and generate clips in the browser. That dual setup makes it a middle ground between closed tools and raw open source, and it keeps the research lab close to its community."
+  ],
+  "highlights": [
+    {
+      "feature": "Mochi Open Video Generation Model",
+      "detail": "Mochi is Genmo's text-to-video model, released as open weights. It renders clips in MP4 format, up to 5.4 seconds long at 30fps."
+    },
+    {
+      "feature": "Text-to-Video Prompting",
+      "detail": "You describe the scene in plain language and Mochi generates matching motion. The Playground at genmo.ai/play is the fastest way to test prompts."
+    },
+    {
+      "feature": "Free Plan with 250 Lifetime Credits",
+      "detail": "New accounts get 250 lifetime credits at no cost. Free generations carry a Genmo watermark and standard queue priority."
+    },
+    {
+      "feature": "Hosted Web Generation",
+      "detail": "The hosted Playground removes local setup entirely. Sign in, choose Mochi, write a prompt, and the cloud renders your clip while your own hardware stays free."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a video in the Mochi Playground?",
+      "paragraphs": [
+        "Open genmo.ai/play and sign in. Choose Mochi as the model, then type a text prompt that describes the subject, motion, and camera. Press generate and the site renders an MP4 clip, up to 5.4 seconds at 30fps.",
+        "Each generation spends credits from your balance, and the free tier draws from 250 lifetime credits. If a clip misses the mark, refine the prompt and regenerate until the motion matches your idea. Short clips make prompting discipline matter more than in long-form tools."
+      ]
+    },
+    {
+      "heading": "How do you run Mochi locally?",
+      "paragraphs": [
+        "Genmo makes the published model weights available under an open license, so teams can self-host Mochi. The repository includes inference code, and community guides cover running the model on your own GPU hardware. Researchers also benefit, since the open release allows fine-tuning and evaluation that closed tools do not permit.",
+        "Local inference removes per-clip costs and queue waits. The trade-off is setup work: you handle dependencies, VRAM limits, and model files yourself. For most people, the hosted Playground remains the easier daily tool."
+      ]
+    },
+    {
+      "heading": "How do credits work on Genmo?",
+      "paragraphs": [
+        "Credits are Genmo's currency, and each generation spends a fixed amount. The Free plan includes 250 lifetime credits, while paid plans refill credits every month and raise your queue priority. Higher tiers also unlock commercial usage rights for client work.",
+        "Match the plan to your real output. Occasional testers can stay free, but daily creators will outgrow the 250-credit starter balance quickly. Queue priority becomes the deciding factor once generation volume grows."
+      ]
+    },
+    {
+      "heading": "What does Genmo cost?",
+      "paragraphs": [
+        "Genmo lists four tiers. Free costs $0 and includes 250 lifetime credits with a watermark. Lite is $10 per month and adds 1,200 monthly credits, no watermark, commercial usage, and high queue priority.",
+        "Standard is $30 per month with 5,000 monthly credits and the highest queue priority. A Pro tier exists above Standard, but Genmo's public pricing page did not display its price at the time of writing, so confirm the current rate before upgrading."
+      ]
+    }
+  ],
+  "limitations": [
+    "Clips are short: the official FAQ caps videos at 5.4 seconds at 30fps, so Mochi is not a long-form editor.",
+    "The free tier holds only 250 lifetime credits and watermarks output, which runs out fast under regular use.",
+    "Local deployment requires serious GPU hardware and comfort with Python tooling."
+  ],
+  "faq": [
+    {
+      "question": "Is Mochi really open source?",
+      "answer": "Yes. Genmo publishes Mochi as an open model with weights you can download and run locally, in addition to the hosted Playground."
+    },
+    {
+      "question": "How long are Genmo videos?",
+      "answer": "Up to 5.4 seconds per clip at 30fps, exported as MP4 files, according to the official creation FAQ."
+    },
+    {
+      "question": "What do paid plans add?",
+      "answer": "More monthly credits, removal of the watermark, commercial usage rights, and higher queue priority. Lite starts at $10 per month."
+    },
+    {
+      "question": "Can I use Genmo clips commercially?",
+      "answer": "Genmo lists commercial usage as a paid-plan feature starting with Lite. Check the pricing page for the current terms before publishing client work."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Genmo pricing",
+      "url": "https://www.genmo.ai/pricing"
+    },
+    {
+      "name": "Genmo Help: Mochi Video Creation FAQ",
+      "url": "https://www.genmo.ai/help/faq"
+    },
+    {
+      "name": "Genmo homepage",
+      "url": "https://www.genmo.ai/"
+    }
+  ]
+}

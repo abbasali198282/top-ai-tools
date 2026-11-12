@@ -1,0 +1,93 @@
+{
+  "slug": "wevideo",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "WeVideo (wevideo.com) is a cloud-based video editor used by marketers, educators, and teams. It runs entirely in the browser and combines editing, screen recording, and collaborative review in one workspace. Projects save automatically, so you can start on one device and finish on another. Founded in 2011, it was an early mover in cloud editing.",
+    "The platform is popular in classrooms because students can edit on Chromebooks. Businesses use it for social content and internal video, and the same workspace scales from one classroom to a whole district. A white-label API also lets partners embed WeVideo inside their own products. Paid plans are sold per seat, and a free trial lets you test first."
+  ],
+  "highlights": [
+    {
+      "feature": "Browser-based editing",
+      "detail": "WeVideo edits video in the cloud, so projects open on any device. Storyboard mode suits beginners, while Timeline mode offers finer control over every clip."
+    },
+    {
+      "feature": "Screen and webcam recording",
+      "detail": "A built-in recorder captures your screen, webcam, or both, with system audio included. Clips save straight to your media library for trimming and captioning."
+    },
+    {
+      "feature": "Collaborative workspaces",
+      "detail": "Teams share projects and media libraries inside a common workspace. Reviewers comment without downloading files, which keeps feedback in one place."
+    },
+    {
+      "feature": "Green screen and effects",
+      "detail": "Chroma key removes green screen backgrounds, and a library of effects, transitions, and stock media polishes projects without extra plugins."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you edit a video in WeVideo?",
+      "paragraphs": [
+        "Create a project and choose Storyboard or Timeline mode. Storyboard mode lines up clips in order with simple controls, while Timeline mode exposes tracks for precise trimming. Upload media, drag clips into place, and cut on the timeline.",
+        "Add motion titles, transitions, and a soundtrack from the built-in library. Keyframe animation adds movement to logos and titles without plugins. Green screen effects sit one click away when you need background removal for a polished look."
+      ]
+    },
+    {
+      "heading": "How does classroom and team collaboration work?",
+      "paragraphs": [
+        "Teachers assign projects through shared workspaces, and every student edits in their own seat. Students join with a class code, and admins reassign seats as classes change. Work saves automatically between sessions.",
+        "Business teams use the same structure for shared brand assets and review. Collaborators comment on a project directly, so approval loops stay inside the workspace. Earlier versions remain recoverable, so experiments never lose good work."
+      ]
+    },
+    {
+      "heading": "What do WeVideo plans include?",
+      "paragraphs": [
+        "WeVideo prices per seat, and each seat gets its own login and personal media space. Listed consumer tiers are Power at $9.99 per month with 20 GB storage, Unlimited at $15.99, and Professional at $39.99. Resolution rises with each tier, up to 4K on the highest plans.",
+        "Business plans scale past 30 seats with 5 GB of cloud storage per seat and Standard HD output. Education plans include a 30-seat Instructor license at $384 per year with publishing hours for classroom use. Education customers also get project ideas and tutorials from WeVideo Academy."
+      ]
+    },
+    {
+      "heading": "How do publishing and exports work?",
+      "paragraphs": [
+        "Export finished videos to common formats, or publish directly to YouTube, Google Drive, and other destinations. Publishing hours cap how much video a plan can push out each month.",
+        "Because rendering happens in the cloud, you can close the tab while WeVideo processes the export. Finished files land in your account, and shared links make client review easy even for large files."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no permanent free tier, only a trial, so ongoing use requires a paid seat.",
+    "Storage is modest on entry plans, and resolution is capped below 4K until higher tiers, which frustrates power users on tight budgets.",
+    "Cloud rendering means export speed depends on WeVideo's queue, not just your connection."
+  ],
+  "faq": [
+    {
+      "question": "Is WeVideo free?",
+      "answer": "WeVideo offers a free trial rather than a permanent free plan. Paid tiers start at Power, listed at $9.99 per month."
+    },
+    {
+      "question": "Does WeVideo work on Chromebooks?",
+      "answer": "Yes. Because editing happens in the cloud, WeVideo runs fully in the browser on Chromebooks and other low-power devices."
+    },
+    {
+      "question": "What does WeVideo cost for schools?",
+      "answer": "Education plans are priced per classroom. The Instructor plan is listed at $384 per year and includes 30 seats and 150 GB of total storage."
+    },
+    {
+      "question": "Can teams review videos in WeVideo?",
+      "answer": "Yes. Shared workspaces hold team projects and media, and collaborators can comment and review without exporting files."
+    }
+  ],
+  "sources": [
+    {
+      "name": "WeVideo pricing",
+      "url": "https://www.wevideo.com/pricing"
+    },
+    {
+      "name": "Capterra: WeVideo pricing",
+      "url": "https://www.capterra.com/p/173401/WeVideo/pricing/"
+    },
+    {
+      "name": "WeVideo support: interactive videos",
+      "url": "https://support.wevideo.com/hc/en-us/articles/35412169103259-How-do-I-build-interactive-videos-with-YouTube-or-Vimeo-videos"
+    }
+  ]
+}

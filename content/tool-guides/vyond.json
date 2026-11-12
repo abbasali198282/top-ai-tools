@@ -1,0 +1,98 @@
+{
+  "slug": "vyond",
+  "updatedAt": "2026-11-11T00:00:00Z",
+  "intro": [
+    "Vyond (vyond.com) is an AI video creation platform for business. It is used for training videos, explainers, and internal communications, blending animated characters and templates with AI generation. It is one of the longest-running tools in this category, formerly known as GoAnimate.",
+    "The platform suits HR, L&D, and marketing teams that need frequent video output without a production crew. Users start from templates or a script, and AI assembles scenes automatically. Plans are sold per user, billed annually, with a free trial instead of a free tier. Every plan includes the full template and asset library, so tiers differ mainly in credits and collaboration."
+  ],
+  "highlights": [
+    {
+      "feature": "AI video generation",
+      "detail": "Vyond's AI turns a prompt or script into a drafted video. Scenes, characters, and voiceover are assembled automatically, and you refine the result in the editor."
+    },
+    {
+      "feature": "Animated character library",
+      "detail": "A large library of characters, props, and backgrounds covers common business scenarios. Characters can be posed, animated, and lip-synced to recorded audio."
+    },
+    {
+      "feature": "Script-to-scene tools",
+      "detail": "Paste a script and Vyond maps it to scenes, suggesting visuals for each line. You can accept or replace scene suggestions one by one as you build."
+    },
+    {
+      "feature": "Brand controls for teams",
+      "detail": "Shared brand kits keep colors, fonts, and logos consistent across every video a team produces. Higher plans add collaboration and review workflows."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "How do you create a video in Vyond?",
+      "paragraphs": [
+        "Start from a template or describe the video you want in a prompt. New users start from the same templates regardless of plan. The AI drafts scenes with characters and text, and drops you into the editor. Choose from animation styles that range from classic cartoon to photorealistic looks.",
+        "From there you swap assets, adjust timing on the timeline, and record or import voiceover. The timeline exposes every element, so precise timing stays easy after AI assembly. Characters lip-sync automatically to the audio track, which removes hours of manual animation."
+      ]
+    },
+    {
+      "heading": "How does the AI script-to-video flow work?",
+      "paragraphs": [
+        "Paste your script or outline into the AI generator. Vyond breaks it into scenes and suggests visuals that match each line. You accept, reorder, or replace scenes before styling.",
+        "Instant Translation then localizes the finished video into other languages. This keeps a single master project for every market your team serves, and translated versions reuse the same timing as the original."
+      ],
+      "bullets": [
+        "Draft scenes from a prompt or script.",
+        "Edit characters, props, and timing manually.",
+        "Translate the finished video instantly."
+      ]
+    },
+    {
+      "heading": "What are Vyond credits?",
+      "paragraphs": [
+        "AI generation runs on monthly credits assigned per user. Each plan carries a credit allowance that caps how much AI output you can generate in a month. Upgrading the plan is the only way to raise that allowance.",
+        "The Starter plan includes 10,000 credits per user per month. Professional raises that to 20,000, Enterprise is unlimited, and Agency includes 400,000 for heavy client work. Only Enterprise removes the cap entirely."
+      ]
+    },
+    {
+      "heading": "What does Vyond cost?",
+      "paragraphs": [
+        "Starter costs $99 per month or $699 billed annually, for one user. Professional costs $199 per month or $1,199 per year and adds multi-user access and brand controls. Annual billing saves roughly 40 percent compared with month-to-month prices.",
+        "Enterprise is $1,649 per year per user with unlimited credits. Agency is $1,999 per year and adds rights transfers for client work, which is why agencies pick it over Enterprise. Enterprise, Government, and Agency plans are annual-only. New users can no longer buy the old Essential plan, which was withdrawn in May 2025."
+      ]
+    }
+  ],
+  "limitations": [
+    "There is no free tier, only a trial, and plans are expensive for occasional users.",
+    "AI generation is capped by monthly credits on Starter and Professional plans.",
+    "The signature look is template-driven animation, which can feel similar across companies unless you customize characters and scenes."
+  ],
+  "faq": [
+    {
+      "question": "Is Vyond free?",
+      "answer": "No. Vyond offers a free trial, but all plans are paid. Starter begins at $99 per month, or $699 billed annually."
+    },
+    {
+      "question": "Can Vyond make videos from a script?",
+      "answer": "Yes. Paste a script or prompt and the AI drafts scenes, characters, and voiceover. You then refine everything in the editor."
+    },
+    {
+      "question": "Does Vyond support team branding?",
+      "answer": "Yes. Shared brand kits apply company colors, fonts, and logos across projects. Professional and higher plans add team collaboration."
+    },
+    {
+      "question": "Which Vyond plan do new users get?",
+      "answer": "New users choose between Starter, Professional, Enterprise, and Agency. The cheaper Essential plan was withdrawn for new customers in May 2025."
+    }
+  ],
+  "sources": [
+    {
+      "name": "Vyond plans and pricing",
+      "url": "https://www.vyond.com/plans/"
+    },
+    {
+      "name": "Vyond Help Center: Pricing Update FAQ",
+      "url": "https://help.vyond.com/hc/en-us/articles/35670407641364-Pricing-Update-FAQ"
+    },
+    {
+      "name": "Vyond FAQs",
+      "url": "https://www.vyond.com/faqs/"
+    }
+  ]
+}
