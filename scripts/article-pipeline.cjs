@@ -318,30 +318,45 @@ async function callGemini(prompt, preferred) {
     tried.add(model);
 
     for (let attempt = 1; attempt <= 2; attempt++) {
-      const res = await fetch(
-        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
-        {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-            contents: [{ role: 'user', parts: [{ text: prompt }] }],
-            generationConfig: { temperature: 0.4, maxOutputTokens: 8192, responseMimeType: 'application/json' },
-          }),
-          signal: AbortSignal.timeout(180000),
-        }
-      );
+      const started = Date.now();
+      let res;
+      try {
+        res = await fetch(
+          `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
+          {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+              contents: [{ role: 'user', parts: [{ text: prompt }] }],
+              generationConfig: { temperature: 0.4, maxOutputTokens: 16384, responseMimeType: 'application/json' },
+            }),
+            signal: AbortSignal.timeout(420000),
+          }
+        );
+      } catch (error) {
+        lastError = `Gemini (${model}) stalled after ${Math.round((Date.now() - started) / 1000)}s: ${error.message}`;
+        console.log(`  ${lastError}`);
+        if (attempt < 2) continue;
+        break;
+      }
+
       if (res.ok) {
         const json = await res.json();
-        return json.candidates?.[0]?.content?.parts?.map((p) => p.text).join('') || '';
+        const candidate = json.candidates?.[0];
+        console.log(`  ${model} replied in ${Math.round((Date.now() - started) / 1000)}s`);
+        if (candidate?.finishReason && candidate.finishReason !== 'STOP') {
+          console.log(`  finish reason: ${candidate.finishReason}`);
+        }
+        return candidate?.content?.parts?.map((p) => p.text).join('') || '';
       }
 
       const body = (await res.text()).slice(0, 200);
       lastError = `Gemini ${res.status} (${model}): ${body}`;
+      console.log(`  ${lastError}`);
 
       if (RETRYABLE.has(res.status)) {
         if (attempt < 2) {
-          console.log(`  ${model} returned ${res.status}, retrying in 10s`);
           await sleep(10000);
           continue;
         }
