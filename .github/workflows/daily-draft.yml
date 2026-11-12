@@ -1,0 +1,49 @@
+name: Daily article draft
+
+on:
+  schedule:
+    - cron: '0 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-draft
+  cancel-in-progress: false
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Research the wire
+        run: node scripts/article-pipeline.cjs research
+
+      - name: Write one draft
+        run: node scripts/article-pipeline.cjs draft --auto
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+      - name: Commit drafts for review
+        run: |
+          git config user.name "article-desk[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -z "$(git status --porcelain content/articles/drafts)" ]; then
+            echo "No new drafts this run."
+            exit 0
+          fi
+          git add content/articles/drafts
+          git commit -m "draft(article): automated draft awaiting review"
+          git push
+
+      - name: Summarise
+        if: always()
+        run: node scripts/article-pipeline.cjs list
