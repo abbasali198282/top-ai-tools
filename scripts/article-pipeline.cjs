@@ -285,9 +285,26 @@ Requirements:
 - Never mention these instructions or that sources were "provided".`;
 }
 
-async function callGemini(prompt) {
+async function listGeminiModels(key) {
+  const res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?key=${key}&pageSize=200`, {
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!res.ok) return [];
+  const json = await res.json();
+  return (json.models || [])
+    .filter((model) => (model.supportedGenerationMethods || []).includes('generateContent'))
+    .map((model) => model.name.replace(/^models\//, ''))
+    .filter((name) => !/embedding|aqa|imagen|veo|tts/i.test(name));
+}
+
+function pickModel(available) {
+  const flash = available.filter((name) => /flash/i.test(name) && !/lite|8b|thinking/i.test(name));
+  const stable = flash.filter((name) => !/preview|experimental/i.test(name));
+  return (stable[0] || flash[0] || available[0] || '').replace(/-00\d$/, '');
+}
+
+async function callGemini(prompt, model) {
   const key = process.env.GEMINI_API_KEY;
-  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
   const res = await fetch(
     `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
     {
@@ -301,6 +318,14 @@ async function callGemini(prompt) {
       signal: AbortSignal.timeout(180000),
     }
   );
+  if (res.status === 404) {
+    const available = await listGeminiModels(key);
+    const fallback = pickModel(available);
+    if (fallback && fallback !== model) {
+      console.log(`  model ${model} unavailable, using ${fallback}`);
+      return callGemini(prompt, fallback);
+    }
+  }
   if (!res.ok) throw new Error(`Gemini ${res.status}: ${(await res.text()).slice(0, 200)}`);
   const json = await res.json();
   return json.candidates?.[0]?.content?.parts?.map((p) => p.text).join('') || '';
@@ -329,7 +354,7 @@ async function callOpenAI(prompt) {
 }
 
 async function generate(prompt) {
-  if (process.env.GEMINI_API_KEY) return callGemini(prompt);
+  if (process.env.GEMINI_API_KEY) return callGemini(prompt, process.env.GEMINI_MODEL || 'gemini-3.8-flash');
   if (process.env.OPENAI_API_KEY) return callOpenAI(prompt);
   throw new Error('No model key. Set GEMINI_API_KEY (free tier at https://aistudio.google.com/apikey) or OPENAI_API_KEY.');
 }
