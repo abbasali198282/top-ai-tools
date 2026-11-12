@@ -27,7 +27,12 @@ jobs:
         run: node scripts/article-pipeline.cjs research
 
       - name: Write one draft
-        run: node scripts/article-pipeline.cjs draft --auto
+        run: |
+          if [ -z "$GEMINI_API_KEY" ] && [ -z "$OPENAI_API_KEY" ]; then
+            echo "No model key set. Add GEMINI_API_KEY under Settings > Secrets and variables > Actions."
+            exit 0
+          fi
+          node scripts/article-pipeline.cjs draft --auto
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
