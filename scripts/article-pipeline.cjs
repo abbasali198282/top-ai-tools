@@ -303,32 +303,65 @@ function pickModel(available) {
   return (stable[0] || flash[0] || available[0] || '').replace(/-00\d$/, '');
 }
 
-async function callGemini(prompt, model) {
+const RETRYABLE = new Set([429, 500, 502, 503, 504]);
+const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+async function callGemini(prompt, preferred) {
   const key = process.env.GEMINI_API_KEY;
-  const res = await fetch(
-    `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
-    {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
-        contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        generationConfig: { temperature: 0.4, maxOutputTokens: 8192, responseMimeType: 'application/json' },
-      }),
-      signal: AbortSignal.timeout(180000),
+  const queue = [preferred];
+  const tried = new Set();
+  let lastError = '';
+
+  while (queue.length && tried.size < 4) {
+    const model = queue.shift();
+    if (!model || tried.has(model)) continue;
+    tried.add(model);
+
+    for (let attempt = 1; attempt <= 2; attempt++) {
+      const res = await fetch(
+        `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${key}`,
+        {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            systemInstruction: { parts: [{ text: SYSTEM_PROMPT }] },
+            contents: [{ role: 'user', parts: [{ text: prompt }] }],
+            generationConfig: { temperature: 0.4, maxOutputTokens: 8192, responseMimeType: 'application/json' },
+          }),
+          signal: AbortSignal.timeout(180000),
+        }
+      );
+      if (res.ok) {
+        const json = await res.json();
+        return json.candidates?.[0]?.content?.parts?.map((p) => p.text).join('') || '';
+      }
+
+      const body = (await res.text()).slice(0, 200);
+      lastError = `Gemini ${res.status} (${model}): ${body}`;
+
+      if (RETRYABLE.has(res.status)) {
+        if (attempt < 2) {
+          console.log(`  ${model} returned ${res.status}, retrying in 10s`);
+          await sleep(10000);
+          continue;
+        }
+        break;
+      }
+      if (res.status === 404) break;
+      throw new Error(lastError);
     }
-  );
-  if (res.status === 404) {
-    const available = await listGeminiModels(key);
-    const fallback = pickModel(available);
-    if (fallback && fallback !== model) {
-      console.log(`  model ${model} unavailable, using ${fallback}`);
-      return callGemini(prompt, fallback);
+
+    if (tried.size < 4) {
+      const available = await listGeminiModels(key);
+      const next = pickModel(available.filter((name) => !tried.has(name)));
+      if (next) {
+        console.log(`  switching to ${next}`);
+        queue.push(next);
+      }
     }
   }
-  if (!res.ok) throw new Error(`Gemini ${res.status}: ${(await res.text()).slice(0, 200)}`);
-  const json = await res.json();
-  return json.candidates?.[0]?.content?.parts?.map((p) => p.text).join('') || '';
+
+  throw new Error(lastError || 'Gemini returned no text');
 }
 
 async function callOpenAI(prompt) {
