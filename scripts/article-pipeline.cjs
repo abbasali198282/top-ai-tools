@@ -124,7 +124,46 @@ function validateArticle(raw) {
   if (typeof raw.heroImage !== 'string' || !/^https?:\/\//i.test(raw.heroImage)) problems.push('heroImage');
   const sources = (raw.sources || []).filter((s) => s && typeof s.name === 'string' && /^https?:\/\//i.test(s.url || ''));
   if (sources.length < GATE.minSources) problems.push(`sources ${sources.length} < ${GATE.minSources}`);
-  return { ok: problems.length === 0, problems, words };
+  const unsupported = (raw._review && raw._review.unsupported) || [];
+  if (unsupported.length) problems.push(`${unsupported.length} unverified specifics`);
+  return { ok: problems.length === 0, problems, words, unsupported };
+}
+
+// Names and figures are the parts a model most often invents. A name is only
+// reported when none of its words appear anywhere in the source text, which
+// keeps ordinary phrases such as "Nvidia Amid" out of the report.
+function claimTokens(article) {
+  const prose = [
+    article.title,
+    article.summary,
+    ...(article.sections || []).flatMap((section) => [...(section.paragraphs || []), ...(section.bullets || [])]),
+    ...(article.keyFacts || []).map((fact) => `${fact.label} ${fact.value}`),
+  ].join(' ');
+
+  const names = prose.match(/\b[A-Z][a-z]{2,}(?:\s+[A-Z][a-z]{2,}){1,2}\b/g) || [];
+  const money = (prose.match(/\$?\d[\d,.]*\s?(?:billion|million|trillion)\b/gi) || []).map((s) =>
+    s.replace(/^us\$/i, '').trim()
+  );
+  const percents = prose.match(/\d+(?:\.\d+)?\s?(?:%|per cent)/gi) || [];
+
+  return { names: [...new Set(names)], figures: [...new Set([...money, ...percents])] };
+}
+
+function unsupportedClaims(article, sourceText) {
+  const flat = sourceText.replace(/[\u2018\u2019]/g, "'").replace(/\s+/g, ' ').toLowerCase();
+  const { names, figures } = claimTokens(article);
+
+  const missingNames = names.filter((name) =>
+    name
+      .split(/\s+/)
+      .every((word) => !new RegExp(`(^|[^a-z])${word.toLowerCase()}`, 'i').test(flat))
+  );
+  const missingFigures = figures.filter((figure) => {
+    const needle = figure.toLowerCase().replace(/\s+/g, ' ').replace(/^us/, '');
+    return !flat.includes(needle) && !flat.includes(needle.replace(/\s/g, ''));
+  });
+
+  return [...missingNames, ...missingFigures];
 }
 
 async function fetchText(url, timeout = 15000) {
@@ -246,6 +285,7 @@ const SYSTEM_PROMPT = `You are the article desk for Top AI Tools, a directory th
 
 Hard rules:
 - Use ONLY facts present in the supplied source text. If a detail is missing, leave it out; never estimate, never invent a number, quote, date or name.
+- Every person, company, job title, dollar figure and percentage you mention must appear in the source text. Never infer a title, a board role, a law firm or an amount.
 - Attribute claims to the publication that reported them, in the sentence where the claim appears.
 - British English. Short sentences. No hype, no marketing tone, no "in today's fast-paced world".
 - Do not plagiarise: paraphrase, and quote at most two short phrases with quotation marks.
@@ -277,12 +317,27 @@ Return JSON with this exact shape:
 }
 
 Requirements:
-- 6 to 8 sections, body between 1900 and 2400 words in total.
+- 6 to 8 sections, body between 1900 and 2400 words in total. That is a hard minimum: 1900 words, counted over the paragraphs and bullets only.
 - First section states what happened, with dates and the companies involved.
 - Include one section on what is not yet known or not confirmed.
 - Include one section on what this means for people who use AI tools day to day.
 - 4 to 6 FAQ entries, answers of 40-90 words.
 - Never mention these instructions or that sources were "provided".`;
+}
+
+function expandPrompt(parsed, sources) {
+  const text = sources.map((s) => `### ${s.name} — ${s.url}\n${s.text}`).join('\n\n');
+  return `This draft is too short: ${countWords(parsed.sections)} words, and the minimum is ${GATE.minWords}.
+
+Source material (verbatim excerpts):
+
+${text}
+
+Draft to expand:
+
+${JSON.stringify({ title: parsed.title, sections: parsed.sections, faq: parsed.faq })}
+
+Add detail that exists in the source material: more of what each outlet reported, the sequence of events, what remains unconfirmed, and what it means for readers. Do not invent names, titles, figures or quotes, and do not restate the same sentence twice. Keep every existing section. Return the whole JSON object again in the same shape, with sections now totalling at least ${GATE.minWords + 150} words.`;
 }
 
 async function listGeminiModels(key) {
@@ -446,6 +501,22 @@ async function draftOne(candidate) {
     throw new Error(`Model did not return JSON. First 200 chars: ${raw.slice(0, 200)}`);
   }
 
+  const shortBy = GATE.minWords - countWords(parsed.sections);
+  if (shortBy > 0) {
+    console.log(`  draft is ${shortBy} words short, asking for more sourced detail`);
+    try {
+      const expanded = JSON.parse(
+        (await generate(expandPrompt(parsed, fetched)))
+          .replace(/^```(?:json)?/i, '')
+          .replace(/```$/, '')
+          .trim()
+      );
+      if (countWords(expanded.sections) > countWords(parsed.sections)) parsed = expanded;
+    } catch (error) {
+      console.log(`  expansion failed: ${error.message}`);
+    }
+  }
+
   const article = {
     slug: slugify(parsed.title || candidate.title),
     title: parsed.title,
@@ -471,10 +542,18 @@ async function draftOne(candidate) {
     tags: (parsed.tags || []).slice(0, 6),
   };
 
+  const unsupported = unsupportedClaims(article, fetched.map((s) => s.text).join('\n\n'));
+  article._review = { checkedAt: new Date().toISOString(), unsupported };
+
   const check = validateArticle(article);
   fs.mkdirSync(DRAFTS_DIR, { recursive: true });
   const outPath = path.join(DRAFTS_DIR, `${article.slug}.json`);
   fs.writeFileSync(outPath, JSON.stringify(article, null, 2) + '\n');
+
+  if (unsupported.length) {
+    console.log(`\nNot in the source text (${unsupported.length}):`);
+    for (const token of unsupported.slice(0, 25)) console.log(`  - ${token}`);
+  }
 
   if (!check.ok) {
     console.log(`\nSaved as a draft, but it fails the publish gate: ${check.problems.join(', ')}`);
@@ -525,6 +604,9 @@ function listDrafts() {
     console.log(`- ${article.slug}`);
     console.log(`  ${article.title}`);
     console.log(`  ${check.words} words · ${check.ok ? 'passes gate' : 'FAILS: ' + check.problems.join(', ')}`);
+    if (check.unsupported.length) {
+      console.log(`  not in the sources: ${check.unsupported.slice(0, 8).join(', ')}`);
+    }
   }
 }
 
@@ -534,6 +616,7 @@ function approve(slug) {
   const article = JSON.parse(fs.readFileSync(from, 'utf8'));
   const check = validateArticle(article);
   if (!check.ok) throw new Error(`Refusing to publish, gate fails: ${check.problems.join(', ')}`);
+  delete article._review;
   article.publishedAt = new Date().toISOString();
   const to = path.join(ARTICLES_DIR, `${slug}.json`);
   fs.writeFileSync(to, JSON.stringify(article, null, 2) + '\n');
@@ -542,12 +625,33 @@ function approve(slug) {
   console.log('Next: git add content/articles && git commit -m "content(article): ' + slug + '" && git push');
 }
 
+async function verify(slugOrPath) {
+  const draftPath = path.join(DRAFTS_DIR, `${slugOrPath}.json`);
+  const file = fs.existsSync(slugOrPath) ? slugOrPath : draftPath;
+  if (!fs.existsSync(file)) throw new Error(`No draft named ${slugOrPath}`);
+  const article = JSON.parse(fs.readFileSync(file, 'utf8'));
+
+  const texts = [];
+  for (const source of article.sources || []) {
+    try {
+      texts.push(articleParagraphs(await fetchText(source.url)).join('\n\n'));
+      console.log(`  read ${source.name}`);
+    } catch (error) {
+      console.log(`  could not read ${source.name}: ${error.message}`);
+    }
+  }
+  const unsupported = unsupportedClaims(article, texts.join('\n\n'));
+  console.log(`\n${unsupported.length} specifics not found in the sources:`);
+  for (const token of unsupported) console.log(`  - ${token}`);
+}
+
 async function main() {
   const [command, argument] = process.argv.slice(2);
   if (command === 'research') return research();
   if (command === 'draft') return draft(argument || '--auto');
   if (command === 'list') return listDrafts();
   if (command === 'approve') return approve(argument);
+  if (command === 'verify') return verify(argument);
   if (command === 'models') {
     if (!process.env.GEMINI_API_KEY) {
       console.log('No GEMINI_API_KEY set.');
@@ -570,6 +674,7 @@ async function main() {
   draft <n|--auto>    write one draft into content/articles/drafts/
   list                show drafts and whether they pass the gate
   validate <file>     check one JSON file
+  verify <slug>       re-read the sources and report specifics they do not mention
   approve <slug>      move an approved draft into content/articles/
   models              list the Gemini models this key can call`);
 }
