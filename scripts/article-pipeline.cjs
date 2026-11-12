@@ -365,8 +365,10 @@ function pickModel(available) {
   return scored[0]?.name || '';
 }
 
-const RETRYABLE = new Set([429, 500, 502, 503, 504]);
+const RETRYABLE = new Set([500, 502, 503, 504]);
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+class QuotaError extends Error {}
 
 async function callGemini(prompt, preferred) {
   const key = process.env.GEMINI_API_KEY;
@@ -420,8 +422,11 @@ async function callGemini(prompt, preferred) {
       lastError = `Gemini ${res.status} (${model}): ${body}`;
       console.log(`  ${lastError}`);
 
+      if (res.status === 429) {
+        throw new QuotaError('Gemini free-tier quota exhausted; the next scheduled run will try again.');
+      }
       if (RETRYABLE.has(res.status)) {
-        if (attempt < 3) await sleep(20000 * attempt);
+        if (attempt < 3) await sleep(30000 * attempt);
         continue;
       }
       if (res.status === 404) break;
@@ -429,6 +434,7 @@ async function callGemini(prompt, preferred) {
     }
 
     if (tried.size < 3) {
+      await sleep(60000);
       const available = await listGeminiModels(key);
       const next = pickModel(available.filter((name) => !tried.has(name)));
       if (next) {
@@ -581,6 +587,7 @@ async function draft(selector) {
     try {
       return await draftOne(candidates[index]);
     } catch (error) {
+      if (error instanceof QuotaError) throw error;
       lastError = error;
       console.log(`  ${error.message}`);
     }
@@ -680,6 +687,10 @@ async function main() {
 }
 
 main().catch((error) => {
+  if (error instanceof QuotaError) {
+    console.log(`::warning::${error.message}`);
+    return;
+  }
   console.error(error.message);
   process.exit(1);
 });
