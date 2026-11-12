@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { unstable_cache } from 'next/cache';
+import { createClient, SupabaseClient } from '@supabase/supabase-js';
 
 export interface NewsComment {
   id: string;
@@ -558,9 +559,12 @@ export async function fetchLiveNewsFeed(): Promise<NewsStory[]> {
     if (!unique.has(story.id)) unique.set(story.id, story);
   }
 
-  return Array.from(unique.values()).sort(
+  const stories = Array.from(unique.values()).sort(
     (a, b) => new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime()
   );
+
+  await persistStories(stories);
+  return stories;
 }
 
 /**
@@ -577,6 +581,65 @@ export const getCachedLiveNewsFeed = unstable_cache(
 // per-request memo keeps the publisher enrichment from running twice.
 export const getNewsStoryById = cache(async (id: string): Promise<NewsStory | null> => {
   const stories = await getCachedLiveNewsFeed();
-  const story = stories.find((item) => item.id === id) ?? null;
-  return story ? enrichStoryFromSource(story) : null;
+  const live = stories.find((item) => item.id === id) ?? null;
+  if (live) return enrichStoryFromSource(live);
+  return getCachedArchivedStory(id);
 });
+
+/* ------------------------------------------------------------------------ */
+/* Story archive                                                            */
+/*                                                                          */
+/* Feed items rotate out of their source RSS feeds after a news cycle,      */
+/* which used to turn /news/[id] URLs into 404s or redirects within days of */
+/* publication. Every story seen by the wire is upserted into news_stories  */
+/* so published URLs keep resolving forever. Reads fall back to the archive */
+/* when a story is no longer on the wire.                                   */
+/* ------------------------------------------------------------------------ */
+
+let archiveClient: SupabaseClient | null = null;
+
+function getArchiveClient(): SupabaseClient | null {
+  if (typeof window !== 'undefined') return null;
+  if (archiveClient) return archiveClient;
+  const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
+  const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
+  if (!url || !key || url.includes('placeholder')) return null;
+  archiveClient = createClient(url, key);
+  return archiveClient;
+}
+
+async function persistStories(stories: NewsStory[]): Promise<void> {
+  const client = getArchiveClient();
+  if (!client || stories.length === 0) return;
+  const rows = stories.map((story) => ({
+    id: story.id,
+    title: story.title,
+    target_domain: story.targetDomain,
+    category: story.category,
+    source_name: story.sourceName,
+    source_url: story.sourceUrl,
+    image: story.image,
+    published_at: story.publishedAt,
+    story,
+  }));
+  const { error } = await client.from('news_stories').upsert(rows, { onConflict: 'id' });
+  if (error) console.error('news archive upsert failed:', error.message);
+}
+
+async function getArchivedStory(id: string): Promise<NewsStory | null> {
+  const client = getArchiveClient();
+  if (!client) return null;
+  const { data, error } = await client
+    .from('news_stories')
+    .select('story')
+    .eq('id', id)
+    .maybeSingle();
+  if (error || !data?.story) return null;
+  return { ...(data.story as NewsStory), enrichedFromSource: true };
+}
+
+const getCachedArchivedStory = unstable_cache(
+  async (id: string) => getArchivedStory(id),
+  ['archived-news-story'],
+  { revalidate: 3600 }
+);

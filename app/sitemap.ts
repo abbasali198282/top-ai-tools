@@ -123,7 +123,9 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   }));
 
   // 5. Sourced alternatives comparisons written from vendor pricing pages.
-  const curatedSlugs = new Set(getAlternativesSlugs());
+  // Generic per-tool alternatives pages are deliberately NOT listed: they are
+  // noindexed utility pages, and submitting them made Google crawl hundreds
+  // of near-duplicate pages ("Crawled - currently not indexed").
   const alternativeRoutes: MetadataRoute.Sitemap = getAlternativesSlugs().map((slug) => ({
     url: `${BASE_URL}/alternatives/${slug}`,
     lastModified: new Date(),
@@ -131,17 +133,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  // Generic per-tool alternatives pages (same-category comparisons). Every
-  // tool page links to these; listing them in the sitemap gets Google to
-  // crawl them instead of leaving them "discovered - currently not indexed".
-  const genericAlternativeRoutes: MetadataRoute.Sitemap = (tools || [])
-    .filter((t) => !/-\d+$/.test(t.slug) && !curatedSlugs.has(t.slug))
-    .map((t) => ({
-      url: `${BASE_URL}/alternatives/${t.slug}`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.5,
-    }));
-
-  return [...staticRoutes, ...toolRoutes, ...articleRoutes, ...alternativeRoutes, ...genericAlternativeRoutes, ...newsRoutes];
+  return [...staticRoutes, ...toolRoutes, ...articleRoutes, ...alternativeRoutes, ...newsRoutes];
 }

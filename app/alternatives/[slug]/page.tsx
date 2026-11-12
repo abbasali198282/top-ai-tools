@@ -74,6 +74,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: `Best ${tool.name} Alternatives & Competitors (2026) | Top AI Tools` },
     description: `Looking for tools like ${tool.name}? Explore the top-rated ${tool.category} competitors, feature benchmarks, and pricing breakdowns.`,
+    // Auto-generated comparison pages stay crawlable for users but out of the
+    // index: hundreds of near-identical category listings triggered Google's
+    // "Crawled - currently not indexed" and "Duplicate without user-selected
+    // canonical" reports. Only the curated editorial pages are indexed.
+    robots: { index: false, follow: true },
   };
 }
 
