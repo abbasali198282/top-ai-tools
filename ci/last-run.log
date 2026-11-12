@@ -1,0 +1,24 @@
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43280388598
+node: v22.23.4
+
+### research
+feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
+
+1 candidates (each confirmed by 2+ desks):
+
+[1] Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry
+    AI · 2026-11-12 · techcrunch.com, theverge.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
+
+### draft
+Drafting: Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry
+  source ok: techcrunch.com (1296 words)
+  source ok: theverge.com (1600 words)
+Gemini 404: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
+
+### list
+No drafts waiting.
