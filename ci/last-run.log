@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43282145919
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43283689196
 node: v22.23.4
 
 ### research
@@ -35,13 +35,7 @@ Drafting: Jensen Huang’s exit puts Nvidia’s support for open source in quest
   }
 }
 
-  switching to gemini-2.5-flash
-  Gemini 404 (gemini-2.5-flash): {
-  "error": {
-    "code": 404,
-    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.8-flash for the latest features a
-  switching to gemini-flash-latest
-  Gemini 503 (gemini-flash-latest): {
+  Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -49,7 +43,8 @@ Drafting: Jensen Huang’s exit puts Nvidia’s support for open source in quest
   }
 }
 
-  Gemini 503 (gemini-flash-latest): {
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -57,19 +52,79 @@ Drafting: Jensen Huang’s exit puts Nvidia’s support for open source in quest
   }
 }
 
-  switching to gemini-2.5-flash-image
-  Gemini 429 (gemini-2.5-flash-image): {
+  Gemini 503 (gemini-3.7-flash): {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-  Gemini 429 (gemini-2.5-flash-image): {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-Gemini 429 (gemini-2.5-flash-image): {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.6-flash replied in 195s
+
+Saved as a draft, but it fails the publish gate: words 1500 < 1800
+Fix or discard: content/articles/drafts/jensen-huang-resigns-from-nvidia-amid-espionage-allegations-and-board-probe.json
+
+### models
+  gemini-flash-lite-latest
+  gemini-pro-latest
+  gemini-2.5-flash-lite
+  gemini-2.5-flash-image
+  gemini-3-flash-preview
+  gemini-3.1-pro-preview
+  gemini-3.1-pro-preview-customtools
+  gemini-3.1-flash-lite-preview
+  gemini-3.1-flash-lite
+  gemini-3-pro-image-preview
+  gemini-3-pro-image
+  nano-banana-pro-preview
+  gemini-3.1-flash-image-preview
+  gemini-3.1-flash-image
+  gemini-3.1-flash-lite-image
+  gemini-nano-banana-2.1
+  gemini-3.5-flash
+  gemini-3.5-flash-lite
+  gemini-omni-flash-preview
+  gemini-omni-1.1-flash
+  gemini-omni-1.2-flash
+  gemini-3.5-transcribe
+  gemini-3.6-flash
+  gemini-3.7-flash
+  gemini-3.8-flash
+  gemini-4-argon
+  gemini-4-carbon
+  gemini-4-hydrogen
+  lyria-3-clip-preview
+  lyria-3-pro-preview
+  lyria-3.5
+  gemini-robotics-er-2-preview
+  gemini-2.5-computer-use-preview-10-2025
+  antigravity-preview-05-2026
+  antigravity-preview-09-2026
+  antigravity-preview-latest
+  deep-research-max-preview-04-2026
+  deep-research-preview-04-2026
+  deep-research-pro-preview-12-2025
+would pick: gemini-3.8-flash
 
 ### list
-No drafts waiting.
+- jensen-huang-resigns-from-nvidia-amid-espionage-allegations-and-board-probe
+  Jensen Huang Resigns from Nvidia Amid Espionage Allegations and Board Probe
+  1500 words · FAILS: words 1500 < 1800
