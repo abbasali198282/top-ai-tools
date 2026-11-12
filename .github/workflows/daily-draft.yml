@@ -4,6 +4,9 @@ on:
   schedule:
     - cron: '0 6 * * *'
   workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/daily-draft.yml'
 
 permissions:
   contents: write
@@ -24,15 +27,17 @@ jobs:
           node-version: 22
 
       - name: Research the wire
-        run: node scripts/article-pipeline.cjs research
+        run: set -o pipefail && node scripts/article-pipeline.cjs research 2>&1 | tee /tmp/research.log
 
       - name: Write one draft
+        continue-on-error: true
         run: |
+          set -o pipefail
           if [ -z "$GEMINI_API_KEY" ] && [ -z "$OPENAI_API_KEY" ]; then
-            echo "No model key set. Add GEMINI_API_KEY under Settings > Secrets and variables > Actions."
+            echo "No model key set. Add GEMINI_API_KEY under Settings > Secrets and variables > Actions." | tee /tmp/draft.log
             exit 0
           fi
-          node scripts/article-pipeline.cjs draft --auto
+          node scripts/article-pipeline.cjs draft --auto 2>&1 | tee /tmp/draft.log
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -51,4 +56,21 @@ jobs:
 
       - name: Summarise
         if: always()
-        run: node scripts/article-pipeline.cjs list
+        run: |
+          node scripts/article-pipeline.cjs list 2>&1 | tee /tmp/list.log
+          mkdir -p ci
+          {
+            echo "run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo "node: $(node -v)"
+            echo
+            echo "### research"
+            cat /tmp/research.log 2>/dev/null || echo "(no research log)"
+            echo
+            echo "### draft"
+            cat /tmp/draft.log 2>/dev/null || echo "(draft step did not run)"
+            echo
+            echo "### list"
+            cat /tmp/list.log 2>/dev/null || true
+          } > ci/last-run.log
+          git add ci/last-run.log
+          git diff --cached --quiet || { git commit -m "ci: record the last draft run output"; git push; }
