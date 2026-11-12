@@ -2,6 +2,7 @@
 
 import React from 'react';
 import NEW_TOOL_VIDEOS from '@/content/tool-videos.json';
+import VIDEO_DATES from '@/content/tool-video-dates.json';
 
 interface VideoItem {
   id: string;
@@ -710,8 +711,33 @@ export default function ToolVideoEmbed({ toolName = 'AI Tool', slug = '' }: Tool
 
   if (!videos || videos.length === 0) return null;
 
+  // VideoObject markup is what lets Google index the demos; without it the
+  // embedded iframes are invisible to the video index. Upload dates come from
+  // the watch pages (scripts/fetch-video-dates.cjs); a video with no known
+  // date is left out rather than given a made-up one.
+  const uploadDates = VIDEO_DATES as Record<string, string>;
+  const videoObjects = videos
+    .filter((vid) => uploadDates[vid.id])
+    .map((vid) => ({
+      '@type': 'VideoObject',
+      name: vid.title,
+      description: `${vid.title}: ${toolName} walkthrough embedded in this review.`,
+      thumbnailUrl: [`https://i.ytimg.com/vi/${vid.id}/hqdefault.jpg`],
+      uploadDate: uploadDates[vid.id],
+      embedUrl: `https://www.youtube.com/embed/${vid.id}`,
+    }));
+
   return (
-    <div className="mt-4 p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-4">
+    <>
+      {videoObjects.length > 0 && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({ '@context': 'https://schema.org', '@graph': videoObjects }),
+          }}
+        />
+      )}
+      <div className="mt-4 p-4 rounded-2xl bg-[#0b101b] border border-slate-800/80 space-y-4">
       <div className="flex items-center justify-between border-b border-slate-800/60 pb-2">
         <h3 className="text-xs font-bold text-white flex items-center gap-1.5">
           <span>🎬</span> Product Demos &amp; Video Guides
@@ -748,5 +774,6 @@ export default function ToolVideoEmbed({ toolName = 'AI Tool', slug = '' }: Tool
         ))}
       </div>
     </div>
+    </>
   );
 }
