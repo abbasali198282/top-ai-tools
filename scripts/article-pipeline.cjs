@@ -123,6 +123,17 @@ function validateArticle(raw) {
   const words = countWords(raw.sections);
   if (words < GATE.minWords) problems.push(`words ${words} < ${GATE.minWords}`);
   if (typeof raw.heroImage !== 'string' || !/^https?:\/\//i.test(raw.heroImage)) problems.push('heroImage');
+  const badBlocks = (raw.sections || [])
+    .flatMap((section) => section.paragraphs || [])
+    .filter(
+      (p) =>
+        p &&
+        typeof p === 'object' &&
+        (!/^(image|video)$/.test(p.type || '') ||
+          typeof p.url !== 'string' ||
+          !/^(https?:\/\/|\/articles\/)/.test(p.url))
+    );
+  if (badBlocks.length) problems.push(`bad media blocks: ${badBlocks.length}`);
   const sources = (raw.sources || []).filter((s) => s && typeof s.name === 'string' && /^https?:\/\//i.test(s.url || ''));
   if (sources.length < GATE.minSources) problems.push(`sources ${sources.length} < ${GATE.minSources}`);
   const unsupported = (raw._review && raw._review.unsupported) || [];

@@ -7,9 +7,25 @@ export interface KeyFact {
   source?: string;
 }
 
+export interface ArticleImageBlock {
+  type: 'image';
+  url: string;
+  caption?: string;
+  credit?: string;
+}
+
+export interface ArticleVideoBlock {
+  type: 'video';
+  url: string;
+  title?: string;
+  credit?: string;
+}
+
+export type ArticleBlock = ArticleImageBlock | ArticleVideoBlock;
+
 export interface ArticleSection {
   heading: string;
-  paragraphs: string[];
+  paragraphs: (string | ArticleBlock)[];
   bullets?: string[];
 }
 
@@ -63,6 +79,14 @@ function isUsableUrl(value: unknown): value is string {
   return typeof value === 'string' && /^https?:\/\//i.test(value) && value.length < 2048;
 }
 
+function isMediaBlock(value: unknown): value is ArticleBlock {
+  if (!value || typeof value !== 'object') return false;
+  const block = value as Record<string, unknown>;
+  if (block.type !== 'image' && block.type !== 'video') return false;
+  const url = block.url;
+  return typeof url === 'string' && url.length <= 2048 && (/^https?:\/\//i.test(url) || url.startsWith('/articles/'));
+}
+
 function normalise(raw: unknown): StoredArticle | null {
   if (!raw || typeof raw !== 'object') return null;
   const a = raw as Record<string, unknown>;
@@ -77,9 +101,10 @@ function normalise(raw: unknown): StoredArticle | null {
       const s = section as Record<string, unknown>;
       if (typeof s.heading !== 'string' || !Array.isArray(s.paragraphs)) return null;
       const paragraphs = (s.paragraphs as unknown[]).filter(
-        (p): p is string => typeof p === 'string' && p.trim().length > 40
+        (p): p is string | ArticleBlock =>
+          typeof p === 'string' ? p.trim().length > 40 : isMediaBlock(p)
       );
-      if (paragraphs.length === 0) return null;
+      if (!paragraphs.some((p) => typeof p === 'string')) return null;
       const bullets = Array.isArray(s.bullets)
         ? (s.bullets as unknown[]).filter((b): b is string => typeof b === 'string' && b.trim().length > 10)
         : undefined;
@@ -92,7 +117,11 @@ function normalise(raw: unknown): StoredArticle | null {
   const words = sections.reduce(
     (total, section) =>
       total +
-      section.paragraphs.join(' ').split(/\s+/).filter(Boolean).length +
+      section.paragraphs
+        .filter((p): p is string => typeof p === 'string')
+        .join(' ')
+        .split(/\s+/)
+        .filter(Boolean).length +
       (section.bullets?.join(' ').split(/\s+/).filter(Boolean).length ?? 0),
     0
   );

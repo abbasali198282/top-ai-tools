@@ -191,11 +191,63 @@ export default async function ArticleDetailPage({ params }: PageProps) {
               <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight border-b border-slate-800/80 pb-2">
                 {section.heading}
               </h2>
-              {section.paragraphs.map((paragraph, pIndex) => (
-                <p key={pIndex} className="leading-relaxed text-slate-300">
-                  {paragraph}
-                </p>
-              ))}
+              {section.paragraphs.map((paragraph, pIndex) => {
+                if (typeof paragraph === 'string') {
+                  return (
+                    <p key={pIndex} className="leading-relaxed text-slate-300">
+                      {paragraph}
+                    </p>
+                  );
+                }
+                if (paragraph.type === 'image') {
+                  return (
+                    <figure key={pIndex} className="space-y-1.5">
+                      <div className="w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-900">
+                        <img
+                          src={paragraph.url}
+                          alt={paragraph.caption || section.heading}
+                          loading="lazy"
+                          className="w-full block"
+                        />
+                      </div>
+                      {(paragraph.caption || paragraph.credit) && (
+                        <figcaption className="text-[11px] font-mono text-slate-400 px-1">
+                          {paragraph.caption}
+                          {paragraph.credit ? <span> — {paragraph.credit}</span> : null}
+                        </figcaption>
+                      )}
+                    </figure>
+                  );
+                }
+                const isEmbed = /youtube\.com|youtu\.be|vimeo\.com/i.test(paragraph.url);
+                return (
+                  <figure key={pIndex} className="space-y-1.5">
+                    {isEmbed ? (
+                      <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-950">
+                        <iframe
+                          src={paragraph.url}
+                          title={paragraph.title || section.heading}
+                          className="w-full h-full border-0"
+                          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                          allowFullScreen
+                        />
+                      </div>
+                    ) : (
+                      <video
+                        src={paragraph.url}
+                        controls
+                        className="w-full rounded-2xl border border-slate-800 bg-slate-950"
+                      />
+                    )}
+                    {(paragraph.title || paragraph.credit) && (
+                      <figcaption className="text-[11px] font-mono text-slate-400 px-1">
+                        {paragraph.title}
+                        {paragraph.credit ? <span> — {paragraph.credit}</span> : null}
+                      </figcaption>
+                    )}
+                  </figure>
+                );
+              })}
               {section.bullets && section.bullets.length > 0 && (
                 <ul className="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 space-y-2 text-xs sm:text-sm text-slate-200">
                   {section.bullets.map((bullet, bIndex) => (
