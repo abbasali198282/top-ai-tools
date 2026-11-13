@@ -1,25 +1,97 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43359033133
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43442355836
 node: v22.23.4
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-3 candidates (each confirmed by 2+ desks):
+4 candidates (each confirmed by 2+ desks):
 
-[1] Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil
-    Technology · 2026-11-13 · bbc.com, techcrunch.com, theverge.com
-[2] Google’s new Gemini model is better at understanding complicated questions
+[1] How a sex scandal at Nvidia is putting pressure on the White House
+    Technology · 2026-11-13 · bbc.com, theguardian.com
+[2] Let’s talk about Jensen Huang’s many affairs!
+    AI · 2026-11-13 · theverge.com, bbc.com
+[3] Google’s new Gemini model is better at understanding complicated questions
     AI · 2026-11-12 · theverge.com, techcrunch.com
-[3] Jensen Huang was having a third affair, Reuters reports
-    AI · 2026-11-12 · techcrunch.com, bbc.com
+[4] The unfolding Jensen Huang scandal: a timeline
+    AI · 2026-11-12 · techcrunch.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil
-  source ok: bbc.com (852 words)
-  source ok: techcrunch.com (1600 words)
-  source ok: theverge.com (1204 words)
+Drafting: How a sex scandal at Nvidia is putting pressure on the White House
+  source ok: bbc.com (945 words)
+  source ok: theguardian.com (910 words)
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.5-flash
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Drafting: Let’s talk about Jensen Huang’s many affairs!
+  source ok: theverge.com (256 words)
+  source ok: bbc.com (862 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -45,11 +117,34 @@ Drafting: Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking gian
   }
 }
 
-  Gemini 429 (gemini-3.7-flash): {
+  Gemini 503 (gemini-3.7-flash): {
   "error": {
-    "code": 429,
-    "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
-::warning::Gemini free-tier quota exhausted; the next scheduled run will try again.
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.6-flash replied in 51s
+
+Not in the source text (5):
+  - United States
+  - 550 billion
+  - 415 billion
+  - 470 per cent
+  - 31 per cent
+
+Saved as a draft, but it fails the publish gate: 5 unverified specifics
+Fix or discard: content/articles/drafts/jensen-huang-steps-down-as-nvidia-ceo-following-personal-allegations-and-sc.json
 
 ### models
   gemini-flash-lite-latest
@@ -94,4 +189,7 @@ Drafting: Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking gian
 would pick: gemini-3.8-flash
 
 ### list
-No drafts waiting.
+- jensen-huang-steps-down-as-nvidia-ceo-following-personal-allegations-and-sc
+  Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
+  1982 words · FAILS: 5 unverified specifics
+  not in the sources: United States, 550 billion, 415 billion, 470 per cent, 31 per cent
