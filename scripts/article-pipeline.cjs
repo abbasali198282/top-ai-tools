@@ -470,8 +470,16 @@ async function callOpenAI(prompt) {
 }
 
 async function generate(prompt) {
-  if (process.env.GEMINI_API_KEY) return callGemini(prompt, process.env.GEMINI_MODEL || 'gemini-3.8-flash');
-  if (process.env.OPENAI_API_KEY) return callOpenAI(prompt);
+  const hasOpenAI = Boolean(process.env.OPENAI_API_KEY);
+  if (process.env.GEMINI_API_KEY) {
+    try {
+      return await callGemini(prompt, process.env.GEMINI_MODEL || 'gemini-3.8-flash');
+    } catch (error) {
+      if (!(error instanceof QuotaError) || !hasOpenAI) throw error;
+      console.log('  no Gemini quota left, using the OpenAI-compatible key instead');
+    }
+  }
+  if (hasOpenAI) return callOpenAI(prompt);
   throw new Error('No model key. Set GEMINI_API_KEY (free tier at https://aistudio.google.com/apikey) or OPENAI_API_KEY.');
 }
 
