@@ -21,6 +21,7 @@ const path = require('node:path');
 const ROOT = path.join(__dirname, '..');
 const ARTICLES_DIR = path.join(ROOT, 'content', 'articles');
 const DRAFTS_DIR = path.join(ARTICLES_DIR, 'drafts');
+const QUEUE_DIR = path.join(ARTICLES_DIR, 'queue');
 const STATE_DIR = path.join(ROOT, '.tmp-research');
 const CANDIDATES_FILE = path.join(STATE_DIR, 'candidates.json');
 
@@ -640,6 +641,45 @@ function approve(slug) {
   console.log('Next: git add content/articles && git commit -m "content(article): ' + slug + '" && git push');
 }
 
+// Publishes the first queued article that passes the gate, one per run. The
+// schedule decides the spacing; this only ever moves a single file so a bad
+// entry cannot hold up the rest of the batch.
+function publishNext() {
+  if (!fs.existsSync(QUEUE_DIR)) {
+    console.log('No queue folder. Nothing to publish.');
+    return;
+  }
+  const files = fs.readdirSync(QUEUE_DIR).filter((file) => file.endsWith('.json')).sort();
+  if (files.length === 0) {
+    console.log('Queue empty. Nothing to publish.');
+    return;
+  }
+
+  for (const file of files) {
+    let article;
+    try {
+      article = JSON.parse(fs.readFileSync(path.join(QUEUE_DIR, file), 'utf8'));
+    } catch (error) {
+      console.log(`holding ${file}: invalid JSON (${error.message})`);
+      continue;
+    }
+    const check = validateArticle(article);
+    if (!check.ok) {
+      console.log(`holding ${file}: ${check.problems.join(', ')}`);
+      continue;
+    }
+
+    delete article._review;
+    article.publishedAt = new Date().toISOString();
+    fs.writeFileSync(path.join(ARTICLES_DIR, `${article.slug}.json`), JSON.stringify(article, null, 2) + '\n');
+    fs.unlinkSync(path.join(QUEUE_DIR, file));
+    console.log(`published ${article.slug} (${check.words} words), ${files.length - 1} left in the queue`);
+    return article.slug;
+  }
+
+  console.log(`Nothing publishable: ${files.length} queued file(s) all fail the gate.`);
+}
+
 async function verify(slugOrPath) {
   const draftPath = path.join(DRAFTS_DIR, `${slugOrPath}.json`);
   const file = fs.existsSync(slugOrPath) ? slugOrPath : draftPath;
@@ -666,6 +706,7 @@ async function main() {
   if (command === 'draft') return draft(argument || '--auto');
   if (command === 'list') return listDrafts();
   if (command === 'approve') return approve(argument);
+  if (command === 'publish-next') return publishNext();
   if (command === 'verify') return verify(argument);
   if (command === 'models') {
     if (!process.env.GEMINI_API_KEY) {
@@ -691,6 +732,7 @@ async function main() {
   validate <file>     check one JSON file
   verify <slug>       re-read the sources and report specifics they do not mention
   approve <slug>      move an approved draft into content/articles/
+  publish-next        publish the first queued article that passes the gate
   models              list the Gemini models this key can call`);
 }
 

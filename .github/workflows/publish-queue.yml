@@ -1,0 +1,44 @@
+name: Publish queued article
+
+on:
+  schedule:
+    - cron: '0 */2 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publish-queue
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Publish one queued article
+        run: node scripts/article-pipeline.cjs publish-next 2>&1 | tee /tmp/publish.log
+
+      - name: Commit and log
+        if: always()
+        run: |
+          git config user.name "article-desk[bot]"
+          git config user.email "actions@users.noreply.github.com"
+          mkdir -p ci
+          {
+            echo "run: $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo
+            cat /tmp/publish.log 2>/dev/null || echo "(no output)"
+            echo
+            echo "### queue"
+            ls -1 content/articles/queue/*.json 2>/dev/null | wc -l | sed 's/$/ article(s) waiting/'
+          } > ci/last-publish.log
+          git add content/articles ci/last-publish.log
+          git diff --cached --quiet || { git commit -m "content(article): publish one queued article"; git push; }
