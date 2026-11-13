@@ -1,23 +1,51 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43295811417
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43359033133
 node: v22.23.4
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+3 candidates (each confirmed by 2+ desks):
 
-[1] Jensen Huang’s exit puts Nvidia’s support for open source in question
-    AI · 2026-11-12 · techcrunch.com, theverge.com
-[2] The Jensen Huang scandal is hardly over
-    AI · 2026-11-12 · theverge.com, bbc.com
+[1] Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil
+    Technology · 2026-11-13 · bbc.com, techcrunch.com, theverge.com
+[2] Google’s new Gemini model is better at understanding complicated questions
+    AI · 2026-11-12 · theverge.com, techcrunch.com
+[3] Jensen Huang was having a third affair, Reuters reports
+    AI · 2026-11-12 · techcrunch.com, bbc.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Jensen Huang’s exit puts Nvidia’s support for open source in question
-  source ok: techcrunch.com (813 words)
-  source ok: theverge.com (1600 words)
-  Gemini 429 (gemini-3.8-flash): {
+Drafting: Scandal-hit Nvidia CEO Jensen Huang quits, plunging AI chipmaking giant into turmoil
+  source ok: bbc.com (852 words)
+  source ok: techcrunch.com (1600 words)
+  source ok: theverge.com (1204 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 429 (gemini-3.7-flash): {
   "error": {
     "code": 429,
     "message": "You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/do
