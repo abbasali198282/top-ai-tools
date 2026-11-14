@@ -1,26 +1,22 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43442355836
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43599268104
 node: v22.23.4
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-4 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] How a sex scandal at Nvidia is putting pressure on the White House
-    Technology · 2026-11-13 · bbc.com, theguardian.com
+[1] ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you
+    AI · 2026-11-13 · theverge.com, techcrunch.com
 [2] Let’s talk about Jensen Huang’s many affairs!
     AI · 2026-11-13 · theverge.com, bbc.com
-[3] Google’s new Gemini model is better at understanding complicated questions
-    AI · 2026-11-12 · theverge.com, techcrunch.com
-[4] The unfolding Jensen Huang scandal: a timeline
-    AI · 2026-11-12 · techcrunch.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: How a sex scandal at Nvidia is putting pressure on the White House
-  source ok: bbc.com (945 words)
-  source ok: theguardian.com (910 words)
+Drafting: ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you
+  source ok: theverge.com (298 words)
+  source ok: techcrunch.com (668 words)
   Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
   Gemini 503 (gemini-3.8-flash): {
   "error": {
@@ -31,64 +27,10 @@ Drafting: How a sex scandal at Nvidia is putting pressure on the White House
 }
 
   switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
   switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
 Drafting: Let’s talk about Jensen Huang’s many affairs!
   source ok: theverge.com (256 words)
   source ok: bbc.com (862 words)
@@ -126,25 +68,16 @@ Drafting: Let’s talk about Jensen Huang’s many affairs!
 }
 
   switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.6-flash replied in 51s
-
-Not in the source text (5):
-  - United States
-  - 550 billion
-  - 415 billion
-  - 470 per cent
-  - 31 per cent
-
-Saved as a draft, but it fails the publish gate: 5 unverified specifics
-Fix or discard: content/articles/drafts/jensen-huang-steps-down-as-nvidia-ceo-following-personal-allegations-and-sc.json
+  gemini-3.6-flash replied in 83s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Jensen Huang Resigns as Nvidia CEO Amid Extramarital Scandal and Security Inquiry",
+  "metaTitle": "Jensen Huang Resigns as Nvidia CEO Amid Extramarital Scandal",
+  "metaDescription": "N
+Model did not return JSON. First 200 chars: {
+  "title": "Jensen Huang Resigns as Nvidia CEO Amid Extramarital Scandal and Security Inquiry",
+  "metaTitle": "Jensen Huang Resigns as Nvidia CEO Amid Extramarital Scandal",
+  "metaDescription": "N
 
 ### models
   gemini-flash-lite-latest
