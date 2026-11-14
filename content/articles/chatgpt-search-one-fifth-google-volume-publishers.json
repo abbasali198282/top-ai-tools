@@ -136,10 +136,22 @@
     }
   ],
   "sources": [
-    { "name": "Video briefing: ChatGPT's 1-in-5 search milestone", "url": "https://www.youtube.com/watch?v=Gai-HGushpw" },
-    { "name": "Video briefing: ChatGPT vs. Google search shift", "url": "https://www.youtube.com/watch?v=trNSwFl9AzY" },
-    { "name": "Video briefing: zero-click search and the publisher squeeze", "url": "https://www.youtube.com/watch?v=lDXRhHWU8GM" },
-    { "name": "Video briefing: The New York Times vs. AI scraping", "url": "https://www.youtube.com/watch?v=y1A31CQDwts" }
+    {
+      "name": "Video briefing: ChatGPT's 1-in-5 search milestone",
+      "url": "https://www.youtube.com/watch?v=Gai-HGushpw"
+    },
+    {
+      "name": "Video briefing: ChatGPT vs. Google search shift",
+      "url": "https://www.youtube.com/watch?v=trNSwFl9AzY"
+    },
+    {
+      "name": "Video briefing: zero-click search and the publisher squeeze",
+      "url": "https://www.youtube.com/watch?v=lDXRhHWU8GM"
+    },
+    {
+      "name": "Video briefing: The New York Times vs. AI scraping",
+      "url": "https://www.youtube.com/watch?v=y1A31CQDwts"
+    }
   ],
   "faqs": [
     {
@@ -154,5 +166,6 @@
       "question": "What are publishers doing about AI search using their content?",
       "answer": "Publishers are fighting on several fronts at once: antitrust and copyright lawsuits against Google, OpenAI and Microsoft, with a key September 2026 ruling by Judge Amit Mehta dismissing the antitrust claims while acknowledging the harm; licensing deals between OpenAI and major publishers such as News Corp and the Financial Times; and new per-citation compensation models such as Yahoo Scout's payouts through the Independent Licensing Collective."
     }
-  ]
+  ],
+  "publishedAt": "2026-11-14T21:50:06.836Z"
 }
