@@ -4,6 +4,13 @@ import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import { getAllArticles, getArticleBySlug, getRelatedArticles } from '@/lib/article-store';
 
+// YouTube serves X-Frame-Options: SAMEORIGIN on /watch pages, so only the
+// /embed/ form will render inside an iframe.
+function toEmbedSrc(url: string) {
+  const watch = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})/);
+  return watch ? `https://www.youtube.com/embed/${watch[1]}` : url;
+}
+
 // Articles are immutable once committed, so they ship as static pages and
 // refresh with the hourly deploy instead of writing to the ISR cache.
 interface PageProps {
@@ -225,7 +232,7 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                     {isEmbed ? (
                       <div className="relative aspect-video w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-950">
                         <iframe
-                          src={paragraph.url}
+                          src={toEmbedSrc(paragraph.url)}
                           title={paragraph.title || section.heading}
                           className="w-full h-full border-0"
                           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
