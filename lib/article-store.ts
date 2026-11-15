@@ -126,8 +126,11 @@ function normalise(raw: unknown): StoredArticle | null {
     0
   );
 
-  // A dispatch below 1,800 words is treated as incomplete and stays unpublished.
-  if (words < 1800) return null;
+  // A dispatch below 1,800 words is treated as incomplete and stays unpublished,
+  // unless the file declares its own floor for a shorter author-supplied piece.
+  const overrides = a.gateOverrides as { minWords?: unknown } | undefined;
+  const minWords = Number(overrides?.minWords) || 1800;
+  if (words < minWords) return null;
 
   const image = isUsableUrl(a.heroImage) ? a.heroImage : '';
   if (!image) return null;
