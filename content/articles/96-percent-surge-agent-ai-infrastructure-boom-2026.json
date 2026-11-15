@@ -46,7 +46,7 @@
       "heading": "1. From Chatbots to Autonomous Loops: Why Agents Changed the Compute Equation",
       "paragraphs": [
         "The architectural shift from conversational assistants to autonomous AI agents has fundamentally altered the economics of data center utilization. A traditional chatbot interaction follows a predictable, bounded pattern: a human types a prompt, a model generates a response, and the transaction ends. An AI agent operates more like a junior employee working through a complex ticket. Given a high-level objective—such as triaging a production outage, reconciling vendor invoices, or refactoring a software repository—an agent breaks the goal into subtasks, retrieves context, executes actions, inspects errors, and iterates until a termination condition is met.",
-        "\u201cUnlike traditional AI interactions, agentic systems perform complex multistep tasks that require substantially more tokens, creating new cost management challenges for I&O teams.\u201d — Gartner Infrastructure & IT Operations Trend Analysis (October 2026).",
+        "“Unlike traditional AI interactions, agentic systems perform complex multistep tasks that require substantially more tokens, creating new cost management challenges for I&O teams.” — Gartner Infrastructure & IT Operations Trend Analysis (October 2026).",
         "This structural difference explains why inference—not training—now dictates infrastructure roadmaps. Gartner (August 2026) estimates that 55% of all AI-optimized IaaS spending in 2026 is dedicated to supporting inference workloads, a share projected to climb to 59% in 2027. While Epoch AI research shows that the per-token price for a fixed level of model intelligence has fallen dramatically—by 9× to 900× annually depending on the benchmark—cheaper unit intelligence has triggered a classic Jevons paradox. Rather than shrinking compute bills, lower per-token costs have encouraged software architects to wrap models in deeper reasoning loops, multi-agent orchestration frameworks, and continuous background monitoring.",
         {
           "type": "image",
@@ -54,7 +54,7 @@
           "caption": "Table 1: Structural shift from conversational AI to agentic AI workloads — execution pattern, token consumption, hardware need and cost predictability.",
           "credit": "Table: 2026 Infrastructure & Market Analysis report"
         },
-        "Because enterprises rarely possess the capital or lead-time patience to build custom supercomputing clusters on-premises, they are renting capacity at breakneck speed—fueling the 96.4% surge in AI-optimized IaaS. At the same time, data sovereignty, latency, and privacy rules are pushing companies away from single-cloud reliance. Gartner (October 2026) projects that by 2029, 80% of large enterprises will run production AI workloads across at least three distinct infrastructure environments, blending hyperscale public clouds, specialized GPU \u201cneoclouds,\u201d on-premises hardware, and edge locations.",
+        "Because enterprises rarely possess the capital or lead-time patience to build custom supercomputing clusters on-premises, they are renting capacity at breakneck speed—fueling the 96.4% surge in AI-optimized IaaS. At the same time, data sovereignty, latency, and privacy rules are pushing companies away from single-cloud reliance. Gartner (October 2026) projects that by 2029, 80% of large enterprises will run production AI workloads across at least three distinct infrastructure environments, blending hyperscale public clouds, specialized GPU “neoclouds,” on-premises hardware, and edge locations.",
         "Video Reference (01:48–01:58): For a concrete breakdown of how per-token price drops collide with multi-step agent loops in production budgets, see KodeKloud's analysis of continuous execution loops multiplying model calls at youtube.com/watch?v=I97FwirBidA."
       ]
     },
@@ -131,13 +131,13 @@
       "bullets": [
         "The Enterprise Earnings Gap: while McKinsey's 2026 research shows that 89% of organizations use AI in at least one function and 44% have scaled deployments enterprise-wide, only 37% report a measurable positive impact on earnings before interest and taxes (EBIT)—a figure that has remained stubbornly flat. Individual employee productivity gains have yet to translate cleanly into bottom-line corporate profit expansion.",
         "Accelerated Hardware Depreciation: unlike fiber-optic cables laid during the late-1990s telecom boom—which remained usable for decades after overbuilding—AI accelerators face rapid architectural obsolescence. As chipmakers release major architectural leaps every 12 to 18 months with dramatically better performance-per-watt, a data center packed with older-generation GPUs can become economically uncompetitive for frontier inference long before its 5- or 6-year accounting depreciation schedule expires. If hyperscalers must replace silicon every three years to stay competitive, true free-cash-flow margins are far tighter than GAAP earnings suggest.",
-        "Runaway Agentic Unit Economics: inside enterprise IT departments, shifting from fixed-seat SaaS licenses to usage-based agentic workflows introduces severe budget volatility. Gartner (October 2026) warns that through 2027, organizations deploying IT operations agents under uncapped variable token pricing risk exceeding initial budget projections by more than 50%, prompting Gartner to advocate a strict \u201cno telemetry, no deployment\u201d governance rule. Furthermore, Flexera estimates that roughly 29% of cloud spend goes wasted—with idle or over-provisioned GPU instances representing the fastest-growing source of cloud waste."
+        "Runaway Agentic Unit Economics: inside enterprise IT departments, shifting from fixed-seat SaaS licenses to usage-based agentic workflows introduces severe budget volatility. Gartner (October 2026) warns that through 2027, organizations deploying IT operations agents under uncapped variable token pricing risk exceeding initial budget projections by more than 50%, prompting Gartner to advocate a strict “no telemetry, no deployment” governance rule. Furthermore, Flexera estimates that roughly 29% of cloud spend goes wasted—with idle or over-provisioned GPU instances representing the fastest-growing source of cloud waste."
       ]
     },
     {
       "heading": "5. How Enterprises and Builders Can Navigate the Infrastructure Squeeze",
       "paragraphs": [
-        "Whether the current cycle matures into a durable utility-scale expansion or hits a temporary \u201ccapex digestion\u201d pause in 2027–2028, the winners will be organizations that treat compute and power as disciplined engineering constraints rather than blank checks.",
+        "Whether the current cycle matures into a durable utility-scale expansion or hits a temporary “capex digestion” pause in 2027–2028, the winners will be organizations that treat compute and power as disciplined engineering constraints rather than blank checks.",
         "For enterprise technology leaders, four practical disciplines separate sustainable AI scaling from runaway burn:",
         "The 96% surge in AI-optimized infrastructure spending marks the moment artificial intelligence stopped being purely a software story and became heavy industry. Autonomous agents have given enterprises a compelling reason to consume unprecedented volumes of inference compute, yet physics and accounting remain undefeated. Over the next 24 months, the durability of this boom will depend less on how fast chipmakers can print transistors—and far more on how efficiently utilities can deliver megawatts and how rigorously businesses turn token loops into real economic profit."
       ],
@@ -196,5 +196,6 @@
       "question": "Is the AI infrastructure boom a bubble?",
       "answer": "The report frames it as an open test rather than a settled verdict. Supply-side investment is enormous — PwC models $31.6 trillion in cumulative data center capex through 2050 — while demand-side revenue is smaller: $29.2 billion on AI agents and assistants and $28.3 billion on generative AI models in 2026. Only 37% of organizations report measurable EBIT impact from AI, which is why the enterprise earnings gap is the decisive 2027 metric to watch."
     }
-  ]
+  ],
+  "publishedAt": "2026-11-15T15:10:11.861Z"
 }

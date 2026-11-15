@@ -162,5 +162,6 @@
       "question": "What does Isaac Lab 3.0 contribute to the GR00T 2 pipeline?",
       "answer": "Isaac Lab 3.0 is an open-source robot-learning framework for massively parallel reinforcement learning and policy validation, with physics solvers including Newton and PhysX for soft tissue, granular media and fluid-solid contact. On the AlphaNIST assembly benchmark it reportedly reached over 98% training success versus 81% for per-task specialized policies while using roughly 39 times less GPU compute time."
     }
-  ]
+  ],
+  "publishedAt": "2026-11-15T15:10:12.000Z"
 }
