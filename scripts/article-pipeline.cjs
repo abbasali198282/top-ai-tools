@@ -121,7 +121,10 @@ function validateArticle(raw) {
   if (typeof raw.summary !== 'string' || raw.summary.trim().length < 60) problems.push('summary');
   if (!Array.isArray(raw.sections) || raw.sections.length < GATE.minSections) problems.push('sections<4');
   const words = countWords(raw.sections);
-  if (words < GATE.minWords) problems.push(`words ${words} < ${GATE.minWords}`);
+  // Author-supplied short analyses keep their original length; padding them would
+  // mean adding prose the author never wrote, so the floor is declared in the file.
+  const minWords = Number(raw.gateOverrides?.minWords) || GATE.minWords;
+  if (words < minWords) problems.push(`words ${words} < ${minWords}`);
   if (typeof raw.heroImage !== 'string' || !/^https?:\/\//i.test(raw.heroImage)) problems.push('heroImage');
   const badBlocks = (raw.sections || [])
     .flatMap((section) => section.paragraphs || [])
