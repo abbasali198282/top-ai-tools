@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43720894173
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43896767681
 node: v22.23.4
 
 ### research
@@ -6,19 +6,19 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 3 candidates (each confirmed by 2+ desks):
 
-[1] South Korea's top scorer in tax accountancy exam admits cheating
+[1] Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidia boss
+    Technology · 2026-11-16 · bbc.com, theguardian.com
+[2] Apple launches new app to study how people use AI for health
+    AI · 2026-11-16 · techcrunch.com, theverge.com
+[3] South Korea's top scorer in tax accountancy exam admits cheating
     Technology · 2026-11-15 · bbc.com, theguardian.com
-[2] ChatGPT Wallet lets OpenAI’s Dots agents make purchases for you
-    AI · 2026-11-13 · theverge.com, techcrunch.com
-[3] Let’s talk about Jensen Huang’s many affairs!
-    AI · 2026-11-13 · theverge.com, bbc.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: South Korea's top scorer in tax accountancy exam admits cheating
-  source ok: bbc.com (520 words)
-  source ok: theguardian.com (446 words)
+Drafting: Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidia boss
+  source ok: bbc.com (708 words)
+  source ok: theguardian.com (794 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -27,13 +27,40 @@ Drafting: South Korea's top scorer in tax accountancy exam admits cheating
   }
 }
 
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  switching to gemini-3.7-flash
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
-  gemini-3.7-flash replied in 191s
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Draft ready: content/articles/drafts/south-korean-tax-accountancy-exam-top-scorer-confesses-to-cheating-with-gen.json (1993 words)
-Review it, then publish with: node scripts/article-pipeline.cjs approve south-korean-tax-accountancy-exam-top-scorer-confesses-to-cheating-with-gen
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.6-flash replied in 190s
+
+Not in the source text (1):
+  - United States
+
+Saved as a draft, but it fails the publish gate: 1 unverified specifics
+Fix or discard: content/articles/drafts/silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi.json
 
 ### models
   gemini-flash-lite-latest
@@ -82,6 +109,10 @@ would pick: gemini-3.8-flash
   Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
   1982 words · FAILS: 5 unverified specifics
   not in the sources: United States, 550 billion, 415 billion, 470 per cent, 31 per cent
+- silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi
+  Silicon Valley Executives Campaign to Reinstate Former Nvidia Chief Executive Jensen Huang
+  1813 words · FAILS: 1 unverified specifics
+  not in the sources: United States
 - south-korean-tax-accountancy-exam-top-scorer-confesses-to-cheating-with-gen
   South Korean Tax Accountancy Exam Top Scorer Confesses to Cheating with Generative AI
   1993 words · passes gate
