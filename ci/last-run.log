@@ -1,24 +1,24 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/43896767681
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44118780845
 node: v22.23.4
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-3 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidia boss
-    Technology · 2026-11-16 · bbc.com, theguardian.com
-[2] Apple launches new app to study how people use AI for health
-    AI · 2026-11-16 · techcrunch.com, theverge.com
-[3] South Korea's top scorer in tax accountancy exam admits cheating
-    Technology · 2026-11-15 · bbc.com, theguardian.com
+[1] OpenAI sued by California over Hugging Face attack
+    Technology · 2026-11-16 · bbc.com, theguardian.com, theverge.com, techcrunch.com
+[2] Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back
+    AI · 2026-11-16 · theverge.com, theguardian.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidia boss
-  source ok: bbc.com (708 words)
-  source ok: theguardian.com (794 words)
+Drafting: OpenAI sued by California over Hugging Face attack
+  source ok: bbc.com (394 words)
+  source ok: theguardian.com (483 words)
+  source ok: theverge.com (380 words)
+  source ok: techcrunch.com (652 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -44,7 +44,14 @@ Drafting: Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidi
   }
 }
 
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
   switching to gemini-3.6-flash
   Gemini 503 (gemini-3.6-flash): {
   "error": {
@@ -54,13 +61,118 @@ Drafting: Elon Musk joins 'Bring Jensen Back' campaign to reinstate the ex-Nvidi
   }
 }
 
-  gemini-3.6-flash replied in 190s
+  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
+  switching to gemini-3.5-flash
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Not in the source text (1):
-  - United States
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Saved as a draft, but it fails the publish gate: 1 unverified specifics
-Fix or discard: content/articles/drafts/silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi.json
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Drafting: Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back
+  source ok: theverge.com (207 words)
+  source ok: theguardian.com (849 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.5-flash
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 
 ### models
   gemini-flash-lite-latest
