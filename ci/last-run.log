@@ -1,32 +1,21 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44118780845
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44335995733
 node: v22.23.4
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
-[1] OpenAI sued by California over Hugging Face attack
-    Technology · 2026-11-16 · bbc.com, theguardian.com, theverge.com, techcrunch.com
-[2] Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back
-    AI · 2026-11-16 · theverge.com, theguardian.com
+[1] Nvidia says it won't reinstate Huang as it reports soaring sales
+    Business · 2026-11-18 · bbc.com, techcrunch.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: OpenAI sued by California over Hugging Face attack
-  source ok: bbc.com (394 words)
-  source ok: theguardian.com (483 words)
-  source ok: theverge.com (380 words)
-  source ok: techcrunch.com (652 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+Drafting: Nvidia says it won't reinstate Huang as it reports soaring sales
+  source ok: bbc.com (707 words)
+  source ok: techcrunch.com (525 words)
+  Gemini (gemini-3.8-flash) stalled after 300s: fetch failed
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -63,116 +52,8 @@ Drafting: OpenAI sued by California over Hugging Face attack
 
   Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
   switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Drafting: Nvidia’s board is reportedly ‘not considering’ hiring Jensen Huang back
-  source ok: theverge.com (207 words)
-  source ok: theguardian.com (849 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
+Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
 
 ### models
   gemini-flash-lite-latest
