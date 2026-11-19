@@ -17,7 +17,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-18'),
       changeFrequency: 'daily',
       priority: 1.0,
     },
@@ -29,7 +29,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/guides`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'weekly',
       priority: 0.85,
     },
@@ -59,31 +59,31 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
     {
       url: `${BASE_URL}/guides/tavily-api`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'weekly',
       priority: 0.85,
     },
     {
       url: `${BASE_URL}/guides/perplexity-sonar-api`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'weekly',
       priority: 0.85,
     },
     {
       url: `${BASE_URL}/guides/brave-search-api`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/guides/exa-api`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-11-10'),
       changeFrequency: 'weekly',
       priority: 0.8,
     },
     {
       url: `${BASE_URL}/about`,
-      lastModified: new Date(),
+      lastModified: new Date('2026-10-20'),
       changeFrequency: 'monthly',
       priority: 0.5,
     },
@@ -99,7 +99,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     .filter((t) => !/-\d+$/.test(t.slug))
     .map((t) => ({
       url: `${BASE_URL}/tools/${t.slug}`,
-      lastModified: t.created_at ? new Date(t.created_at) : new Date(),
+      lastModified: t.created_at ? new Date(t.created_at) : new Date('2026-10-29'),
       changeFrequency: 'weekly',
       priority: 0.7,
     }));
@@ -128,7 +128,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // of near-duplicate pages ("Crawled - currently not indexed").
   const alternativeRoutes: MetadataRoute.Sitemap = getAlternativesSlugs().map((slug) => ({
     url: `${BASE_URL}/alternatives/${slug}`,
-    lastModified: new Date(),
+    lastModified: new Date('2026-10-29'),
     changeFrequency: 'monthly',
     priority: 0.8,
   }));

@@ -1,6 +1,6 @@
 ﻿import type { Metadata } from 'next';
 import Link from 'next/link';
-import { redirect } from 'next/navigation';
+import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import NewsComments from '@/components/NewsComments';
 import { getCachedLiveNewsFeed, getNewsStoryById } from '@/lib/news-engine';
@@ -45,9 +45,10 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
   const { id } = await params;
   const story = await getNewsStoryById(id);
 
-  // Feed items rotate out after their news cycle. Send expired story URLs to
-  // the news wire instead of serving a 404, so old links stay useful.
-  if (!story) redirect('/news');
+  // Feed items rotate out after their news cycle. Redirecting them to /news
+  // made Search Console report every expired story as "Page with redirect",
+  // so retry validation forever; a 404 lets Google drop the URL cleanly.
+  if (!story) notFound();
 
   const jsonLd = {
     '@context': 'https://schema.org',

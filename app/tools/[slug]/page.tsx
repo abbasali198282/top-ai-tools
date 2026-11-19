@@ -52,9 +52,12 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     ).hostname.replace(/^www\./, '');
   } catch {}
 
-  const domainSuffix = siteDomain ? ` (${siteDomain})` : '';
-  let pageTitle =
-    (tool.name || 'AI Tool') + domainSuffix + ' Review, Features & Pricing (2026) | Top AI Tools';
+  const toolName = tool.name || 'AI Tool';
+  // Google truncates titles near 60 characters. The old template ran ~76 and
+  // cut off the differentiator in results, so build the short form first.
+  let pageTitle = `${toolName} Review (2026): Features & Pricing | Top AI Tools`;
+  if (pageTitle.length > 60) pageTitle = `${toolName} Review (2026) | Top AI Tools`;
+  if (pageTitle.length > 60) pageTitle = `${toolName} Review (2026)`;
   let pageDesc = siteDomain
     ? `${tool.name} (${siteDomain}) review: ${tool.tagline || tool.description}`
     : tool.tagline || tool.description;
