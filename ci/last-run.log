@@ -1,62 +1,14 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44335995733
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44556445363
 node: v22.23.4
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-1 candidates (each confirmed by 2+ desks):
-
-[1] Nvidia says it won't reinstate Huang as it reports soaring sales
-    Business · 2026-11-18 · bbc.com, techcrunch.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: Nvidia says it won't reinstate Huang as it reports soaring sales
-  source ok: bbc.com (707 words)
-  source ok: techcrunch.com (525 words)
-  Gemini (gemini-3.8-flash) stalled after 300s: fetch failed
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
-  switching to gemini-3.5-flash
-  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
-Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
+No candidates. Run research first.
 
 ### models
-  gemini-flash-lite-latest
   gemini-pro-latest
   gemini-2.5-flash-lite
   gemini-2.5-flash-image
@@ -84,6 +36,7 @@ Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
   gemini-4-argon
   gemini-4-carbon
   gemini-4-hydrogen
+  gemini-4-neon
   lyria-3-clip-preview
   lyria-3-pro-preview
   lyria-3.5
