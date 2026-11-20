@@ -1,12 +1,128 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44556445363
-node: v22.23.4
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44761264163
+node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-No candidate has two independent reports yet. Nothing to draft.
+
+2 candidates (each confirmed by 2+ desks):
+
+[1] Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO
+    AI · 2026-11-20 · techcrunch.com, bbc.com
+[2] Meta’s new Muse Charm device may cost $300
+    AI · 2026-11-19 · techcrunch.com, theverge.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-No candidates. Run research first.
+Drafting: Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO
+  source ok: techcrunch.com (697 words)
+  source ok: bbc.com (806 words)
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 87s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Anthropic Raises $81 Billion in Record Stock Debut as Founders Cash Out $1.95 Billion",
+  "metaTitle": "Anthropic Completes $81B Record IPO as Founders Cash Out",
+  "metaDescription": "A
+Drafting: Meta’s new Muse Charm device may cost $300
+  source ok: techcrunch.com (399 words)
+  source ok: theverge.com (297 words)
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 121s
+  draft is 105 words short, asking for more sourced detail
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 50s
+
+Not in the source text (1):
+  - United States
+
+Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
+Fix or discard: content/articles/drafts/meta-muse-charm-wearable-ai-gadget-reported-to-cost-300.json
 
 ### models
   gemini-pro-latest
@@ -55,6 +171,10 @@ would pick: gemini-3.8-flash
   Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
   1982 words · FAILS: 5 unverified specifics
   not in the sources: United States, 550 billion, 415 billion, 470 per cent, 31 per cent
+- meta-muse-charm-wearable-ai-gadget-reported-to-cost-300
+  Meta Muse Charm Wearable AI Gadget Reported to Cost $300
+  1836 words · FAILS: summary, 1 unverified specifics
+  not in the sources: United States
 - silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi
   Silicon Valley Executives Campaign to Reinstate Former Nvidia Chief Executive Jensen Huang
   1813 words · FAILS: 1 unverified specifics
