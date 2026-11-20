@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import NewsComments from '@/components/NewsComments';
-import { getCachedLiveNewsFeed, getNewsStoryById } from '@/lib/news-engine';
+import { getCachedLiveNewsFeed, getNewsStoryById, isNewsStoryIndexable } from '@/lib/news-engine';
 
 // Prerender the stories on the wire at build. A published story does not change,
 // so the page ships static and the hourly deploy refreshes the set.
@@ -28,6 +28,11 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
     title: `${story.title} — ${story.sourceName}`,
     description: story.summary,
     keywords: story.seoKeywords,
+    // Stories from retired desks and headline-only feed items stay readable but
+    // are kept out of the index, so they cannot outnumber the tool pages again.
+    robots: isNewsStoryIndexable(story)
+      ? undefined
+      : { index: false, follow: true },
     alternates: {
       canonical: `https://www.topai-tools.org/news/${story.id}`,
     },

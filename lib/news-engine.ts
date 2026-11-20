@@ -59,33 +59,9 @@ const MAX_GALLERY_IMAGES = 4;
 
 /** Used only when a feed carries no usable artwork. Always credited on the page. */
 const STOCK_BY_CATEGORY: Record<string, string[]> = {
-  World: [
-    'https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=1200&q=80',
-  ],
-  Business: [
-    'https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=80',
-  ],
-  Technology: [
-    'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80',
-  ],
   AI: [
     'https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=1200&q=80',
     'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1200&q=80',
-  ],
-  Science: [
-    'https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1507413245164-6160d8298b31?auto=format&fit=crop&w=1200&q=80',
-  ],
-  Health: [
-    'https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1584982751601-97dcc096659c?auto=format&fit=crop&w=1200&q=80',
-  ],
-  Sports: [
-    'https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=1200&q=80',
-    'https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=1200&q=80',
   ],
 };
 
@@ -107,27 +83,40 @@ export interface NewsSource {
 }
 
 /**
- * International desks. Each entry is a public RSS feed; the category shown on
- * the story is the desk it came from, not a guess about the story.
+ * AI desks only. This site is an AI-tools directory, so the wire carries
+ * publishers that cover AI and nothing else. The world, sport, health and
+ * general-business desks were dropped: they filled the index with pages that
+ * had no topical connection to the rest of the site.
  */
 export const NEWS_SOURCES: NewsSource[] = [
-  { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', name: 'BBC World', domain: 'bbc.com', category: 'World' },
-  { url: 'https://www.aljazeera.com/xml/rss/all.xml', name: 'Al Jazeera', domain: 'aljazeera.com', category: 'World' },
-  { url: 'https://www.theguardian.com/world/rss', name: 'The Guardian', domain: 'theguardian.com', category: 'World' },
-  { url: 'https://feeds.npr.org/1004/rss.xml', name: 'NPR World', domain: 'npr.org', category: 'World' },
-  { url: 'https://feeds.bbci.co.uk/news/business/rss.xml', name: 'BBC Business', domain: 'bbc.com', category: 'Business' },
-  { url: 'https://www.theguardian.com/uk/business/rss', name: 'The Guardian', domain: 'theguardian.com', category: 'Business' },
-  { url: 'https://feeds.bbci.co.uk/news/technology/rss.xml', name: 'BBC Technology', domain: 'bbc.com', category: 'Technology' },
-  { url: 'https://www.theguardian.com/uk/technology/rss', name: 'The Guardian', domain: 'theguardian.com', category: 'Technology' },
   { url: 'https://techcrunch.com/category/artificial-intelligence/feed/', name: 'TechCrunch AI', domain: 'techcrunch.com', category: 'AI' },
   { url: 'https://www.theverge.com/rss/ai-artificial-intelligence/index.xml', name: 'The Verge AI', domain: 'theverge.com', category: 'AI' },
-  { url: 'https://venturebeat.com/category/ai/feed/', name: 'VentureBeat AI', domain: 'venturebeat.com', category: 'AI' },
-  { url: 'https://feeds.bbci.co.uk/news/science_and_environment/rss.xml', name: 'BBC Science', domain: 'bbc.com', category: 'Science' },
-  { url: 'https://www.sciencedaily.com/rss/all.xml', name: 'ScienceDaily', domain: 'sciencedaily.com', category: 'Science' },
-  { url: 'https://feeds.bbci.co.uk/news/health/rss.xml', name: 'BBC Health', domain: 'bbc.com', category: 'Health' },
-  { url: 'https://feeds.npr.org/1128/rss.xml', name: 'NPR Health', domain: 'npr.org', category: 'Health' },
-  { url: 'https://www.espn.com/espn/rss/news', name: 'ESPN', domain: 'espn.com', category: 'Sports' },
+  { url: 'https://www.technologyreview.com/topic/artificial-intelligence/feed', name: 'MIT Technology Review', domain: 'technologyreview.com', category: 'AI' },
+  { url: 'https://blog.google/technology/ai/rss/', name: 'Google AI Blog', domain: 'blog.google', category: 'AI' },
+  { url: 'https://the-decoder.com/feed/', name: 'The Decoder', domain: 'the-decoder.com', category: 'AI' },
 ];
+
+const ACTIVE_NEWS_DOMAINS = new Set(NEWS_SOURCES.map((source) => source.domain));
+
+/** A republished blurb shorter than this is a headline, not a page. */
+const MIN_INDEXABLE_WORDS = 120;
+
+/**
+ * True while the story's publisher is still on the wire. Archived stories
+ * from retired desks (BBC World, ESPN and the rest) fail this, so they stay
+ * reachable but leave the index.
+ */
+export function isNewsStoryOnWire(story: NewsStory): boolean {
+  return ACTIVE_NEWS_DOMAINS.has(story.targetDomain);
+}
+
+/**
+ * Also requires body text. A feed item that carried nothing but a headline
+ * is a stub, and stubs should not be indexed even when they are on-topic.
+ */
+export function isNewsStoryIndexable(story: NewsStory): boolean {
+  return isNewsStoryOnWire(story) && story.wordCount >= MIN_INDEXABLE_WORDS;
+}
 
 export function createSlugId(title: string): string {
   return title
@@ -484,7 +473,7 @@ function buildStoryFromItem(itemXml: string, source: NewsSource): NewsStory | nu
 
   const feedImage = extractImageUrl(itemXml, contentHtml);
   const categoryPool =
-    STOCK_BY_CATEGORY[source.category] ?? STOCK_BY_CATEGORY.World;
+    STOCK_BY_CATEGORY[source.category] ?? STOCK_BY_CATEGORY.AI;
   const stockIndex =
     id.split('').reduce((total, char) => total + char.charCodeAt(0), 0) %
     categoryPool.length;

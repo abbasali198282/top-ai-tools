@@ -6,8 +6,8 @@ import { getCachedLiveNewsFeed } from '@/lib/news-engine';
 export const revalidate = 300; // Auto-refresh every 5 minutes
 
 export const metadata: Metadata = {
-  title: 'World & AI News Wire 2026 — Live Headlines from 16 International Desks',
-  description: 'A five-minute refresh of sourced headlines across world, business, technology, science, health and sport — each with the publisher credited, the artwork the desk supplied and a link to the original report.',
+  title: 'AI News Wire 2026 — Sourced Headlines from Five AI Publishers',
+  description: 'A five-minute refresh of sourced AI headlines from TechCrunch, The Verge, MIT Technology Review, Google and The Decoder — each with the publisher credited and a link to the original report.',
   alternates: {
     canonical: 'https://www.topai-tools.org/news',
   },
@@ -26,12 +26,12 @@ export default async function NewsIndexPage() {
             ● Live Newsroom • Refreshes Every 5 Minutes • {stories.length} Sourced Stories
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Breaking AI &amp; World News Wire
+            AI News Wire
           </h1>
           <p className="text-sm text-slate-400 max-w-3xl leading-relaxed">
-            Every headline below is pulled from a published newsroom feed and refreshed every five minutes.
-            Each entry keeps the original publisher, artwork and link, and summarises only what that
-            publisher reported. Nothing is written in place of the source.
+            Every headline below is pulled from the AI desk of a publisher we credit, and refreshed
+            every five minutes. Each entry keeps the original publisher, artwork and link, and
+            summarises only what that publisher reported. Nothing is written in place of the source.
           </p>
         </header>
 
