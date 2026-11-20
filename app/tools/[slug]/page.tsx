@@ -1638,11 +1638,28 @@ export default async function ToolDetailPage(props: any) {
     : null;
 
   // SoftwareApplication carries only facts the page already prints: the vendor
-  // URL, the starting price on the directory row and the verified score shown
-  // in the sidebar. No rating is emitted for an unrated tool.
+  // URL and the starting price on the directory row.
   const startPrice = parseStartingPrice(tool.starting_price);
-  const ratingValue = Number(tool.rating);
-  const reviewCount = Number(tool.review_count);
+  // A rating is only claimed when readers actually submitted reviews. The
+  // imported rating_count on the directory row is not review data, and marking
+  // it up as an AggregateRating invites a review-snippet penalty.
+  const userRatings = (reviews ?? [])
+    .map((review: any) => Number(review.rating))
+    .filter((value: number) => Number.isFinite(value) && value > 0);
+  const aggregateRating =
+    userRatings.length > 0
+      ? {
+          '@type': 'AggregateRating',
+          ratingValue:
+            Math.round(
+              (userRatings.reduce((total: number, value: number) => total + value, 0) /
+                userRatings.length) *
+                10
+            ) / 10,
+          reviewCount: userRatings.length,
+        }
+      : null;
+
   const appSchema = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
@@ -1662,18 +1679,7 @@ export default async function ToolDetailPage(props: any) {
           },
         }
       : {}),
-    ...(Number.isFinite(ratingValue) &&
-    ratingValue > 0 &&
-    Number.isFinite(reviewCount) &&
-    reviewCount > 0
-      ? {
-          aggregateRating: {
-            '@type': 'AggregateRating',
-            ratingValue,
-            reviewCount,
-          },
-        }
-      : {}),
+    ...(aggregateRating ? { aggregateRating } : {}),
   };
 
   return (
