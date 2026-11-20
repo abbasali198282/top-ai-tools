@@ -1575,6 +1575,20 @@ function resolveToolData(tool: any) {
   };
 }
 
+/**
+ * Turns the directory's own price string ("$20/mo", "$0", "Free") into the
+ * numeric value Offer.price expects. Returns null when the row carries no
+ * usable figure, so the schema stays silent rather than guessing.
+ */
+function parseStartingPrice(raw: unknown): string | null {
+  if (typeof raw !== 'string') return null;
+  const text = raw.trim();
+  if (!text) return null;
+  if (/^free$/i.test(text)) return '0';
+  const match = text.replace(/,/g, '').match(/([0-9]+(?:\.[0-9]{1,2})?)/);
+  return match ? match[1] : null;
+}
+
 export default async function ToolDetailPage(props: any) {
   const resolvedParams = await Promise.resolve(props?.params);
   const slug = resolvedParams?.slug || '';
@@ -1623,8 +1637,51 @@ export default async function ToolDetailPage(props: any) {
       }
     : null;
 
+  // SoftwareApplication carries only facts the page already prints: the vendor
+  // URL, the starting price on the directory row and the verified score shown
+  // in the sidebar. No rating is emitted for an unrated tool.
+  const startPrice = parseStartingPrice(tool.starting_price);
+  const ratingValue = Number(tool.rating);
+  const reviewCount = Number(tool.review_count);
+  const appSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: displayName,
+    description: tool.tagline || tool.description || undefined,
+    url: resolved.url,
+    applicationCategory:
+      typeof tool.category === 'string' && tool.category ? tool.category : 'BusinessApplication',
+    operatingSystem: 'Web',
+    ...(startPrice !== null
+      ? {
+          offers: {
+            '@type': 'Offer',
+            price: startPrice,
+            priceCurrency: 'USD',
+            url: resolved.url,
+          },
+        }
+      : {}),
+    ...(Number.isFinite(ratingValue) &&
+    ratingValue > 0 &&
+    Number.isFinite(reviewCount) &&
+    reviewCount > 0
+      ? {
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue,
+            reviewCount,
+          },
+        }
+      : {}),
+  };
+
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }}
+      />
       {faqSchema && (
         <script
           type="application/ld+json"

@@ -61,7 +61,9 @@ export default async function ArticleDetailPage({ params }: PageProps) {
     '@context': 'https://schema.org',
     '@graph': [
       {
-        '@type': 'NewsArticle',
+        // These are evergreen explainers, not news. NewsArticle markup on a
+        // 2,000-word guide that never goes out of date sends the wrong signal.
+        '@type': 'TechArticle',
         headline: article.title,
         description: article.summary,
         image: [article.heroImage],
