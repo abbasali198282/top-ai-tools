@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44761264163
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44914145738
 node: v22.23.5
 
 ### research
@@ -6,18 +6,17 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 2 candidates (each confirmed by 2+ desks):
 
-[1] Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO
-    AI · 2026-11-20 · techcrunch.com, bbc.com
+[1] Trump threatens ban on US firms building AI data centres overseas
+    Technology · 2026-11-20 · bbc.com, theverge.com
 [2] Meta’s new Muse Charm device may cost $300
     AI · 2026-11-19 · techcrunch.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO
-  source ok: techcrunch.com (697 words)
-  source ok: bbc.com (806 words)
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+Drafting: Trump threatens ban on US firms building AI data centres overseas
+  source ok: bbc.com (615 words)
+  source ok: theverge.com (461 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -26,15 +25,9 @@ Drafting: Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO
   }
 }
 
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
   switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
   Gemini 503 (gemini-3.7-flash): {
   "error": {
     "code": 503,
@@ -44,87 +37,26 @@ Drafting: Anthropic’s 7 founders cashed out nearly $2B in record-breaking IPO
 }
 
   switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 87s
+  gemini-3.6-flash replied in 106s
   finish reason: MAX_TOKENS
   Model did not return JSON. First 200 chars: {
-  "title": "Anthropic Raises $81 Billion in Record Stock Debut as Founders Cash Out $1.95 Billion",
-  "metaTitle": "Anthropic Completes $81B Record IPO as Founders Cash Out",
-  "metaDescription": "A
+  "title": "Trump Threatens Tremendous Tax on US Tech Firms Building AI Data Centres Overseas",
+  "metaTitle": "Trump Threatens Tax on Overseas AI Data Centres",
+  "metaDescription": "US President D
 Drafting: Meta’s new Muse Charm device may cost $300
   source ok: techcrunch.com (399 words)
   source ok: theverge.com (297 words)
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+  gemini-3.8-flash replied in 181s
 
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 121s
-  draft is 105 words short, asking for more sourced detail
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 50s
-
-Not in the source text (1):
+Not in the source text (2):
   - United States
+  - United Kingdom
 
-Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
-Fix or discard: content/articles/drafts/meta-muse-charm-wearable-ai-gadget-reported-to-cost-300.json
+Saved as a draft, but it fails the publish gate: 2 unverified specifics
+Fix or discard: content/articles/drafts/meta-plans-three-hundred-dollar-price-for-muse-charm-pocket-hardware.json
 
 ### models
+  gemini-flash-lite-latest
   gemini-pro-latest
   gemini-2.5-flash-lite
   gemini-2.5-flash-image
@@ -163,7 +95,6 @@ Fix or discard: content/articles/drafts/meta-muse-charm-wearable-ai-gadget-repor
   antigravity-preview-latest
   deep-research-max-preview-04-2026
   deep-research-preview-04-2026
-  deep-research-pro-preview-12-2025
 would pick: gemini-3.8-flash
 
 ### list
@@ -175,6 +106,10 @@ would pick: gemini-3.8-flash
   Meta Muse Charm Wearable AI Gadget Reported to Cost $300
   1836 words · FAILS: summary, 1 unverified specifics
   not in the sources: United States
+- meta-plans-three-hundred-dollar-price-for-muse-charm-pocket-hardware
+  Meta Plans Three Hundred Dollar Price for Muse Charm Pocket Hardware
+  2101 words · FAILS: 2 unverified specifics
+  not in the sources: United States, United Kingdom
 - silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi
   Silicon Valley Executives Campaign to Reinstate Former Nvidia Chief Executive Jensen Huang
   1813 words · FAILS: 1 unverified specifics
