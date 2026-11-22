@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/44914145738
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45032747315
 node: v22.23.5
 
 ### research
@@ -6,18 +6,21 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 2 candidates (each confirmed by 2+ desks):
 
-[1] Trump threatens ban on US firms building AI data centres overseas
+[1] Can Anthropic afford to put safety first?
+    AI · 2026-11-21 · theverge.com, theguardian.com
+[2] Trump threatens ban on US firms building AI data centres overseas
     Technology · 2026-11-20 · bbc.com, theverge.com
-[2] Meta’s new Muse Charm device may cost $300
-    AI · 2026-11-19 · techcrunch.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Trump threatens ban on US firms building AI data centres overseas
-  source ok: bbc.com (615 words)
-  source ok: theverge.com (461 words)
-  Gemini 503 (gemini-3.8-flash): {
+Drafting: Can Anthropic afford to put safety first?
+  source ok: theverge.com (1600 words)
+  source ok: theguardian.com (800 words)
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -25,9 +28,6 @@ Drafting: Trump threatens ban on US firms building AI data centres overseas
   }
 }
 
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  switching to gemini-3.7-flash
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
   Gemini 503 (gemini-3.7-flash): {
   "error": {
     "code": 503,
@@ -37,23 +37,35 @@ Drafting: Trump threatens ban on US firms building AI data centres overseas
 }
 
   switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 106s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Trump Threatens Tremendous Tax on US Tech Firms Building AI Data Centres Overseas",
-  "metaTitle": "Trump Threatens Tax on Overseas AI Data Centres",
-  "metaDescription": "US President D
-Drafting: Meta’s new Muse Charm device may cost $300
-  source ok: techcrunch.com (399 words)
-  source ok: theverge.com (297 words)
-  gemini-3.8-flash replied in 181s
+  gemini-3.6-flash replied in 45s
+  draft is 246 words short, asking for more sourced detail
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Not in the source text (2):
-  - United States
-  - United Kingdom
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Saved as a draft, but it fails the publish gate: 2 unverified specifics
-Fix or discard: content/articles/drafts/meta-plans-three-hundred-dollar-price-for-muse-charm-pocket-hardware.json
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
 
 ### models
   gemini-flash-lite-latest
