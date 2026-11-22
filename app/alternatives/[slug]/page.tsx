@@ -124,7 +124,7 @@ export default async function AlternativesPage({ params }: Props) {
           Best <span className="text-indigo-400">{currentTool.name}</span> Alternatives & Competitors
         </h1>
         <p className="text-slate-400 text-sm sm:text-base mt-2">
-          Compare software in the <strong className="text-slate-200">{currentTool.category}</strong> ecosystem by category, published pricing and rating.
+          Compare software in the <strong className="text-slate-200">{currentTool.category}</strong> ecosystem by category and published pricing.
         </p>
       </div>
 
@@ -135,7 +135,6 @@ export default async function AlternativesPage({ params }: Props) {
               <div>
                 <div className="flex items-center gap-2">
                   <h2 className="text-xl font-bold text-white">{alt.name}</h2>
-                  <span className="text-xs text-amber-400">★ {alt.rating}</span>
                 </div>
                 <p className="text-sm text-slate-400 mt-1">{alt.tagline}</p>
                 <div className="text-xs text-slate-500 mt-2">

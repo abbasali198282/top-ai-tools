@@ -1646,20 +1646,22 @@ export default async function ToolDetailPage(props: any) {
   const userRatings = (reviews ?? [])
     .map((review: any) => Number(review.rating))
     .filter((value: number) => Number.isFinite(value) && value > 0);
-  const aggregateRating =
+  const communityAverage =
     userRatings.length > 0
+      ? Math.round(
+          (userRatings.reduce((total: number, value: number) => total + value, 0) /
+            userRatings.length) *
+            10
+        ) / 10
+      : null;
+  const aggregateRating =
+    communityAverage !== null
       ? {
           '@type': 'AggregateRating',
-          ratingValue:
-            Math.round(
-              (userRatings.reduce((total: number, value: number) => total + value, 0) /
-                userRatings.length) *
-                10
-            ) / 10,
+          ratingValue: communityAverage,
           reviewCount: userRatings.length,
         }
       : null;
-
   const appSchema = {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
@@ -1868,10 +1870,12 @@ export default async function ToolDetailPage(props: any) {
                   </span>
                 </div>
                 <div className="p-3 bg-slate-900/60 rounded-xl border border-slate-800">
-                  <span className="text-slate-500 block text-[11px] mb-0.5">Verified Score</span>
+                  <span className="text-slate-500 block text-[11px] mb-0.5">Community Score</span>
                   <span className="font-semibold text-amber-400">
-                    {tool.rating
-                      ? `★ ${tool.rating} (${tool.review_count || 0})`
+                    {communityAverage !== null
+                      ? `★ ${communityAverage} (${userRatings.length} ${
+                          userRatings.length === 1 ? 'review' : 'reviews'
+                        })`
                       : 'Not yet rated'}
                   </span>
                 </div>

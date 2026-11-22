@@ -495,15 +495,6 @@ export default function ComparisonBuilder({ tools }: Props) {
                   <Row label="Card required" tools={chosen} render={(t) => cardLabel(t.no_cc_required)} />
                   <Row label="Best for" tools={chosen} render={(t) => t.best_for || 'Not stated'} />
                   <Row
-                    label="Rating"
-                    tools={chosen}
-                    render={(t) =>
-                      t.rating != null
-                        ? `${t.rating.toFixed(1)} / 5${t.review_count ? ` · ${t.review_count} reviews` : ''}`
-                        : 'Not yet rated'
-                    }
-                  />
-                  <Row
                     label="Key features"
                     tools={chosen}
                     render={(t) =>
