@@ -1,26 +1,21 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45032747315
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45232115518
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
-[1] Can Anthropic afford to put safety first?
-    AI · 2026-11-21 · theverge.com, theguardian.com
-[2] Trump threatens ban on US firms building AI data centres overseas
-    Technology · 2026-11-20 · bbc.com, theverge.com
+[1] Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns
+    Technology · 2026-11-23 · bbc.com, techcrunch.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Can Anthropic afford to put safety first?
-  source ok: theverge.com (1600 words)
-  source ok: theguardian.com (800 words)
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
+Drafting: Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns
+  source ok: bbc.com (521 words)
+  source ok: techcrunch.com (752 words)
+  Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -28,18 +23,6 @@ Drafting: Can Anthropic afford to put safety first?
   }
 }
 
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 45s
-  draft is 246 words short, asking for more sourced detail
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -66,6 +49,44 @@ Drafting: Can Anthropic afford to put safety first?
 }
 
   switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.5-flash
+  gemini-3.5-flash replied in 87s
+
+Not in the source text (15):
+  - Santa Clara
+  - United States
+  - Eastern Time
+  - Democratic Party
+  - 30 per cent
+  - 27 per cent
+  - 33 per cent
+  - 7 per cent
+  - 4 per cent
+  - 3 per cent
+  - 2 per cent
+  - 19 per cent
+  - 13 per cent
+  - 21 per cent
+  - 13.7 per cent
+
+Saved as a draft, but it fails the publish gate: 15 unverified specifics
+Fix or discard: content/articles/drafts/nvidia-reinstates-jensen-huang-as-chief-executive-following-board-reversal.json
 
 ### models
   gemini-flash-lite-latest
@@ -122,6 +143,10 @@ would pick: gemini-3.8-flash
   Meta Plans Three Hundred Dollar Price for Muse Charm Pocket Hardware
   2101 words · FAILS: 2 unverified specifics
   not in the sources: United States, United Kingdom
+- nvidia-reinstates-jensen-huang-as-chief-executive-following-board-reversal
+  Nvidia Reinstates Jensen Huang as Chief Executive Following Board Reversal
+  1963 words · FAILS: 15 unverified specifics
+  not in the sources: Santa Clara, United States, Eastern Time, Democratic Party, 30 per cent, 27 per cent, 33 per cent, 7 per cent
 - silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi
   Silicon Valley Executives Campaign to Reinstate Former Nvidia Chief Executive Jensen Huang
   1813 words · FAILS: 1 unverified specifics
