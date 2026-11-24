@@ -1,20 +1,24 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45232115518
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45448345583
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-1 candidates (each confirmed by 2+ desks):
+3 candidates (each confirmed by 2+ desks):
 
-[1] Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns
-    Technology · 2026-11-23 · bbc.com, techcrunch.com
+[1] Nvidia shares slide as Trump's role in Jensen Huang's comeback questioned by US politicians
+    Technology · 2026-11-24 · bbc.com, theverge.com
+[2] Mamdani questions AI economy as Jensen Huang returns to Nvidia – video
+    Technology · 2026-11-24 · theguardian.com, bbc.com
+[3] Anthropic launches Claude Ship, letting AI agents review, fix, and approve code changes
+    AI · 2026-11-23 · techcrunch.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang returns
-  source ok: bbc.com (521 words)
-  source ok: techcrunch.com (752 words)
+Drafting: Nvidia shares slide as Trump's role in Jensen Huang's comeback questioned by US politicians
+  source ok: bbc.com (376 words)
+  source ok: theverge.com (1600 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -66,27 +70,35 @@ Drafting: Nvidia shares up nearly 33% and tech stocks rally after Jensen Huang r
 }
 
   switching to gemini-3.5-flash
-  gemini-3.5-flash replied in 87s
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Not in the source text (15):
-  - Santa Clara
-  - United States
-  - Eastern Time
-  - Democratic Party
-  - 30 per cent
-  - 27 per cent
-  - 33 per cent
-  - 7 per cent
-  - 4 per cent
-  - 3 per cent
-  - 2 per cent
-  - 19 per cent
-  - 13 per cent
-  - 21 per cent
-  - 13.7 per cent
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Saved as a draft, but it fails the publish gate: 15 unverified specifics
-Fix or discard: content/articles/drafts/nvidia-reinstates-jensen-huang-as-chief-executive-following-board-reversal.json
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Drafting: Mamdani questions AI economy as Jensen Huang returns to Nvidia – video
+  thin source, skipped: theguardian.com
+  source ok: bbc.com (586 words)
+  Only 1 usable source(s); need 2. Story skipped.
+Only 1 usable source(s); need 2. Story skipped.
 
 ### models
   gemini-flash-lite-latest
