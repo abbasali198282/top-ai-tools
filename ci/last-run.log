@@ -1,68 +1,22 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45660277645
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45861268300
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-3 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] Amazon is reportedly in talks to end Muse AI shopping block
-    AI · 2026-11-25 · theverge.com, techcrunch.com
-[2] The questions Jensen Huang and Nvidia will still have to answer about Megaspeed
-    AI · 2026-11-25 · techcrunch.com, bbc.com, theverge.com
-[3] Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’
+[1] Musk's plan to send a million SpaceX data satellites into space approved
+    Technology · 2026-11-26 · bbc.com, theverge.com
+[2] Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’
     Technology · 2026-11-24 · theguardian.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Amazon is reportedly in talks to end Muse AI shopping block
-  source ok: theverge.com (240 words)
-  source ok: techcrunch.com (344 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 106s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Amazon and Meta in Talks to Lift Marketplace Block on Muse AI",
-  "metaTitle": "Amazon and Meta Discuss Muse AI Shopping Access",
-  "metaDescription": "Amazon and Meta are reportedly neg
-Drafting: The questions Jensen Huang and Nvidia will still have to answer about Megaspeed
-  source ok: techcrunch.com (1055 words)
-  source ok: bbc.com (602 words)
-  source ok: theverge.com (1600 words)
+Drafting: Musk's plan to send a million SpaceX data satellites into space approved
+  source ok: bbc.com (839 words)
+  source ok: theverge.com (266 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -138,7 +92,10 @@ Drafting: The questions Jensen Huang and Nvidia will still have to answer about 
   }
 }
 
-Gemini 503 (gemini-3.5-flash): {
+Drafting: Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’
+  source ok: theguardian.com (481 words)
+  source ok: theverge.com (494 words)
+  Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -146,6 +103,42 @@ Gemini 503 (gemini-3.5-flash): {
   }
 }
 
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 111s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Nvidia CEO Jensen Huang Apologises to Staff Following Reinstatement",
+  "metaTitle": "Jensen Huang Apologises to Nvidia Staff After Reinstatement",
+  "metaDescription": "Nvidia CEO Jense
+Model did not return JSON. First 200 chars: {
+  "title": "Nvidia CEO Jensen Huang Apologises to Staff Following Reinstatement",
+  "metaTitle": "Jensen Huang Apologises to Nvidia Staff After Reinstatement",
+  "metaDescription": "Nvidia CEO Jense
 
 ### models
   gemini-flash-lite-latest
