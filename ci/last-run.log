@@ -1,15 +1,13 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/45861268300
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46033969300
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
 [1] Musk's plan to send a million SpaceX data satellites into space approved
     Technology · 2026-11-26 · bbc.com, theverge.com
-[2] Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’
-    Technology · 2026-11-24 · theguardian.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
@@ -42,14 +40,7 @@ Drafting: Musk's plan to send a million SpaceX data satellites into space approv
   }
 }
 
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
   switching to gemini-3.6-flash
   Gemini 503 (gemini-3.6-flash): {
   "error": {
@@ -59,86 +50,13 @@ Drafting: Musk's plan to send a million SpaceX data satellites into space approv
   }
 }
 
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+  gemini-3.6-flash replied in 182s
 
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+Not in the source text (1):
+  - United States
 
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Drafting: Nvidia CEO Jensen Huang apologizes to staff: ‘I made some terrible mistakes’
-  source ok: theguardian.com (481 words)
-  source ok: theverge.com (494 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 111s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Nvidia CEO Jensen Huang Apologises to Staff Following Reinstatement",
-  "metaTitle": "Jensen Huang Apologises to Nvidia Staff After Reinstatement",
-  "metaDescription": "Nvidia CEO Jense
-Model did not return JSON. First 200 chars: {
-  "title": "Nvidia CEO Jensen Huang Apologises to Staff Following Reinstatement",
-  "metaTitle": "Jensen Huang Apologises to Nvidia Staff After Reinstatement",
-  "metaDescription": "Nvidia CEO Jense
+Saved as a draft, but it fails the publish gate: 1 unverified specifics
+Fix or discard: content/articles/drafts/fcc-approves-spacex-plan-to-launch-1-million-ai-satellites-into-space.json
 
 ### models
   gemini-flash-lite-latest
@@ -183,6 +101,10 @@ Model did not return JSON. First 200 chars: {
 would pick: gemini-3.8-flash
 
 ### list
+- fcc-approves-spacex-plan-to-launch-1-million-ai-satellites-into-space
+  FCC Approves SpaceX Plan to Launch 1 Million AI Satellites into Space
+  2029 words · FAILS: 1 unverified specifics
+  not in the sources: United States
 - jensen-huang-steps-down-as-nvidia-ceo-following-personal-allegations-and-sc
   Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
   1982 words · FAILS: 5 unverified specifics
