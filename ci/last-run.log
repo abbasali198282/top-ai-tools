@@ -1,20 +1,24 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46033969300
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46159422733
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-1 candidates (each confirmed by 2+ desks):
+3 candidates (each confirmed by 2+ desks):
 
-[1] Musk's plan to send a million SpaceX data satellites into space approved
+[1] OpenAI counter-sues Apple over alleged theft of trade secrets
+    Technology · 2026-11-28 · bbc.com, theguardian.com
+[2] How gamers are using AI and leaked files to clone Grand Theft Auto 6
+    Technology · 2026-11-28 · bbc.com, techcrunch.com
+[3] Musk's plan to send a million SpaceX data satellites into space approved
     Technology · 2026-11-26 · bbc.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Musk's plan to send a million SpaceX data satellites into space approved
-  source ok: bbc.com (839 words)
-  source ok: theverge.com (266 words)
+Drafting: OpenAI counter-sues Apple over alleged theft of trade secrets
+  source ok: bbc.com (429 words)
+  source ok: theguardian.com (463 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -23,40 +27,15 @@ Drafting: Musk's plan to send a million SpaceX data satellites into space approv
   }
 }
 
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
   switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.6-flash replied in 182s
+  gemini-3.7-flash replied in 59s
 
 Not in the source text (1):
   - United States
 
 Saved as a draft, but it fails the publish gate: 1 unverified specifics
-Fix or discard: content/articles/drafts/fcc-approves-spacex-plan-to-launch-1-million-ai-satellites-into-space.json
+Fix or discard: content/articles/drafts/openai-counter-sues-apple-over-hardware-trade-secrets-and-staff-poaching-cl.json
 
 ### models
   gemini-flash-lite-latest
@@ -121,6 +100,10 @@ would pick: gemini-3.8-flash
   Nvidia Reinstates Jensen Huang as Chief Executive Following Board Reversal
   1963 words · FAILS: 15 unverified specifics
   not in the sources: Santa Clara, United States, Eastern Time, Democratic Party, 30 per cent, 27 per cent, 33 per cent, 7 per cent
+- openai-counter-sues-apple-over-hardware-trade-secrets-and-staff-poaching-cl
+  OpenAI Counter-Sues Apple Over Hardware Trade Secrets and Staff Poaching Claims
+  1895 words · FAILS: 1 unverified specifics
+  not in the sources: United States
 - silicon-valley-executives-campaign-to-reinstate-former-nvidia-chief-executi
   Silicon Valley Executives Campaign to Reinstate Former Nvidia Chief Executive Jensen Huang
   1813 words · FAILS: 1 unverified specifics
