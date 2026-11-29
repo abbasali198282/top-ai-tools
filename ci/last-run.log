@@ -1,25 +1,26 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46159422733
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46278169083
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-3 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] OpenAI counter-sues Apple over alleged theft of trade secrets
-    Technology · 2026-11-28 · bbc.com, theguardian.com
-[2] How gamers are using AI and leaked files to clone Grand Theft Auto 6
+[1] How gamers are using AI and leaked files to clone Grand Theft Auto 6
     Technology · 2026-11-28 · bbc.com, techcrunch.com
-[3] Musk's plan to send a million SpaceX data satellites into space approved
+[2] Musk's plan to send a million SpaceX data satellites into space approved
     Technology · 2026-11-26 · bbc.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: OpenAI counter-sues Apple over alleged theft of trade secrets
-  source ok: bbc.com (429 words)
-  source ok: theguardian.com (463 words)
-  Gemini 503 (gemini-3.8-flash): {
+Drafting: How gamers are using AI and leaked files to clone Grand Theft Auto 6
+  source ok: bbc.com (1326 words)
+  source ok: techcrunch.com (1362 words)
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
   "error": {
     "code": 503,
     "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
@@ -27,15 +28,33 @@ Drafting: OpenAI counter-sues Apple over alleged theft of trade secrets
   }
 }
 
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  switching to gemini-3.7-flash
-  gemini-3.7-flash replied in 59s
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Not in the source text (1):
-  - United States
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Saved as a draft, but it fails the publish gate: 1 unverified specifics
-Fix or discard: content/articles/drafts/openai-counter-sues-apple-over-hardware-trade-secrets-and-staff-poaching-cl.json
+  gemini-3.6-flash replied in 76s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Gamers Deploy AI Tools and Leaked Files to Clone Grand Theft Auto 6",
+  "metaTitle": "AI Tools and Leaked Build Used to Clone GTA 6",
+  "metaDescription": "Coders are using AI models and
+Drafting: Musk's plan to send a million SpaceX data satellites into space approved
+  source ok: bbc.com (839 words)
+  source ok: theverge.com (266 words)
+  Gemini (gemini-3.8-flash) stalled after 300s: fetch failed
 
 ### models
   gemini-flash-lite-latest
