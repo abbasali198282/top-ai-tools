@@ -55,7 +55,7 @@ async function getFreeTools(): Promise<FreeTool[]> {
     .in('pricing_type', [...FREE_TYPES, ...FREE_TIER_TYPES])
     .order('rating', { ascending: false, nullsFirst: false })
     .order('id', { ascending: true })
-    .limit(300);
+    .limit(1000);
 
   const seen = new Set<string>();
   const clean: FreeTool[] = [];
@@ -119,7 +119,7 @@ export default async function FreeAiToolsPage() {
             {completelyFree.length > 0
               ? `${completelyFree.length} tools are completely free or open source, and ${freemium.length} more offer a real free tier. `
               : ''}
-            Pricing labels were recorded from each vendor&rsquo;s own pages in October 2026, so verify the
+            Pricing labels were recorded from each vendor&rsquo;s own pages between October and November 2026, so verify the
             current terms on the vendor site before committing to a plan.
           </p>
           <div className="flex flex-wrap gap-2 text-[11px] font-semibold text-slate-400">
