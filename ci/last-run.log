@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46278169083
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46489422558
 node: v22.23.5
 
 ### research
@@ -6,19 +6,52 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 2 candidates (each confirmed by 2+ desks):
 
-[1] How gamers are using AI and leaked files to clone Grand Theft Auto 6
-    Technology · 2026-11-28 · bbc.com, techcrunch.com
-[2] Musk's plan to send a million SpaceX data satellites into space approved
-    Technology · 2026-11-26 · bbc.com, theverge.com
+[1] Apple’s improving Siri AI responses through licensing deals with several news publishers
+    AI · 2026-11-30 · theverge.com, techcrunch.com
+[2] Three questions facing Nvidia's Jensen Huang as he appears before Congress
+    Technology · 2026-11-30 · bbc.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: How gamers are using AI and leaked files to clone Grand Theft Auto 6
-  source ok: bbc.com (1326 words)
-  source ok: techcrunch.com (1362 words)
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+Drafting: Apple’s improving Siri AI responses through licensing deals with several news publishers
+  source ok: theverge.com (229 words)
+  source ok: techcrunch.com (542 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  gemini-3.7-flash replied in 140s
+  draft is 128 words short, asking for more sourced detail
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
   switching to gemini-3.7-flash
   Gemini 503 (gemini-3.7-flash): {
   "error": {
@@ -45,16 +78,22 @@ Drafting: How gamers are using AI and leaked files to clone Grand Theft Auto 6
   }
 }
 
-  gemini-3.6-flash replied in 76s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Gamers Deploy AI Tools and Leaked Files to Clone Grand Theft Auto 6",
-  "metaTitle": "AI Tools and Leaked Build Used to Clone GTA 6",
-  "metaDescription": "Coders are using AI models and
-Drafting: Musk's plan to send a million SpaceX data satellites into space approved
-  source ok: bbc.com (839 words)
-  source ok: theverge.com (266 words)
-  Gemini (gemini-3.8-flash) stalled after 300s: fetch failed
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.5-flash
+  gemini-3.5-flash replied in 40s
+
+Not in the source text (1):
+  - United States
+
+Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
+Fix or discard: content/articles/drafts/apple-partners-with-global-news-publishers-to-power-upgraded-siri-ai-respon.json
 
 ### models
   gemini-flash-lite-latest
@@ -99,6 +138,10 @@ Drafting: Musk's plan to send a million SpaceX data satellites into space approv
 would pick: gemini-3.8-flash
 
 ### list
+- apple-partners-with-global-news-publishers-to-power-upgraded-siri-ai-respon
+  Apple Partners With Global News Publishers to Power Upgraded Siri AI Responses
+  1803 words · FAILS: summary, 1 unverified specifics
+  not in the sources: United States
 - fcc-approves-spacex-plan-to-launch-1-million-ai-satellites-into-space
   FCC Approves SpaceX Plan to Launch 1 Million AI Satellites into Space
   2029 words · FAILS: 1 unverified specifics
