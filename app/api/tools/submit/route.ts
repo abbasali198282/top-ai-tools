@@ -16,6 +16,25 @@ function slugify(text: string): string {
     .replace(/\-\-+/g, '-');
 }
 
+function cleanString(value: unknown, max: number): string | null {
+  if (typeof value !== 'string') return null;
+  const text = value.trim();
+  return text ? text.slice(0, max) : null;
+}
+
+function cleanList(value: unknown, max: number): string[] {
+  if (!Array.isArray(value)) return [];
+  return value
+    .filter((item): item is string => typeof item === 'string')
+    .map((item) => item.trim())
+    .filter(Boolean)
+    .slice(0, max);
+}
+
+function cleanFlag(value: unknown): boolean | null {
+  return typeof value === 'boolean' ? value : null;
+}
+
 export async function POST(request: Request) {
   try {
     const body = await request.json();
@@ -49,11 +68,19 @@ export async function POST(request: Request) {
     }
 
     // 2. Create sensible defaults for non-nullable columns
-    const tagline = trimmedDescription.length > 90 
-      ? trimmedDescription.slice(0, 87) + '...' 
-      : trimmedDescription;
+    const taglineInput = cleanString(body.tagline, 140);
+    const tagline = taglineInput
+      ? taglineInput
+      : trimmedDescription.length > 90
+        ? trimmedDescription.slice(0, 87) + '...'
+        : trimmedDescription;
 
-    const bestFor = `Professionals & teams using ${trimmedCategory.toLowerCase()}`;
+    const bestFor = cleanString(body.best_for, 160);
+    const features = cleanList(body.features, 8);
+    const pricingType = cleanString(body.pricing_type, 40) || 'Freemium';
+    const startingPrice = cleanString(body.starting_price, 40);
+    const apiAvailable = cleanFlag(body.api_available);
+    const noCardRequired = cleanFlag(body.no_cc_required);
 
     // 3. Direct insert into live `tools` table
     const { data: tool, error: toolError } = await supabase
@@ -66,15 +93,17 @@ export async function POST(request: Request) {
           category: trimmedCategory,
           description: trimmedDescription,
           tagline: tagline,
-          pricing_type: 'Freemium',
-          starting_price: 'Free',
+          pricing_type: pricingType,
+          starting_price: startingPrice,
           best_for: bestFor,
-          rating: 4.8,
-          review_count: 1,
-          no_cc_required: true,
-          api_available: false,
-          pros: ['Instant setup', 'Intuitive interface', 'Reliable performance'],
-          cons: ['Active roadmap in development'],
+          // Ratings come from reader reviews only; a submission cannot carry one.
+          rating: null,
+          review_count: 0,
+          no_cc_required: noCardRequired,
+          api_available: apiAvailable,
+          features: features.length > 0 ? features : undefined,
+          pros: [],
+          cons: [],
           faqs: [],
           is_top_50: false,
           views_count: 1,
