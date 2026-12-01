@@ -5,7 +5,8 @@ import DirectoryToolCard from '@/components/DirectoryToolCard';
 
 export const metadata: Metadata = {
   title: 'Newly Launched AI Tools (2026) | Top AI Tools',
-  description: 'The latest artificial intelligence releases, models, and generative apps deployed to the index.',
+  description: 'The 10 most recently verified artificial intelligence tools added to the directory index.',
+  alternates: { canonical: 'https://www.topai-tools.org/new-launches' },
 };
 
 const supabase = createClient(
@@ -18,7 +19,7 @@ export default async function NewLaunchesPage() {
     .from('tools')
     .select('*')
     .order('created_at', { ascending: false, nullsFirst: false })
-    .limit(24);
+    .limit(10);
 
   const tools = newTools || [];
 
@@ -29,13 +30,13 @@ export default async function NewLaunchesPage() {
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-8">
         <header className="border-b border-slate-800/80 pb-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold">
-            ● Live Index • Newly Added Platforms ({tools.length} Tools)
+            ● Live Index • Latest {tools.length} Additions
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             Newly Launched AI Tools
           </h1>
           <p className="text-sm sm:text-base text-slate-400 max-w-3xl leading-relaxed">
-            The freshest software releases, autonomous frameworks, and frontier model endpoints indexed in 2026.
+            The 10 newest tools verified and added to the directory, each checked against its own vendor site before publishing.
           </p>
         </header>
 
