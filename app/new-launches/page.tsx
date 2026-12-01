@@ -4,7 +4,7 @@ import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 
 export const metadata: Metadata = {
-  title: 'Newly Launched AI Tools (2026) | Top AI Tools',
+  title: 'Newly Launched AI Tools (2026)',
   description: 'The 10 most recently verified artificial intelligence tools added to the directory index.',
   alternates: { canonical: 'https://www.topai-tools.org/new-launches' },
 };
