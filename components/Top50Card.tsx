@@ -182,9 +182,9 @@ export default function Top50Card({
 
   const displayBadges = (meta && meta.badges.length > 0)
     ? meta.badges
-    : (tags && tags.length >= 3 ? tags.slice(0, 5) : [category || 'Top AI', 'Generative AI', 'Workflow Automation', 'Productivity', 'Cloud API']);
+    : (tags && tags.length > 0 ? tags.slice(0, 5) : [category].filter(Boolean) as string[]);
 
-  const displayDescription = meta ? meta.summary : (description || 'Benchmarked top-tier artificial intelligence platform offering industry-leading throughput, verified ratings, and low latency inference.');
+  const displayDescription = meta ? meta.summary : (description || tagline || 'Listed in the Top AI Tools 2026 directory.');
 
   return (
     <div className="flex flex-col justify-between bg-white rounded-2xl border border-slate-200 shadow-[0_4px_20px_rgba(0,0,0,0.06)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-200 p-4 font-sans text-slate-800">

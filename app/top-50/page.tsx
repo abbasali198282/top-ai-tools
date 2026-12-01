@@ -2,13 +2,16 @@
 import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
 import Top50Card from '@/components/Top50Card';
+import { TOP_50 } from '@/lib/top50';
 
+const BASE_URL = 'https://www.topai-tools.org';
 
 export const metadata: Metadata = {
-  title: 'Best AI Tools 2026: Top 50 Ranked',
-  description: 'The Top 50 AI tools of 2026, ranked by category, with reviews, pricing and feature comparisons for coding, writing, images, audio and research.',
+  title: 'Top 50 AI Tools 2026: Capability Leaderboard',
+  description:
+    'The 50 most capable AI tools of 2026, picked by the research desk for breadth of use cases, platform and API depth, and adoption. Linked to verified reviews and pricing.',
   alternates: {
-    canonical: 'https://www.topai-tools.org/top-50',
+    canonical: `${BASE_URL}/top-50`,
   },
 };
 
@@ -18,93 +21,90 @@ const supabase = createClient(
 );
 
 export default async function Top50Page() {
-  const { data: ratedTools } = await supabase
+  const { data } = await supabase
     .from('tools')
-    .select('*')
-    .order('rating', { ascending: false, nullsFirst: false })
-    .limit(100);
+    .select('slug,name,tagline,description,pricing_type,category,website_url')
+    .in('slug', TOP_50.map((t) => t.slug));
 
-  // ULTIMATE FRONTEND DEDUPLICATION SHIELD FOR LEADERBOARD
-  const seenIds = new Set<string>();
-  const seenNames = new Set<string>();
-  const uniqueTopTools: any[] = [];
-
-  for (const tool of (ratedTools || [])) {
-    const rawSlug = (tool.slug || '').toLowerCase().trim();
-    const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
-    const cleanName = (tool.name || '').toLowerCase().trim();
-    
-    if (cleanSlug && !seenIds.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
-      seenIds.add(cleanSlug);
-      seenNames.add(cleanName);
-      uniqueTopTools.push(tool);
-    }
-    if (uniqueTopTools.length >= 50) break;
+  const bySlug = new Map<string, any>();
+  for (const row of data || []) {
+    if (row.slug) bySlug.set(String(row.slug).toLowerCase(), row);
   }
 
-  // Backfill if fewer than 50
-  if (uniqueTopTools.length < 50) {
-    const needed = 50 - uniqueTopTools.length;
-    const existingIds = uniqueTopTools.map((t) => t.id).filter(Boolean);
+  const ranked = TOP_50.map((entry, index) => ({ entry, tool: bySlug.get(entry.slug), rank: index + 1 })).filter(
+    (r) => r.tool
+  );
 
-    let fallbackQuery = supabase
-      .from('tools')
-      .select('*')
-      .order('id', { ascending: true })
-      .limit(needed);
-
-    if (existingIds.length > 0) {
-      fallbackQuery = fallbackQuery.not('id', 'in', `(${existingIds.join(',')})`);
-    }
-
-    const { data: extras } = await fallbackQuery;
-    for (const tool of (extras || [])) {
-      const rawSlug = (tool.slug || '').toLowerCase().trim();
-      const cleanSlug = rawSlug.replace(/[^a-z0-9]/g, '');
-      const cleanName = (tool.name || '').toLowerCase().trim();
-      
-      if (cleanSlug && !seenIds.has(cleanSlug) && cleanName && !seenNames.has(cleanName)) {
-        seenIds.add(cleanSlug);
-        seenNames.add(cleanName);
-        uniqueTopTools.push(tool);
-      }
-      if (uniqueTopTools.length >= 50) break;
-    }
-  }
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Top 50 AI Tools 2026',
+    description: 'Capability leaderboard of AI tools selected by the Top AI Tools research desk.',
+    itemListOrder: 'https://schema.org/ItemListOrderAscending',
+    numberOfItems: ranked.length,
+    itemListElement: ranked.map((r) => ({
+      '@type': 'ListItem',
+      position: r.rank,
+      name: r.entry.name,
+      url: `${BASE_URL}/tools/${r.entry.slug}`,
+    })),
+  };
 
   return (
     <div className="min-h-screen bg-[#07090e] text-slate-100 antialiased font-sans">
       <NavbarHeader />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
       <main className="max-w-[1700px] mx-auto px-4 sm:px-6 py-10 space-y-8">
         <header className="border-b border-slate-800/80 pb-8 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-400 text-xs font-bold">
-            ★ Verified 2026 Industry Leaderboard ({uniqueTopTools.length} Systems Ranked)
+            ★ Editorial 2026 Leaderboard ({ranked.length} Tools)
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             Top 50 2026 Leaderboard
           </h1>
           <p className="text-sm sm:text-base text-slate-400 max-w-3xl leading-relaxed">
-            The definitive 2026 ranking benchmarked across reasoning throughput, latency, context utilization, and verified production performance.
+            The fifty most capable tools in the directory, ranked by the Top AI Tools research desk. Rank reflects how
+            much work a tool can absorb end to end &mdash; breadth of use cases, platform and API depth, and real-world
+            adoption &mdash; not a measured benchmark. Every entry links to its verified review and published pricing.
           </p>
         </header>
 
+        <section className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          {[
+            ['Breadth of use cases', 'How many distinct jobs the product covers on its own: writing, coding, analysis, media, automation.'],
+            ['Platform and API depth', 'Whether there is an API, integrations and an ecosystem to build on, not just a single web app.'],
+            ['Adoption', 'Whether teams and developers actually ship with it, based on public usage and ecosystem activity.'],
+          ].map(([title, body]) => (
+            <div key={title} className="rounded-2xl border border-slate-800 bg-[#0b0f16] p-5">
+              <h2 className="text-sm font-bold text-amber-400">{title}</h2>
+              <p className="mt-1.5 text-[13px] leading-relaxed text-slate-400">{body}</p>
+            </div>
+          ))}
+        </section>
+
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
-          {uniqueTopTools.map((tool: any, index: number) => (
+          {ranked.map(({ entry, tool, rank }) => (
             <Top50Card
-              key={tool.id || index}
-              rank={index + 1}
-              name={tool.name}
-              slug={tool.slug}
+              key={entry.slug}
+              rank={rank}
+              name={tool.name || entry.name}
+              slug={entry.slug}
               tagline={tool.tagline}
-              description={tool.description}
-              pricingType={tool.pricing_type || tool.pricing_model || 'Freemium'}
-              category={tool.category}
-              tags={Array.isArray(tool.tags) ? tool.tags : [tool.category].filter(Boolean)}
+              description={entry.note}
+              pricingType={tool.pricing_type || 'Freemium'}
+              category={entry.category}
+              tags={[entry.category]}
               websiteUrl={tool.website_url}
             />
           ))}
         </div>
+
+        <p className="text-xs text-slate-500 max-w-3xl leading-relaxed">
+          Ranking is revised by the research desk as products change; pricing labels are taken from each vendor&rsquo;s
+          own pages and linked reviews. &ldquo;Most capable&rdquo; here means broadest practical coverage, not a
+          performance benchmark. Disagree with the order? Every tool page accepts reader reviews.
+        </p>
       </main>
     </div>
   );
