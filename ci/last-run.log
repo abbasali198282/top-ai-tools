@@ -1,22 +1,24 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46489422558
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46791042155
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+3 candidates (each confirmed by 2+ desks):
 
-[1] Apple’s improving Siri AI responses through licensing deals with several news publishers
-    AI · 2026-11-30 · theverge.com, techcrunch.com
-[2] Three questions facing Nvidia's Jensen Huang as he appears before Congress
-    Technology · 2026-11-30 · bbc.com, theverge.com
+[1] Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy
+    Technology · 2026-12-02 · theguardian.com, bbc.com
+[2] Meta’s Muse Charm is officially on sale
+    AI · 2026-12-01 · techcrunch.com, theverge.com
+[3] Anthropic says it has found theoretical weaknesses in encryption technology
+    Technology · 2026-12-01 · bbc.com, theguardian.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Apple’s improving Siri AI responses through licensing deals with several news publishers
-  source ok: theverge.com (229 words)
-  source ok: techcrunch.com (542 words)
+Drafting: Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy
+  source ok: theguardian.com (657 words)
+  source ok: bbc.com (827 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -34,70 +36,15 @@ Drafting: Apple’s improving Siri AI responses through licensing deals with sev
 }
 
   switching to gemini-3.7-flash
-  gemini-3.7-flash replied in 140s
-  draft is 128 words short, asking for more sourced detail
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
+  gemini-3.7-flash replied in 173s
 
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.5-flash
-  gemini-3.5-flash replied in 40s
-
-Not in the source text (1):
-  - United States
-
-Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
-Fix or discard: content/articles/drafts/apple-partners-with-global-news-publishers-to-power-upgraded-siri-ai-respon.json
+Draft ready: content/articles/drafts/jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea.json (2076 words)
+Review it, then publish with: node scripts/article-pipeline.cjs approve jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea
 
 ### models
-  gemini-flash-lite-latest
-  gemini-pro-latest
+  gemini-2.5-pro
+  gemini-2.5-flash
   gemini-2.5-flash-lite
   gemini-2.5-flash-image
   gemini-3-flash-preview
@@ -146,6 +93,9 @@ would pick: gemini-3.8-flash
   FCC Approves SpaceX Plan to Launch 1 Million AI Satellites into Space
   2029 words · FAILS: 1 unverified specifics
   not in the sources: United States
+- jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea
+  Jensen Huang Denies Sharing Nvidia Secrets in Closed-Door Congressional Hearing
+  2076 words · passes gate
 - jensen-huang-steps-down-as-nvidia-ceo-following-personal-allegations-and-sc
   Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
   1982 words · FAILS: 5 unverified specifics
