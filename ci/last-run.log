@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/46791042155
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47053270537
 node: v22.23.5
 
 ### research
@@ -6,19 +6,19 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 3 candidates (each confirmed by 2+ desks):
 
-[1] Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy
+[1] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing
+    Technology · 2026-12-03 · bbc.com, techcrunch.com
+[2] Instagram cracks down on undisclosed realistic AI-generated content
+    AI · 2026-12-02 · techcrunch.com, theverge.com
+[3] Britons should open two bank accounts in case of AI cyber-attacks, says minister
     Technology · 2026-12-02 · theguardian.com, bbc.com
-[2] Meta’s Muse Charm is officially on sale
-    AI · 2026-12-01 · techcrunch.com, theverge.com
-[3] Anthropic says it has found theoretical weaknesses in encryption technology
-    Technology · 2026-12-01 · bbc.com, theguardian.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Jensen Huang tells lawmakers he doesn’t believe he shared secrets with alleged Chinese spy
-  source ok: theguardian.com (657 words)
-  source ok: bbc.com (827 words)
+Drafting: US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing
+  source ok: bbc.com (1318 words)
+  source ok: techcrunch.com (1229 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -36,11 +36,143 @@ Drafting: Jensen Huang tells lawmakers he doesn’t believe he shared secrets wi
 }
 
   switching to gemini-3.7-flash
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
-  gemini-3.7-flash replied in 173s
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Draft ready: content/articles/drafts/jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea.json (2076 words)
-Review it, then publish with: node scripts/article-pipeline.cjs approve jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.5-flash
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Drafting: Instagram cracks down on undisclosed realistic AI-generated content
+  source ok: techcrunch.com (576 words)
+  source ok: theverge.com (527 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini 503 (gemini-3.6-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
+  switching to gemini-3.5-flash
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+Gemini 503 (gemini-3.5-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
 
 ### models
   gemini-2.5-pro
