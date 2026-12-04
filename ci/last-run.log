@@ -1,24 +1,20 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47053270537
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47355925582
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-3 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
-[1] US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing
-    Technology · 2026-12-03 · bbc.com, techcrunch.com
-[2] Instagram cracks down on undisclosed realistic AI-generated content
-    AI · 2026-12-02 · techcrunch.com, theverge.com
-[3] Britons should open two bank accounts in case of AI cyber-attacks, says minister
-    Technology · 2026-12-02 · theguardian.com, bbc.com
+[1] Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
+    Technology · 2026-12-04 · bbc.com, techcrunch.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set for public hearing
-  source ok: bbc.com (1318 words)
-  source ok: techcrunch.com (1229 words)
+Drafting: Jensen Huang says AI chips were smuggled into China in bruising Senate hearing
+  source ok: bbc.com (1112 words)
+  source ok: techcrunch.com (1600 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -27,152 +23,15 @@ Drafting: US lawmakers say top Nvidia lawyer contradicted Huang as tech boss set
   }
 }
 
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+  gemini-3.8-flash replied in 269s
 
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+Not in the source text (3):
+  - 75 per cent
+  - 22 per cent
+  - 81 per cent
 
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Drafting: Instagram cracks down on undisclosed realistic AI-generated content
-  source ok: techcrunch.com (576 words)
-  source ok: theverge.com (527 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+Saved as a draft, but it fails the publish gate: 3 unverified specifics
+Fix or discard: content/articles/drafts/jensen-huang-faces-intense-senate-scrutiny-over-ai-chip-smuggling-and-chine.json
 
 ### models
   gemini-2.5-pro
@@ -228,6 +87,10 @@ would pick: gemini-3.8-flash
 - jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea
   Jensen Huang Denies Sharing Nvidia Secrets in Closed-Door Congressional Hearing
   2076 words · passes gate
+- jensen-huang-faces-intense-senate-scrutiny-over-ai-chip-smuggling-and-chine
+  Jensen Huang Faces Intense Senate Scrutiny Over AI Chip Smuggling and Chinese Spy Allegations
+  2073 words · FAILS: 3 unverified specifics
+  not in the sources: 75 per cent, 22 per cent, 81 per cent
 - jensen-huang-steps-down-as-nvidia-ceo-following-personal-allegations-and-sc
   Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
   1982 words · FAILS: 5 unverified specifics
