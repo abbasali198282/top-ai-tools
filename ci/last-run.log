@@ -1,29 +1,39 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47536275036
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47667226365
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-1 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
-    Business · 2026-12-05 · bbc.com, techcrunch.com, theverge.com
+[1] OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+    AI · 2026-12-05 · techcrunch.com, theverge.com
+[2] Jensen Huang does not recall
+    AI · 2026-12-05 · techcrunch.com, bbc.com, theguardian.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress
-  source ok: bbc.com (725 words)
-  source ok: techcrunch.com (1236 words)
-  source ok: theverge.com (497 words)
-  gemini-3.8-flash replied in 161s
+Drafting: OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+  source ok: techcrunch.com (698 words)
+  source ok: theverge.com (292 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Not in the source text (2):
+  gemini-3.8-flash replied in 210s
+  draft is 209 words short, asking for more sourced detail
+  gemini-3.8-flash replied in 237s
+
+Not in the source text (1):
   - United States
-  - Federal Bureau
 
-Saved as a draft, but it fails the publish gate: 2 unverified specifics
-Fix or discard: content/articles/drafts/trump-backs-nvidia-ceo-jensen-huang-following-bipartisan-congressional-scru.json
+Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
+Fix or discard: content/articles/drafts/openai-and-anthropic-identify-weaknesses-in-underlying-internet-cryptograph.json
 
 ### models
   gemini-2.5-pro
@@ -99,6 +109,10 @@ would pick: gemini-3.8-flash
   Nvidia Reinstates Jensen Huang as Chief Executive Following Board Reversal
   1963 words · FAILS: 15 unverified specifics
   not in the sources: Santa Clara, United States, Eastern Time, Democratic Party, 30 per cent, 27 per cent, 33 per cent, 7 per cent
+- openai-and-anthropic-identify-weaknesses-in-underlying-internet-cryptograph
+  OpenAI and Anthropic Identify Weaknesses in Underlying Internet Cryptography
+  3009 words · FAILS: summary, 1 unverified specifics
+  not in the sources: United States
 - openai-counter-sues-apple-over-hardware-trade-secrets-and-staff-poaching-cl
   OpenAI Counter-Sues Apple Over Hardware Trade Secrets and Staff Poaching Claims
   1895 words · FAILS: 1 unverified specifics
