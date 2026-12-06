@@ -109,8 +109,8 @@ const TOP_50_DIRECTORY: Record<string, {
     cleanName: 'ChatGPT',
     shortTagline: 'The global standard in AI reasoning...',
     domain: 'openai.com',
-    badges: ['Conversational AI', 'GPT-4o & o1', 'Code Interpreter', 'Multimodal Vision', 'Custom GPTs'],
-    summary: 'The benchmark conversational intelligence platform setting industry standards for reasoning, creative drafting, and multi-turn workflows.',
+    badges: ['GPT-6 Models', 'Voice & Vision', 'Free & Paid Plans', 'Reasoning Models', 'API Access'],
+    summary: 'OpenAI\u2019s assistant: Free, Go, Plus and Pro plans built on the GPT-6 and GPT-5.6 model families.',
   },
   'claude': {
     cleanName: 'Claude',

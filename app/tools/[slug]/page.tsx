@@ -98,8 +98,8 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Claude (claude.ai) Review, Models & Artifacts (2026) | Top AI Tools';
     pageDesc = 'Claude review: Anthropic\u2019s assistant, its Fable, Opus, Sonnet and Haiku model families, the Artifacts workspace, Claude Code and API access. Check the vendor page for current plans and limits.';
   } else if (slug === 'chatgpt' || slug === 'gpt-4o') {
-    pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
+    pageTitle = 'ChatGPT (chatgpt.com) Review, Plans & GPT-6 Models (2026) | Top AI Tools';
+    pageDesc = 'ChatGPT review: the Free, Go, Plus and Pro plans, the GPT-6 and GPT-5.6 model families, and where to check current usage limits and model access.';
   } else if (slug === 'deepl' || slug === 'deepl-translator') {
     pageTitle = 'DeepL Translator (deepl.com) Review, Pricing & API (2026) | Top AI Tools';
     pageDesc = 'DeepL review with verified Free, Individual, Team and Business limits, document translation, glossaries, translation memory and API character allowances.';
@@ -498,20 +498,20 @@ const BRAND_METADATA: Record<string, {
   'chatgpt': {
     domain: 'chatgpt.com',
     url: 'https://chatgpt.com',
-    cleanName: 'ChatGPT (GPT-4o) (chatgpt.com)',
-    tagline: 'Leading omni multimodal intelligence platform for text, voice, and visual analysis.',
-    tags: ['Omni Multimodal Intelligence', 'Advanced Voice Mode', 'ChatGPT Canvas', 'Custom GPTs', 'Code Interpreter'],
+    cleanName: 'ChatGPT (chatgpt.com)',
+    tagline: 'OpenAI\u2019s assistant, sold on Free, Go, Plus and Pro plans with the GPT-6 model family.',
+    tags: ['GPT-6 Models', 'Free & Paid Plans', 'Reasoning Models', 'Voice & Vision', 'API Access'],
     paragraphs: [
-      'ChatGPT (chatgpt.com), powered by OpenAI flagship GPT-4o model, is the most widely adopted conversational AI system globally. It processes text, spoken audio, and visual inputs across a unified neural network.',
-      'The platform features Advanced Voice Mode for real-time natural conversations with sub-300ms audio turnaround. With ChatGPT Canvas and the sandboxed Python Code Interpreter, users write articles, refactor code, and analyze large databases directly inside the browser.',
-      'Professionals and businesses build custom GPTs to automate workflows. Enterprise plans include SOC2 compliance, team collaboration workspaces, and administrative analytics.'
+      'ChatGPT (chatgpt.com) is OpenAI\u2019s assistant. It answers in text and voice, reads images and files, and is sold on Free, Go, Plus and Pro plans.',
+      'As of December 2026 the model picker lists the GPT-6 family (Sol, Luna and Astra variants), GPT-5.6 (Sol, Sol Pro, Terra and Luna) and GPT-5 Thinking Mini. Higher tiers such as GPT-6 Astra and GPT-6.1 Sol are limited to Plus and Pro.',
+      'Plans and limits change often. Confirm current pricing, usage caps and model access on the vendor\u2019s pricing page before committing.'
     ],
     features: [
-      'Omni multimodal intelligence supporting text, visual imagery, and real-time audio reasoning',
-      'Advanced Voice Mode offering human-like vocal inflection, tone changes, and live interruptions',
-      'Interactive ChatGPT Canvas workspace for side-by-side writing and software development',
-      'Built-in Python Code Interpreter for automated data science, statistical analysis, and graphing',
-      'Custom GPT marketplace with over three million specialized community assistants and tools'
+      'GPT-6 and GPT-5.6 model families with named variants',
+      'Free, Go, Plus and Pro subscription tiers',
+      'Text, voice and image input in one interface',
+      'API access through OpenAI',
+      'Plan pages list exact prices and usage limits'
     ],
   },
   'deepl': {
