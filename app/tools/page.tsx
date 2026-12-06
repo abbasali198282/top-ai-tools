@@ -4,15 +4,21 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import { FALLBACK_TOOL_COUNT } from '@/lib/site-stats';
+import { socialMeta } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
+const DIRECTORY_TITLE = 'Top AI Tools 2026 Directory | Complete Indexed Catalog';
+const DIRECTORY_DESCRIPTION =
+  'Explore all verified artificial intelligence platforms, applications, and models in 2026.';
+
 export const metadata: Metadata = {
-  title: 'Top AI Tools 2026 Directory | Complete Indexed Catalog',
-  description: 'Explore all verified artificial intelligence platforms, applications, and models in 2026.',
+  title: DIRECTORY_TITLE,
+  description: DIRECTORY_DESCRIPTION,
   alternates: {
     canonical: 'https://www.topai-tools.org/tools',
   },
+  ...socialMeta({ title: DIRECTORY_TITLE, description: DIRECTORY_DESCRIPTION, path: '/tools' }),
 };
 
 const supabase = createClient(
@@ -29,6 +35,9 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
   const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
   const PAGE_SIZE = 24;
   const offset = (currentPage - 1) * PAGE_SIZE;
+  // PostgREST caps a response at 1,000 rows by default; the catalogue is far
+  // smaller, so one ordered fetch is deduplicated and then sliced into pages.
+  const FETCH_LIMIT = 1000;
 
   let query = supabase
     .from('tools')
@@ -38,19 +47,19 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
     query = query.ilike('pricing_type', `%${resolvedParams.pricing}%`);
   }
 
-  // Fetch a slightly larger batch to absorb internal deduplication drops safely
-  const { data: rawTools, count } = await query
+  // The id tiebreaker keeps the order identical between requests. Without it,
+  // tools with equal ratings could swap places from one page to the next, so a
+  // tool could appear on two pages or on none.
+  const { data: rawTools } = await query
     .order('rating', { ascending: false, nullsFirst: false })
-    .range(offset, offset + PAGE_SIZE + 10);
-
-  const totalIndexed = count || FALLBACK_TOOL_COUNT;
-  const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
+    .order('id', { ascending: true })
+    .limit(FETCH_LIMIT);
 
   // 🛡️ ABSOLUTE MASTER DEDUPLICATION SHIELD (ID, Slug, & Name Cleanse)
   const seenIds = new Set<string>();
   const seenSlugs = new Set<string>();
   const seenNames = new Set<string>();
-  const uniqueToolList: any[] = [];
+  const uniqueMasterList: any[] = [];
 
   for (const tool of (rawTools || [])) {
     const id = tool.id;
@@ -71,10 +80,16 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
     if (id) seenIds.add(id);
     seenSlugs.add(cleanSlug);
     seenNames.add(cleanName);
-    uniqueToolList.push(tool);
-
-    if (uniqueToolList.length >= PAGE_SIZE) break; // Strict page limit enforcement
+    uniqueMasterList.push(tool);
   }
+
+  // Pages are cut from the deduplicated list, so a dropped duplicate can no
+  // longer shift rows from one page onto the next.
+  const totalPages = Math.max(1, Math.ceil(uniqueMasterList.length / PAGE_SIZE));
+  const uniqueToolList = uniqueMasterList.slice(offset, offset + PAGE_SIZE);
+  // Count what is actually listed. The raw table count includes rows with
+  // duplicate or malformed slugs that the dedupe above removes.
+  const uniqueTotal = uniqueMasterList.length || FALLBACK_TOOL_COUNT;
 
   const visiblePages: number[] = [];
   const startPage = Math.max(1, currentPage - 2);
@@ -91,7 +106,7 @@ export default async function DirectoryPage(props: DirectoryPageProps) {
         <header className="border-b border-slate-800/80 pb-8 flex flex-wrap items-center justify-between gap-4">
           <div>
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-3">
-              ◆ Top AI Tools 2026 Catalog • {totalIndexed.toLocaleString()} Verified Tools
+              ◆ Top AI Tools 2026 Catalog • {uniqueTotal.toLocaleString()} Verified Tools
             </div>
             <h1 className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               AI Tools Directory

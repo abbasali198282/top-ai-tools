@@ -3,16 +3,21 @@ import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
 import Top50Card from '@/components/Top50Card';
 import { TOP_50 } from '@/lib/top50';
+import { socialMeta } from '@/lib/seo';
 
 const BASE_URL = 'https://www.topai-tools.org';
 
+const TOP50_TITLE = 'Top 50 AI Tools 2026: Capability Leaderboard';
+const TOP50_DESCRIPTION =
+  'The 50 most capable AI tools of 2026, picked by the research desk for breadth of use cases, platform and API depth, and adoption. Linked to verified reviews and pricing.';
+
 export const metadata: Metadata = {
-  title: 'Top 50 AI Tools 2026: Capability Leaderboard',
-  description:
-    'The 50 most capable AI tools of 2026, picked by the research desk for breadth of use cases, platform and API depth, and adoption. Linked to verified reviews and pricing.',
+  title: TOP50_TITLE,
+  description: TOP50_DESCRIPTION,
   alternates: {
     canonical: `${BASE_URL}/top-50`,
   },
+  ...socialMeta({ title: TOP50_TITLE, description: TOP50_DESCRIPTION, path: '/top-50' }),
 };
 
 const supabase = createClient(

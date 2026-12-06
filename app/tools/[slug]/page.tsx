@@ -10,6 +10,8 @@ import NavbarHeader from '@/components/NavbarHeader';
 import ReviewForm from '@/components/ReviewForm';
 import ToolBrandSquircle from '@/components/ToolBrandSquircle';
 import { getToolScreenshot } from '@/lib/tool-screenshots';
+import { socialMeta } from '@/lib/seo';
+import { TOP_50 } from '@/lib/top50';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -93,8 +95,8 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Anyword (anyword.com) Review, Pricing & Predictive Copy (2026) | Top AI Tools';
     pageDesc = 'Anyword review with verified Starter and Data-Driven prices, prediction allowances, unlimited copy generation and how far a performance score can be trusted.';
   } else if (slug === 'claude-3-5-sonnet' || slug === 'claude') {
-    pageTitle = 'Claude 3.5 Sonnet (claude.ai) Review, Artifacts & Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Claude 3.5 Sonnet (claude.ai). Explore 200K context window benchmarks, Claude Artifacts workspace, and Computer Use API coding capabilities.';
+    pageTitle = 'Claude (claude.ai) Review, Models & Artifacts (2026) | Top AI Tools';
+    pageDesc = 'Claude review: Anthropic\u2019s assistant, its Fable, Opus, Sonnet and Haiku model families, the Artifacts workspace, Claude Code and API access. Check the vendor page for current plans and limits.';
   } else if (slug === 'chatgpt' || slug === 'gpt-4o') {
     pageTitle = 'ChatGPT (GPT-4o) (chatgpt.com) Review, Features & Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ChatGPT (GPT-4o) (chatgpt.com). Explore Advanced Voice Mode, ChatGPT Canvas, Code Interpreter data analysis, and GPT-4o benchmarks.';
@@ -165,7 +167,7 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
   } else if (slug === 'deepseek' || slug === 'deepseek-r1' || slug === 'deepseek-v3') {
-    pageTitle = 'DeepSeek V3 & R1 (deepseek.com) Review, API Pricing & V4 Specs (2026) | Top AI Tools';
+    pageTitle = 'DeepSeek (deepseek.com) Review, V4 API Pricing & Specs (2026) | Top AI Tools';
     pageDesc = 'DeepSeek review with verified API prices for deepseek-flash and deepseek-v4-pro, 1M-token context, off-peak discounts, and what replaced the V3 and R1 models.';
   } else if (slug === 'superhuman' || slug === 'superhuman-ai') {
     pageTitle = 'Superhuman AI (superhuman.com) Review, AI Email Client & Benchmarks (2026) | Top AI Tools';
@@ -192,7 +194,7 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'Make (make.com) Review, Pricing & Automation Specs (2026) | Top AI Tools';
     pageDesc = 'Make review with verified credit-based pricing, the visual scenario builder, free routers and error handlers, and how credits compare with task pricing.';
   } else if (slug === 'runway-gen3') {
-    pageTitle = 'Runway Gen-3 & Gen-4.5 (runway.com) Review, Pricing & Specs (2026) | Top AI Tools';
+    pageTitle = 'Runway (runway.com) Review, Pricing & Gen-4.5 Video Specs (2026) | Top AI Tools';
     pageDesc = 'Runway review with verified plan prices and credits, Gen-4.5 video costs, Gen-3 Alpha status, App Studio, Runway MCP and export limits.';
   } else if (slug === 'topaz-labs') {
     pageTitle = 'Topaz Labs (topazlabs.com) Review, Pricing & Upscaling Specs (2026) | Top AI Tools';
@@ -271,11 +273,7 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     alternates: {
       canonical: `/tools/${slug}`,
     },
-    openGraph: {
-      title: pageTitle,
-      description: pageDesc,
-      url: `https://www.topai-tools.org/tools/${slug}`,
-    },
+    ...socialMeta({ title: pageTitle, description: pageDesc, path: `/tools/${slug}` }),
   };
 }
 
@@ -481,20 +479,20 @@ const BRAND_METADATA: Record<string, {
   'claude': {
     domain: 'claude.ai',
     url: 'https://claude.ai',
-    cleanName: 'Claude 3.5 Sonnet (claude.ai)',
-    tagline: 'Frontier AI reasoning engine excelling at software engineering, coding, and deep analysis.',
-    tags: ['Claude Artifacts', 'Code Refactoring', '200K Context Window', 'Computer Use API', 'Frontier LLM'],
+    cleanName: 'Claude (claude.ai)',
+    tagline: 'Anthropic\u2019s AI assistant for writing, analysis and coding, with Artifacts and Claude Code.',
+    tags: ['Claude Artifacts', 'Claude Code', 'Model Families', 'API Access', 'Connectors'],
     paragraphs: [
-      'Claude 3.5 Sonnet (claude.ai) is Anthropics flagship reasoning model engineered for developers, technical writers, and enterprises. It sets industry benchmarks for code generation and multi-step logic.',
-      'The platform introduces Claude Artifacts, a dedicated side-by-side workspace for previewing React components, diagrams, and live websites. With a 200K context window, it ingests entire codebases and legal documents without losing retrieval precision.',
-      'Teams deploy Claude through the web chat interface or cloud APIs on AWS Bedrock and Google Cloud Vertex AI. Its experimental Computer Use API enables autonomous desktop automation, mouse navigation, and automated software testing.'
+      'Claude (claude.ai) is Anthropic\u2019s AI assistant. It runs on the web, in desktop and mobile apps, and through an API, and it is used for writing, analysis, research and software work.',
+      'Anthropic sells Claude as several model families. As of December 2026 the current releases are Claude Fable 5.2, Opus 5.5, Sonnet 5.5 and Haiku 5.5. Plans, usage limits and prices change often, so confirm them on the vendor\u2019s pricing page.',
+      'Artifacts opens generated code, documents and diagrams in a panel beside the chat. Claude Code lets developers delegate coding tasks from the terminal, desktop app or mobile app, and companion products connect Claude to Chrome, Excel, PowerPoint and Google Workspace.'
     ],
     features: [
-      'Frontier coding accuracy with top-tier scores on HumanEval and real-world refactoring',
-      'Interactive Claude Artifacts workspace for live frontend previews and code iterations',
-      'Expansive 200,000 token context window for seamless analysis of massive codebases',
-      'Autonomous Computer Use API capability for operating system desktop automation',
-      'Enterprise API availability through AWS Bedrock, Google Cloud Vertex, and Anthropic'
+      'Fable, Opus, Sonnet and Haiku model families, currently numbered 5.x',
+      'Artifacts panel for live previews of code, documents and diagrams',
+      'Claude Code for delegating coding work from the terminal, desktop or mobile',
+      'Web, desktop and mobile apps plus an API',
+      'Companion products for Chrome, Excel, PowerPoint and Google Workspace'
     ],
   },
   'chatgpt': {
@@ -938,11 +936,11 @@ const BRAND_METADATA: Record<string, {
   'deepseek': {
     domain: 'deepseek.com',
     url: 'https://www.deepseek.com',
-    cleanName: 'DeepSeek V3 & R1 (deepseek.com)',
+    cleanName: 'DeepSeek (deepseek.com)',
     tagline: 'Low-cost API for DeepSeek models with a 1M-token context window.',
     tags: ['DeepSeek V4', '1M Context', 'Thinking Mode', 'OpenAI-Compatible', 'Off-Peak Pricing'],
     paragraphs: [
-      'DeepSeek V3 & R1 (deepseek.com) is the listing name for DeepSeek, a lab that publishes open models and sells API access at low prices. The V3 and R1 models have since been superseded by the V4 family.',
+      'DeepSeek (deepseek.com) is a lab that publishes open models and sells API access at low prices. Its earlier V3 and R1 models have been superseded by the V4 family.',
       'The current API serves deepseek-flash and deepseek-v4-pro, both with a 1M-token context window and up to 384K output tokens. Flash accepts images, while Pro focuses on harder reasoning and does not take image input.',
       'Pricing splits into peak and off-peak windows, and off-peak rates are half price. Flash starts at $0.15 per million input tokens off-peak, and Pro at $0.66. Both work with OpenAI-style and Anthropic-style endpoints.'
     ],
@@ -1014,11 +1012,11 @@ const BRAND_METADATA: Record<string, {
   'runway': {
     domain: 'runway.com',
     url: 'https://runway.com',
-    cleanName: 'Runway Gen-3 Alpha (runway.com)',
+    cleanName: 'Runway (runway.com)',
     tagline: 'Generative video platform now led by the Gen-4.5 model.',
     tags: ['Gen-4.5 Video', 'AI Video Editing', 'App Studio', 'Runway MCP', '4K Upscale'],
     paragraphs: [
-      'Runway Gen-3 Alpha (runway.com) is the listing name for Runway, a generative video platform for filmmakers and marketers. Gen-3 Alpha has been superseded, and the current flagship model is Gen-4.5.',
+      'Runway (runway.com) is a generative video platform for filmmakers and marketers. Gen-3 Alpha, the model this listing was created for, has been superseded, and the current flagship is Gen-4.5.',
       'Gen-4.5 uses 12 credits per second of video. Standard costs $15 per month or $12 yearly with 625 credits, Pro is $35 or $28 with 2,250 credits, and Max is $95 or $76 with 9,500 credits and rollover.',
       'Paid plans reach the full model set, including Aleph 2.0, Kling 4.0, Seedance 2.5 and Nano Banana Pro. App Studio builds creative apps on those models, and Runway MCP connects them to AI clients.'
     ],
@@ -1614,6 +1612,9 @@ export default async function ToolDetailPage(props: any) {
   const guide = getToolGuide(tool.slug);
   const guideLimits = guide ? guide.limitations.slice(0, 2) : [];
   const screenshot = getToolScreenshot(tool.slug);
+  // Only tools that are actually in the Top 50 list get that breadcrumb step;
+  // every other tool points back to the full directory instead.
+  const inTop50 = TOP_50.some((entry) => entry.slug === tool.slug);
 
   // Same-category tools for the internal-linking "keep exploring" block
   const { data: relatedTools } = await supabase
@@ -1702,7 +1703,11 @@ export default async function ToolDetailPage(props: any) {
         <nav className="flex items-center space-x-2 text-xs text-slate-400">
           <Link href="/" className="hover:text-cyan-400 transition">Home</Link>
           <span>/</span>
-          <Link href="/top-50" className="hover:text-cyan-400 transition">Top 50</Link>
+          {inTop50 ? (
+            <Link href="/top-50" className="hover:text-cyan-400 transition">Top 50</Link>
+          ) : (
+            <Link href="/tools" className="hover:text-cyan-400 transition">AI Tools</Link>
+          )}
           <span>/</span>
           <span className="text-slate-200 font-semibold">{displayName}</span>
         </nav>

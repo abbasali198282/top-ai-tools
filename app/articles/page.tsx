@@ -2,14 +2,19 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import { getAllArticles } from '@/lib/article-store';
+import { socialMeta } from '@/lib/seo';
+
+const ARTICLES_TITLE = 'AI, Tech & World Research Articles 2026';
+const ARTICLES_DESCRIPTION =
+  'Original, sourced analysis of AI, new technology, laptops, coding and the wider world. Every dispatch cites its reporting, images and books, and links to the primary sources.';
 
 export const metadata: Metadata = {
-  title: 'AI, Tech & World Research Articles 2026',
-  description:
-    'Original, sourced analysis of AI, new technology, laptops, coding and the wider world. Every dispatch cites its reporting, images and books, and links to the primary sources.',
+  title: ARTICLES_TITLE,
+  description: ARTICLES_DESCRIPTION,
   alternates: {
     canonical: 'https://www.topai-tools.org/articles',
   },
+  ...socialMeta({ title: ARTICLES_TITLE, description: ARTICLES_DESCRIPTION, path: '/articles' }),
 };
 
 export default function ArticlesIndexPage() {

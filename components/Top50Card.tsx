@@ -116,7 +116,7 @@ const TOP_50_DIRECTORY: Record<string, {
     cleanName: 'Claude',
     shortTagline: 'Frontier reasoning & Artifacts...',
     domain: 'anthropic.com',
-    badges: ['Claude 3.5 Sonnet', 'Interactive Artifacts', '200K Context', 'Code Reasoning', 'Document Analysis'],
+    badges: ['Fable, Opus, Sonnet & Haiku', 'Interactive Artifacts', 'Claude Code', 'Document Analysis', 'API & Connectors'],
     summary: 'Anthropic leading AI assistant recognized for natural prose, deep mathematical logic, codebase engineering, and interactive Artifacts.',
   },
   'superhuman': {

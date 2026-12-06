@@ -5,18 +5,22 @@ import DirectoryToolCard from '@/components/DirectoryToolCard';
 import LiveNewsTicker from '@/components/LiveNewsTicker';
 import { FALLBACK_TOOL_COUNT, getIndexedToolCount } from '@/lib/site-stats';
 import { getSiteReviewStats } from '@/lib/site-reviews';
+import { socialMeta } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
 export async function generateMetadata(): Promise<Metadata> {
   const indexedCount = await getIndexedToolCount();
+  const title = `Top AI Tools 2026: ${indexedCount.toLocaleString()} Best AI Software, Reviews & Comparisons`;
+  const description = `Compare ${indexedCount} AI tools with verified pricing, real features and cited sources. Independent reviews of coding agents, writing assistants, image and audio generators, and research tools.`;
 
   return {
-    title: `Top AI Tools 2026: ${indexedCount.toLocaleString()} Best AI Software, Reviews & Comparisons`,
-    description: `Compare ${indexedCount} AI tools with verified pricing, real features and cited sources. Independent reviews of coding agents, writing assistants, image and audio generators, and research tools.`,
+    title,
+    description,
     alternates: {
       canonical: 'https://www.topai-tools.org',
     },
+    ...socialMeta({ title, description, path: '' }),
   };
 }
 
@@ -75,14 +79,14 @@ export default async function HomePage(props: HomePageProps) {
     }
   }
 
-  const FETCH_LIMIT = 250; 
-  const { data: rawTools, count } = await query
+  // The list is deduplicated and then sliced into pages below, so the fetch
+  // has to cover the whole catalogue. With a 250-row cap, every page past
+  // roughly the tenth rendered empty while the pager still advertised it.
+  const FETCH_LIMIT = 1000;
+  const { data: rawTools } = await query
     .order('rating', { ascending: false, nullsFirst: false })
     .order('id', { ascending: true })
     .limit(FETCH_LIMIT);
-
-  const totalIndexed = count || FALLBACK_TOOL_COUNT;
-  const totalPages = Math.ceil(totalIndexed / PAGE_SIZE);
 
   // 🛡️ GLOBAL DEDUPLICATION SHIELD
   const seenIds = new Set<string>();
@@ -112,6 +116,10 @@ export default async function HomePage(props: HomePageProps) {
     uniqueMasterList.push(tool);
   }
 
+  const totalPages = Math.max(1, Math.ceil(uniqueMasterList.length / PAGE_SIZE));
+  // Count what the directory actually lists; the raw table count includes
+  // duplicate-slug rows removed by the dedupe above.
+  const totalIndexed = uniqueMasterList.length || FALLBACK_TOOL_COUNT;
   const startIndex = (currentPage - 1) * PAGE_SIZE;
   const uniqueRenderList = uniqueMasterList.slice(startIndex, startIndex + PAGE_SIZE);
 
@@ -220,7 +228,7 @@ export default async function HomePage(props: HomePageProps) {
           <h1 className="text-4xl sm:text-6xl font-black text-white tracking-tight leading-[1.15]">
             Top AI Tools 2026: {totalIndexed.toLocaleString()} Best AI Software,<br />
             <span className="bg-clip-text text-transparent bg-gradient-to-r from-purple-400 via-indigo-400 to-cyan-400">
-              Reviews, Comparisons &amp; Benchmarks
+              Reviews, Comparisons &amp; Pricing
             </span>
           </h1>
 

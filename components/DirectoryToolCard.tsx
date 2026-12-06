@@ -69,7 +69,7 @@ export default function DirectoryToolCard({
             <h3 className="text-sm font-black text-white truncate">{name}</h3>
           </div>
           <p className="text-[11px] text-slate-400 line-clamp-1 font-normal">
-            {tagline || description || 'Explore empirical benchmarks.'}
+            {tagline || description || 'Explore features, pricing and details.'}
           </p>
         </div>
 

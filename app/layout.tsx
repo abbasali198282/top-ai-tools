@@ -33,7 +33,6 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: 'website',
       locale: 'en_US',
-      url: 'https://www.topai-tools.org',
       siteName: 'Top AI Tools',
       title: 'Top AI Tools 2026 | AI Tool Reviews, Pricing & Comparisons',
       description,
