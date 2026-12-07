@@ -1,39 +1,12 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47667226365
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47896780199
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-2 candidates (each confirmed by 2+ desks):
-
-[1] OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-    AI · 2026-12-05 · techcrunch.com, theverge.com
-[2] Jensen Huang does not recall
-    AI · 2026-12-05 · techcrunch.com, bbc.com, theguardian.com, theverge.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-  source ok: techcrunch.com (698 words)
-  source ok: theverge.com (292 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.8-flash replied in 210s
-  draft is 209 words short, asking for more sourced detail
-  gemini-3.8-flash replied in 237s
-
-Not in the source text (1):
-  - United States
-
-Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
-Fix or discard: content/articles/drafts/openai-and-anthropic-identify-weaknesses-in-underlying-internet-cryptograph.json
+No candidates. Run research first.
 
 ### models
   gemini-2.5-pro
