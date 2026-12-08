@@ -1,15 +1,57 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/47896780199
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48124840022
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-No candidate has two independent reports yet. Nothing to draft.
+
+3 candidates (each confirmed by 2+ desks):
+
+[1] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
+    Business · 2026-12-08 · bbc.com, techcrunch.com
+[2] Google’s Nano Banana 3 adds layers to take on pro image editing
+    AI · 2026-12-08 · techcrunch.com, theverge.com
+[3] The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
+    AI · 2026-12-08 · techcrunch.com, theverge.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-No candidates. Run research first.
+Drafting: Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
+  source ok: bbc.com (545 words)
+  source ok: techcrunch.com (539 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 81s
+
+Draft ready: content/articles/drafts/us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch.json (2622 words)
+Review it, then publish with: node scripts/article-pipeline.cjs approve us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch
 
 ### models
-  gemini-2.5-pro
   gemini-2.5-flash
   gemini-2.5-flash-lite
   gemini-2.5-flash-image
@@ -25,6 +67,7 @@ No candidates. Run research first.
   gemini-3.1-flash-image
   gemini-3.1-flash-lite-image
   gemini-nano-banana-2.1
+  gemini-nano-banana-3
   gemini-3.5-flash
   gemini-3.5-flash-lite
   gemini-omni-flash-preview
@@ -101,3 +144,6 @@ would pick: gemini-3.8-flash
   Trump Backs Nvidia CEO Jensen Huang Following Bipartisan Congressional Scrutiny
   2219 words · FAILS: 2 unverified specifics
   not in the sources: United States, Federal Bureau
+- us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch
+  US Charges Three Executives in Megaspeed Scheme to Divert Nvidia GPUs to China
+  2622 words · passes gate
