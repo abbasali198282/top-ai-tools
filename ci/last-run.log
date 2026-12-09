@@ -1,55 +1,29 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48124840022
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48398097109
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-3 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
-    Business · 2026-12-08 · bbc.com, techcrunch.com
-[2] Google’s Nano Banana 3 adds layers to take on pro image editing
-    AI · 2026-12-08 · techcrunch.com, theverge.com
-[3] The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work
-    AI · 2026-12-08 · techcrunch.com, theverge.com
+[1] Megaspeed denies links to man accused of diverting Nvidia chips to China
+    Technology · 2026-12-09 · bbc.com, theverge.com
+[2] Anthropic tries to block Claude AI from being used to crack security systems
+    Technology · 2026-12-09 · bbc.com, theguardian.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China
-  source ok: bbc.com (545 words)
-  source ok: techcrunch.com (539 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+Drafting: Megaspeed denies links to man accused of diverting Nvidia chips to China
+  source ok: bbc.com (556 words)
+  source ok: theverge.com (382 words)
+  gemini-3.8-flash replied in 98s
 
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+Not in the source text (1):
+  - United States
 
-  switching to gemini-3.7-flash
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 81s
-
-Draft ready: content/articles/drafts/us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch.json (2622 words)
-Review it, then publish with: node scripts/article-pipeline.cjs approve us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch
+Saved as a draft, but it fails the publish gate: 1 unverified specifics
+Fix or discard: content/articles/drafts/megaspeed-rejects-us-smuggling-claims-as-indictment-details-nvidia-chip-sch.json
 
 ### models
   gemini-2.5-flash
@@ -113,6 +87,10 @@ would pick: gemini-3.8-flash
   Jensen Huang Steps Down as Nvidia CEO Following Personal Allegations and Scrutiny
   1982 words · FAILS: 5 unverified specifics
   not in the sources: United States, 550 billion, 415 billion, 470 per cent, 31 per cent
+- megaspeed-rejects-us-smuggling-claims-as-indictment-details-nvidia-chip-sch
+  Megaspeed Rejects US Smuggling Claims as Indictment Details Nvidia Chip Scheme
+  2131 words · FAILS: 1 unverified specifics
+  not in the sources: United States
 - meta-muse-charm-wearable-ai-gadget-reported-to-cost-300
   Meta Muse Charm Wearable AI Gadget Reported to Cost $300
   1836 words · FAILS: summary, 1 unverified specifics
