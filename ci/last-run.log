@@ -1,32 +1,32 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48398097109
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48661009295
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
-[1] Megaspeed denies links to man accused of diverting Nvidia chips to China
-    Technology · 2026-12-09 · bbc.com, theverge.com
-[2] Anthropic tries to block Claude AI from being used to crack security systems
-    Technology · 2026-12-09 · bbc.com, theguardian.com
+[1] Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
+    AI · 2026-12-10 · theverge.com, techcrunch.com, bbc.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Megaspeed denies links to man accused of diverting Nvidia chips to China
-  source ok: bbc.com (556 words)
-  source ok: theverge.com (382 words)
-  gemini-3.8-flash replied in 98s
+Drafting: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
+  source ok: theverge.com (987 words)
+  source ok: techcrunch.com (754 words)
+  source ok: bbc.com (633 words)
+  gemini-3.8-flash replied in 84s
+  draft is 72 words short, asking for more sourced detail
+  gemini-3.8-flash replied in 83s
 
 Not in the source text (1):
   - United States
 
-Saved as a draft, but it fails the publish gate: 1 unverified specifics
-Fix or discard: content/articles/drafts/megaspeed-rejects-us-smuggling-claims-as-indictment-details-nvidia-chip-sch.json
+Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
+Fix or discard: content/articles/drafts/nvidia-plans-ownership-retention-on-cloud-ai-hardware-after-diversion-scrut.json
 
 ### models
-  gemini-2.5-flash
   gemini-2.5-flash-lite
   gemini-2.5-flash-image
   gemini-3-flash-preview
@@ -60,6 +60,7 @@ Fix or discard: content/articles/drafts/megaspeed-rejects-us-smuggling-claims-as
   lyria-3.5
   gemini-robotics-er-2-preview
   gemini-2.5-computer-use-preview-10-2025
+  gemini-transcribe-1
   antigravity-preview-05-2026
   antigravity-preview-09-2026
   antigravity-preview-latest
@@ -99,6 +100,10 @@ would pick: gemini-3.8-flash
   Meta Plans Three Hundred Dollar Price for Muse Charm Pocket Hardware
   2101 words · FAILS: 2 unverified specifics
   not in the sources: United States, United Kingdom
+- nvidia-plans-ownership-retention-on-cloud-ai-hardware-after-diversion-scrut
+  Nvidia Plans Ownership Retention on Cloud AI Hardware After Diversion Scrutiny
+  2258 words · FAILS: summary, 1 unverified specifics
+  not in the sources: United States
 - nvidia-reinstates-jensen-huang-as-chief-executive-following-board-reversal
   Nvidia Reinstates Jensen Huang as Chief Executive Following Board Reversal
   1963 words · FAILS: 15 unverified specifics
