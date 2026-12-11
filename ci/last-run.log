@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48661009295
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48895673395
 node: v22.23.5
 
 ### research
@@ -7,24 +7,24 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 1 candidates (each confirmed by 2+ desks):
 
 [1] Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-    AI · 2026-12-10 · theverge.com, techcrunch.com, bbc.com
+    AI · 2026-12-10 · theverge.com, techcrunch.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
 Drafting: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
   source ok: theverge.com (987 words)
-  source ok: techcrunch.com (754 words)
-  source ok: bbc.com (633 words)
-  gemini-3.8-flash replied in 84s
-  draft is 72 words short, asking for more sourced detail
-  gemini-3.8-flash replied in 83s
-
-Not in the source text (1):
-  - United States
-
-Saved as a draft, but it fails the publish gate: summary, 1 unverified specifics
-Fix or discard: content/articles/drafts/nvidia-plans-ownership-retention-on-cloud-ai-hardware-after-diversion-scrut.json
+  source ok: techcrunch.com (756 words)
+  gemini-3.8-flash replied in 170s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Jensen Huang Outlines Nvidia Plan to Retain Ownership of AI Systems to Prevent Diversion",
+  "metaTitle": "Nvidia to Retain AI Cloud System Ownership",
+  "metaDescription": "Nvidia CEO J
+Model did not return JSON. First 200 chars: {
+  "title": "Jensen Huang Outlines Nvidia Plan to Retain Ownership of AI Systems to Prevent Diversion",
+  "metaTitle": "Nvidia to Retain AI Cloud System Ownership",
+  "metaDescription": "Nvidia CEO J
 
 ### models
   gemini-2.5-flash-lite
