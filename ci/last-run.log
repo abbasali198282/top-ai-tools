@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/48895673395
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49031178245
 node: v22.23.5
 
 ### research
@@ -6,25 +6,25 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 1 candidates (each confirmed by 2+ desks):
 
-[1] Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-    AI · 2026-12-10 · theverge.com, techcrunch.com
+[1] What did China get out of the Jensen Huang affair? The looming questions that need answers
+    Technology · 2026-12-12 · theguardian.com, bbc.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling
-  source ok: theverge.com (987 words)
-  source ok: techcrunch.com (756 words)
-  gemini-3.8-flash replied in 170s
+Drafting: What did China get out of the Jensen Huang affair? The looming questions that need answers
+  source ok: theguardian.com (1101 words)
+  source ok: bbc.com (965 words)
+  gemini-3.8-flash replied in 134s
   finish reason: MAX_TOKENS
   Model did not return JSON. First 200 chars: {
-  "title": "Jensen Huang Outlines Nvidia Plan to Retain Ownership of AI Systems to Prevent Diversion",
-  "metaTitle": "Nvidia to Retain AI Cloud System Ownership",
-  "metaDescription": "Nvidia CEO J
+  "title": "Nvidia Faces Congressional Scrutiny Over Espionage Claims and Export Controls",
+  "metaTitle": "Nvidia Inquiries Deepen Over Export Controls",
+  "metaDescription": "US lawmakers investig
 Model did not return JSON. First 200 chars: {
-  "title": "Jensen Huang Outlines Nvidia Plan to Retain Ownership of AI Systems to Prevent Diversion",
-  "metaTitle": "Nvidia to Retain AI Cloud System Ownership",
-  "metaDescription": "Nvidia CEO J
+  "title": "Nvidia Faces Congressional Scrutiny Over Espionage Claims and Export Controls",
+  "metaTitle": "Nvidia Inquiries Deepen Over Export Controls",
+  "metaDescription": "US lawmakers investig
 
 ### models
   gemini-2.5-flash-lite
