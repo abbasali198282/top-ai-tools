@@ -20,7 +20,7 @@ export default function PrivacyPolicy() {
       <div className="space-y-4 text-sm leading-relaxed">
         <p className="text-slate-500 text-xs">Last updated: October 2026</p>
         <p>
-          At Top AI Tools, we respect your personal privacy. This Privacy Policy details our data collection policies and practices across our directory and benchmark resources.
+          At Top AI Tools, we respect your personal privacy. This Privacy Policy details our data collection policies and practices across our directory and editorial pages.
         </p>
         <h2 className="text-xl font-semibold text-white mt-6">Cookies and Web Beacons</h2>
         <p>
@@ -32,7 +32,7 @@ export default function PrivacyPolicy() {
         </p>
         <h2 className="text-xl font-semibold text-white mt-6">Editorial & Affiliate Disclosure</h2>
         <p>
-          Some outbound links on this directory are referral or affiliate links. If you navigate through and purchase a subscription, we may receive a commission at no additional cost to you. All empirical benchmarks, latency tests, and editorial evaluations remain strictly objective and independent.
+          Some outbound links on this directory are referral or affiliate links. If you navigate through and purchase a subscription, we may receive a commission at no additional cost to you. Partnerships do not change the prices we record or the wording of our listings.
         </p>
       </div>
     </main>

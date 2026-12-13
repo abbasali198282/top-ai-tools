@@ -104,16 +104,16 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'DeepL Translator (deepl.com) Review, Pricing & API (2026) | Top AI Tools';
     pageDesc = 'DeepL review with verified Free, Individual, Team and Business limits, document translation, glossaries, translation memory and API character allowances.';
   } else if (slug === 'hugging-face' || slug === 'huggingface') {
-    pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Hugging Face Hub (huggingface.co) Review, Models & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Hugging Face Hub (huggingface.co). Explore open-source models, safetensors storage, inference endpoints, and spaces demo hosting.';
   } else if (slug === 'v0' || slug === 'v0-by-vercel') {
-    pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'v0 by Vercel (v0.dev) Review, UI Components & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Generate production React components with shadcn/ui, Tailwind CSS, live previews, and 1-click deployments.';
   } else if (slug === 'midjourney' || slug === 'midjourney-v6') {
     pageTitle = 'Midjourney V8.2 (midjourney.com) Review, Pricing & Video Specs (2026) | Top AI Tools';
     pageDesc = 'Midjourney V8.2 review with verified plans from $10 to $120, fast GPU hours, video limits, style and character references, and who needs Pro for commercial use.';
   } else if (slug === 'perplexity' || slug === 'perplexity-ai') {
-    pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Perplexity AI (perplexity.ai) Review, Pro Search & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Perplexity AI (perplexity.ai). Explore conversational search synthesis, Pro Search mode, inline citations, Sonar API, and academic research filters.';
   } else if (slug === 'audiopen') {
     pageTitle = 'AudioPen (audiopen.ai) Review, Pricing & Voice Notes (2026) | Top AI Tools';
@@ -125,13 +125,13 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'AudioShake (audioshake.ai) Review, Pricing & Stem Separation (2026) | Top AI Tools';
     pageDesc = 'AudioShake review with verified Indie stem prices, output formats and bit rate, API billing per minute and when separation beats original multitracks.';
   } else if (slug === 'bito' || slug === 'bito-ai') {
-    pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Bito AI (bito.ai) Review, AI Code Review & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bito AI (bito.ai). Explore automated pull request reviews, unit test generation, IDE integrations, and zero code retention security.';
   } else if (slug === 'sora' || slug === 'openai-sora') {
     pageTitle = 'OpenAI Sora (sora.com) Review: Closed in 2026 | Top AI Tools';
     pageDesc = 'Sora (sora.com) was discontinued. The web and app closed on 26 April 2026 and the API followed on 24 September 2026. This page records what it did and how to export content before deletion.';
   } else if (slug === 'bolt' || slug === 'bolt-new') {
-    pageTitle = 'Bolt.new by StackBlitz (bolt.new) Review, WebContainers & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Bolt.new by StackBlitz (bolt.new) Review, WebContainers & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bolt.new by StackBlitz (bolt.new). Explore in-browser WebContainer development, fullstack prompt execution, and Netlify deployment.';
   } else if (slug === 'agentgpt' || slug === 'agent-gpt') {
     pageTitle = 'AgentGPT (agentgpt.reworkd.ai) Review: Sunset in 2025 (2026) | Top AI Tools';
@@ -140,49 +140,49 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageTitle = 'OpenAI Whisper (openai.com) Review, Pricing & Speech-to-Text (2026) | Top AI Tools';
     pageDesc = 'Whisper review with the verified API rate of $0.006 per minute, MIT-licensed open weights, model sizes, memory needs and the 25 MB upload cap.';
   } else if (slug === 'bing' || slug === 'bing-image-creator') {
-    pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Bing Image Creator (bing.com) Review, DALL-E 3 & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Bing Image Creator (bing.com). Explore OpenAI DALL-E 3 image generation, Microsoft Designer integration, daily boosts, and C2PA credentials.';
   } else if (slug === 'babyagi') {
-    pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'BabyAGI (babyagi.org) Review, Autonomous Agent & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of BabyAGI (babyagi.org). Explore autonomous AI agent loops, vector task planning, LangChain integrations, and recursive execution.';
   } else if (slug === 'askcodi') {
-    pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'AskCodi (askcodi.com) Review, AI Code Assistant & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of AskCodi (askcodi.com). Explore AI pair programming, Codi Workbooks, unit test generation, SQL synthesis, and VS Code integration.';
   } else if (slug === 'suno' || slug === 'suno-ai') {
     pageTitle = 'Suno v6 (suno.com) Review, Pricing & AI Music Specs (2026) | Top AI Tools';
     pageDesc = 'Suno v6 review with verified plans, monthly credits and downloads, commercial rights, stem separation, Studio editing and the v6-mini, v6 and v6-wild models.';
   } else if (slug === 'windsurf' || slug === 'windsurf-codeium') {
-    pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Windsurf by Codeium (codeium.com) Review, Cascade IDE & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Windsurf by Codeium (codeium.com). Explore agentic Cascade workflows, Supercomplete multi-line autocomplete, and real-time codebase awareness.';
   } else if (slug === 'cursor') {
-    pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Cursor (cursor.com) Review, AI Code Editor & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Cursor (cursor.com). Explore AI code editing, multi-file Composer, codebase indexing, speculative autocomplete, and VS Code migration.';
   } else if (slug === 'elevenlabs') {
-    pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'ElevenLabs (elevenlabs.io) Review, Voice Cloning & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of ElevenLabs (elevenlabs.io). Explore AI voice cloning, text-to-speech synthesis, multilingual dubbing, and real-time voice agent streaming.';
   } else if (slug === 'aider' || slug === 'aider-ai') {
-    pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Aider AI (aider.chat) Review, Pair Programming & Git Workflows (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Aider AI (aider.chat). Explore terminal pair programming, tree-sitter repo maps, automatic git commits, and multi-file code editing.';
   } else if (slug === 'groq') {
-    pageTitle = 'Groq LPU Inference Engine (groq.com) Review & Speed Benchmarks (2026) | Top AI Tools';
-    pageDesc = 'Comprehensive review of Groq LPU Inference Engine (groq.com). Explore 750 tokens/sec throughput, SRAM memory architecture, and sub-90ms time-to-first-token benchmarks.';
+    pageTitle = 'Groq LPU Inference Engine (groq.com) Review, Speed & Pricing (2026) | Top AI Tools';
+    pageDesc = 'Groq review covering its LPU inference hardware, the Speed claims Groq publishes, supported open models, and current API pricing.';
   } else if (slug === 'deepseek' || slug === 'deepseek-r1' || slug === 'deepseek-v3') {
     pageTitle = 'DeepSeek (deepseek.com) Review, V4 API Pricing & Specs (2026) | Top AI Tools';
     pageDesc = 'DeepSeek review with verified API prices for deepseek-flash and deepseek-v4-pro, 1M-token context, off-peak discounts, and what replaced the V3 and R1 models.';
   } else if (slug === 'superhuman' || slug === 'superhuman-ai') {
-    pageTitle = 'Superhuman AI (superhuman.com) Review, AI Email Client & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Superhuman AI (superhuman.com) Review, AI Email Client & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Superhuman AI (superhuman.com). Explore the AI email client from the company formerly known as Grammarly, including split inbox, Instant Reply and Auto Labels.';
   } else if (slug === 'devin') {
-    pageTitle = 'Devin AI (devin.ai) Review, Autonomous Coding Agent & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Devin AI (devin.ai) Review, Autonomous Coding Agent & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Devin AI (devin.ai) by Cognition. Explore autonomous software engineering, parallel cloud agents, pull request reviews, and enterprise deployment.';
   } else if (slug === 'github-copilot') {
-    pageTitle = 'GitHub Copilot (github.com) Review, AI Pair Programming & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'GitHub Copilot (github.com) Review, AI Pair Programming & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of GitHub Copilot (github.com). Explore inline completions, Copilot Chat, multi-model routing, agent mode, and enterprise code security.';
   } else if (slug === 'gemini-advanced') {
-    pageTitle = 'Google Gemini Advanced (gemini.google.com) Review, Multimodal AI & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'Google Gemini Advanced (gemini.google.com) Review, Multimodal AI & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of Google Gemini Advanced (gemini.google.com). Explore multimodal reasoning, 1M-token context, Deep Research, Canvas, and Workspace integration.';
   } else if (slug === 'v0-dev') {
-    pageTitle = 'v0 by Vercel (v0.dev) Review, AI UI Generation & Benchmarks (2026) | Top AI Tools';
+    pageTitle = 'v0 by Vercel (v0.dev) Review, AI UI Generation & Pricing (2026) | Top AI Tools';
     pageDesc = 'Comprehensive review of v0 by Vercel (v0.dev). Explore prompt-to-React generation with shadcn/ui and Tailwind, live previews, and one-click deployment.';
   } else if (slug === 'notion-ai') {
     pageTitle = 'Notion AI (notion.com) Review, Pricing & Agents (2026) | Top AI Tools';

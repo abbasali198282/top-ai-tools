@@ -73,7 +73,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
   return {
     title: { absolute: `Best ${tool.name} Alternatives & Competitors (2026) | Top AI Tools` },
-    description: `Looking for tools like ${tool.name}? Explore the top-rated ${tool.category} competitors, feature benchmarks, and pricing breakdowns.`,
+    description: `Looking for tools like ${tool.name}? Compare ${tool.category} competitors by recorded pricing, listed features, and vendor links.`,
     // Auto-generated comparison pages stay crawlable for users but out of the
     // index: hundreds of near-identical category listings triggered Google's
     // "Crawled - currently not indexed" and "Duplicate without user-selected
@@ -146,7 +146,7 @@ export default async function AlternativesPage({ params }: Props) {
                   href={`/tools/${alt.slug}`}
                   className="px-4 py-2 text-xs bg-indigo-600 hover:bg-indigo-500 text-white font-semibold rounded-xl transition text-center"
                 >
-                  View Benchmarks →
+                  Read the listing →
                 </Link>
               </div>
             </div>

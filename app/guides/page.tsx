@@ -3,8 +3,8 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'Empirical AI Guides 2026 | Live Pricing, Specs & Search API Benchmarks',
-  description: 'Verified live pricing, rate limits, latency benchmarks, and architectural specifications comparing Tavily, Exa, Brave Search, and Perplexity Sonar APIs.',
+  title: 'AI Search API Guides 2026 | Recorded Pricing & Specs',
+  description: 'Recorded pricing, published rate limits, and vendor-reported specifications for Tavily, Exa, Brave Search, and Perplexity Sonar APIs.',
   alternates: {
     canonical: 'https://www.topai-tools.org/guides',
   },
@@ -19,13 +19,13 @@ export default function GuidesHubPage() {
         {/* Main Header */}
         <header className="border-b border-slate-800/80 pb-8 space-y-4">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/30 text-cyan-400 text-xs font-bold tracking-wide">
-            📘 Empirical Intelligence • Live Infrastructure &amp; API Tests
+            📘 Recorded Pricing • Vendor-Published Specs
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
-            Empirical AI Guides 2026
+            AI Search API Guides 2026
           </h1>
           <p className="text-sm sm:text-base text-slate-400 max-w-3xl leading-relaxed">
-            Independent evaluations, verified live pricing, latency benchmarks, and architectural specifications across top autonomous search APIs and foundation models.
+            Recorded pricing, published rate limits, and vendor-reported specifications across the leading autonomous search APIs. Latency ranges are the figures each vendor publishes; we do not run our own speed tests.
           </p>
         </header>
 
@@ -33,10 +33,10 @@ export default function GuidesHubPage() {
         <section className="space-y-4">
           <div className="flex flex-wrap items-center justify-between gap-2">
             <h2 className="text-xl sm:text-2xl font-black text-white tracking-tight">
-              Verified Live Pricing &amp; Specs Comparison Table
+              Recorded Pricing &amp; Specs Comparison Table
             </h2>
             <span className="text-xs text-slate-400 font-mono">
-              Live Audit • October 2026
+              Pricing recorded • October 2026
             </span>
           </div>
 
@@ -48,7 +48,7 @@ export default function GuidesHubPage() {
                   <th className="py-4 px-5">Free Allowance / Mo</th>
                   <th className="py-4 px-5">Base Pricing (1,000 Searches)</th>
                   <th className="py-4 px-5">Output Format</th>
-                  <th className="py-4 px-5">Typical Latency</th>
+                  <th className="py-4 px-5">Reported Latency (vendor)</th>
                   <th className="py-4 px-5">Primary Strength for AI Agents</th>
                 </tr>
               </thead>

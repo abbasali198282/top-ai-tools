@@ -2,8 +2,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Contact Editorial & Benchmark Desk | Top AI Tools',
-  description: 'Submit technical inquiries, report software benchmark updates, or contact the editorial team at Top AI Tools.',
+  title: 'Contact the Editorial Desk',
+  description: 'Report a pricing change, request a listing correction, or reach the editorial team behind the Top AI Tools directory.',
 };
 
 export default function ContactPage() {
@@ -24,15 +24,15 @@ export default function ContactPage() {
             Get in Touch
           </h1>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            Have questions about benchmark methodologies, tool corrections, or editorial inquiries? We respond to all correspondence within 24 to 48 hours.
+            Have a pricing change to report, a listing correction, or an editorial inquiry? We respond to all correspondence within 24 to 48 hours.
           </p>
         </header>
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
           <div className="p-6 rounded-2xl bg-[#0b0f19] border border-slate-800 space-y-4">
-            <h2 className="text-lg font-bold text-white">Editorial & Verification Inquiries</h2>
+            <h2 className="text-lg font-bold text-white">Listing Corrections & Verification</h2>
             <p className="text-sm text-slate-300 leading-relaxed">
-              For benchmark updates, re-testing requests, or technical clarifications regarding our teardown reports:
+              For pricing updates, listing corrections, or clarifying details on a published review:
             </p>
             <div className="text-sm font-mono text-cyan-400">
               editorial@topai-tools.org
@@ -51,9 +51,9 @@ export default function ContactPage() {
         </div>
 
         <div className="p-6 rounded-2xl bg-[#0b0f19]/60 border border-slate-800/80 text-xs text-slate-400 leading-relaxed">
-          Top AI Tools publishes independent software audits and empirical benchmarks. To submit a new AI tool for verification and cataloging, visit our{' '}
-          <Link href="/api/tools/submit" className="text-cyan-400 hover:underline">
-            tool submission portal
+          Top AI Tools is an independent directory of recorded pricing, features and vendor links. To submit a new AI tool for listing, visit our{' '}
+          <Link href="/submit" className="text-cyan-400 hover:underline">
+            tool submission page
           </Link>.
         </div>
       </div>

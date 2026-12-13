@@ -35,7 +35,7 @@ const supabase = createClient(
 
 const FREE_TYPES = ['Free', 'Open Source'];
 const FREE_TIER_TYPES = ['Freemium'];
-const PAGE_SIZE = 72;
+const PAGE_SIZE = 48;
 
 interface FreeAiToolsPageProps {
   searchParams?: Promise<{ page?: string; pricing?: string }>;

@@ -107,7 +107,7 @@ export default async function CategoryPage(props: CategoryPageProps) {
     name: category.title,
     url: pageUrl,
     numberOfItems: tools.length,
-    itemListElement: tools.slice(0, 50).map((tool, index) => ({
+    itemListElement: tools.map((tool, index) => ({
       '@type': 'ListItem',
       position: index + 1,
       name: tool.name,

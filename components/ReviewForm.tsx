@@ -83,12 +83,12 @@ export default function ReviewForm({ toolId, initialReviews = [] }: Props) {
       <div className="p-6 rounded-2xl bg-[#0b0f19] border border-slate-800">
         <h3 className="text-lg font-bold text-white mb-1">Post a Verified Review</h3>
         <p className="text-xs text-slate-400 mb-4">
-          Share your hands-on benchmarks, workflow impressions, and latency notes.
+          Share your hands-on experience, workflow impressions, and pricing notes.
         </p>
 
         {success && (
           <div className="mb-4 p-3 bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs rounded-xl">
-            ✓ Review posted and synced to live benchmarks!
+            ✓ Review posted and published to reader reviews!
           </div>
         )}
 
@@ -122,7 +122,7 @@ export default function ReviewForm({ toolId, initialReviews = [] }: Props) {
           </div>
 
           <div>
-            <label className="block text-slate-300 font-medium mb-1">Review & Benchmark Feedback</label>
+            <label className="block text-slate-300 font-medium mb-1">Review Feedback</label>
             <textarea
               required
               rows={3}

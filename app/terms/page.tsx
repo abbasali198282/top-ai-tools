@@ -2,8 +2,8 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Terms of Service | Top AI Tools',
-  description: 'Terms and conditions governing the usage, benchmarking data, and directory access on Top AI Tools.',
+  title: 'Terms of Service',
+  description: 'Terms and conditions governing the usage, listing data, and directory access on Top AI Tools.',
 };
 
 export default function TermsPage() {
@@ -21,7 +21,7 @@ export default function TermsPage() {
             Terms of Service
           </h1>
           <p className="text-slate-400 text-sm sm:text-base leading-relaxed">
-            Last updated: October 2026. Please read these terms carefully before accessing or utilizing our benchmarking services.
+            Last updated: October 2026. Please read these terms carefully before accessing or utilizing this directory.
           </p>
         </header>
 
@@ -31,19 +31,19 @@ export default function TermsPage() {
             By accessing and utilizing Top AI Tools (https://www.topai-tools.org), you acknowledge and agree to comply with these Terms of Service, applicable laws, and regulations.
           </p>
 
-          <h2 className="text-xl sm:text-2xl font-bold text-white mt-6">2. Benchmark Data & Informational Disclaimer</h2>
+          <h2 className="text-xl sm:text-2xl font-bold text-white mt-6">2. Listing Data & Informational Disclaimer</h2>
           <p>
-            All evaluations, performance telemetry, latency benchmarks, and architectural analyses provided across our articles and tool directories are compiled for objective informational purposes. While we maintain rigorous verification standards, software releases update rapidly, and we make no warranty that performance metrics will remain uniform across all enterprise hosting environments.
+            Prices, plan details and feature notes across our articles and tool listings are recorded from vendor pages at the date shown and compiled for informational purposes. Software and pricing change rapidly, so we make no warranty that any figure remains current; always confirm on the vendor's own site before purchasing.
           </p>
 
           <h2 className="text-xl sm:text-2xl font-bold text-white mt-6">3. Advertising & Third-Party Partnerships</h2>
           <p>
-            Top AI Tools displays contextual advertising via Google AdSense and may receive commissions through select third-party affiliate partnerships. These partnerships do not influence our empirical scoring methodology, automated ranking calculations, or benchmark conclusions.
+            Top AI Tools displays contextual advertising via Google AdSense and may receive commissions through select third-party affiliate partnerships. These partnerships do not influence the prices we record, the wording of our listings, or the order of our editorial selections.
           </p>
 
           <h2 className="text-xl sm:text-2xl font-bold text-white mt-6">4. Intellectual Property</h2>
           <p>
-            All original teardown reports, editorial analyses, database structures, and platform code are protected under applicable copyright laws. Reproduction without written consent is prohibited.
+            All original editorial analyses, listing descriptions, database structures, and platform code are protected under applicable copyright laws. Reproduction without written consent is prohibited.
           </p>
 
           <h2 className="text-xl sm:text-2xl font-bold text-white mt-6">5. Contact Inquiries</h2>

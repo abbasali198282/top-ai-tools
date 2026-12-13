@@ -27,7 +27,7 @@ export default function EmbedBadgeModal({ toolName, slug }: { toolName: string; 
       </div>
       
       <p className="text-xs text-slate-400">
-        Are you part of the {toolName} team? Embed your verified benchmark badge on your landing page or press kit:
+        Are you part of the {toolName} team? Embed your verified listing badge on your landing page or press kit:
       </p>
 
       {/* Visual Preview */}

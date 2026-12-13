@@ -138,7 +138,7 @@ export default function TopToolIconCard({
           {displayName}
         </h3>
         <p className="text-xs text-slate-400 group-hover:text-slate-300 line-clamp-1 leading-relaxed transition-colors">
-          {tagline || 'Explore benchmark results and tools.'}{' '}
+          {tagline || 'Explore pricing, features and alternatives.'}{' '}
           <span className="inline-block transition-transform duration-200 group-hover:translate-x-1 text-slate-300 group-hover:text-cyan-300">
             →
           </span>

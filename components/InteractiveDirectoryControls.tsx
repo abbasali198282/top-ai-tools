@@ -152,7 +152,7 @@ export default function InteractiveDirectoryControls({
                   onClick={() => setMenuOpen(false)}
                   className="block px-4 py-2.5 rounded-xl hover:bg-slate-800 text-slate-300"
                 >
-                  ★ Top 50 Benchmarks
+                  ★ Top 50 Leaderboard
                 </Link>
                 <Link
                   href="/news"
@@ -307,7 +307,7 @@ export default function InteractiveDirectoryControls({
                 <div>
                   <h3 className="text-lg font-bold text-white">Select 2 to 4 Tools to Compare</h3>
                   <p className="text-xs text-slate-400">
-                    Choose tools from the directory to build your custom head-to-head benchmark matrix.
+                    Choose tools from the directory to build your custom head-to-head comparison matrix.
                   </p>
                 </div>
                 <button

@@ -69,7 +69,7 @@ export default function NewsComments({ storyId, initialComments }: Props) {
             Client &amp; Community Discussion ({comments.length} Comments)
           </h2>
           <p className="text-xs text-slate-400">
-            Share your benchmark feedback, workflow questions, or implementation notes below.
+            Share your hands-on feedback, workflow questions, or implementation notes below.
           </p>
         </div>
         <span className="px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/30 text-emerald-400 text-xs font-bold self-start sm:self-auto">
