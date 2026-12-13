@@ -25,7 +25,6 @@ interface ToolRow {
   tagline: string | null;
   category: string | null;
   pricing_type: string | null;
-  pricing_model: string | null;
   starting_price: string | null;
   api_available: boolean | null;
   no_cc_required: boolean | null;
@@ -42,7 +41,7 @@ async function getPairTools(a: string, b: string) {
   const { data } = await supabase
     .from('tools')
     .select(
-      'slug,name,tagline,category,pricing_type,pricing_model,starting_price,api_available,no_cc_required,best_for,features,website_url'
+      'slug,name,tagline,category,pricing_type,starting_price,api_available,no_cc_required,best_for,features,website_url'
     )
     .in('slug', [a, b]);
 
@@ -109,8 +108,8 @@ export default async function ComparisonPage({ params }: PageProps) {
   const rows: { label: string; a: string; b: string }[] = [
     {
       label: 'Pricing model',
-      a: first.pricing_type || first.pricing_model || 'Not stated',
-      b: second.pricing_type || second.pricing_model || 'Not stated',
+      a: first.pricing_type || 'Not stated',
+      b: second.pricing_type || 'Not stated',
     },
     {
       label: 'Starting price (recorded)',
@@ -189,7 +188,7 @@ export default async function ComparisonPage({ params }: PageProps) {
                 </div>
                 <div className="flex flex-wrap gap-2 text-[11px] font-semibold">
                   <span className="px-2 py-1 rounded-md bg-emerald-500/10 border border-emerald-500/20 text-emerald-300">
-                    {tool.pricing_type || tool.pricing_model || 'Pricing not stated'}
+                    {tool.pricing_type || 'Pricing not stated'}
                   </span>
                   {tool.starting_price && (
                     <span className="px-2 py-1 rounded-md bg-slate-900 border border-slate-700 text-slate-200">
