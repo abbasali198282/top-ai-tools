@@ -17,9 +17,27 @@ export const metadata: Metadata = {
   ...socialMeta({ title: ARTICLES_TITLE, description: ARTICLES_DESCRIPTION, path: '/articles' }),
 };
 
-export default function ArticlesIndexPage() {
-  const articles = getAllArticles();
-  const latest = articles[0];
+export default async function ArticlesIndexPage(props: {
+  searchParams?: Promise<{ page?: string }>;
+}) {
+  const resolvedParams = await Promise.resolve(props.searchParams);
+  const allArticles = getAllArticles();
+  const latest = allArticles[0];
+
+  // The index renders every dispatch on one page otherwise, which made the
+  // document pass half a megabyte. Pages are cut from the same sorted list.
+  const PAGE_SIZE = 30;
+  const totalPages = Math.max(1, Math.ceil(allArticles.length / PAGE_SIZE));
+  const currentPage = Math.min(Math.max(1, parseInt(resolvedParams?.page || '1', 10) || 1), totalPages);
+  const startIndex = (currentPage - 1) * PAGE_SIZE;
+  const articles = allArticles.slice(startIndex, startIndex + PAGE_SIZE);
+
+  const pageHref = (page: number) => (page === 1 ? '/articles' : `/articles?page=${page}`);
+
+  const visiblePages: number[] = [];
+  const firstPage = Math.max(1, currentPage - 2);
+  const lastPage = Math.min(totalPages, firstPage + 4);
+  for (let i = firstPage; i <= lastPage; i += 1) visiblePages.push(i);
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
@@ -28,7 +46,7 @@ export default function ArticlesIndexPage() {
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 py-12 space-y-10">
         <header className="border-b border-slate-800 pb-6 space-y-3">
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 text-xs font-semibold">
-            Research Desk • {articles.length} {articles.length === 1 ? 'dispatch' : 'dispatches'} • Sources cited on every page
+            Research Desk • {allArticles.length} {allArticles.length === 1 ? 'dispatch' : 'dispatches'} • Sources cited on every page
           </div>
           <h1 className="text-3xl sm:text-5xl font-black text-white tracking-tight">
             AI, Tech &amp; World Research Articles
@@ -46,7 +64,7 @@ export default function ArticlesIndexPage() {
           )}
         </header>
 
-        {articles.length === 0 ? (
+        {allArticles.length === 0 ? (
           <div className="bg-[#0b101b] border border-slate-800 rounded-3xl p-10 text-center space-y-3">
             <h2 className="text-lg font-black text-white">The first research dispatch is in preparation</h2>
             <p className="text-sm text-slate-400 max-w-xl mx-auto">
@@ -73,6 +91,8 @@ export default function ArticlesIndexPage() {
                     <img
                       src={article.heroImage}
                       alt={article.title}
+                      width={1200}
+                      height={630}
                       loading="lazy"
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block"
                     />
@@ -123,6 +143,34 @@ export default function ArticlesIndexPage() {
             ))}
           </div>
         )}
+
+        {totalPages > 1 ? (
+          <nav className="flex flex-wrap items-center justify-center gap-2 pt-4 border-t border-slate-800/60" aria-label="Article pages">
+            {currentPage > 1 ? (
+              <Link href={pageHref(currentPage - 1)} className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+                ← Prev
+              </Link>
+            ) : null}
+            {visiblePages.map((pageNumber) => (
+              <Link
+                key={pageNumber}
+                href={pageHref(pageNumber)}
+                className={
+                  pageNumber === currentPage
+                    ? 'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold bg-gradient-to-r from-indigo-500 to-purple-600 text-white'
+                    : 'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800'
+                }
+              >
+                {pageNumber}
+              </Link>
+            ))}
+            {currentPage < totalPages ? (
+              <Link href={pageHref(currentPage + 1)} className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+                Next →
+              </Link>
+            ) : null}
+          </nav>
+        ) : null}
       </main>
     </div>
   );

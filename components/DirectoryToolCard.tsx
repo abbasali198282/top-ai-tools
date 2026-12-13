@@ -57,6 +57,8 @@ export default function DirectoryToolCard({
                 <img
                   src={primaryIcon}
                   alt={`${name} icon`}
+                  width={20}
+                  height={20}
                   className="w-5 h-5 object-contain"
                   loading="lazy"
                 />
@@ -106,7 +108,7 @@ export default function DirectoryToolCard({
         href={`/tools/${safeSlug}`}
         className="w-full py-3 bg-gradient-to-r from-pink-600 to-rose-600 hover:from-pink-500 hover:to-rose-500 text-white font-black text-xs uppercase tracking-wider rounded-2xl shadow-lg shadow-pink-600/30 flex items-center justify-center transition"
       >
-        Details
+        {name ? `View ${name} pricing & review` : 'View pricing & review'}
       </Link>
     </div>
   );

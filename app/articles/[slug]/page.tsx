@@ -150,6 +150,8 @@ export default async function ArticleDetailPage({ params }: PageProps) {
             <img
               src={article.heroImage}
               alt={article.title}
+              width={1200}
+              height={630}
               loading="eager"
               className="w-full h-full object-cover block"
             />

@@ -3,6 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 import { getCachedLiveNewsFeed, isNewsStoryOnWire } from '@/lib/news-engine';
 import { getAllArticles } from '@/lib/article-store';
 import { getAlternativesSlugs } from '@/lib/alternatives-content';
+import { CATEGORIES } from '@/lib/categories';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
@@ -89,7 +90,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     },
   ];
 
-  // 2. Dynamic Authentic Tools from Supabase (Selecting valid columns)
+  // 2. Category landing pages. Each one has its own title, description, intro
+  // and tool list, so they are indexed independently of the homepage.
+  const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES.map((category) => ({
+    url: `${BASE_URL}/category/${category.slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  }));
+
+  // 3. Dynamic Authentic Tools from Supabase (Selecting valid columns)
   const { data: tools } = await supabase
     .from('tools')
     .select('slug, created_at')
@@ -135,5 +145,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...toolRoutes, ...articleRoutes, ...alternativeRoutes, ...newsRoutes];
+  return [...staticRoutes, ...categoryRoutes, ...toolRoutes, ...articleRoutes, ...alternativeRoutes, ...newsRoutes];
 }

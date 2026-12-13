@@ -5,7 +5,10 @@ export default function robots(): MetadataRoute.Robots {
     rules: [
       {
         userAgent: '*',
-        allow: '/',
+        // ?page= is the only query string worth crawling: it serves the
+        // directory, free-tools and articles pagination. Every other
+        // parameter (search queries, legacy filters) stays blocked.
+        allow: ['/', '/*?page='],
         disallow: [
           '/api/',
           '/*?*',

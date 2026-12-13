@@ -1,8 +1,10 @@
 ﻿import type { Metadata } from 'next';
 import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
+import { permanentRedirect } from 'next/navigation';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import LiveNewsTicker from '@/components/LiveNewsTicker';
+import { CATEGORIES, getCategorySlugForLabel } from '@/lib/categories';
 import { FALLBACK_TOOL_COUNT, getIndexedToolCount } from '@/lib/site-stats';
 import { getSiteReviewStats } from '@/lib/site-reviews';
 import { socialMeta } from '@/lib/seo';
@@ -33,35 +35,37 @@ interface HomePageProps {
   searchParams?: Promise<{ page?: string; q?: string; category?: string }>;
 }
 
-// Category chips map to the raw category values stored in Supabase,
-// grouped exactly like the Compare page (plus Analytics).
-const CATEGORY_GROUPS: Record<string, string[]> = {
-  'Writing, Marketing & SEO': ['Writing', 'Marketing & Copywriting', 'Marketing', 'SEO'],
-  'Coding Agents': ['Coding Agents'],
-  'LLMs & Chat Assistant': ['LLMs & Reasoning', 'LLMs', 'Entertainment & Chat'],
-  'Image & Design': ['Image Generation', 'Design'],
-  'Video Generation': ['Video Generation', 'Video', 'Photo & Video'],
-  'Script to Video': ['Script to Video'],
-  'Audio & Voice': ['Audio & Voice', 'Audio'],
-  'Agents & Automations': ['Agents', 'Workflow Automation', 'Automation'],
-  'Search & Data': ['Search', 'Data Extraction', 'Vector Databases'],
-  'Productivity': ['Productivity', 'Presentations'],
-  'Infrastructure': ['LLM Infrastructure', 'Cloud', 'MLOps', 'LLM Frameworks'],
-  'Analytics': ['Analytics'],
-};
-
+// Category chips map to the raw category values stored in Supabase. The
+// definitions live in lib/categories.ts so the homepage chips and the
+// /category landing pages can never disagree.
 const CATEGORY_CHIPS = [
   'All Tools',
   'Top 50',
-  ...Object.keys(CATEGORY_GROUPS),
+  ...CATEGORIES.map((category) => category.label),
 ];
 
 export default async function HomePage(props: HomePageProps) {
   const resolvedParams = await Promise.resolve(props.searchParams);
-  const currentPage = Math.max(1, parseInt(resolvedParams?.page || '1', 10));
   const searchQuery = resolvedParams?.q || '';
   const activeCategory = resolvedParams?.category || 'All Tools';
   const PAGE_SIZE = 24;
+
+  // Pagination moved to the directory page. Old ?page= links are sent there so
+  // they keep working instead of silently showing page one.
+  if (resolvedParams?.page && !resolvedParams?.q && !resolvedParams?.category) {
+    const pageNumber = Math.max(1, parseInt(resolvedParams.page, 10) || 1);
+    if (pageNumber > 1) permanentRedirect(`/tools?page=${pageNumber}`);
+  }
+
+  // The old ?category= filter pages were near-duplicates of each other and of
+  // the homepage. Category groups now have their own indexable landing pages.
+  if (resolvedParams?.category === 'Top 50') {
+    permanentRedirect('/top-50');
+  }
+  if (resolvedParams?.category) {
+    const categorySlug = getCategorySlugForLabel(resolvedParams.category);
+    if (categorySlug) permanentRedirect(`/category/${categorySlug}`);
+  }
 
   let query = supabase
     .from('tools')
@@ -70,13 +74,9 @@ export default async function HomePage(props: HomePageProps) {
   if (searchQuery) {
     query = query.ilike('name', `%${searchQuery}%`);
   } else if (activeCategory && activeCategory !== 'All Tools' && activeCategory !== 'Top 50') {
-    const members = CATEGORY_GROUPS[activeCategory];
-    if (members) {
-      query = query.in('category', members);
-    } else {
-      // Backwards compat for old URLs like ?category=LLMs & Reasoning
-      query = query.ilike('category', `%${activeCategory}%`);
-    }
+    // A raw category value from an old ?category= link; group labels above
+    // are redirected to their /category page before this point.
+    query = query.ilike('category', `%${activeCategory}%`);
   }
 
   // The list is deduplicated and then sliced into pages below, so the fetch
@@ -116,12 +116,16 @@ export default async function HomePage(props: HomePageProps) {
     uniqueMasterList.push(tool);
   }
 
-  const totalPages = Math.max(1, Math.ceil(uniqueMasterList.length / PAGE_SIZE));
   // Count what the directory actually lists; the raw table count includes
   // duplicate-slug rows removed by the dedupe above.
   const totalIndexed = uniqueMasterList.length || FALLBACK_TOOL_COUNT;
-  const startIndex = (currentPage - 1) * PAGE_SIZE;
-  const uniqueRenderList = uniqueMasterList.slice(startIndex, startIndex + PAGE_SIZE);
+
+  // The homepage is a discovery page, not a second copy of the catalogue: it
+  // shows the top-rated tools and links out to /tools and the category pages
+  // for the full list. A search or a legacy category filter still returns
+  // results, capped at two rows of cards.
+  const isFiltered = Boolean(searchQuery) || activeCategory !== 'All Tools';
+  const uniqueRenderList = uniqueMasterList.slice(0, isFiltered ? PAGE_SIZE * 2 : PAGE_SIZE);
 
   const freeTierCount = uniqueMasterList.filter((t: any) =>
     ['Free', 'Freemium', 'Open Source'].includes(((t.pricing_type || t.pricing_model) || '').trim())
@@ -129,25 +133,30 @@ export default async function HomePage(props: HomePageProps) {
 
   const reviewStats = await getSiteReviewStats();
 
-  const visiblePages: number[] = [];
-  const startPage = Math.max(1, currentPage - 2);
-  const endPage = Math.min(totalPages, startPage + 4);
-  for (let i = startPage; i <= endPage; i++) {
-    visiblePages.push(i);
-  }
-
   const categories = CATEGORY_CHIPS;
+
+  const homeJsonLd = {
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name: 'Top rated AI tools 2026',
+    numberOfItems: uniqueRenderList.length,
+    itemListElement: uniqueRenderList.map((tool: any, index: number) => ({
+      '@type': 'ListItem',
+      position: index + 1,
+      name: tool.name,
+      url: `https://www.topai-tools.org/tools/${tool.slug}`,
+    })),
+  };
 
   return (
     <div className="min-h-screen bg-[#06080e] text-slate-100 antialiased font-sans">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }} />
       <div className="border-b border-slate-800/80 bg-[#080b13] px-4 py-2 text-xs text-slate-400">
         <div className="max-w-[1700px] mx-auto flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center space-x-3">
-            <span className="hover:text-slate-200 transition cursor-pointer">&lt;/&gt; JSON-LD Schema Inspector</span>
+            <Link href="/about" className="hover:text-slate-200 transition">🛡️ Editorial Policy &amp; Sources</Link>
             <span className="text-slate-600">•</span>
-            <span className="hover:text-slate-200 transition cursor-pointer">🛡️ Editorial Review Policy</span>
-            <span className="text-slate-600">•</span>
-            <span className="text-cyan-400 font-medium">🕒 Updated: Oct 2026 Live Index</span>
+            <span className="text-cyan-400 font-medium">🕒 2026 Live Index</span>
           </div>
           <div className="text-slate-400 font-mono text-[11px]">
             Canonical Authority v4.2
@@ -253,7 +262,7 @@ export default async function HomePage(props: HomePageProps) {
             <div className="flex flex-wrap items-center justify-center gap-2 pt-2">
               {categories.map((cat) => {
                 const isActive = activeCategory === cat;
-                const href = cat === 'Top 50' ? '/top-50' : cat === 'All Tools' ? '/' : `/?category=${encodeURIComponent(cat)}`;
+                const href = cat === 'Top 50' ? '/top-50' : cat === 'All Tools' ? '/' : `/category/${getCategorySlugForLabel(cat)}`;
                 return (
                   <Link
                     key={cat}
@@ -356,7 +365,9 @@ export default async function HomePage(props: HomePageProps) {
               </h2>
             </div>
             <span className="text-xs text-slate-400 font-medium">
-              Showing Page {currentPage} of {totalPages}
+              {isFiltered
+                ? `${uniqueRenderList.length} of ${uniqueMasterList.length} matching tools`
+                : `Top ${uniqueRenderList.length} of ${totalIndexed.toLocaleString()} rated tools`}
             </span>
           </div>
 
@@ -365,7 +376,7 @@ export default async function HomePage(props: HomePageProps) {
             {uniqueRenderList.map((tool: any, index: number) => (
               <DirectoryToolCard
                 key={tool.id || tool.slug || index}
-                index={startIndex + index}
+                index={index}
                 name={tool.name}
                 slug={tool.slug}
                 tagline={tool.tagline}
@@ -378,49 +389,40 @@ export default async function HomePage(props: HomePageProps) {
             ))}
           </div>
 
-          <div className="flex flex-wrap items-center justify-center gap-2 pt-8 border-t border-slate-800/80">
-            {currentPage > 1 ? (
+          {isFiltered ? (
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-6">
               <Link
-                href={`/?page=${currentPage - 1}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}${activeCategory && activeCategory !== 'All Tools' ? `&category=${encodeURIComponent(activeCategory)}` : ''}`}
-                className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
+                href="/"
+                className="px-4 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
               >
-                ← Prev
+                ← Clear search
               </Link>
-            ) : (
-              <span className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-900/40 border border-slate-800/40 cursor-not-allowed">
-                ← Prev
-              </span>
-            )}
-
-            {visiblePages.map((pageNum: number) => {
-              const activeClass = pageNum === currentPage
-                ? 'bg-gradient-to-r from-indigo-500 to-purple-600 text-white shadow-lg shadow-indigo-500/30'
-                : 'text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800';
-
-              return (
+              <Link
+                href="/tools"
+                className="px-4 py-2 rounded-xl text-xs font-bold text-slate-900 bg-cyan-400 hover:bg-cyan-300 transition"
+              >
+                Browse the full directory
+              </Link>
+            </div>
+          ) : (
+            <div className="flex flex-wrap items-center justify-center gap-3 pt-8 border-t border-slate-800/80">
+              <Link
+                href="/tools"
+                className="px-5 py-2.5 rounded-xl text-xs font-bold text-slate-900 bg-cyan-400 hover:bg-cyan-300 transition"
+              >
+                Browse all {totalIndexed.toLocaleString()} tools →
+              </Link>
+              {CATEGORIES.slice(0, 4).map((category) => (
                 <Link
-                  key={pageNum}
-                  href={`/?page=${pageNum}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}${activeCategory && activeCategory !== 'All Tools' ? `&category=${encodeURIComponent(activeCategory)}` : ''}`}
-                  className={'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold transition ' + activeClass}
+                  key={category.slug}
+                  href={`/category/${category.slug}`}
+                  className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
                 >
-                  {pageNum}
+                  {category.heading}
                 </Link>
-              );
-            })}
-
-            {currentPage < totalPages ? (
-              <Link
-                href={`/?page=${currentPage + 1}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}${activeCategory && activeCategory !== 'All Tools' ? `&category=${encodeURIComponent(activeCategory)}` : ''}`}
-                className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition"
-              >
-                Next →
-              </Link>
-            ) : (
-              <span className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-600 bg-slate-900/40 border border-slate-800/40 cursor-not-allowed">
-                Next →
-              </span>
-            )}
-          </div>
+              ))}
+            </div>
+          )}
         </section>
       </main>
     </div>

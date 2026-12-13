@@ -8,9 +8,9 @@ import { socialMeta } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
-const DIRECTORY_TITLE = 'Top AI Tools 2026 Directory | Complete Indexed Catalog';
+const DIRECTORY_TITLE = 'AI Tools Directory 2026 | Browse Every Listed Tool';
 const DIRECTORY_DESCRIPTION =
-  'Explore all verified artificial intelligence platforms, applications, and models in 2026.';
+  'Browse the full catalogue of AI tools listed in 2026, filtered by category and pricing, with links to vendor sites and independent review pages.';
 
 export const metadata: Metadata = {
   title: DIRECTORY_TITLE,

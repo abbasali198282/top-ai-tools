@@ -46,6 +46,8 @@ export default async function NewsIndexPage() {
                   <img
                     src={story.image}
                     alt={story.title}
+                    width={1200}
+                    height={630}
                     loading="eager"
                     className="w-full h-full object-cover group-hover:scale-105 transition duration-500 block"
                   />

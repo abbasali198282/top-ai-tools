@@ -304,6 +304,8 @@ export default function NewLaunchCard({
             <img
               src={previewBanner}
               alt={displayName + ' interface preview'}
+              width={1200}
+              height={900}
               className="w-full h-full object-cover rounded-lg shadow-sm hover:scale-[1.03] transition-transform duration-300"
               loading="lazy"
               onError={() => setImgError(true)}
@@ -354,7 +356,7 @@ export default function NewLaunchCard({
           href={'/tools/' + slug}
           className="w-full block py-2.5 px-4 text-center text-[13.5px] font-bold text-white bg-[#d60087] hover:bg-[#b80074] active:scale-[0.98] rounded-lg transition-colors shadow-sm tracking-wide"
         >
-          Details
+          View {displayName} review
         </Link>
       </div>
     </div>

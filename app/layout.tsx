@@ -71,6 +71,32 @@ export default function RootLayout({
         </Script>
       </head>
       <body className="min-h-full flex flex-col bg-[#07090e] text-slate-100">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              '@context': 'https://schema.org',
+              '@graph': [
+                {
+                  '@type': 'Organization',
+                  '@id': 'https://www.topai-tools.org/#organization',
+                  name: 'Top AI Tools',
+                  url: 'https://www.topai-tools.org',
+                  description:
+                    'Independent directory of AI tools, with recorded pricing, features and links to each vendor.',
+                },
+                {
+                  '@type': 'WebSite',
+                  '@id': 'https://www.topai-tools.org/#website',
+                  name: 'Top AI Tools',
+                  url: 'https://www.topai-tools.org',
+                  inLanguage: 'en',
+                  publisher: { '@id': 'https://www.topai-tools.org/#organization' },
+                },
+              ],
+            }),
+          }}
+        />
         <div className="flex-1 w-full">{children}</div>
         <ExitReviewGuard />
 
@@ -81,7 +107,7 @@ export default function RootLayout({
                 Top AI Tools
               </Link>
               <p className="text-xs text-slate-500">
-                Independent AI benchmarks, empirical teardowns, and architecture evaluations.
+                Independent AI tool directory: recorded pricing, features and vendor links.
               </p>
             </div>
 

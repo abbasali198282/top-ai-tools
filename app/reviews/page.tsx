@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 import OpenReviewButton from '@/components/OpenReviewButton';
 import { getSiteReviews, summariseReviews, type SiteReview } from '@/lib/site-reviews';
@@ -183,6 +184,45 @@ export default async function UserReviewsPage() {
             </OpenReviewButton>
           </section>
         )}
+
+        <section className="grid gap-3 sm:grid-cols-2">
+          <div className="rounded-2xl border border-slate-800 bg-[#0b101b] p-5 space-y-2">
+            <h2 className="text-sm font-black text-white">What these reviews cover</h2>
+            <p className="text-[13px] leading-relaxed text-slate-400">
+              This page collects feedback on the directory itself: whether the site was easy to navigate,
+              how clear the pricing research was, and whether a reader would recommend it. It is not a
+              review of any AI tool listed on the site.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-800 bg-[#0b101b] p-5 space-y-2">
+            <h2 className="text-sm font-black text-white">How the score works</h2>
+            <p className="text-[13px] leading-relaxed text-slate-400">
+              The recommendation score is a single 0–10 answer, shown exactly as submitted. The averages
+              above are plain means of those answers; &ldquo;Rate 9+&rdquo; is the share of reviews that
+              chose 9 or 10. Nothing is weighted or adjusted.
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-800 bg-[#0b101b] p-5 space-y-2">
+            <h2 className="text-sm font-black text-white">Moderation</h2>
+            <p className="text-[13px] leading-relaxed text-slate-400">
+              Reviews publish automatically. Ratings and criticism are not edited or removed for being
+              negative; a review is only taken down if it contains spam, personal data or abuse. Report a
+              problem to{' '}
+              <a href="mailto:contact@topai-tools.org" className="text-cyan-400 hover:underline">
+                contact@topai-tools.org
+              </a>
+              .
+            </p>
+          </div>
+          <div className="rounded-2xl border border-slate-800 bg-[#0b101b] p-5 space-y-2">
+            <h2 className="text-sm font-black text-white">Independence</h2>
+            <p className="text-[13px] leading-relaxed text-slate-400">
+              No one can pay to add, change or reorder a review, and the form does not require an account
+              or an email address. How listings and pages are written is set out in the{' '}
+              <Link href="/about" className="text-cyan-400 hover:underline">listing policy</Link>.
+            </p>
+          </div>
+        </section>
 
         <section className="rounded-3xl border border-slate-800 bg-[#0b101b] p-6 text-xs text-slate-400 leading-relaxed">
           <h2 className="text-sm font-black text-white mb-2">How these reviews are collected</h2>

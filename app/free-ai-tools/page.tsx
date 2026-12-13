@@ -35,6 +35,11 @@ const supabase = createClient(
 
 const FREE_TYPES = ['Free', 'Open Source'];
 const FREE_TIER_TYPES = ['Freemium'];
+const PAGE_SIZE = 72;
+
+interface FreeAiToolsPageProps {
+  searchParams?: Promise<{ page?: string; pricing?: string }>;
+}
 
 interface FreeTool {
   id?: string;
@@ -68,10 +73,30 @@ async function getFreeTools(): Promise<FreeTool[]> {
   return clean;
 }
 
-export default async function FreeAiToolsPage() {
+export default async function FreeAiToolsPage(props: FreeAiToolsPageProps) {
+  const resolvedParams = await Promise.resolve(props.searchParams);
   const tools = await getFreeTools();
   const completelyFree = tools.filter((t) => FREE_TYPES.includes((t.pricing_type || '').trim()));
   const freemium = tools.filter((t) => FREE_TIER_TYPES.includes((t.pricing_type || '').trim()));
+
+  // One list, paged so the document stays a reasonable size. The pricing chip
+  // narrows it before the page is cut, and every pager link keeps the filter.
+  const pricingFilter = resolvedParams?.pricing === 'free' || resolvedParams?.pricing === 'freemium'
+    ? resolvedParams.pricing
+    : 'all';
+  const filtered = pricingFilter === 'free' ? completelyFree : pricingFilter === 'freemium' ? freemium : tools;
+  const totalPages = Math.max(1, Math.ceil(filtered.length / PAGE_SIZE));
+  const currentPage = Math.min(Math.max(1, parseInt(resolvedParams?.page || '1', 10) || 1), totalPages);
+  const startIndex = (currentPage - 1) * PAGE_SIZE;
+  const pageTools = filtered.slice(startIndex, startIndex + PAGE_SIZE);
+
+  const pageHref = (page: number) =>
+    `/free-ai-tools?${pricingFilter !== 'all' ? `pricing=${pricingFilter}&` : ''}page=${page}`;
+
+  const visiblePages: number[] = [];
+  const firstPage = Math.max(1, currentPage - 2);
+  const lastPage = Math.min(totalPages, firstPage + 4);
+  for (let i = firstPage; i <= lastPage; i += 1) visiblePages.push(i);
 
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -140,35 +165,71 @@ export default async function FreeAiToolsPage() {
             No free tools could be loaded just now. Please try again in a moment.
           </p>
         ) : (
-          <section className="space-y-8 rounded-3xl border border-slate-200 bg-white p-4 text-slate-900 shadow-2xl shadow-black/40 sm:p-6">
-            {completelyFree.length > 0 ? (
-              <div className="space-y-4">
-                <div className="flex items-center gap-2">
-                  <h2 className="text-lg font-black tracking-tight text-slate-900">
-                    Completely free &amp; open source
-                  </h2>
-                  <span className="rounded-full border border-emerald-200 bg-emerald-50 px-2.5 py-0.5 text-[11px] font-black text-emerald-700">
-                    {completelyFree.length}
-                  </span>
-                </div>
-                {renderGrid(completelyFree, 0)}
-              </div>
-            ) : null}
+          <>
+            <div className="flex flex-wrap items-center gap-2">
+              {[
+                { key: 'all', label: `All free tools (${tools.length})`, href: '/free-ai-tools' },
+                { key: 'free', label: `Free & open source (${completelyFree.length})`, href: '/free-ai-tools?pricing=free' },
+                { key: 'freemium', label: `Freemium (${freemium.length})`, href: '/free-ai-tools?pricing=freemium' },
+              ].map((chip) => (
+                <Link
+                  key={chip.key}
+                  href={chip.href}
+                  className={
+                    pricingFilter === chip.key
+                      ? 'rounded-full border border-emerald-500/50 bg-emerald-500/15 px-3.5 py-1.5 text-[11px] font-black text-emerald-300'
+                      : 'rounded-full border border-slate-700 bg-slate-800/40 px-3.5 py-1.5 text-[11px] font-bold text-slate-400 hover:text-slate-200'
+                  }
+                >
+                  {chip.label}
+                </Link>
+              ))}
+            </div>
 
-            {freemium.length > 0 ? (
-              <div className="space-y-4">
-                <div className="flex items-center gap-2">
-                  <h2 className="text-lg font-black tracking-tight text-slate-900">
-                    Free tier (freemium)
-                  </h2>
-                  <span className="rounded-full border border-slate-200 bg-slate-100 px-2.5 py-0.5 text-[11px] font-black text-slate-600">
-                    {freemium.length}
-                  </span>
-                </div>
-                {renderGrid(freemium, completelyFree.length)}
+            <section className="space-y-6 rounded-3xl border border-slate-200 bg-white p-4 text-slate-900 shadow-2xl shadow-black/40 sm:p-6">
+              <div className="flex items-center justify-between">
+                <h2 className="text-lg font-black tracking-tight text-slate-900">
+                  {pricingFilter === 'free'
+                    ? 'Completely free & open source'
+                    : pricingFilter === 'freemium'
+                      ? 'Free tier (freemium)'
+                      : 'All free and freemium tools'}
+                </h2>
+                <span className="text-xs font-bold text-slate-500">
+                  Page {currentPage} of {totalPages}
+                </span>
+              </div>
+              {renderGrid(pageTools, startIndex)}
+            </section>
+
+            {totalPages > 1 ? (
+              <div className="flex flex-wrap items-center justify-center gap-2">
+                {currentPage > 1 ? (
+                  <Link href={pageHref(currentPage - 1)} className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+                    ← Prev
+                  </Link>
+                ) : null}
+                {visiblePages.map((pageNumber) => (
+                  <Link
+                    key={pageNumber}
+                    href={pageHref(pageNumber)}
+                    className={
+                      pageNumber === currentPage
+                        ? 'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold bg-gradient-to-r from-emerald-500 to-teal-600 text-slate-950'
+                        : 'w-9 h-9 rounded-xl flex items-center justify-center text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800'
+                    }
+                  >
+                    {pageNumber}
+                  </Link>
+                ))}
+                {currentPage < totalPages ? (
+                  <Link href={pageHref(currentPage + 1)} className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 transition">
+                    Next →
+                  </Link>
+                ) : null}
               </div>
             ) : null}
-          </section>
+          </>
         )}
 
         <section className="grid gap-4 lg:grid-cols-3">
