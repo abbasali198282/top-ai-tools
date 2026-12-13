@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
 import ComparisonBuilder, { type CompareTool } from '@/components/ComparisonBuilder';
+import { COMPARISON_PAIRS } from '@/lib/comparisons';
+import { CATEGORIES } from '@/lib/categories';
 
 const BASE_URL = 'https://www.topai-tools.org';
 
@@ -70,6 +72,17 @@ async function getTools(): Promise<CompareTool[]> {
 export default async function ComparePage() {
   const tools = await getTools();
 
+  const nameBySlug = new Map(tools.map((tool) => [tool.slug, tool.name]));
+  const pairGroups = CATEGORIES.map((category) => ({
+    category,
+    pairs: COMPARISON_PAIRS.filter((pair) => pair.categorySlug === category.slug).map((pair) => ({
+      ...pair,
+      href: `/compare/${pair.a}-vs-${pair.b}`,
+      labelA: nameBySlug.get(pair.a) || pair.a.replace(/-/g, ' '),
+      labelB: nameBySlug.get(pair.b) || pair.b.replace(/-/g, ' '),
+    })),
+  })).filter((group) => group.pairs.length > 0);
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'WebApplication',
@@ -120,6 +133,39 @@ export default async function ComparePage() {
           </p>
         ) : (
           <ComparisonBuilder tools={tools} />
+        )}
+
+        {pairGroups.length > 0 && (
+          <section className="space-y-5">
+            <div className="space-y-2">
+              <h2 className="text-2xl font-black text-white">Popular head-to-head comparisons</h2>
+              <p className="max-w-3xl text-sm leading-relaxed text-slate-400">
+                {COMPARISON_PAIRS.length} written comparisons, each showing recorded pricing, API
+                access, card requirements and listed features side by side. Every page states plainly
+                when a vendor does not publish a value.
+              </p>
+            </div>
+            <div className="grid gap-4 md:grid-cols-2">
+              {pairGroups.map((group) => (
+                <div key={group.category.slug} className="rounded-2xl border border-slate-800 bg-[#0b0f16] p-5 space-y-3">
+                  <h3 className="text-xs font-black uppercase tracking-wider text-cyan-400">
+                    {group.category.label}
+                  </h3>
+                  <div className="flex flex-wrap gap-2 text-xs">
+                    {group.pairs.map((pair) => (
+                      <Link
+                        key={pair.href}
+                        href={pair.href}
+                        className="rounded-lg border border-slate-800 bg-slate-900 px-3 py-2 text-slate-200 hover:border-cyan-500/40 hover:text-white transition"
+                      >
+                        {pair.labelA} vs {pair.labelB}
+                      </Link>
+                    ))}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </section>
         )}
 
         <section className="grid gap-4 lg:grid-cols-3">

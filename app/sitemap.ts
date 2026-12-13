@@ -4,6 +4,7 @@ import { getCachedLiveNewsFeed, isNewsStoryOnWire } from '@/lib/news-engine';
 import { getAllArticles } from '@/lib/article-store';
 import { getAlternativesSlugs } from '@/lib/alternatives-content';
 import { CATEGORIES } from '@/lib/categories';
+import { COMPARISON_PAIRS } from '@/lib/comparisons';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL || 'https://placeholder.supabase.co',
@@ -181,5 +182,22 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }));
 
-  return [...staticRoutes, ...categoryRoutes, ...toolRoutes, ...articleRoutes, ...alternativeRoutes, ...newsRoutes];
+  // 6. Curated head-to-head comparison pages. Only the hand-picked pairs are
+  // generated, so every URL here has a real page with recorded data behind it.
+  const comparisonRoutes: MetadataRoute.Sitemap = COMPARISON_PAIRS.map((pair) => ({
+    url: `${BASE_URL}/compare/${pair.a}-vs-${pair.b}`,
+    lastModified: new Date('2026-12-13'),
+    changeFrequency: 'monthly',
+    priority: 0.7,
+  }));
+
+  return [
+    ...staticRoutes,
+    ...categoryRoutes,
+    ...toolRoutes,
+    ...articleRoutes,
+    ...comparisonRoutes,
+    ...alternativeRoutes,
+    ...newsRoutes,
+  ];
 }

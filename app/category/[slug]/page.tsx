@@ -5,6 +5,7 @@ import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import { CATEGORIES, getCategory } from '@/lib/categories';
+import { COMPARISON_PAIRS } from '@/lib/comparisons';
 import { socialMeta, clampSeoTitle } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
@@ -90,6 +91,15 @@ export default async function CategoryPage(props: CategoryPageProps) {
   }
 
   const pageUrl = `${BASE_URL}/category/${category.slug}`;
+
+  const nameBySlug = new Map(tools.map((tool) => [tool.slug, tool.name]));
+  const categoryPairs = COMPARISON_PAIRS.filter(
+    (pair) => pair.categorySlug === category.slug && nameBySlug.has(pair.a) && nameBySlug.has(pair.b)
+  ).map((pair) => ({
+    href: `/compare/${pair.a}-vs-${pair.b}`,
+    labelA: nameBySlug.get(pair.a) || pair.a.replace(/-/g, ' '),
+    labelB: nameBySlug.get(pair.b) || pair.b.replace(/-/g, ' '),
+  }));
 
   const breadcrumbJsonLd = {
     '@context': 'https://schema.org',
@@ -179,6 +189,27 @@ export default async function CategoryPage(props: CategoryPageProps) {
               />
             ))}
           </div>
+        )}
+
+        {categoryPairs.length > 0 && (
+          <section className="border-t border-slate-800/80 pt-8 space-y-3">
+            <h2 className="text-sm font-black text-white uppercase tracking-wider">Head-to-head comparisons</h2>
+            <p className="text-xs text-slate-400 max-w-3xl leading-relaxed">
+              Recorded pricing, API access and listed features for two tools side by side. Missing
+              vendor figures are labelled as not published, never estimated.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {categoryPairs.map((pair) => (
+                <Link
+                  key={pair.href}
+                  href={pair.href}
+                  className="px-3.5 py-2 rounded-xl text-xs font-bold text-slate-300 bg-slate-900 border border-slate-800 hover:bg-slate-800 hover:text-white transition"
+                >
+                  {pair.labelA} vs {pair.labelB}
+                </Link>
+              ))}
+            </div>
+          </section>
         )}
 
         <section className="border-t border-slate-800/80 pt-8 space-y-3">

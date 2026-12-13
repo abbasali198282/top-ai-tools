@@ -12,6 +12,9 @@ import ToolBrandSquircle from '@/components/ToolBrandSquircle';
 import { getToolScreenshot } from '@/lib/tool-screenshots';
 import { socialMeta, stripTitleSuffix } from '@/lib/seo';
 import { TOP_50 } from '@/lib/top50';
+import { getPairsForTool } from '@/lib/comparisons';
+import { getCategorySlugForLabel } from '@/lib/categories';
+import { getAlternativesEntry } from '@/lib/alternatives-content';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -1634,11 +1637,36 @@ export default async function ToolDetailPage(props: any) {
   // Same-category tools for the internal-linking "keep exploring" block
   const { data: relatedTools } = await supabase
     .from('tools')
-    .select('slug, name, category, pricing_type, tagline')
+    .select('slug, name, category, pricing_type, starting_price, tagline')
     .eq('category', tool.category)
     .neq('slug', tool.slug)
     .order('views_count', { ascending: false })
     .limit(4);
+
+  // Curated head-to-head comparisons that include this tool. Only pairs with
+  // a live listing on the other side are linked, so no chip dead-ends.
+  const toolPairs = getPairsForTool(tool.slug);
+  const partnerSlugs = toolPairs.map((pair) => (pair.a === tool.slug ? pair.b : pair.a));
+  let pairLinks: { href: string; name: string }[] = [];
+  if (partnerSlugs.length > 0) {
+    const { data: partnerRows } = await supabase
+      .from('tools')
+      .select('slug, name')
+      .in('slug', partnerSlugs);
+    pairLinks = (partnerRows || [])
+      .map((partner: any) => {
+        const pair = toolPairs.find((entry) => entry.a === partner.slug || entry.b === partner.slug);
+        if (!pair || !partner.name) return null;
+        return { href: `/compare/${pair.a}-vs-${pair.b}`, name: partner.name };
+      })
+      .filter((item): item is { href: string; name: string } => Boolean(item));
+  }
+
+  const categorySlug = getCategorySlugForLabel(tool.category);
+  const alternativesEntry = getAlternativesEntry(tool.slug);
+  const checkedDate = guide
+    ? new Date(guide.updatedAt).toLocaleDateString('en-GB', { day: 'numeric', month: 'short', year: 'numeric' })
+    : null;
 
   // FAQ structured data mirrors the visible FAQ section 1:1 (no invented content)
   const faqSchema = guide && guide.faq && guide.faq.length > 0
@@ -1860,10 +1888,20 @@ export default async function ToolDetailPage(props: any) {
               </h2>
 
               <div className="p-3.5 rounded-xl bg-cyan-950/20 border border-cyan-500/20 text-xs text-cyan-300 leading-relaxed">
-                <strong className="text-cyan-200 font-bold">How we check pricing: </strong>
-                every figure here is read from the vendor&apos;s own pricing page, with the
-                check date shown on this page. Where a vendor publishes no figure, we say so
-                instead of estimating.
+                {checkedDate ? (
+                  <>
+                    <strong className="text-cyan-200 font-bold">How we check pricing: </strong>
+                    every figure here is read from the vendor&apos;s own pricing page and checked on{' '}
+                    {checkedDate}. Where a vendor publishes no figure, we say so instead of estimating.
+                  </>
+                ) : (
+                  <>
+                    <strong className="text-cyan-200 font-bold">How we label pricing: </strong>
+                    the fields below come from this listing&apos;s recorded data. Where a vendor has not
+                    published a figure, the field says so instead of estimating; confirm current terms on
+                    the vendor&apos;s own pricing page.
+                  </>
+                )}
               </div>
 
               <div className="grid grid-cols-2 gap-3 text-xs">
@@ -1901,6 +1939,13 @@ export default async function ToolDetailPage(props: any) {
                       : 'Not yet rated'}
                   </span>
                 </div>
+              </div>
+
+              <div className="p-3 bg-slate-900/60 rounded-xl border border-slate-800 flex items-center justify-between gap-3 text-xs">
+                <span className="text-slate-500 text-[11px]">Starting Price (recorded)</span>
+                <span className={`font-semibold text-right ${tool.starting_price ? 'text-slate-200' : 'text-slate-500'}`}>
+                  {tool.starting_price || 'Not published'}
+                </span>
               </div>
 
               <div className="space-y-3 pt-1">
@@ -1950,8 +1995,62 @@ export default async function ToolDetailPage(props: any) {
                   <div className="text-[10px] font-semibold text-emerald-400 uppercase tracking-wide pt-1">
                     {alt.pricing_type || 'Freemium'}
                   </div>
+                  <div className="text-[10px] text-slate-500">
+                    {alt.starting_price ? `From ${alt.starting_price}` : 'Starting price not published'}
+                  </div>
                 </Link>
               ))}
+            </div>
+          </section>
+        )}
+
+        {(pairLinks.length > 0 || categorySlug || alternativesEntry || inTop50) && (
+          <section className="bg-[#0b101b] border border-slate-800/80 rounded-2xl p-6 sm:p-8 shadow-lg space-y-4">
+            <h2 className="text-xl font-bold text-white tracking-tight">Compare &amp; Research {h1Name}</h2>
+            <p className="text-xs text-slate-400 leading-relaxed max-w-3xl">
+              Side-by-side pages use the same recorded fields as this listing, so a missing vendor
+              price shows as &ldquo;Not published&rdquo; rather than a guess.
+            </p>
+            <div className="flex flex-wrap gap-2 text-xs">
+              {pairLinks.map((link) => (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-cyan-500/40 text-slate-200"
+                >
+                  {h1Name} vs {link.name}
+                </Link>
+              ))}
+              {categorySlug && (
+                <Link
+                  href={`/category/${categorySlug}`}
+                  className="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-cyan-500/40 text-slate-200"
+                >
+                  All {tool.category} tools
+                </Link>
+              )}
+              {alternativesEntry && (
+                <Link
+                  href={`/alternatives/${alternativesEntry.slug}`}
+                  className="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-cyan-500/40 text-slate-200"
+                >
+                  {alternativesEntry.name} alternatives at recorded prices
+                </Link>
+              )}
+              <Link
+                href="/compare"
+                className="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-cyan-500/40 text-slate-200"
+              >
+                Build your own comparison
+              </Link>
+              {inTop50 && (
+                <Link
+                  href="/top-50"
+                  className="px-3 py-2 rounded-lg bg-slate-900 border border-slate-800 hover:border-cyan-500/40 text-slate-200"
+                >
+                  How {h1Name} ranks in the Top 50
+                </Link>
+              )}
             </div>
           </section>
         )}
