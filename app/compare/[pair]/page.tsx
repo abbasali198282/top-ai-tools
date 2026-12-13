@@ -3,12 +3,14 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { createClient } from '@supabase/supabase-js';
 import NavbarHeader from '@/components/NavbarHeader';
-import { COMPARISON_PAIRS, getPairBySlug, getPairsForTool } from '@/lib/comparisons';
-import { getCategory } from '@/lib/categories';
+import { getPairBySlug, getPairsForTool } from '@/lib/comparisons';import { getCategory } from '@/lib/categories';
 import { getAlternativesEntry } from '@/lib/alternatives-content';
 import { clampSeoTitle, socialMeta } from '@/lib/seo';
 
-export const dynamicParams = false;
+// Rendered on first request and cached, not prerendered at build: the pair
+// list is curated in code, but the tool rows come from the live directory and
+// a build-time miss must not freeze the page as a 404.
+export const revalidate = 3600;
 
 const BASE_URL = 'https://www.topai-tools.org';
 
@@ -48,10 +50,6 @@ async function getPairTools(a: string, b: string) {
   const first = rows.find((row) => row.slug === a) || null;
   const second = rows.find((row) => row.slug === b) || null;
   return { first, second };
-}
-
-export function generateStaticParams() {
-  return COMPARISON_PAIRS.map((pair) => ({ pair: `${pair.a}-vs-${pair.b}` }));
 }
 
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
