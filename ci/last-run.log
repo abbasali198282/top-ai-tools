@@ -1,30 +1,41 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49031178245
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49164649024
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-1 candidates (each confirmed by 2+ desks):
+2 candidates (each confirmed by 2+ desks):
 
-[1] What did China get out of the Jensen Huang affair? The looming questions that need answers
+[1] Researchers found that video games like Tetris can hinder AI cyberattacks
+    AI · 2026-12-13 · techcrunch.com, theverge.com
+[2] What did China get out of the Jensen Huang affair? The looming questions that need answers
     Technology · 2026-12-12 · theguardian.com, bbc.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
+Drafting: Researchers found that video games like Tetris can hinder AI cyberattacks
+  source ok: techcrunch.com (276 words)
+  source ok: theverge.com (228 words)
+  gemini-3.8-flash replied in 97s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Retro Video Games Can Disrupt Offensive AI Cloud Attacks, Tracebit Study Finds",
+  "metaTitle": "Retro Games Disrupt AI Cyberattacks in Tracebit Study",
+  "metaDescription": "Tracebit re
 Drafting: What did China get out of the Jensen Huang affair? The looming questions that need answers
   source ok: theguardian.com (1101 words)
   source ok: bbc.com (965 words)
-  gemini-3.8-flash replied in 134s
+  gemini-3.8-flash replied in 120s
   finish reason: MAX_TOKENS
   Model did not return JSON. First 200 chars: {
-  "title": "Nvidia Faces Congressional Scrutiny Over Espionage Claims and Export Controls",
-  "metaTitle": "Nvidia Inquiries Deepen Over Export Controls",
-  "metaDescription": "US lawmakers investig
+  "title": "Jensen Huang Congressional Inquiry Leaves Central Espionage Questions Unanswered",
+  "metaTitle": "Jensen Huang Congressional Inquiry: Unanswered Questions",
+  "metaDescription": "US law
 Model did not return JSON. First 200 chars: {
-  "title": "Nvidia Faces Congressional Scrutiny Over Espionage Claims and Export Controls",
-  "metaTitle": "Nvidia Inquiries Deepen Over Export Controls",
-  "metaDescription": "US lawmakers investig
+  "title": "Jensen Huang Congressional Inquiry Leaves Central Espionage Questions Unanswered",
+  "metaTitle": "Jensen Huang Congressional Inquiry: Unanswered Questions",
+  "metaDescription": "US law
 
 ### models
   gemini-2.5-flash-lite
