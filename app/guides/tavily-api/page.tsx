@@ -3,7 +3,7 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'Tavily AI Search API: 2026 Pricing Tiers, Enterprise Volume & Alternatives',
+  title: 'Tavily AI Search API: Pricing & Alternatives',
   description: 'Independent breakdown of Tavily AI search API: the published credit pricing, plan limits, endpoint costs and competitive alternatives, checked against vendor pages.',
   keywords: [
     'tavily ai search api',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.topai-tools.org/guides/tavily-api',
   },
   openGraph: {
-    title: 'Tavily AI Search API: 2026 Pricing Tiers, Enterprise Volume & Alternatives',
+    title: 'Tavily AI Search API: Pricing & Alternatives',
     description: 'Breakdown of Tavily credit pricing, plan limits and competitive alternatives for autonomous AI agents.',
     url: 'https://www.topai-tools.org/guides/tavily-api',
     type: 'article',

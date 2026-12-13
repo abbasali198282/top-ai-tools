@@ -59,6 +59,8 @@ export default function ToolBrandSquircle({
           <img
             src={ddgFavicon}
             alt={name + ' icon'}
+            width={isDetail ? 48 : 32}
+            height={isDetail ? 48 : 32}
             className={logoImgClasses}
             loading="eager"
             onError={(e) => {

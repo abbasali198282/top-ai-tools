@@ -4,6 +4,7 @@ import { createClient } from '@supabase/supabase-js';
 import Link from 'next/link';
 import AlternativesEditorial from '@/components/AlternativesEditorial';
 import { getAlternativesEntry, getAlternativesSlugs } from '@/lib/alternatives-content';
+import { clampSeoTitle } from '@/lib/seo';
 
 const supabase = createClient(
   process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -35,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (curated) {
     const published = `${curated.publishedIso ?? '2026-10-29'}T00:00:00.000Z`;
     return {
-      title: { absolute: curated.metaTitle },
+      title: { absolute: clampSeoTitle(curated.metaTitle) },
       description: curated.metaDescription,
       alternates: { canonical: `https://www.topai-tools.org/alternatives/${curated.slug}` },
       openGraph: {
@@ -72,7 +73,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!tool) return {};
 
   return {
-    title: { absolute: `Best ${tool.name} Alternatives & Competitors (2026) | Top AI Tools` },
+    title: { absolute: clampSeoTitle(`Best ${tool.name} Alternatives & Competitors (2026)`) },
     description: `Looking for tools like ${tool.name}? Compare ${tool.category} competitors by recorded pricing, listed features, and vendor links.`,
     // Auto-generated comparison pages stay crawlable for users but out of the
     // index: hundreds of near-identical category listings triggered Google's

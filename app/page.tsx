@@ -13,7 +13,7 @@ export const dynamic = 'force-dynamic';
 
 export async function generateMetadata(): Promise<Metadata> {
   const indexedCount = await getIndexedToolCount();
-  const title = `Top AI Tools 2026: ${indexedCount.toLocaleString()} Best AI Software, Reviews & Comparisons`;
+  const title = `Top AI Tools 2026: ${indexedCount.toLocaleString()} AI Software Reviews & Comparisons`;
   const description = `Compare ${indexedCount} AI tools with verified pricing, real features and cited sources. Independent reviews of coding agents, writing assistants, image and audio generators, and research tools.`;
 
   return {

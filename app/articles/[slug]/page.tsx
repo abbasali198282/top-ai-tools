@@ -3,6 +3,8 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import { getAllArticles, getArticleBySlug, getRelatedArticles } from '@/lib/article-store';
+import { clampSeoTitle } from '@/lib/seo';
+import { getLocalImageSize } from '@/lib/image-dimensions';
 
 // YouTube serves X-Frame-Options: SAMEORIGIN on /watch pages, so only the
 // /embed/ form will render inside an iframe.
@@ -27,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!article) return { title: 'Article not found | Top AI Tools' };
 
   return {
-    title: article.metaTitle || `${article.title} | Top AI Tools`,
+    title: { absolute: clampSeoTitle(article.metaTitle || article.title) },
     description: article.metaDescription || article.summary,
     keywords: article.tags,
     alternates: { canonical: `https://www.topai-tools.org/articles/${article.slug}` },
@@ -211,14 +213,17 @@ export default async function ArticleDetailPage({ params }: PageProps) {
                   );
                 }
                 if (paragraph.type === 'image') {
+                  const size = getLocalImageSize(paragraph.url);
                   return (
                     <figure key={pIndex} className="space-y-1.5">
                       <div className="w-full rounded-2xl overflow-hidden border border-slate-800 bg-slate-900">
                         <img
                           src={paragraph.url}
                           alt={paragraph.caption || section.heading}
+                          width={size?.width}
+                          height={size?.height}
                           loading="lazy"
-                          className="w-full block"
+                          className="w-full h-auto block"
                         />
                       </div>
                       {(paragraph.caption || paragraph.credit) && (

@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import NewsComments from '@/components/NewsComments';
 import { getCachedLiveNewsFeed, getNewsStoryById, isNewsStoryIndexable } from '@/lib/news-engine';
+import { clampSeoTitle } from '@/lib/seo';
 
 // Prerender the stories on the wire at build. A published story does not change,
 // so the page ships static and the hourly deploy refreshes the set.
@@ -25,7 +26,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${story.title} — ${story.sourceName}`,
+    title: { absolute: clampSeoTitle(`${story.title} — ${story.sourceName}`) },
     description: story.summary,
     keywords: story.seoKeywords,
     // Stories from retired desks and headline-only feed items stay readable but
@@ -200,6 +201,8 @@ export default async function NewsStoryDetailPage({ params }: PageProps) {
                         image.caption ||
                         `${story.title} — image ${index + 1} published by ${story.sourceName}`
                       }
+                      width={1200}
+                      height={675}
                       loading="lazy"
                       className="w-full h-full object-cover group-hover:scale-105 transition duration-500"
                     />

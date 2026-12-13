@@ -10,7 +10,7 @@ import NavbarHeader from '@/components/NavbarHeader';
 import ReviewForm from '@/components/ReviewForm';
 import ToolBrandSquircle from '@/components/ToolBrandSquircle';
 import { getToolScreenshot } from '@/lib/tool-screenshots';
-import { socialMeta } from '@/lib/seo';
+import { socialMeta, stripTitleSuffix } from '@/lib/seo';
 import { TOP_50 } from '@/lib/top50';
 
 const supabase = createClient(
@@ -55,11 +55,12 @@ export async function generateMetadata(props: any): Promise<Metadata> {
   } catch {}
 
   const toolName = tool.name || 'AI Tool';
-  // Google truncates titles near 60 characters. The old template ran ~76 and
-  // cut off the differentiator in results, so build the short form first.
-  let pageTitle = `${toolName} Review (2026): Features & Pricing | Top AI Tools`;
-  if (pageTitle.length > 60) pageTitle = `${toolName} Review (2026) | Top AI Tools`;
-  if (pageTitle.length > 60) pageTitle = `${toolName} Review (2026)`;
+  // The root layout appends ' | Top AI Tools' (15 characters), so titles must
+  // stay within 45 characters here to render under Google's ~60-char cutoff.
+  const TITLE_BUDGET = 45;
+  let pageTitle = `${toolName} Review (2026): Features & Pricing`;
+  if (pageTitle.length > TITLE_BUDGET) pageTitle = `${toolName} Review (2026)`;
+  if (pageTitle.length > TITLE_BUDGET) pageTitle = `${toolName} Review`;
   let pageDesc = siteDomain
     ? `${tool.name} (${siteDomain}) review: ${tool.tagline || tool.description}`
     : tool.tagline || tool.description;
@@ -267,8 +268,22 @@ export async function generateMetadata(props: any): Promise<Metadata> {
     pageDesc = 'Cohere review: Command, Embed and Rerank models for enterprise RAG, free trial API keys, private deployment through North, and pay-as-you-go token pricing.';
   }
 
+  // Meta descriptions under ~70 characters waste snippet space. Tool rows with
+  // only a terse tagline get one factual sentence about what this page shows.
+  if (pageDesc.length < 90) {
+    pageDesc = `${pageDesc.replace(/[.\s]+$/, '')}. Full listing: features, pricing where published, and a direct link to the vendor.`;
+  }
+
+  pageTitle = stripTitleSuffix(pageTitle);
+  if (pageTitle.length > TITLE_BUDGET) {
+    const withoutYear = pageTitle.replace(/\s*\(2026\)\s*$/, '').trim();
+    pageTitle = withoutYear.length <= TITLE_BUDGET ? withoutYear : `${toolName} Review (2026)`;
+  }
+  if (pageTitle.length > TITLE_BUDGET) pageTitle = `${toolName} Review`;
+  if (pageTitle.length > TITLE_BUDGET) pageTitle = toolName.slice(0, TITLE_BUDGET - 1).trim() + '…';
+
   return {
-    title: pageTitle.replace(/\s*\|\s*Top AI Tools\s*$/, ''),
+    title: pageTitle,
     description: pageDesc,
     alternates: {
       canonical: `/tools/${slug}`,
@@ -1800,7 +1815,9 @@ export default async function ToolDetailPage(props: any) {
                 <img
                   src={screenshot.file}
                   alt={`${displayName} homepage at ${resolved.domain}, captured ${screenshot.captured}`}
-                  className="w-full rounded-xl border border-slate-800 bg-slate-900"
+                  width={1280}
+                  height={900}
+                  className="w-full h-auto rounded-xl border border-slate-800 bg-slate-900"
                   loading="lazy"
                 />
                 <figcaption className="text-[11px] text-slate-500 leading-relaxed">

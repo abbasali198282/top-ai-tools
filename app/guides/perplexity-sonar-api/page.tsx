@@ -3,7 +3,7 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'Perplexity API 2026: Search, Agent & Embedding Pricing',
+  title: 'Perplexity API Pricing: Search & Agent (2026)',
   description: 'Verified Perplexity API pricing: Search requests at $5 per 1,000, fast search at $1, Agent tool fees, embedding token rates and alternatives, with sources.',
   keywords: [
     'perplexity api alternative',
@@ -16,7 +16,7 @@ export const metadata: Metadata = {
     canonical: 'https://www.topai-tools.org/guides/perplexity-sonar-api',
   },
   openGraph: {
-    title: 'Perplexity API 2026: Search, Agent & Embedding Pricing',
+    title: 'Perplexity API Pricing: Search & Agent (2026)',
     description: 'Perplexity API pricing for search requests, agent tools and embeddings, plus alternatives for teams that need different data.',
     url: 'https://www.topai-tools.org/guides/perplexity-sonar-api',
     type: 'article',
