@@ -76,7 +76,12 @@ function analyse(url, finalUrl, status, html, bytes, ms) {
   const canonical = first(html, /<link[^>]+rel=["']canonical["'][^>]*href=["']([^"']*)["']/i);
   const h1s = [...html.matchAll(/<h1[^>]*>([\s\S]*?)<\/h1>/gi)].map((m) => stripTags(m[1])).filter(Boolean);
   const jsonld = [...html.matchAll(/"@type"\s*:\s*"([^"]+)"/g)].map((m) => m[1]);
-  const imgs = [...html.matchAll(/<img\b[^>]*>/gi)].map((m) => m[0]);
+  // next/image fill mode is sized by an absolutely positioned container, so
+  // width/height attributes are intentionally absent; exclude it from the
+  // unsized-image metric.
+  const imgs = [...html.matchAll(/<img\b[^>]*>/gi)]
+    .map((m) => m[0])
+    .filter((tag) => !/data-nimg="fill"/.test(tag));
   const noAlt = imgs.filter((tag) => !/\balt\s*=/.test(tag)).length;
   const noDims = imgs.filter((tag) => !(/\bwidth\s*=/.test(tag) && /\bheight\s*=/.test(tag))).length;
   const internalLinks = [...html.matchAll(/href=["'](\/[^"'#?]*)/g)].length;
