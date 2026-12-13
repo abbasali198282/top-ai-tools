@@ -3,7 +3,7 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'Exa.ai Search API: Neural Search & Pricing (2026)',
+  title: 'Exa.ai Search API: Pricing & Specs (2026)',
   description: 'Exa search API review: neural retrieval, the Contents endpoint, per-endpoint pricing from $4 per 1,000 requests, and what changes for RAG pipelines.',
   alternates: {
     canonical: 'https://www.topai-tools.org/guides/exa-api',

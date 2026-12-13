@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: "Privacy Policy | Top AI Tools Compliance & Data Standards",
+  title: "Privacy Policy & Data Standards",
   description: "Review our privacy practices, cookie handling, telemetry collection, and AdSense compliance standards at Top AI Tools.",
   alternates: {
     canonical: '/privacy-policy',
   },
   openGraph: {
-    title: "Privacy Policy | Top AI Tools Compliance & Data Standards",
+    title: "Privacy Policy & Data Standards",
     description: "Review our privacy practices, cookie handling, telemetry collection, and AdSense compliance standards at Top AI Tools.",
     url: 'https://www.topai-tools.org/privacy-policy',
   },

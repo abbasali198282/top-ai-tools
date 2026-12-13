@@ -3,7 +3,7 @@ import Link from 'next/link';
 import NavbarHeader from '@/components/NavbarHeader';
 
 export const metadata: Metadata = {
-  title: 'AI Search API Guides 2026 | Recorded Pricing & Specs',
+  title: 'AI Search API Guides 2026: Pricing & Specs',
   description: 'Recorded pricing, published rate limits, and vendor-reported specifications for Tavily, Exa, Brave Search, and Perplexity Sonar APIs.',
   alternates: {
     canonical: 'https://www.topai-tools.org/guides',

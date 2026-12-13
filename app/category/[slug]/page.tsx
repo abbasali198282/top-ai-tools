@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import NavbarHeader from '@/components/NavbarHeader';
 import DirectoryToolCard from '@/components/DirectoryToolCard';
 import { CATEGORIES, getCategory } from '@/lib/categories';
-import { socialMeta } from '@/lib/seo';
+import { socialMeta, clampSeoTitle } from '@/lib/seo';
 
 export const dynamic = 'force-dynamic';
 
@@ -42,7 +42,7 @@ export async function generateMetadata(props: CategoryPageProps): Promise<Metada
   }
 
   return {
-    title: category.title,
+    title: { absolute: clampSeoTitle(category.title) },
     description: category.description,
     alternates: {
       canonical: `${BASE_URL}/category/${category.slug}`,

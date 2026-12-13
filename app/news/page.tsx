@@ -6,7 +6,7 @@ import { getCachedLiveNewsFeed } from '@/lib/news-engine';
 export const revalidate = 300; // Auto-refresh every 5 minutes
 
 export const metadata: Metadata = {
-  title: 'AI News Wire 2026 — Sourced Headlines from Five AI Publishers',
+  title: 'AI News Wire 2026: Sourced Headlines',
   description: 'A five-minute refresh of sourced AI headlines from TechCrunch, The Verge, MIT Technology Review, Google and The Decoder — each with the publisher credited and a link to the original report.',
   alternates: {
     canonical: 'https://www.topai-tools.org/news',

@@ -7,7 +7,7 @@ import { getAllAlternatives } from '@/lib/alternatives-content';
 const BASE_URL = 'https://www.topai-tools.org';
 
 export const metadata: Metadata = {
-  title: { absolute: 'AI Tool Alternatives 2026: Real Prices From Vendor Pages | Top AI Tools' },
+  title: { absolute: 'AI Tool Alternatives 2026: Real Prices' },
   description:
     'Sourced comparisons of AI search, answer, retrieval and assistant products. Every price is read from the vendor’s own pricing page and shown with a dated screenshot.',
   alternates: { canonical: `${BASE_URL}/alternatives` },

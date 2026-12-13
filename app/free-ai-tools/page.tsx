@@ -8,7 +8,7 @@ const BASE_URL = 'https://www.topai-tools.org';
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Free AI Tools 2026: Every AI Tool With a Free Tier | Top AI Tools',
+    absolute: 'Free AI Tools 2026: Every Tool With a Free Tier',
   },
   description:
     'Browse every AI tool in the directory that is completely free, open source or offers a real free tier. Pricing labels are verified against vendor pages.',

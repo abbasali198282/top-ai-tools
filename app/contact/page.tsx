@@ -50,6 +50,18 @@ export default function ContactPage() {
           </div>
         </div>
 
+        <section className="p-6 rounded-2xl bg-[#0b0f19] border border-slate-800 space-y-4">
+          <h2 className="text-lg font-bold text-white">Reporting a Pricing or Listing Error</h2>
+          <p className="text-sm text-slate-300 leading-relaxed">
+            Listings are recorded from vendor pages, and vendors change prices without notice. If a figure on this site is out of date, include the tool name, the page URL on this site, the vendor page that shows the current price, and the date you checked it. That is enough for the editorial desk to verify and update the listing.
+          </p>
+          <ul className="text-xs text-slate-400 space-y-1.5 list-disc pl-5">
+            <li>Corrections are checked against the vendor&apos;s own pricing or documentation page.</li>
+            <li>New tools are added through the <Link href="/submit" className="text-cyan-400 hover:underline">submission page</Link>, not by email.</li>
+            <li>Reader reviews are published automatically and removed only for spam, personal data or abuse.</li>
+          </ul>
+        </section>
+
         <div className="p-6 rounded-2xl bg-[#0b0f19]/60 border border-slate-800/80 text-xs text-slate-400 leading-relaxed">
           Top AI Tools is an independent directory of recorded pricing, features and vendor links. To submit a new AI tool for listing, visit our{' '}
           <Link href="/submit" className="text-cyan-400 hover:underline">
