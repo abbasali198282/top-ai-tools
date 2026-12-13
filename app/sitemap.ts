@@ -18,7 +18,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
       url: `${BASE_URL}`,
-      lastModified: new Date('2026-11-18'),
+      lastModified: new Date('2026-12-13'),
       changeFrequency: 'daily',
       priority: 1.0,
     },
@@ -94,7 +94,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   // and tool list, so they are indexed independently of the homepage.
   const categoryRoutes: MetadataRoute.Sitemap = CATEGORIES.map((category) => ({
     url: `${BASE_URL}/category/${category.slug}`,
-    lastModified: new Date(),
+    lastModified: new Date('2026-12-13'),
     changeFrequency: 'weekly',
     priority: 0.8,
   }));
