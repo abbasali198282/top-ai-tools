@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49164649024
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49436643021
 node: v22.23.5
 
 ### research
@@ -6,36 +6,36 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 2 candidates (each confirmed by 2+ desks):
 
-[1] Researchers found that video games like Tetris can hinder AI cyberattacks
-    AI · 2026-12-13 · techcrunch.com, theverge.com
+[1] Apple says Siri Recap and Live Rewind won’t ship with its latest software update
+    AI · 2026-12-14 · techcrunch.com, theverge.com
 [2] What did China get out of the Jensen Huang affair? The looming questions that need answers
     Technology · 2026-12-12 · theguardian.com, bbc.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Researchers found that video games like Tetris can hinder AI cyberattacks
-  source ok: techcrunch.com (276 words)
-  source ok: theverge.com (228 words)
-  gemini-3.8-flash replied in 97s
+Drafting: Apple says Siri Recap and Live Rewind won’t ship with its latest software update
+  source ok: techcrunch.com (895 words)
+  source ok: theverge.com (301 words)
+  gemini-3.8-flash replied in 147s
   finish reason: MAX_TOKENS
   Model did not return JSON. First 200 chars: {
-  "title": "Retro Video Games Can Disrupt Offensive AI Cloud Attacks, Tracebit Study Finds",
-  "metaTitle": "Retro Games Disrupt AI Cyberattacks in Tracebit Study",
-  "metaDescription": "Tracebit re
+  "title": "Apple Omits Siri Recap and Live Rewind From Broader 27.3 Software Deployment",
+  "metaTitle": "Apple Holds Back Siri Recap and Live Rewind in 27.3",
+  "metaDescription": "Apple released 
 Drafting: What did China get out of the Jensen Huang affair? The looming questions that need answers
   source ok: theguardian.com (1101 words)
   source ok: bbc.com (965 words)
-  gemini-3.8-flash replied in 120s
+  gemini-3.8-flash replied in 126s
   finish reason: MAX_TOKENS
   Model did not return JSON. First 200 chars: {
-  "title": "Jensen Huang Congressional Inquiry Leaves Central Espionage Questions Unanswered",
-  "metaTitle": "Jensen Huang Congressional Inquiry: Unanswered Questions",
-  "metaDescription": "US law
+  "title": "Jensen Huang Affair Sparks Congressional Inquiries into Nvidia and AI Chip Smuggling",
+  "metaTitle": "Jensen Huang Affair: Nvidia Faces Congressional Inquiry",
+  "metaDescription": "US 
 Model did not return JSON. First 200 chars: {
-  "title": "Jensen Huang Congressional Inquiry Leaves Central Espionage Questions Unanswered",
-  "metaTitle": "Jensen Huang Congressional Inquiry: Unanswered Questions",
-  "metaDescription": "US law
+  "title": "Jensen Huang Affair Sparks Congressional Inquiries into Nvidia and AI Chip Smuggling",
+  "metaTitle": "Jensen Huang Affair: Nvidia Faces Congressional Inquiry",
+  "metaDescription": "US 
 
 ### models
   gemini-2.5-flash-lite
