@@ -1,44 +1,14 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49436643021
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49698899064
 node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-2 candidates (each confirmed by 2+ desks):
-
-[1] Apple says Siri Recap and Live Rewind won’t ship with its latest software update
-    AI · 2026-12-14 · techcrunch.com, theverge.com
-[2] What did China get out of the Jensen Huang affair? The looming questions that need answers
-    Technology · 2026-12-12 · theguardian.com, bbc.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: Apple says Siri Recap and Live Rewind won’t ship with its latest software update
-  source ok: techcrunch.com (895 words)
-  source ok: theverge.com (301 words)
-  gemini-3.8-flash replied in 147s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Apple Omits Siri Recap and Live Rewind From Broader 27.3 Software Deployment",
-  "metaTitle": "Apple Holds Back Siri Recap and Live Rewind in 27.3",
-  "metaDescription": "Apple released 
-Drafting: What did China get out of the Jensen Huang affair? The looming questions that need answers
-  source ok: theguardian.com (1101 words)
-  source ok: bbc.com (965 words)
-  gemini-3.8-flash replied in 126s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Jensen Huang Affair Sparks Congressional Inquiries into Nvidia and AI Chip Smuggling",
-  "metaTitle": "Jensen Huang Affair: Nvidia Faces Congressional Inquiry",
-  "metaDescription": "US 
-Model did not return JSON. First 200 chars: {
-  "title": "Jensen Huang Affair Sparks Congressional Inquiries into Nvidia and AI Chip Smuggling",
-  "metaTitle": "Jensen Huang Affair: Nvidia Faces Congressional Inquiry",
-  "metaDescription": "US 
+No candidates. Run research first.
 
 ### models
-  gemini-2.5-flash-lite
   gemini-2.5-flash-image
   gemini-3-flash-preview
   gemini-3.1-pro-preview
@@ -69,6 +39,7 @@ Model did not return JSON. First 200 chars: {
   lyria-3-clip-preview
   lyria-3-pro-preview
   lyria-3.5
+  lyria-4
   gemini-robotics-er-2-preview
   gemini-2.5-computer-use-preview-10-2025
   gemini-transcribe-1
