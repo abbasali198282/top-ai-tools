@@ -1,12 +1,53 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49698899064
-node: v22.23.5
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49852922070
+node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-No candidate has two independent reports yet. Nothing to draft.
+
+2 candidates (each confirmed by 2+ desks):
+
+[1] Photoshop and Lightroom will let you disable generative AI
+    AI · 2026-12-16 · theverge.com, techcrunch.com
+[2] ‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language
+    Technology · 2026-12-16 · theguardian.com, bbc.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-No candidates. Run research first.
+Drafting: Photoshop and Lightroom will let you disable generative AI
+  source ok: theverge.com (502 words)
+  source ok: techcrunch.com (672 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.8-flash replied in 149s
+  draft is 324 words short, asking for more sourced detail
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  gemini-3.7-flash replied in 158s
+
+Saved as a draft, but it fails the publish gate: summary, words 1748 < 1800
+Fix or discard: content/articles/drafts/adobe-adds-toggle-to-disable-generative-ai-in-creative-cloud.json
 
 ### models
   gemini-2.5-flash-image
@@ -51,6 +92,9 @@ No candidates. Run research first.
 would pick: gemini-3.8-flash
 
 ### list
+- adobe-adds-toggle-to-disable-generative-ai-in-creative-cloud
+  Adobe Adds Toggle to Disable Generative AI in Creative Cloud
+  1748 words · FAILS: summary, words 1748 < 1800
 - apple-partners-with-global-news-publishers-to-power-upgraded-siri-ai-respon
   Apple Partners With Global News Publishers to Power Upgraded Siri AI Responses
   1803 words · FAILS: summary, 1 unverified specifics
