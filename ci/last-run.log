@@ -1,22 +1,20 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/49852922070
-node: v22.24.0
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/50056039765
+node: v22.23.5
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
-[1] Photoshop and Lightroom will let you disable generative AI
-    AI · 2026-12-16 · theverge.com, techcrunch.com
-[2] ‘Deepfake’ and ‘AI slop’ among new terms added to British Sign Language
-    Technology · 2026-12-16 · theguardian.com, bbc.com
+[1] Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
+    Technology · 2026-12-16 · theguardian.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Photoshop and Lightroom will let you disable generative AI
-  source ok: theverge.com (502 words)
-  source ok: techcrunch.com (672 words)
+Drafting: Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
+  source ok: theguardian.com (621 words)
+  source ok: theverge.com (552 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -25,8 +23,8 @@ Drafting: Photoshop and Lightroom will let you disable generative AI
   }
 }
 
-  gemini-3.8-flash replied in 149s
-  draft is 324 words short, asking for more sourced detail
+  gemini-3.8-flash replied in 230s
+  draft is 115 words short, asking for more sourced detail
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -44,10 +42,10 @@ Drafting: Photoshop and Lightroom will let you disable generative AI
 }
 
   switching to gemini-3.7-flash
-  gemini-3.7-flash replied in 158s
+  gemini-3.7-flash replied in 129s
 
-Saved as a draft, but it fails the publish gate: summary, words 1748 < 1800
-Fix or discard: content/articles/drafts/adobe-adds-toggle-to-disable-generative-ai-in-creative-cloud.json
+Saved as a draft, but it fails the publish gate: summary
+Fix or discard: content/articles/drafts/google-agrees-to-pay-1bn-ftc-fine-and-permit-us-schools-to-switch-off-ai-se.json
 
 ### models
   gemini-2.5-flash-image
@@ -103,6 +101,9 @@ would pick: gemini-3.8-flash
   FCC Approves SpaceX Plan to Launch 1 Million AI Satellites into Space
   2029 words · FAILS: 1 unverified specifics
   not in the sources: United States
+- google-agrees-to-pay-1bn-ftc-fine-and-permit-us-schools-to-switch-off-ai-se
+  Google Agrees to Pay $1bn FTC Fine and Permit US Schools to Switch Off AI Search
+  2003 words · FAILS: summary
 - jensen-huang-denies-sharing-nvidia-secrets-in-closed-door-congressional-hea
   Jensen Huang Denies Sharing Nvidia Secrets in Closed-Door Congressional Hearing
   2076 words · passes gate
