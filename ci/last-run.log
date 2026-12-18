@@ -1,51 +1,12 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/50056039765
-node: v22.23.5
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/50294662545
+node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-1 candidates (each confirmed by 2+ desks):
-
-[1] Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
-    Technology · 2026-12-16 · theguardian.com, theverge.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: Google to pay $1bn and allow US schools to turn off AI mode as part of FTC deal
-  source ok: theguardian.com (621 words)
-  source ok: theverge.com (552 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.8-flash replied in 230s
-  draft is 115 words short, asking for more sourced detail
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  gemini-3.7-flash replied in 129s
-
-Saved as a draft, but it fails the publish gate: summary
-Fix or discard: content/articles/drafts/google-agrees-to-pay-1bn-ftc-fine-and-permit-us-schools-to-switch-off-ai-se.json
+No candidates. Run research first.
 
 ### models
   gemini-2.5-flash-image
