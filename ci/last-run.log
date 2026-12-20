@@ -1,12 +1,38 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/50483500341
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/50621675053
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-No candidate has two independent reports yet. Nothing to draft.
+
+1 candidates (each confirmed by 2+ desks):
+
+[1] I asked an AI bot to make my phone calls. Here's what happened
+    Technology · 2026-12-20 · bbc.com, theverge.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-No candidates. Run research first.
+Drafting: I asked an AI bot to make my phone calls. Here's what happened
+  source ok: bbc.com (1097 words)
+  source ok: theverge.com (1194 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.8-flash replied in 136s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "AI Phone Calling Bots Surge as Banks and Call Centres Adapt to Autonomous Inquiries",
+  "metaTitle": "AI Phone Calling Bots Challenge Corporate Call Centres",
+  "metaDescription": "Milli
+Model did not return JSON. First 200 chars: {
+  "title": "AI Phone Calling Bots Surge as Banks and Call Centres Adapt to Autonomous Inquiries",
+  "metaTitle": "AI Phone Calling Bots Challenge Corporate Call Centres",
+  "metaDescription": "Milli
 
 ### models
   gemini-3.1-pro-preview
