@@ -1,23 +1,24 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/50826225989
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51073577484
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+3 candidates (each confirmed by 2+ desks):
 
-[1] OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
-    Technology · 2026-12-21 · theguardian.com, bbc.com, theverge.com
-[2] I asked an AI bot to make my phone calls. Here's what happened
-    Technology · 2026-12-20 · bbc.com, theverge.com
+[1] US Congress passes AI chip export restrictions in wake of Nvidia scandal
+    Business · 2026-12-22 · bbc.com, theverge.com
+[2] OpenAI shuts down AI model after it created virtual world for 'wedding'
+    Technology · 2026-12-21 · bbc.com, theguardian.com
+[3] Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+    AI · 2026-12-21 · techcrunch.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: OpenAI shuts down test model after it creates ‘daughter’, holds group wedding and starts writing poetry
-  source ok: theguardian.com (787 words)
-  source ok: bbc.com (536 words)
-  source ok: theverge.com (460 words)
+Drafting: US Congress passes AI chip export restrictions in wake of Nvidia scandal
+  source ok: bbc.com (1122 words)
+  source ok: theverge.com (580 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -35,92 +36,7 @@ Drafting: OpenAI shuts down test model after it creates ‘daughter’, holds gr
 }
 
   switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Drafting: I asked an AI bot to make my phone calls. Here's what happened
-  source ok: bbc.com (1097 words)
-  source ok: theverge.com (1194 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
   Gemini 503 (gemini-3.7-flash): {
   "error": {
     "code": 503,
@@ -138,47 +54,10 @@ Drafting: I asked an AI bot to make my phone calls. Here's what happened
   }
 }
 
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
+  gemini-3.6-flash replied in 75s
 
-  switching to gemini-3.5-flash
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-Gemini 503 (gemini-3.5-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+Draft ready: content/articles/drafts/us-congress-passes-veto-proof-ai-chip-export-restrictions-following-nvidia-.json (1932 words)
+Review it, then publish with: node scripts/article-pipeline.cjs approve us-congress-passes-veto-proof-ai-chip-export-restrictions-following-nvidia-
 
 ### models
   gemini-3.1-pro-preview
@@ -290,3 +169,6 @@ would pick: gemini-3.8-flash
 - us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch
   US Charges Three Executives in Megaspeed Scheme to Divert Nvidia GPUs to China
   2622 words · passes gate
+- us-congress-passes-veto-proof-ai-chip-export-restrictions-following-nvidia-
+  US Congress Passes Veto-Proof AI Chip Export Restrictions Following Nvidia Scandal
+  1932 words · passes gate
