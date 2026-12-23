@@ -1,63 +1,12 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51073577484
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51344097222
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-3 candidates (each confirmed by 2+ desks):
-
-[1] US Congress passes AI chip export restrictions in wake of Nvidia scandal
-    Business · 2026-12-22 · bbc.com, theverge.com
-[2] OpenAI shuts down AI model after it created virtual world for 'wedding'
-    Technology · 2026-12-21 · bbc.com, theguardian.com
-[3] Anthropic releases new Sonnet and Opus models with enhanced 3D skills
-    AI · 2026-12-21 · techcrunch.com, theverge.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: US Congress passes AI chip export restrictions in wake of Nvidia scandal
-  source ok: bbc.com (1122 words)
-  source ok: theverge.com (580 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  Gemini 503 (gemini-3.6-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.6-flash replied in 75s
-
-Draft ready: content/articles/drafts/us-congress-passes-veto-proof-ai-chip-export-restrictions-following-nvidia-.json (1932 words)
-Review it, then publish with: node scripts/article-pipeline.cjs approve us-congress-passes-veto-proof-ai-chip-export-restrictions-following-nvidia-
+No candidates. Run research first.
 
 ### models
   gemini-3.1-pro-preview
