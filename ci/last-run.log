@@ -1,12 +1,58 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51344097222
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51596283053
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-No candidate has two independent reports yet. Nothing to draft.
+
+1 candidates (each confirmed by 2+ desks):
+
+[1] Friend’s AI pendant is now $999 per month
+    AI · 2026-12-23 · theverge.com, techcrunch.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-No candidates. Run research first.
+Drafting: Friend’s AI pendant is now $999 per month
+  source ok: theverge.com (350 words)
+  source ok: techcrunch.com (704 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 143s
+
+Draft ready: content/articles/drafts/friend-increases-ai-pendant-price-to-999-per-month-as-service-shifts-to-ai-.json (1818 words)
+Review it, then publish with: node scripts/article-pipeline.cjs approve friend-increases-ai-pendant-price-to-999-per-month-as-service-shifts-to-ai-
 
 ### models
   gemini-3.1-pro-preview
@@ -62,6 +108,9 @@ would pick: gemini-3.8-flash
   FCC Approves SpaceX Plan to Launch 1 Million AI Satellites into Space
   2029 words · FAILS: 1 unverified specifics
   not in the sources: United States
+- friend-increases-ai-pendant-price-to-999-per-month-as-service-shifts-to-ai-
+  Friend Increases AI Pendant Price to $999 per Month as Service Shifts to AI Agent
+  1818 words · passes gate
 - google-agrees-to-pay-1bn-ftc-fine-and-permit-us-schools-to-switch-off-ai-se
   Google Agrees to Pay $1bn FTC Fine and Permit US Schools to Switch Off AI Search
   2003 words · FAILS: summary
