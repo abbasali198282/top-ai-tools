@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51596283053
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51792345307
 node: v22.24.0
 
 ### research
@@ -14,7 +14,7 @@ Draft one with: node scripts/article-pipeline.cjs draft <n>
 ### draft
 Drafting: Friend’s AI pendant is now $999 per month
   source ok: theverge.com (350 words)
-  source ok: techcrunch.com (704 words)
+  source ok: techcrunch.com (702 words)
   Gemini 503 (gemini-3.8-flash): {
   "error": {
     "code": 503,
@@ -23,14 +23,7 @@ Drafting: Friend’s AI pendant is now $999 per month
   }
 }
 
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
   switching to gemini-3.7-flash
   Gemini 503 (gemini-3.7-flash): {
   "error": {
@@ -49,10 +42,32 @@ Drafting: Friend’s AI pendant is now $999 per month
 }
 
   switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 143s
+  gemini-3.6-flash replied in 62s
+  draft is 400 words short, asking for more sourced detail
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Draft ready: content/articles/drafts/friend-increases-ai-pendant-price-to-999-per-month-as-service-shifts-to-ai-.json (1818 words)
-Review it, then publish with: node scripts/article-pipeline.cjs approve friend-increases-ai-pendant-price-to-999-per-month-as-service-shifts-to-ai-
+  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.7-flash replied in 261s
+  finish reason: MAX_TOKENS
+  expansion failed: Unterminated string in JSON at position 14451 (line 1 column 14452)
+
+Saved as a draft, but it fails the publish gate: words 1400 < 1800
+Fix or discard: content/articles/drafts/friend-ai-pendant-price-increases-to-999-per-month.json
 
 ### models
   gemini-3.1-pro-preview
@@ -108,6 +123,9 @@ would pick: gemini-3.8-flash
   FCC Approves SpaceX Plan to Launch 1 Million AI Satellites into Space
   2029 words · FAILS: 1 unverified specifics
   not in the sources: United States
+- friend-ai-pendant-price-increases-to-999-per-month
+  Friend AI Pendant Price Increases to $999 per Month
+  1400 words · FAILS: words 1400 < 1800
 - friend-increases-ai-pendant-price-to-999-per-month-as-service-shifts-to-ai-
   Friend Increases AI Pendant Price to $999 per Month as Service Shifts to AI Agent
   1818 words · passes gate
