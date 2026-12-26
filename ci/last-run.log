@@ -1,73 +1,12 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51792345307
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/51949701618
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-1 candidates (each confirmed by 2+ desks):
-
-[1] Friend’s AI pendant is now $999 per month
-    AI · 2026-12-23 · theverge.com, techcrunch.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: Friend’s AI pendant is now $999 per month
-  source ok: theverge.com (350 words)
-  source ok: techcrunch.com (702 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 62s
-  draft is 400 words short, asking for more sourced detail
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini (gemini-3.8-flash) stalled after 301s: fetch failed
-  switching to gemini-3.7-flash
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.7-flash replied in 261s
-  finish reason: MAX_TOKENS
-  expansion failed: Unterminated string in JSON at position 14451 (line 1 column 14452)
-
-Saved as a draft, but it fails the publish gate: words 1400 < 1800
-Fix or discard: content/articles/drafts/friend-ai-pendant-price-increases-to-999-per-month.json
+No candidates. Run research first.
 
 ### models
   gemini-3.1-pro-preview
