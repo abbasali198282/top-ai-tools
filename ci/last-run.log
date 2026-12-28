@@ -1,12 +1,67 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52111894946
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52332939361
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-No candidate has two independent reports yet. Nothing to draft.
+
+3 candidates (each confirmed by 2+ desks):
+
+[1] Trump refuses to sign tougher AI export control bill — but will let it become law
+    AI · 2026-12-28 · theverge.com, bbc.com
+[2] Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling
+    Technology · 2026-12-28 · theguardian.com, bbc.com
+[3] The year the big tech backlash got real
+    Technology · 2026-12-26 · theguardian.com, techcrunch.com
+
+Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-No candidates. Run research first.
+Drafting: Trump refuses to sign tougher AI export control bill — but will let it become law
+  source ok: theverge.com (321 words)
+  source ok: bbc.com (963 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  Gemini (gemini-3.6-flash) stalled after 301s: fetch failed
+  gemini-3.6-flash replied in 84s
+
+Not in the source text (2):
+  - United States
+  - Capitol Hill
+
+Saved as a draft, but it fails the publish gate: 2 unverified specifics
+Fix or discard: content/articles/drafts/trump-refuses-to-sign-ai-export-control-bill-but-allows-measure-to-become-l.json
 
 ### models
   gemini-3.1-pro-preview
@@ -121,6 +176,10 @@ would pick: gemini-3.8-flash
   Trump Backs Nvidia CEO Jensen Huang Following Bipartisan Congressional Scrutiny
   2219 words · FAILS: 2 unverified specifics
   not in the sources: United States, Federal Bureau
+- trump-refuses-to-sign-ai-export-control-bill-but-allows-measure-to-become-l
+  Trump Refuses to Sign AI Export Control Bill but Allows Measure to Become Law
+  2019 words · FAILS: 2 unverified specifics
+  not in the sources: United States, Capitol Hill
 - us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch
   US Charges Three Executives in Megaspeed Scheme to Divert Nvidia GPUs to China
   2622 words · passes gate
