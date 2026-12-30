@@ -1,4 +1,4 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52545435011
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52764768454
 node: v22.24.0
 
 ### research
@@ -6,26 +6,68 @@ feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
 2 candidates (each confirmed by 2+ desks):
 
-[1] Trump refuses to sign tougher AI export control bill — but will let it become law
-    AI · 2026-12-28 · theverge.com, bbc.com
-[2] Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling
+[1] Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling
     Technology · 2026-12-28 · theguardian.com, bbc.com
+[2] Trump says he will not sign bill that puts tight limits on AI chip exports
+    Business · 2026-12-28 · bbc.com, theguardian.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Trump refuses to sign tougher AI export control bill — but will let it become law
-  source ok: theverge.com (321 words)
+Drafting: Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling
+  source ok: theguardian.com (439 words)
+  source ok: bbc.com (591 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  gemini-3.8-flash replied in 190s
+  finish reason: MAX_TOKENS
+  Model did not return JSON. First 200 chars: {
+  "title": "Singapore Charges Megaspeed Over Alleged Nvidia AI Chip Smuggling",
+  "metaTitle": "Singapore Charges Megaspeed in Nvidia Chip Probe",
+  "metaDescription": "Singapore files criminal char
+Drafting: Trump says he will not sign bill that puts tight limits on AI chip exports
   source ok: bbc.com (963 words)
-  gemini-3.8-flash replied in 223s
+  source ok: theguardian.com (721 words)
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
 
-Not in the source text (3):
+  Gemini 503 (gemini-3.8-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.7-flash
+  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
+  Gemini 503 (gemini-3.7-flash): {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
+    "status": "UNAVAILABLE"
+  }
+}
+
+  switching to gemini-3.6-flash
+  gemini-3.6-flash replied in 97s
+
+Not in the source text (1):
   - Capitol Hill
-  - United States
-  - Allied Objections Officials
 
-Saved as a draft, but it fails the publish gate: 3 unverified specifics
-Fix or discard: content/articles/drafts/trump-declines-to-sign-ai-export-control-bill-but-allows-measure-to-become-.json
+Saved as a draft, but it fails the publish gate: 1 unverified specifics
+Fix or discard: content/articles/drafts/trump-refuses-to-sign-export-controls-modernization-act-of-2026.json
 
 ### models
   gemini-3.1-pro-preview
@@ -148,6 +190,10 @@ would pick: gemini-3.8-flash
   Trump Refuses to Sign AI Export Control Bill but Allows Measure to Become Law
   2019 words · FAILS: 2 unverified specifics
   not in the sources: United States, Capitol Hill
+- trump-refuses-to-sign-export-controls-modernization-act-of-2026
+  Trump Refuses to Sign Export Controls Modernization Act of 2026
+  2158 words · FAILS: 1 unverified specifics
+  not in the sources: Capitol Hill
 - us-charges-three-executives-in-megaspeed-scheme-to-divert-nvidia-gpus-to-ch
   US Charges Three Executives in Megaspeed Scheme to Divert Nvidia GPUs to China
   2622 words · passes gate
