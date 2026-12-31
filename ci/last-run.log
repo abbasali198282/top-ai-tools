@@ -1,73 +1,28 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52764768454
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52979576104
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
 
-2 candidates (each confirmed by 2+ desks):
+1 candidates (each confirmed by 2+ desks):
 
-[1] Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling
-    Technology · 2026-12-28 · theguardian.com, bbc.com
-[2] Trump says he will not sign bill that puts tight limits on AI chip exports
-    Business · 2026-12-28 · bbc.com, theguardian.com
+[1] Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur
+    Technology · 2026-12-30 · theguardian.com, bbc.com, theverge.com
 
 Draft one with: node scripts/article-pipeline.cjs draft <n>
 
 ### draft
-Drafting: Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling
-  source ok: theguardian.com (439 words)
-  source ok: bbc.com (591 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  gemini-3.8-flash replied in 190s
-  finish reason: MAX_TOKENS
-  Model did not return JSON. First 200 chars: {
-  "title": "Singapore Charges Megaspeed Over Alleged Nvidia AI Chip Smuggling",
-  "metaTitle": "Singapore Charges Megaspeed in Nvidia Chip Probe",
-  "metaDescription": "Singapore files criminal char
-Drafting: Trump says he will not sign bill that puts tight limits on AI chip exports
-  source ok: bbc.com (963 words)
-  source ok: theguardian.com (721 words)
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  Gemini 503 (gemini-3.8-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.7-flash
-  Gemini (gemini-3.7-flash) stalled after 301s: fetch failed
-  Gemini 503 (gemini-3.7-flash): {
-  "error": {
-    "code": 503,
-    "message": "This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.",
-    "status": "UNAVAILABLE"
-  }
-}
-
-  switching to gemini-3.6-flash
-  gemini-3.6-flash replied in 97s
+Drafting: Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur
+  source ok: theguardian.com (410 words)
+  source ok: bbc.com (421 words)
+  source ok: theverge.com (641 words)
+  gemini-3.8-flash replied in 73s
 
 Not in the source text (1):
-  - Capitol Hill
+  - 49 per cent
 
 Saved as a draft, but it fails the publish gate: 1 unverified specifics
-Fix or discard: content/articles/drafts/trump-refuses-to-sign-export-controls-modernization-act-of-2026.json
+Fix or discard: content/articles/drafts/meta-ai-chief-alexandr-wang-apologises-over-leaked-comments-on-human-intell.json
 
 ### models
   gemini-3.1-pro-preview
@@ -147,6 +102,10 @@ would pick: gemini-3.8-flash
   Megaspeed Rejects US Smuggling Claims as Indictment Details Nvidia Chip Scheme
   2131 words · FAILS: 1 unverified specifics
   not in the sources: United States
+- meta-ai-chief-alexandr-wang-apologises-over-leaked-comments-on-human-intell
+  Meta AI Chief Alexandr Wang Apologises Over Leaked Comments on Human Intelligence
+  2067 words · FAILS: 1 unverified specifics
+  not in the sources: 49 per cent
 - meta-muse-charm-wearable-ai-gadget-reported-to-cost-300
   Meta Muse Charm Wearable AI Gadget Reported to Cost $300
   1836 words · FAILS: summary, 1 unverified specifics
