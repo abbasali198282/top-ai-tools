@@ -1,28 +1,12 @@
-run: https://github.com/abbasali198282/top-ai-tools/actions/runs/52979576104
+run: https://github.com/abbasali198282/top-ai-tools/actions/runs/53154072411
 node: v22.24.0
 
 ### research
 feed failed venturebeat.com: 429 https://venturebeat.com/category/ai/feed/
-
-1 candidates (each confirmed by 2+ desks):
-
-[1] Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur
-    Technology · 2026-12-30 · theguardian.com, bbc.com, theverge.com
-
-Draft one with: node scripts/article-pipeline.cjs draft <n>
+No candidate has two independent reports yet. Nothing to draft.
 
 ### draft
-Drafting: Meta AI chief apologizes for saying AI is superior to ‘stupid’ humans, using slur
-  source ok: theguardian.com (410 words)
-  source ok: bbc.com (421 words)
-  source ok: theverge.com (641 words)
-  gemini-3.8-flash replied in 73s
-
-Not in the source text (1):
-  - 49 per cent
-
-Saved as a draft, but it fails the publish gate: 1 unverified specifics
-Fix or discard: content/articles/drafts/meta-ai-chief-alexandr-wang-apologises-over-leaked-comments-on-human-intell.json
+No candidates. Run research first.
 
 ### models
   gemini-3.1-pro-preview
